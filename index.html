@@ -1,0 +1,2012 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>FreeJobDekho.in - India's #1 Ultra-Fast Sarkari Job, Admit Card & Result Portal</title>
+  <meta name="description" content="FreeJobDekho.in – India's most advanced, zero-delay government job portal. Sabse pehle verified Sarkari Naukri, State-wise, District-wise, Qualification-wise jobs, Admit Card aur Result updates.">
+  <meta name="keywords" content="FreeJobDekho, FreeJobAlert, Sarkari Result, FastJobSearchers, State Wise Govt Jobs, District Wise Sarkari Bharti, 10th Pass Jobs, 12th Pass Jobs, Railway Bharti 2026, SSC CGL, Police Bharti">
+  <meta name="author" content="FreeJobDekho.in">
+  <link rel="canonical" href="https://freejobdekho.in/">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/favicon-192.png">
+
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="FreeJobDekho.in - India's Trusted Job & Career Portal">
+  <meta property="og:description" content="Sabse Tez, Sabse Pehle aur 100% Verified Sarkari Job Notifications, Direct Apply Links & Admit Cards.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://freejobdekho.in/">
+  <meta property="og:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="400">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
+
+  <!-- Google Font Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --primary: #1e40af;
+      --primary-light: #3b82f6;
+      --primary-gradient: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      --accent: #dc2626;
+      --accent-hover: #b91c1c;
+      --success: #16a34a;
+      --warning: #d97706;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-glass: rgba(255, 255, 255, 0.95);
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-focus: #3b82f6;
+      --card-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.08);
+      --card-hover: 0 10px 25px -5px rgba(30, 64, 175, 0.12);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --radius-pill: 9999px;
+    }
+
+    [data-theme="dark"] {
+      --primary: #3b82f6;
+      --primary-light: #60a5fa;
+      --primary-gradient: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+      --accent: #ef4444;
+      --accent-hover: #dc2626;
+      --success: #22c55e;
+      --warning: #f59e0b;
+      --bg: #090d16;
+      --surface: #131b2e;
+      --surface-glass: rgba(19, 27, 46, 0.95);
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
+      --border-focus: #60a5fa;
+      --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+      --card-hover: 0 10px 25px -5px rgba(59, 130, 246, 0.2);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-main);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 70px; /* Space for mobile nav */
+    }
+
+    /* TOP LIVE TICKER & TRUST BAR */
+    .top-bar {
+      background: #020617;
+      color: #94a3b8;
+      padding: 6px 16px;
+      font-size: 12.5px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .top-bar-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .pulse-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(220, 38, 38, 0.15);
+      border: 1px solid rgba(220, 38, 38, 0.4);
+      color: #f87171;
+      padding: 2px 8px;
+      border-radius: var(--radius-pill);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      background: #ef4444;
+      border-radius: 50%;
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.5; }
+    }
+    .top-bar-links {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    .top-bar-links a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 500;
+      transition: color 0.15s;
+    }
+    .top-bar-links a:hover { color: #38bdf8; }
+
+    @media (max-width: 768px) {
+      .top-bar {
+        display: none !important;
+      }
+    }
+
+    /* HEADER */
+    header {
+      background: var(--surface-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    }
+    .header-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: inherit;
+      min-width: 0;
+      flex-shrink: 1;
+    }
+    .brand-logo-img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: contain;
+      box-shadow: 0 3px 10px rgba(37, 99, 235, 0.2);
+      border: 2px solid #ffffff;
+      flex-shrink: 0;
+      background: #ffffff;
+    }
+    .brand-text {
+      min-width: 0;
+    }
+    .brand-text h1 {
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: -0.4px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+    .verified-icon {
+      color: #0284c7;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+    .brand-text p {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 600;
+      letter-spacing: 0.2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .btn-telegram-header {
+      background: linear-gradient(135deg, #0088cc 0%, #006699 100%);
+      color: #fff;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(0, 136, 204, 0.25);
+      transition: all 0.2s;
+    }
+    .btn-telegram-header:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(0, 136, 204, 0.45);
+    }
+    @media (max-width: 640px) {
+      .header-inner {
+        padding: 8px 12px;
+      }
+      .brand-text h1 {
+        font-size: 16px;
+      }
+      .brand-text p {
+        font-size: 9.5px;
+      }
+      .brand-logo-img {
+        width: 34px;
+        height: 34px;
+      }
+      .btn-telegram-header {
+        padding: 6px 10px;
+        font-size: 11.5px;
+        gap: 5px;
+      }
+      .btn-telegram-header .tg-text-desktop {
+        display: none;
+      }
+      .btn-telegram-header .tg-text-mobile {
+        display: inline;
+      }
+    }
+    @media (min-width: 641px) {
+      .btn-telegram-header .tg-text-mobile {
+        display: none;
+      }
+      .btn-telegram-header .tg-text-desktop {
+        display: inline;
+      }
+    }
+    .theme-toggle-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.2s;
+    }
+    .theme-toggle-btn:hover { background: var(--border); }
+
+    /* CATEGORY NAV STRIP (FreeJobAlert Style) */
+    .nav-strip {
+      background: #0f172a;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: none;
+    }
+    .nav-strip::-webkit-scrollbar { display: none; }
+    .nav-strip-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      padding: 0 8px;
+    }
+    .nav-strip-item {
+      color: #e2e8f0;
+      text-decoration: none;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+      border-bottom: 2px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-strip-item:hover, .nav-strip-item.active {
+      color: #38bdf8;
+      background: rgba(255, 255, 255, 0.05);
+      border-bottom-color: #38bdf8;
+    }
+
+    /* BREAKING NEWS MARQUEE */
+    .ticker-container {
+      background: #fff1f2;
+      border-top: 1px solid #ffe4e6;
+      border-bottom: 1px solid #fecdd3;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      font-size: 13px;
+      color: #9f1239;
+      font-weight: 600;
+      height: 38px;
+    }
+    [data-theme="dark"] .ticker-container {
+      background: #360714;
+      border-color: #4c0519;
+      color: #fecdd3;
+    }
+    .ticker-title {
+      background: var(--accent);
+      color: #fff;
+      padding: 0 14px;
+      font-size: 11px;
+      font-weight: 900;
+      white-space: nowrap;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      z-index: 2;
+      box-shadow: 2px 0 8px rgba(0,0,0,0.12);
+    }
+    .ticker-content {
+      flex: 1;
+      overflow: hidden;
+      position: relative;
+      height: 100%;
+      display: flex;
+      align-items: center;
+    }
+    .ticker-track {
+      display: flex;
+      gap: 36px;
+      padding: 0 16px;
+      white-space: nowrap;
+      animation: ticker-slide 32s linear infinite;
+    }
+    @keyframes ticker-slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* MAIN CONTAINER */
+    .main-wrap {
+      max-width: 1280px;
+      margin: 20px auto;
+      padding: 0 16px;
+    }
+
+    /* HERO SEARCH & SMART 3-TIER FILTER */
+    .filter-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1.5px solid var(--border);
+      box-shadow: var(--card-shadow);
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .filter-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .filter-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .filter-row {
+      display: grid;
+      grid-template-columns: 2fr 1.2fr 1.2fr 1.2fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 1024px) {
+      .filter-row { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .filter-row { grid-template-columns: 1fr; }
+      .filter-card {
+        padding: 14px;
+        margin-bottom: 16px;
+      }
+      .filter-title {
+        font-size: 15px;
+        flex-wrap: wrap;
+      }
+      .main-wrap {
+        margin: 10px auto;
+        padding: 0 10px;
+      }
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .field-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 0.3px;
+    }
+    .field-input, .field-select {
+      padding: 11px 13px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.15s;
+    }
+    .field-input:focus, .field-select:focus {
+      border-color: var(--border-focus);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    }
+
+    /* 1-TAP QUALIFICATION PILLS */
+    .quick-qual-strip {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px dashed var(--border);
+    }
+    .qual-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .qual-btn:hover, .qual-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+
+    /* ACTIVE FILTER CHIPS BAR */
+    .filter-status-bar {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .chip {
+      background: rgba(37, 99, 235, 0.1);
+      color: var(--primary);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      font-weight: 700;
+      font-size: 11.5px;
+      border: 1px solid rgba(37, 99, 235, 0.2);
+    }
+
+    /* STATE GOVT JOBS SECTION (All 36 States & UTs Grid) */
+    .state-hub {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      box-shadow: var(--card-shadow);
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .state-hub-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .state-hub-head h2 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .state-buttons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+      gap: 8px;
+    }
+    .state-card-btn {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .state-card-btn:hover, .state-card-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      transform: translateY(-1px);
+    }
+    .state-badge-count {
+      background: rgba(0, 0, 0, 0.08);
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: var(--radius-pill);
+      font-weight: 800;
+    }
+    .state-card-btn.active .state-badge-count, .state-card-btn:hover .state-badge-count {
+      background: #ffd54f;
+      color: #000;
+    }
+
+    /* 3-COLUMN ULTRA-CLEAN BOARD (SarkariResult + FreeJobAlert Style) */
+    .three-col-board {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 28px;
+    }
+    @media (max-width: 960px) {
+      .three-col-board { grid-template-columns: 1fr; }
+    }
+
+    .board-column {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: box-shadow 0.2s;
+    }
+    .board-column:hover {
+      box-shadow: var(--card-hover);
+    }
+    .column-banner {
+      padding: 14px 18px;
+      color: #fff;
+      font-size: 15px;
+      font-weight: 800;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      letter-spacing: 0.3px;
+    }
+    .col-banner-latest { background: linear-gradient(135deg, #1e40af, #2563eb); }
+    .col-banner-admit { background: linear-gradient(135deg, #b45309, #d97706); }
+    .col-banner-result { background: linear-gradient(135deg, #047857, #10b981); }
+
+    .column-scroll-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-height: 480px;
+      overflow-y: auto;
+    }
+    .job-item-card {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+      transition: background 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .job-item-card:hover {
+      background: rgba(37, 99, 235, 0.05);
+    }
+    .job-item-card:last-child { border-bottom: none; }
+
+    .job-item-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+    .job-item-card:hover .job-item-title {
+      color: var(--primary);
+    }
+    .tag-new {
+      background: #dc2626;
+      color: #fff;
+      font-size: 9.5px;
+      font-weight: 900;
+      padding: 2px 5px;
+      border-radius: 3px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .job-item-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+    .pill-vacancies {
+      background: rgba(2, 132, 199, 0.12);
+      color: #0284c7;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    .pill-district {
+      background: rgba(217, 119, 6, 0.12);
+      color: #b45309;
+      padding: 2px 7px;
+      border-radius: 4px;
+      font-weight: 700;
+    }
+    [data-theme="dark"] .pill-district { color: #f59e0b; }
+
+    /* ALL JOBS FULL TABLE */
+    .table-section {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      box-shadow: var(--card-shadow);
+      padding: 20px;
+      margin-bottom: 28px;
+    }
+    .table-section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .table-section-head h2 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    .jobs-table-responsive {
+      overflow-x: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .portal-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    .portal-table th, .portal-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    .portal-table th {
+      background: var(--bg);
+      font-weight: 800;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-size: 11.5px;
+      letter-spacing: 0.5px;
+    }
+    .portal-table tbody tr {
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+    .portal-table tbody tr:hover {
+      background: rgba(37, 99, 235, 0.05);
+    }
+    .btn-table-apply {
+      background: var(--accent);
+      color: #fff;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-block;
+      white-space: nowrap;
+      transition: background 0.15s;
+    }
+    .btn-table-apply:hover { background: var(--accent-hover); }
+
+    /* TELEGRAM PROMO BANNER */
+    .tg-banner {
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      box-shadow: 0 10px 25px -5px rgba(2, 132, 199, 0.3);
+      margin-bottom: 30px;
+    }
+    .tg-banner-text h3 {
+      font-size: 18px;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+    .tg-banner-text p {
+      font-size: 13px;
+      opacity: 0.9;
+    }
+    .btn-tg-large {
+      background: #fff;
+      color: #0369a1;
+      padding: 12px 24px;
+      border-radius: var(--radius-pill);
+      font-size: 14px;
+      font-weight: 900;
+      text-decoration: none;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.15s;
+    }
+    .btn-tg-large:hover { transform: scale(1.03); }
+
+    /* JOB DETAIL MODAL (FULL DIALOG) */
+    dialog#jobDetailDialog {
+      border: none;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+      max-width: 680px;
+      width: 92%;
+      background: var(--surface);
+      color: var(--text);
+      margin: auto;
+      padding: 0;
+      overflow: hidden;
+    }
+    dialog#jobDetailDialog::backdrop {
+      background: rgba(2, 6, 23, 0.7);
+      backdrop-filter: blur(4px);
+    }
+    .modal-head {
+      background: var(--primary-gradient);
+      color: #fff;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .modal-head h3 {
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+    .modal-close-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: #fff;
+      font-size: 22px;
+      line-height: 1;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-body {
+      padding: 22px;
+      max-height: 72vh;
+      overflow-y: auto;
+    }
+    .modal-desc {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 16px;
+      color: var(--text);
+    }
+    .modal-meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 500px) {
+      .modal-meta-grid { grid-template-columns: 1fr; }
+    }
+    .meta-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+    }
+    .meta-box-label {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--text-muted);
+      text-transform: uppercase;
+    }
+    .meta-box-val {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+      margin-top: 2px;
+    }
+    .modal-btn-row {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+    .btn-modal-apply {
+      flex: 1 1 200px;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+    }
+    .btn-modal-pdf {
+      flex: 1 1 180px;
+      background: var(--primary);
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      text-align: center;
+      font-weight: 800;
+      font-size: 14px;
+      text-decoration: none;
+    }
+
+    /* SOCIAL SHARE HUB */
+    .share-hub {
+      margin-top: 18px;
+      padding: 14px 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .share-hub-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .share-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+      gap: 8px;
+    }
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+    .share-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    }
+    .share-wa { background: #25d366; color: #fff !important; }
+    .share-tg { background: #0088cc; color: #fff !important; }
+    .share-fb { background: #1877f2; color: #fff !important; }
+    .share-tw { background: #0f1419; color: #fff !important; }
+    .share-li { background: #0a66c2; color: #fff !important; }
+    .share-copy { background: var(--surface); color: var(--text) !important; border: 1.5px solid var(--border); }
+    .share-native { background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff !important; }
+
+    /* MOBILE BOTTOM APP NAVIGATION */
+    .mobile-bottom-nav {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.06);
+      z-index: 999;
+      justify-content: space-around;
+      padding: 8px 0;
+    }
+    @media (max-width: 768px) {
+      .mobile-bottom-nav { display: flex; }
+    }
+    .mobile-nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .mobile-nav-item.active, .mobile-nav-item:hover {
+      color: var(--primary);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #020617;
+      color: #94a3b8;
+      padding: 40px 16px 20px;
+      font-size: 13px;
+      margin-top: 50px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .footer-grid {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 30px;
+    }
+    @media (max-width: 900px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    .footer-col h4 {
+      color: #f8fafc;
+      font-size: 15px;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+    .footer-col a {
+      color: #94a3b8;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+      transition: color 0.15s;
+    }
+    .footer-col a:hover { color: #38bdf8; }
+    .footer-copy {
+      max-width: 1280px;
+      margin: 30px auto 0;
+      padding-top: 20px;
+      border-top: 1px solid #1e293b;
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP LIVE BAR -->
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <span class="pulse-badge"><span class="pulse-dot"></span> 24x7 Realtime Cloud Sync</span>
+      <span>FreeJobDekho.in – India's Most Advanced Sarkari Alert System</span>
+    </div>
+    <div class="top-bar-links">
+      <a href="#stateHubSection">All 36 States</a>
+      <a href="#tableSection">Latest Jobs</a>
+      <a href="#admitCardSec">Admit Cards</a>
+      <a href="#resultSec">Results</a>
+      <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="color: #38bdf8; font-weight: 700;">Join Telegram @freejobdekhoin</a>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="/" class="brand-link">
+        <img src="/assets/logo-badge-opt.png" alt="FreeJobDekho.in" class="brand-logo-img">
+        <div class="brand-text">
+          <h1>
+            FreeJobDekho.in
+            <svg class="verified-icon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+          </h1>
+          <p>India's Trusted Job &amp; Career Portal</p>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" class="btn-telegram-header">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+          <span class="tg-text-desktop">Join Telegram (@freejobdekhoin)</span>
+          <span class="tg-text-mobile">Telegram</span>
+        </a>
+        <button class="theme-toggle-btn" id="themeBtn" aria-label="Toggle Theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CATEGORY NAV STRIP -->
+  <nav class="nav-strip">
+    <div class="nav-strip-inner">
+      <a class="nav-strip-item active" onclick="filterByJobType('all')">🏠 Home</a>
+      <a class="nav-strip-item" onclick="filterByJobType('all-india')">🇮🇳 Central Govt Jobs</a>
+      <a class="nav-strip-item" onclick="scrollToStateHub()">🏛️ State Govt Jobs</a>
+      <a class="nav-strip-item" onclick="filterByJobType('railway')">🚆 Railway Jobs (RRB)</a>
+      <a class="nav-strip-item" onclick="filterByJobType('bank')">🏦 Bank Jobs (IBPS/SBI)</a>
+      <a class="nav-strip-item" onclick="filterByJobType('police')">👮 Police & Defence</a>
+      <a class="nav-strip-item" onclick="filterByJobType('teaching')">📚 Teaching (TET/TGT)</a>
+      <a class="nav-strip-item" onclick="filterByText('SSC')">⚡ SSC Exams</a>
+      <a class="nav-strip-item" onclick="filterByText('UPSC')">🎯 UPSC Civil</a>
+      <a class="nav-strip-item" onclick="filterByCat('admit-card')">🎫 Admit Cards</a>
+      <a class="nav-strip-item" onclick="filterByCat('results')">🏆 Exam Results</a>
+      <a class="nav-strip-item" onclick="filterByCat('answer-key')">🔑 Answer Keys</a>
+    </div>
+  </nav>
+
+  <!-- BREAKING NEWS TICKER -->
+  <div class="ticker-container">
+    <div class="ticker-title">Breaking Alerts</div>
+    <div class="ticker-content">
+      <div class="ticker-track" id="tickerTrack">
+        <span>🔥 SSC CGL 2026 Notification Out (17,727 Vacancies) – Apply Online</span>
+        <span>⚡ Railway RRB NTPC Application Form Active (11,558 Posts)</span>
+        <span>🎯 UP Police Constable Re-Exam Result & Cutoff List Declared</span>
+        <span>📢 Assam Rifles Technical & Tradesman Recruitment Rally 2026 Out</span>
+        <span>🏛️ Bihar BPSC 70th CCE Admit Card & Exam Date Released</span>
+        <span>👮 Gujarat Police 13,152 PSI & Constable Application Active</span>
+        <span>🔔 Join @freejobdekhoin on Telegram for 24x7 Fastest Alerts</span>
+      </div>
+    </div>
+  </div>
+
+  <main class="main-wrap">
+
+    <!-- SMART 3-TIER HIERARCHICAL FILTER -->
+    <section class="filter-card" id="smartFilterSec">
+      <div class="filter-card-header">
+        <div class="filter-title">
+          <span>🎯 Smart Job Filter</span>
+          <span style="font-size: 11px; font-weight: 700; color: var(--text-muted); background: var(--bg); border: 1px solid var(--border); padding: 2px 8px; border-radius: 9999px;">State • District • Qualification</span>
+        </div>
+        <button class="qual-btn" onclick="resetFilters()">🔄 Reset</button>
+      </div>
+
+      <div class="filter-row">
+        <!-- Keyword Search -->
+        <div class="form-field">
+          <label class="field-label">🔍 Search Keyword</label>
+          <input type="text" id="searchInput" class="field-input" placeholder="Job name, board, qualification...">
+        </div>
+
+        <!-- 1. State Selector -->
+        <div class="form-field">
+          <label class="field-label">🏛️ 1. State (Rajya)</label>
+          <select id="stateFilter" class="field-select">
+            <option value="ALL">🌐 All India (All States)</option>
+            <option value="All India">🇮🇳 Central Govt Jobs</option>
+            <optgroup label="── 28 States ──">
+              <option value="Andhra Pradesh">Andhra Pradesh</option>
+              <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+              <option value="Assam">Assam</option>
+              <option value="Bihar">Bihar</option>
+              <option value="Chhattisgarh">Chhattisgarh</option>
+              <option value="Goa">Goa</option>
+              <option value="Gujarat">Gujarat</option>
+              <option value="Haryana">Haryana</option>
+              <option value="Himachal Pradesh">Himachal Pradesh</option>
+              <option value="Jharkhand">Jharkhand</option>
+              <option value="Karnataka">Karnataka</option>
+              <option value="Kerala">Kerala</option>
+              <option value="Madhya Pradesh">Madhya Pradesh</option>
+              <option value="Maharashtra">Maharashtra</option>
+              <option value="Manipur">Manipur</option>
+              <option value="Meghalaya">Meghalaya</option>
+              <option value="Mizoram">Mizoram</option>
+              <option value="Nagaland">Nagaland</option>
+              <option value="Odisha">Odisha</option>
+              <option value="Punjab">Punjab</option>
+              <option value="Rajasthan">Rajasthan</option>
+              <option value="Sikkim">Sikkim</option>
+              <option value="Tamil Nadu">Tamil Nadu</option>
+              <option value="Telangana">Telangana</option>
+              <option value="Tripura">Tripura</option>
+              <option value="Uttar Pradesh">Uttar Pradesh</option>
+              <option value="Uttarakhand">Uttarakhand</option>
+              <option value="West Bengal">West Bengal</option>
+            </optgroup>
+            <optgroup label="── 8 Union Territories ──">
+              <option value="Andaman and Nicobar Islands">Andaman & Nicobar</option>
+              <option value="Chandigarh">Chandigarh</option>
+              <option value="Dadra and Nagar Haveli and Daman and Diu">Dadra & Daman</option>
+              <option value="Delhi">Delhi NCT</option>
+              <option value="Jammu and Kashmir">Jammu & Kashmir</option>
+              <option value="Ladakh">Ladakh</option>
+              <option value="Lakshadweep">Lakshadweep</option>
+              <option value="Puducherry">Puducherry</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <!-- 2. Dynamic District Selector -->
+        <div class="form-field">
+          <label class="field-label">📍 2. District (Zila)</label>
+          <select id="districtFilter" class="field-select">
+            <option value="ALL">📍 All Districts / State Level</option>
+          </select>
+        </div>
+
+        <!-- 3. Qualification Selector -->
+        <div class="form-field">
+          <label class="field-label">🎓 3. Qualification (Yogyata)</label>
+          <select id="qualFilter" class="field-select">
+            <option value="ALL">🎓 All Qualifications</option>
+            <option value="10th Pass">10th Pass (Matric)</option>
+            <option value="12th Pass">12th Pass (10+2)</option>
+            <option value="ITI / Diploma">ITI / Polytechnic Diploma</option>
+            <option value="Graduate">Graduation (BA, BSc, BCom, BTech)</option>
+            <option value="Post Graduate">Post Graduate (Master / PG)</option>
+            <option value="B.Ed / D.El.Ed">B.Ed / D.El.Ed (Teaching)</option>
+          </select>
+        </div>
+
+        <!-- 4. Category Selector -->
+        <div class="form-field">
+          <label class="field-label">📋 Category</label>
+          <select id="catSelect" class="field-select">
+            <option value="ALL">All Categories</option>
+            <option value="latest-jobs">Latest Jobs</option>
+            <option value="admit-card">Admit Card</option>
+            <option value="results">Results</option>
+            <option value="answer-key">Answer Key</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Quick 1-Tap Qualification Buttons -->
+      <div class="quick-qual-strip">
+        <span style="font-size: 11.5px; font-weight: 800; color: var(--text-muted);">Quick Qualification:</span>
+        <button class="qual-btn" onclick="setQuickQual('10th Pass')">10th Pass</button>
+        <button class="qual-btn" onclick="setQuickQual('12th Pass')">12th Pass</button>
+        <button class="qual-btn" onclick="setQuickQual('ITI / Diploma')">ITI / Diploma</button>
+        <button class="qual-btn" onclick="setQuickQual('Graduate')">Graduate</button>
+        <button class="qual-btn" onclick="setQuickQual('B.Ed / D.El.Ed')">Teaching (B.Ed)</button>
+        <button class="qual-btn" onclick="setQuickQual('ALL')">All Qualifications</button>
+      </div>
+
+      <!-- Active Filter Status -->
+      <div class="filter-status-bar">
+        <span>Active Filters:</span>
+        <span class="chip" id="chipState">State: All India</span>
+        <span class="chip" id="chipDistrict">District: All</span>
+        <span class="chip" id="chipQual">Qual: All</span>
+      </div>
+    </section>
+
+    <!-- STATE GOVT JOBS HUB (All 36 States & UTs) -->
+    <section class="state-hub" id="stateHubSection">
+      <div class="state-hub-head">
+        <h2>🏛️ State Govt Jobs (Click any State for District & State Bharti)</h2>
+        <button class="qual-btn" onclick="resetStateFilter()">Show All States</button>
+      </div>
+      <div class="state-buttons-grid" id="stateButtonsGrid">
+        <!-- Populated via JS -->
+      </div>
+    </section>
+
+    <!-- ALLTOOLBOX.IN EXAM FORM-FILLER TOOLKIT WIDGET -->
+    <div style="background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%); color: #fff; border-radius: var(--radius-lg); padding: 18px 22px; margin-bottom: 24px; box-shadow: 0 8px 24px -4px rgba(49, 46, 129, 0.35); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+      <div style="max-width: 580px;">
+        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
+          <span style="background: #ef4444; color: #fff; font-size: 10px; font-weight: 900; padding: 2px 7px; border-radius: 4px; text-transform: uppercase;">Essential Tools</span>
+          <h3 style="font-size: 16px; font-weight: 800; color: #e0e7ff;">Sarkari Form Bharne Ke Liye Free AI Tools (AllToolBox.in)</h3>
+        </div>
+        <p style="font-size: 12.5px; color: #c7d2fe; line-height: 1.4;">
+          Photo size 20-50 KB me resize karein, Name & Date print karein, aur document PDF compress karein bina cyber cafe jaye.
+        </p>
+      </div>
+      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="background: #4f46e5; color: #fff; padding: 9px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+          <span>📸</span> Exam Photo Resizer
+        </a>
+        <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="background: #4338ca; color: #fff; padding: 9px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+          <span>📄</span> PDF Compressor
+        </a>
+        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="background: #ffffff; color: #312e81; padding: 9px 16px; border-radius: 8px; font-size: 12.5px; font-weight: 800; text-decoration: none;">
+          All 130+ Tools ↗
+        </a>
+      </div>
+    </div>
+
+    <!-- 3-COLUMN ULTRA-CLEAN BOARD -->
+    <div class="three-col-board">
+      <!-- Col 1: Latest Notifications -->
+      <div class="board-column">
+        <div class="column-banner col-banner-latest">
+          <span>📢 Latest Jobs</span>
+          <span style="font-size: 11.5px; opacity: 0.9; font-weight: 600;">New Bharti</span>
+        </div>
+        <ul class="column-scroll-list" id="latestJobsList">
+          <!-- Injected via JS -->
+        </ul>
+      </div>
+
+      <!-- Col 2: Admit Card -->
+      <div class="board-column" id="admitCardSec">
+        <div class="column-banner col-banner-admit">
+          <span>🎫 Admit Card</span>
+          <span style="font-size: 11.5px; opacity: 0.9; font-weight: 600;">Hall Tickets</span>
+        </div>
+        <ul class="column-scroll-list" id="admitCardList">
+          <!-- Injected via JS -->
+        </ul>
+      </div>
+
+      <!-- Col 3: Results -->
+      <div class="board-column" id="resultSec">
+        <div class="column-banner col-banner-result">
+          <span>🏆 Result & Keys</span>
+          <span style="font-size: 11.5px; opacity: 0.9; font-weight: 600;">Scorecards</span>
+        </div>
+        <ul class="column-scroll-list" id="resultList">
+          <!-- Injected via JS -->
+        </ul>
+      </div>
+    </div>
+
+    <!-- ALL JOBS TABULAR SECTION -->
+    <section class="table-section" id="tableSection">
+      <div class="table-section-head">
+        <h2 id="tableHeadingText">⚡ All Government Job Notifications & Alerts</h2>
+        <span style="font-size: 13px; font-weight: 700; color: var(--text-muted);" id="jobCountText">Loading jobs...</span>
+      </div>
+      <div class="jobs-table-responsive">
+        <table class="portal-table">
+          <thead>
+            <tr>
+              <th style="width: 14%;">Post Date</th>
+              <th style="width: 25%;">Recruitment Board & State</th>
+              <th style="width: 33%;">Post Name & Total Vacancies</th>
+              <th style="width: 14%;">Qualification</th>
+              <th style="width: 14%;">Action</th>
+            </tr>
+          </thead>
+          <tbody id="jobTableBody">
+            <!-- Dynamic rows -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TELEGRAM PROMO BANNER -->
+    <div class="tg-banner">
+      <div class="tg-banner-text">
+        <h3>🚀 Har Sarkari Job ka Alert 60 Second me Telegram Par!</h3>
+        <p>Kabhi koi vacancy ya admit card miss na karein. Join Official Telegram Channel <strong>@freejobdekhoin</strong></p>
+      </div>
+      <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" class="btn-tg-large">
+        Join @freejobdekhoin (Free)
+      </a>
+    </div>
+
+  </main>
+
+  <!-- MOBILE BOTTOM APP NAVIGATION -->
+  <nav class="mobile-bottom-nav">
+    <a class="mobile-nav-item active" onclick="filterByJobType('all'); window.scrollTo({top:0, behavior:'smooth'})">
+      <span>🏠</span>
+      <span>Home</span>
+    </a>
+    <a class="mobile-nav-item" onclick="scrollToStateHub()">
+      <span>🏛️</span>
+      <span>States</span>
+    </a>
+    <a class="mobile-nav-item" onclick="filterByCat('latest-jobs')">
+      <span>📢</span>
+      <span>Jobs</span>
+    </a>
+    <a class="mobile-nav-item" onclick="filterByCat('admit-card')">
+      <span>🎫</span>
+      <span>Admit</span>
+    </a>
+    <a class="mobile-nav-item" onclick="filterByCat('results')">
+      <span>🏆</span>
+      <span>Result</span>
+    </a>
+    <a class="mobile-nav-item" href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">
+      <span>✈️</span>
+      <span>Telegram</span>
+    </a>
+  </nav>
+
+  <!-- JOB DETAIL MODAL (FULL DIALOG) -->
+  <dialog id="jobDetailDialog">
+    <div class="modal-head">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <img src="/assets/logo-badge-opt.png" alt="FreeJobDekho" style="width: 44px; height: 44px; border-radius: 50%; background: #fff; padding: 2px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
+        <div>
+          <span id="dlgOrg" style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.9;"></span>
+          <h3 id="dlgTitle" style="font-size: 17px; line-height: 1.3;">Job Title</h3>
+        </div>
+      </div>
+      <button class="modal-close-btn" onclick="closeDialog()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <p class="modal-desc" id="dlgBrief"></p>
+
+      <div class="modal-meta-grid">
+        <div class="meta-box">
+          <div class="meta-box-label">Department / Board</div>
+          <div class="meta-box-val" id="dlgDetailOrg"></div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-box-label">Total Vacancies</div>
+          <div class="meta-box-val" id="dlgVacancies" style="color: var(--primary);"></div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-box-label">State (Rajya)</div>
+          <div class="meta-box-val" id="dlgState"></div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-box-label">District (Zila)</div>
+          <div class="meta-box-val" id="dlgDistrict" style="color: var(--primary);"></div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-box-label">Educational Qualification</div>
+          <div class="meta-box-val" id="dlgQualification"></div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-box-label">Age Limit</div>
+          <div class="meta-box-val" id="dlgAgeLimit"></div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-box-label">Application Dates</div>
+          <div class="meta-box-val" id="dlgDates"></div>
+        </div>
+        <div class="meta-box">
+          <div class="meta-box-label">Application Fee</div>
+          <div class="meta-box-val" id="dlgFee"></div>
+        </div>
+        <div class="meta-box" style="grid-column: 1 / -1;">
+          <div class="meta-box-label">Pay Scale / Salary</div>
+          <div class="meta-box-val" id="dlgSalary"></div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="modal-btn-row">
+        <a href="#" id="dlgApplyBtn" target="_blank" rel="noopener" class="btn-modal-apply">🚀 Apply Online Direct Link</a>
+        <a href="#" id="dlgNotifBtn" target="_blank" rel="noopener" class="btn-modal-pdf">📄 Download Official PDF</a>
+      </div>
+
+      <!-- ONE-CLICK MULTI-PLATFORM SOCIAL SHARE HUB -->
+      <div class="share-hub">
+        <div class="share-hub-head">
+          <span>📢 Share with Friends & Study Groups</span>
+          <span style="color: #16a34a; font-weight: 800;">⚡ 1-Click Share</span>
+        </div>
+        <div class="share-grid">
+          <a href="#" id="shareWaBtn" target="_blank" rel="noopener" class="share-btn share-wa">
+            💬 WhatsApp
+          </a>
+          <a href="#" id="shareTgBtn" target="_blank" rel="noopener" class="share-btn share-tg">
+            ✈️ Telegram
+          </a>
+          <a href="#" id="shareFbBtn" target="_blank" rel="noopener" class="share-btn share-fb">
+            📘 Facebook
+          </a>
+          <a href="#" id="shareTwBtn" target="_blank" rel="noopener" class="share-btn share-tw">
+            ✖️ Twitter (X)
+          </a>
+          <a href="#" id="shareLiBtn" target="_blank" rel="noopener" class="share-btn share-li">
+            💼 LinkedIn
+          </a>
+          <button type="button" id="shareCopyBtn" onclick="copyJobLink()" class="share-btn share-copy">
+            📋 Copy Link
+          </button>
+          <button type="button" id="shareNativeBtn" onclick="shareNative()" class="share-btn share-native">
+            📲 More Options
+          </button>
+        </div>
+      </div>
+
+      <!-- ALLTOOLBOX.IN POWERFUL FORM-FILLING TOOLKIT PROMO -->
+      <div style="background: linear-gradient(135deg, rgba(238, 242, 255, 0.95), rgba(224, 231, 255, 0.95)); border: 1.5px solid #6366f1; border-radius: 12px; padding: 16px; margin-top: 22px;">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; flex-wrap: wrap; gap: 6px;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span style="font-size: 18px;">🛠️</span>
+            <strong style="color: #3730a3; font-size: 14px;">Form Bharne Ke Free Tools (by AllToolBox.in)</strong>
+          </div>
+          <span style="background: #4f46e5; color: #fff; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 12px; text-transform: uppercase;">100% Free & Fast</span>
+        </div>
+        <p style="font-size: 12.5px; color: #4338ca; margin-bottom: 12px; line-height: 1.4;">
+          Online form bharte samay photo aur signature size reject na ho, iske liye AllToolBox ke verified tools use karein:
+        </p>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px;">
+          <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <span>📸</span> 20-50KB Photo Resizer
+          </a>
+          <a href="https://alltoolbox.in/tools/name-date-on-photo" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <span>✍️</span> Name & Date on Photo
+          </a>
+          <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <span>📄</span> PDF Compress (<200KB)
+          </a>
+          <a href="https://alltoolbox.in/tools/age-calculator" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <span>🧮</span> Exact Age Calculator
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="/" style="display: inline-block; margin-bottom: 12px;">
+          <img src="/assets/logo-horizontal.jpg" alt="FreeJobDekho.in" style="max-width: 250px; height: auto; border-radius: 8px; background: #fff; padding: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.15);">
+        </a>
+        <p style="line-height: 1.6; margin-bottom: 12px;">
+          FreeJobDekho.in is India's next-generation recruitment and career intelligence portal. We monitor 20+ sources and official gazettes 24x7 to deliver lightning-fast, verified Sarkari alerts across all 36 Indian states and districts.
+        </p>
+        <p style="font-size: 11.5px; color: #64748b;">
+          Disclaimer: FreeJobDekho.in is an independent educational and informative service. We are not affiliated with any government agency. Aspirants should always verify original notifications on official board portals.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Top State Portals</h4>
+        <a href="#tableSection" onclick="selectState('Uttar Pradesh')">Uttar Pradesh (UP)</a>
+        <a href="#tableSection" onclick="selectState('Bihar')">Bihar Govt Jobs</a>
+        <a href="#tableSection" onclick="selectState('Rajasthan')">Rajasthan Bharti</a>
+        <a href="#tableSection" onclick="selectState('Madhya Pradesh')">Madhya Pradesh (MP)</a>
+        <a href="#tableSection" onclick="selectState('Delhi')">Delhi DSSSB</a>
+        <a href="#tableSection" onclick="selectState('Maharashtra')">Maharashtra MPSC</a>
+        <a href="#tableSection" onclick="selectState('Gujarat')">Gujarat OJAS / Police</a>
+      </div>
+      <div class="footer-col">
+        <h4>Job Categories</h4>
+        <a href="#tableSection" onclick="filterByJobType('railway')">Railway Recruitment</a>
+        <a href="#tableSection" onclick="filterByJobType('bank')">Bank (IBPS/SBI)</a>
+        <a href="#tableSection" onclick="filterByJobType('police')">Police & Defence</a>
+        <a href="#tableSection" onclick="filterByJobType('teaching')">Teaching (TET/TGT)</a>
+        <a href="#tableSection" onclick="setQuickQual('10th Pass')">10th Pass Jobs</a>
+        <a href="#tableSection" onclick="setQuickQual('12th Pass')">12th Pass Jobs</a>
+        <a href="#tableSection" onclick="setQuickQual('Graduate')">Graduate Jobs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect & Social</h4>
+        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="color: #38bdf8; font-weight: 800;">👉 Telegram: @freejobdekhoin</a>
+        <a href="#" onclick="alert('About Us: India\'s fastest verified job portal.')">About FreeJobDekho</a>
+        <a href="#" onclick="alert('Contact: admin@freejobdekho.in')">Contact Us</a>
+        <a href="#" onclick="alert('Privacy Policy: No user data sold or misused.')">Privacy Policy</a>
+        <a href="#" onclick="alert('Terms: Informational fair-use guidance.')">Terms & Conditions</a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      &copy; 2026 FreeJobDekho.in. All Rights Reserved. Engineered for speed, accuracy, and zero fake links.
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const STATE_DISTRICTS_MAP = {
+      "Uttar Pradesh": ["All Districts", "Lucknow", "Varanasi", "Kanpur", "Prayagraj", "Agra", "Gorakhpur", "Meerut", "Bareilly", "Ghaziabad", "Noida", "Aligarh", "Moradabad", "Ayodhya"],
+      "Bihar": ["All Districts", "Patna", "Muzaffarpur", "Gaya", "Bhagalpur", "Darbhanga", "Purnia", "Begusarai", "Samastipur", "Nalanda", "Rohtas", "Saran (Chapra)"],
+      "Rajasthan": ["All Districts", "Jaipur", "Jodhpur", "Kota", "Udaipur", "Bikaner", "Ajmer", "Bhilwara", "Alwar", "Sikar"],
+      "Madhya Pradesh": ["All Districts", "Bhopal", "Indore", "Jabalpur", "Gwalior", "Ujjain", "Sagar", "Rewa", "Satna"],
+      "Maharashtra": ["All Districts", "Mumbai", "Pune", "Nagpur", "Thane", "Nashik", "Aurangabad", "Solapur", "Amravati"],
+      "Gujarat": ["All Districts", "Ahmedabad", "Surat", "Vadodara", "Rajkot", "Bhavnagar", "Jamnagar", "Gandhinagar"],
+      "Haryana": ["All Districts", "Gurugram", "Faridabad", "Panipat", "Ambala", "Hisar", "Rohtak", "Karnal", "Sonipat"],
+      "Delhi": ["All Districts", "New Delhi", "Central Delhi", "North Delhi", "South Delhi", "East Delhi", "West Delhi"],
+      "Punjab": ["All Districts", "Ludhiana", "Amritsar", "Jalandhar", "Patiala", "Bathinda", "Mohali"],
+      "West Bengal": ["All Districts", "Kolkata", "Howrah", "North 24 Parganas", "South 24 Parganas", "Darjeeling", "Siliguri"],
+      "Karnataka": ["All Districts", "Bengaluru", "Mysuru", "Hubballi-Dharwad", "Belagavi", "Mangaluru"],
+      "Andhra Pradesh": ["All Districts", "Vijayawada", "Visakhapatnam", "Guntur", "Nellore", "Kurnool", "Tirupati"],
+      "Telangana": ["All Districts", "Hyderabad", "Warangal", "Nizamabad", "Karimnagar", "Khammam"],
+      "Tamil Nadu": ["All Districts", "Chennai", "Coimbatore", "Madurai", "Tiruchirappalli", "Salem"],
+      "Odisha": ["All Districts", "Bhubaneswar", "Cuttack", "Rourkela", "Berhampur", "Sambalpur"],
+      "Jammu and Kashmir": ["All Districts", "Srinagar", "Jammu", "Anantnag", "Baramulla", "Udhampur"],
+      "Chhattisgarh": ["All Districts", "Raipur", "Bhilai", "Bilaspur", "Korba"],
+      "Jharkhand": ["All Districts", "Ranchi", "Jamshedpur", "Dhanbad", "Bokaro"],
+      "Uttarakhand": ["All Districts", "Dehradun", "Haridwar", "Nainital", "Rishikesh"],
+      "Himachal Pradesh": ["All Districts", "Shimla", "Dharamshala", "Mandi", "Solan"],
+      "Assam": ["All Districts", "Guwahati", "Dibrugarh", "Silchar", "Jorhat"]
+    };
+
+    const ALL_INDIAN_STATES = [
+      "All India", "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh",
+      "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jharkhand", "Karnataka", "Kerala",
+      "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland",
+      "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura",
+      "Uttar Pradesh", "Uttarakhand", "West Bengal", "Andaman and Nicobar Islands",
+      "Chandigarh", "Dadra and Nagar Haveli and Daman and Diu", "Delhi",
+      "Jammu and Kashmir", "Ladakh", "Lakshadweep", "Puducherry"
+    ];
+
+    let allJobs = [];
+    let activeState = 'ALL';
+    let activeDistrict = 'ALL';
+    let activeQual = 'ALL';
+    let currentCategory = 'ALL';
+    let currentJobType = 'all';
+
+    function renderStateHub(jobs) {
+      const container = document.getElementById('stateButtonsGrid');
+      const counts = {};
+      jobs.forEach(j => {
+        counts[j.state] = (counts[j.state] || 0) + 1;
+      });
+
+      container.innerHTML = ALL_INDIAN_STATES.map(st => {
+        const c = counts[st] || 0;
+        const isCurrent = activeState === st;
+        const displayName = st === 'All India' ? 'Central Govt' : st;
+        return `
+          <button class="state-card-btn ${isCurrent ? 'active' : ''}" onclick="selectState('${st}')">
+            <span>${displayName}</span>
+            <span class="state-badge-count">${c > 0 ? c : '•'}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function updateDistrictDropdown(state) {
+      const distSelect = document.getElementById('districtFilter');
+      const districts = STATE_DISTRICTS_MAP[state] || ["All Districts"];
+      distSelect.innerHTML = districts.map(d => `
+        <option value="${d === 'All Districts' ? 'ALL' : d}">${d}</option>
+      `).join('');
+      activeDistrict = 'ALL';
+      distSelect.value = 'ALL';
+    }
+
+    async function loadJobs() {
+      try {
+        const res = await fetch('jobs-data.json');
+        if (res.ok) {
+          allJobs = await res.json();
+        }
+      } catch (e) {
+        console.warn('Dataset load fallback');
+      }
+      renderStateHub(allJobs);
+      renderColumns(allJobs);
+      renderTable(allJobs);
+      generateJobSchema(allJobs);
+
+      // Deep link support (?job=job-id)
+      const urlParams = new URLSearchParams(window.location.search);
+      const targetJobId = urlParams.get('job');
+      if (targetJobId) {
+        setTimeout(() => openJobModal(targetJobId), 200);
+      }
+    }
+
+    function renderColumns(jobs) {
+      const latestList = document.getElementById('latestJobsList');
+      const admitList = document.getElementById('admitCardList');
+      const resultList = document.getElementById('resultList');
+
+      const latest = jobs.filter(j => j.category === 'latest-jobs');
+      const admit = jobs.filter(j => j.category === 'admit-card');
+      const result = jobs.filter(j => j.category === 'results' || j.category === 'answer-key');
+
+      latestList.innerHTML = latest.map(j => renderColItem(j)).join('');
+      admitList.innerHTML = admit.map(j => renderColItem(j)).join('');
+      resultList.innerHTML = result.map(j => renderColItem(j)).join('');
+    }
+
+    function renderColItem(j) {
+      return `
+        <li class="job-item-card" onclick="openJobModal('${j.id}')">
+          <div class="job-item-title">
+            ${j.isHot ? '<span class="tag-new">NEW</span>' : ''}
+            <span>${j.title}</span>
+          </div>
+          <div class="job-item-details">
+            <span class="pill-vacancies">${j.vacancies}</span>
+            <span>📍 ${j.state}</span>
+            ${j.district && j.district !== 'All Districts' ? `<span class="pill-district">📌 ${j.district}</span>` : ''}
+            <span>🎓 ${j.qualification}</span>
+          </div>
+        </li>
+      `;
+    }
+
+    function renderTable(jobs) {
+      const tbody = document.getElementById('jobTableBody');
+      const countEl = document.getElementById('jobCountText');
+      const headingEl = document.getElementById('tableHeadingText');
+      
+      let heading = "⚡ Filtered Government Jobs";
+      if (activeState !== 'ALL') heading += ` in ${activeState}`;
+      if (activeDistrict !== 'ALL') heading += ` (${activeDistrict})`;
+      if (activeQual !== 'ALL') heading += ` for ${activeQual}`;
+      headingEl.innerText = heading;
+      countEl.innerText = `Showing ${jobs.length} Active Jobs`;
+
+      document.getElementById('chipState').innerText = `State: ${activeState === 'ALL' ? 'All India' : activeState}`;
+      document.getElementById('chipDistrict').innerText = `District: ${activeDistrict === 'ALL' ? 'All' : activeDistrict}`;
+      document.getElementById('chipQual').innerText = `Qual: ${activeQual === 'ALL' ? 'All' : activeQual}`;
+
+      if (jobs.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" style="text-align: center; padding: 30px; color: var(--text-muted);">
+          Is filter ke liye abhi koi alert nahi mila.<br>
+          <button class="qual-btn" style="margin-top: 10px;" onclick="resetFilters()">Sabhi Jobs Reset Karein</button>
+        </td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = jobs.map(j => `
+        <tr onclick="openJobModal('${j.id}')">
+          <td>
+            <strong>${j.postedAt}</strong><br>
+            <span style="font-size: 11px; color: var(--text-muted);">Last: ${j.lastDate}</span>
+          </td>
+          <td>
+            <strong>${j.org}</strong><br>
+            <span style="font-size: 11.5px; color: var(--text-muted);">📍 ${j.state}</span>
+            ${j.district && j.district !== 'All Districts' ? `<span class="pill-district" style="font-size: 10px; margin-left: 4px;">${j.district}</span>` : ''}
+          </td>
+          <td>
+            <strong style="color: var(--primary);">${j.title}</strong><br>
+            <span class="pill-vacancies" style="font-size: 11px;">${j.vacancies}</span>
+          </td>
+          <td>
+            <strong>${j.qualification}</strong><br>
+            <span style="font-size: 11px; color: var(--text-muted);">${j.qualificationDetail || ''}</span>
+          </td>
+          <td>
+            <button class="btn-table-apply" onclick="event.stopPropagation(); openJobModal('${j.id}')">
+              ${j.category === 'admit-card' ? '🎫 Get Admit Card' : (j.category === 'results' ? '🏆 View Result' : (j.category === 'answer-key' ? '🔑 Answer Key' : '🚀 Apply Online'))}
+            </button>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    function selectState(st) {
+      activeState = st;
+      document.getElementById('stateFilter').value = st;
+      updateDistrictDropdown(st);
+      renderStateHub(allJobs);
+      applyFilters();
+      document.getElementById('tableSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function resetStateFilter() {
+      activeState = 'ALL';
+      document.getElementById('stateFilter').value = 'ALL';
+      updateDistrictDropdown('ALL');
+      renderStateHub(allJobs);
+      applyFilters();
+    }
+
+    function setQuickQual(q) {
+      activeQual = q;
+      document.getElementById('qualFilter').value = q;
+      document.querySelectorAll('.qual-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.innerText.includes(q) || (q === 'ALL' && btn.innerText.includes('All')));
+      });
+      applyFilters();
+    }
+
+    function scrollToStateHub() {
+      document.getElementById('stateHubSection').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function filterByJobType(type) {
+      currentJobType = type;
+      document.querySelectorAll('.nav-strip-item').forEach(link => {
+        link.classList.remove('active');
+        if (link.innerText.toLowerCase().includes(type) || (type === 'all' && link.innerText.includes('Home'))) {
+          link.classList.add('active');
+        }
+      });
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const query = document.getElementById('searchInput').value.toLowerCase().trim();
+      const stateVal = document.getElementById('stateFilter').value;
+      const districtVal = document.getElementById('districtFilter').value;
+      const qualVal = document.getElementById('qualFilter').value;
+      const cat = document.getElementById('catSelect').value;
+
+      activeState = stateVal;
+      activeDistrict = districtVal;
+      activeQual = qualVal;
+
+      renderStateHub(allJobs);
+
+      const filtered = allJobs.filter(j => {
+        const matchesQuery = !query || 
+          j.title.toLowerCase().includes(query) || 
+          j.org.toLowerCase().includes(query) || 
+          j.qualification.toLowerCase().includes(query) ||
+          (j.district && j.district.toLowerCase().includes(query)) ||
+          j.state.toLowerCase().includes(query);
+
+        const matchesState = stateVal === 'ALL' || j.state === stateVal;
+        const matchesDistrict = districtVal === 'ALL' || (j.district && (j.district === districtVal || j.district === 'All Districts'));
+        const matchesQual = qualVal === 'ALL' || (j.qualification && j.qualification.toLowerCase().includes(qualVal.toLowerCase())) || (j.qualificationDetail && j.qualificationDetail.toLowerCase().includes(qualVal.toLowerCase()));
+        const matchesCat = currentCategory === 'ALL' ? (cat === 'ALL' || j.category === cat) : (j.category === currentCategory);
+        const matchesType = currentJobType === 'all' || (j.jobType && j.jobType === currentJobType) || (currentJobType === 'all-india' && j.state === 'All India');
+
+        return matchesQuery && matchesState && matchesDistrict && matchesQual && matchesCat && matchesType;
+      });
+
+      renderTable(filtered);
+    }
+
+    function filterByText(txt) {
+      document.getElementById('searchInput').value = txt;
+      applyFilters();
+    }
+
+    function filterByCat(cat) {
+      currentCategory = cat;
+      document.getElementById('catSelect').value = cat;
+      applyFilters();
+    }
+
+    function resetFilters() {
+      document.getElementById('searchInput').value = '';
+      document.getElementById('stateFilter').value = 'ALL';
+      document.getElementById('qualFilter').value = 'ALL';
+      document.getElementById('catSelect').value = 'ALL';
+      updateDistrictDropdown('ALL');
+      currentCategory = 'ALL';
+      activeState = 'ALL';
+      activeDistrict = 'ALL';
+      activeQual = 'ALL';
+      currentJobType = 'all';
+      document.querySelectorAll('.nav-strip-item').forEach(l => l.classList.remove('active'));
+      document.querySelector('.nav-strip-item').classList.add('active');
+      document.querySelectorAll('.qual-btn').forEach(b => b.classList.remove('active'));
+      renderStateHub(allJobs);
+      applyFilters();
+    }
+
+    function openJobModal(id) {
+      const job = allJobs.find(j => j.id === id);
+      if (!job) return;
+
+      document.getElementById('dlgOrg').innerText = job.org;
+      document.getElementById('dlgTitle').innerText = job.title;
+      document.getElementById('dlgBrief').innerText = job.brief;
+      document.getElementById('dlgDetailOrg').innerText = job.org;
+      document.getElementById('dlgVacancies').innerText = job.vacancies;
+      document.getElementById('dlgQualification').innerText = `${job.qualification} (${job.qualificationDetail || ''})`;
+      document.getElementById('dlgState').innerText = job.state;
+      document.getElementById('dlgDistrict').innerText = job.district || 'All Districts';
+      document.getElementById('dlgAgeLimit').innerText = job.ageLimit;
+      document.getElementById('dlgDates').innerText = `Start: ${job.startDate} | Last Date: ${job.lastDate}`;
+      document.getElementById('dlgFee').innerText = job.fee;
+      document.getElementById('dlgSalary').innerText = job.salary;
+
+      const applyBtn = document.getElementById('dlgApplyBtn');
+      const notifBtn = document.getElementById('dlgNotifBtn');
+      applyBtn.href = job.applyUrl;
+      notifBtn.href = job.notificationUrl;
+
+      if (job.category === 'admit-card') {
+        applyBtn.innerHTML = '🎫 Download Admit Card Direct Link';
+        applyBtn.style.background = '#d97706';
+        notifBtn.innerHTML = '📅 Exam Schedule / City Slip';
+      } else if (job.category === 'results') {
+        applyBtn.innerHTML = '🏆 Check Result / Scorecard Direct Link';
+        applyBtn.style.background = '#16a34a';
+        notifBtn.innerHTML = '📊 Merit List / Cutoff PDF';
+      } else if (job.category === 'answer-key') {
+        applyBtn.innerHTML = '🔑 Download Official Answer Key Direct Link';
+        applyBtn.style.background = '#0284c7';
+        notifBtn.innerHTML = '📝 Objection Notice PDF';
+      } else {
+        applyBtn.innerHTML = '🚀 Apply Online Direct Link';
+        applyBtn.style.background = '#dc2626';
+        notifBtn.innerHTML = '📄 Download Official PDF Notification';
+      }
+
+      const jobUrl = `https://freejobdekho.in/?job=${encodeURIComponent(job.id)}`;
+      history.replaceState(null, '', `?job=${encodeURIComponent(job.id)}`);
+
+      // 1-Click Multi-Platform Social Share URLs
+      const waMsg = encodeURIComponent(`🚨 *NEW SARKARI BHARTI ALERT* 🚨\n\n📌 *Job:* ${job.title}\n🏢 *Dept:* ${job.org}\n👥 *Vacancies:* ${job.vacancies}\n🎓 *Qualification:* ${job.qualification}\n📍 *State:* ${job.state} (${job.district || 'All'})\n📅 *Last Date:* ${job.lastDate}\n\n👉 *View Details & Apply Online:*\n${jobUrl}\n\n🔔 Join @freejobdekhoin on Telegram for fastest alerts!`);
+      const tgMsg = encodeURIComponent(`🚨 *NEW SARKARI BHARTI ALERT*\n\n📌 ${job.title}\n🏢 ${job.org}\n👥 Vacancies: ${job.vacancies}\n🎓 Qualification: ${job.qualification}\n📍 Location: ${job.state}\n📅 Last Date: ${job.lastDate}\n\n👉 Apply Online & Details:\n${jobUrl}\n\n🔔 Join @freejobdekhoin`);
+      const twMsg = encodeURIComponent(`🚨 ${job.title} (${job.vacancies})\nLast Date: ${job.lastDate}\nApply Online:`);
+
+      document.getElementById('shareWaBtn').href = `https://api.whatsapp.com/send?text=${waMsg}`;
+      document.getElementById('shareTgBtn').href = `https://t.me/share/url?url=${encodeURIComponent(jobUrl)}&text=${tgMsg}`;
+      document.getElementById('shareFbBtn').href = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(jobUrl)}`;
+      document.getElementById('shareTwBtn').href = `https://twitter.com/intent/tweet?url=${encodeURIComponent(jobUrl)}&text=${twMsg}`;
+      document.getElementById('shareLiBtn').href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(jobUrl)}`;
+
+      window.currentActiveShare = {
+        title: job.title,
+        text: `Sarkari Bharti Alert: ${job.title} - ${job.vacancies}. Apply before ${job.lastDate}`,
+        url: jobUrl
+      };
+
+      document.getElementById('jobDetailDialog').showModal();
+    }
+
+    function copyJobLink() {
+      const url = window.currentActiveShare ? window.currentActiveShare.url : window.location.href;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(url).then(() => {
+          const btn = document.getElementById('shareCopyBtn');
+          const oldText = btn.innerHTML;
+          btn.innerHTML = '✅ Copied!';
+          btn.style.borderColor = '#16a34a';
+          btn.style.color = '#16a34a';
+          setTimeout(() => {
+            btn.innerHTML = oldText;
+            btn.style.borderColor = '';
+            btn.style.color = '';
+          }, 2000);
+        });
+      } else {
+        prompt('Copy link to share on Instagram / Social Media:', url);
+      }
+    }
+
+    function shareNative() {
+      if (navigator.share && window.currentActiveShare) {
+        navigator.share(window.currentActiveShare).catch(() => {});
+      } else {
+        copyJobLink();
+      }
+    }
+
+    function closeDialog() {
+      history.replaceState(null, '', window.location.pathname);
+      document.getElementById('jobDetailDialog').close();
+    }
+
+    document.getElementById('jobDetailDialog').addEventListener('click', (e) => {
+      const rect = e.target.getBoundingClientRect();
+      if (
+        e.clientX < rect.left ||
+        e.clientX > rect.right ||
+        e.clientY < rect.top ||
+        e.clientY > rect.bottom
+      ) {
+        closeDialog();
+      }
+    });
+
+    const themeBtn = document.getElementById('themeBtn');
+    themeBtn.addEventListener('click', () => {
+      const html = document.documentElement;
+      const isDark = html.getAttribute('data-theme') === 'dark';
+      html.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      themeBtn.innerText = isDark ? '🌙' : '☀️';
+    });
+
+    document.getElementById('searchInput').addEventListener('input', applyFilters);
+    document.getElementById('stateFilter').addEventListener('change', (e) => {
+      activeState = e.target.value;
+      updateDistrictDropdown(activeState);
+      applyFilters();
+    });
+    document.getElementById('districtFilter').addEventListener('change', (e) => {
+      activeDistrict = e.target.value;
+      applyFilters();
+    });
+    document.getElementById('qualFilter').addEventListener('change', (e) => {
+      activeQual = e.target.value;
+      applyFilters();
+    });
+    document.getElementById('catSelect').addEventListener('change', applyFilters);
+
+    function generateJobSchema(jobs) {
+      const schemaScript = document.createElement('script');
+      schemaScript.type = 'application/ld+json';
+      const schemas = jobs.map(j => ({
+        "@context": "https://schema.org/",
+        "@type": "JobPosting",
+        "title": j.title,
+        "description": j.brief,
+        "datePosted": j.postedAt,
+        "validThrough": j.lastDate,
+        "employmentType": "FULL_TIME",
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": j.org
+        },
+        "jobLocation": {
+          "@type": "Place",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "IN",
+            "addressRegion": j.state,
+            "addressLocality": j.district || j.state
+          }
+        }
+      }));
+      schemaScript.text = JSON.stringify(schemas);
+      document.head.appendChild(schemaScript);
+    }
+
+    // FreeJobDekho Security & Anti-Clone Shield
+    (function initSecurityShield() {
+      // 1. Disable Right Click Context Menu
+      document.addEventListener('contextmenu', function(e) {
+        if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
+          e.preventDefault();
+          return false;
+        }
+      });
+
+      // 2. Disable DevTools & View Source Shortcuts
+      document.addEventListener('keydown', function(e) {
+        // F12
+        if (e.key === 'F12' || e.keyCode === 123) {
+          e.preventDefault();
+          return false;
+        }
+        // Ctrl+U (View Source), Ctrl+S (Save Page)
+        if (e.ctrlKey && (e.key === 'u' || e.key === 'U' || e.key === 's' || e.key === 'S')) {
+          e.preventDefault();
+          return false;
+        }
+        // Ctrl+Shift+I (Inspect), Ctrl+Shift+J (Console), Ctrl+Shift+C (Element Picker)
+        if (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c')) {
+          e.preventDefault();
+          return false;
+        }
+      });
+
+      // 3. Disable Dragging of Images / Elements
+      document.addEventListener('dragstart', function(e) {
+        e.preventDefault();
+      });
+
+      // 4. Console Security Warning
+      setTimeout(function() {
+        console.clear();
+        console.log("%c⛔ FreeJobDekho Security Protocol Active", "color: #ef4444; font-size: 18px; font-weight: 900;");
+        console.log("%cAll proprietary algorithms, styles, schemas and datasets are copyright protected.\nUnauthorized scraping, cloning, or source code reproduction is legally prohibited and monitored.", "color: #94a3b8; font-size: 12px; font-weight: 600;");
+      }, 1000);
+    })();
+
+    loadJobs();
+  </script>
+</body>
+</html>
