@@ -1822,8 +1822,8 @@
 
       const applyBtn = document.getElementById('dlgApplyBtn');
       const notifBtn = document.getElementById('dlgNotifBtn');
-      applyBtn.href = job.applyUrl;
-      notifBtn.href = job.notificationUrl;
+      applyBtn.href = job.applyUrl || job.apply_url || job.officialUrl || '#';
+      notifBtn.href = job.notificationUrl || job.pdf_url || job.applyUrl || job.officialUrl || '#';
 
       if (job.category === 'admit-card') {
         applyBtn.innerHTML = '🎫 Download Admit Card Direct Link';

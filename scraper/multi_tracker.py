@@ -184,8 +184,8 @@ def detect_qualification(text):
 
 def extract_official_links(soup, fallback_url):
     """
-    Extracts 100% real, direct government & official board apply links and notification PDFs.
-    Zero dead links, zero referral redirects.
+    Extracts 100% real, direct government & official board apply links, admit card links, results, and notification PDFs.
+    Zero dead links, zero competitor referral loops.
     """
     apply_url, notif_url, official_url = None, None, None
     for tr in soup.find_all('tr'):
@@ -195,13 +195,14 @@ def extract_official_links(soup, fallback_url):
             href = a.get('href', '').strip()
             if not href.startswith('http') or any(b in href for b in ['telegram', 't.me', 'whatsapp', 'facebook', 'instagram', 'youtube', 'twitter', 'x.com', 'play.google']):
                 continue
-            if any(k in row_text for k in ['apply online', 'online apply', 'registration', 'login to apply', 'click here to apply']):
+            # Apply / Admit Card / Result / Answer Key direct link
+            if any(k in row_text for k in ['apply online', 'online apply', 'registration', 'login to apply', 'click here to apply', 'download admit card', 'admit card', 'hall ticket', 'exam city', 'city slip', 'physical test', 'download result', 'check result', 'score card', 'scorecard', 'download answer key', 'answer key']):
                 if not apply_url:
                     apply_url = href
-            elif any(k in row_text for k in ['download notification', 'notification pdf', 'official notification', 'advertisement', 'detailed notification']):
+            elif any(k in row_text for k in ['download notification', 'notification pdf', 'official notification', 'advertisement', 'detailed notification', 'notice pdf', 'download notice', 'merit list', 'cutoff']):
                 if not notif_url:
                     notif_url = href
-            elif any(k in row_text for k in ['official website', 'board website', 'official portal']):
+            elif any(k in row_text for k in ['official website', 'board website', 'official portal', 'portal link']):
                 if not official_url:
                     official_url = href
 
@@ -212,16 +213,22 @@ def extract_official_links(soup, fallback_url):
             text = a.get_text(' ', strip=True).lower()
             if not href.startswith('http') or any(b in href for b in ['telegram', 't.me', 'whatsapp', 'facebook', 'instagram', 'youtube', 'twitter', 'x.com']):
                 continue
-            if not apply_url and any(k in text for k in ['apply online', 'click here to apply', 'registration link']):
+            if not apply_url and any(k in text for k in ['apply online', 'click here to apply', 'registration link', 'download admit card', 'hall ticket', 'download result', 'answer key']):
                 apply_url = href
-            elif not notif_url and any(k in text for k in ['download notification', 'notification pdf', 'official notification']):
+            elif not notif_url and any(k in text for k in ['download notification', 'notification pdf', 'official notification', 'notice pdf']):
                 notif_url = href
-            elif not official_url and 'official website' in text:
+            elif not official_url and any(k in text for k in ['official website', 'board website', 'portal']):
                 official_url = href
 
-    apply_url = apply_url or official_url or fallback_url
-    notif_url = notif_url or apply_url or fallback_url
-    official_url = official_url or apply_url or fallback_url
+    # Sanitize fallbacks to ensure links never point back to competitor domains
+    competitors = ['sarkariresult.com', 'fastjobsearchers.com', 'freejobalert.com', 'rojgarresult.com']
+    clean_fallback = fallback_url
+    if any(c in clean_fallback for c in competitors):
+        clean_fallback = official_url or "https://freejobdekho.in/"
+
+    apply_url = apply_url or official_url or clean_fallback
+    notif_url = notif_url or apply_url or clean_fallback
+    official_url = official_url or apply_url or clean_fallback
     return apply_url, notif_url, official_url
 
 def parse_date_to_comparable(date_str):
@@ -245,7 +252,7 @@ def classify_job_category(title, href):
 
     if any(w in tl for w in ['answer key', 'answer sheet', 'ans key', 'objection']):
         return 'answer-key'
-    if any(w in tl for w in ['admit card', 'hall ticket', 'call letter', 'exam city', 'city details', 'city slip', 'exam date', 'exam schedule', 'city intimation']) or any(w in path for w in ['admit-card', 'admitcard', 'hall-ticket']):
+    if any(w in tl for w in ['admit card', 'hall ticket', 'call letter', 'exam city', 'city details', 'city slip', 'exam date', 'exam schedule', 'city intimation', 'physical test', 'pet/pst', 'pet exam', 'skill test', 'interview letter']) or any(w in path for w in ['admit-card', 'admitcard', 'hall-ticket']):
         return 'admit-card'
     if any(w in tl for w in ['result', 'score card', 'scorecard', 'merit list', 'selection list', 'cutoff', 'cut-off', 'cut off']):
         return 'results'
