@@ -12,6 +12,7 @@ import sys
 import json
 import re
 import time
+import html
 import urllib.request
 import urllib.parse
 from datetime import datetime, date
@@ -20,6 +21,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOBS_DATA_FILE = os.path.join(BASE_DIR, 'jobs-data.json')
 HEALTH_FILE = os.path.join(BASE_DIR, 'health-report.json')
 SITEMAP_FILE = os.path.join(BASE_DIR, 'sitemap.xml')
+STATIC_JOB_DIR = os.path.join(BASE_DIR, 'job')
 
 # Secrets & Environment
 TELEGRAM_BOT_TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN')
@@ -95,7 +97,429 @@ def save_jobs(jobs):
     with open(JOBS_DATA_FILE, 'w', encoding='utf-8') as f:
         json.dump(jobs, f, indent=2, ensure_ascii=False)
     print(f"[Success] Saved {len(jobs)} jobs to {JOBS_DATA_FILE}")
+    generate_all_static_job_pages(jobs)
     generate_sitemap(jobs)
+
+def build_static_job_page(j):
+    title = html.escape(j.get('title', 'Sarkari Bharti'))
+    org = html.escape(j.get('org', 'Govt of India'))
+    cat = j.get('category', 'latest-jobs')
+    state = html.escape(j.get('state', 'All India'))
+    district = html.escape(j.get('district', 'All Districts'))
+    vac = html.escape(j.get('vacancies', 'Various Posts'))
+    qual = html.escape(j.get('qualification', 'Graduate'))
+    qual_detail = html.escape(j.get('qualificationDetail', ''))
+    age = html.escape(j.get('ageLimit', '18 to 35 Years'))
+    start_date = html.escape(j.get('startDate', 'Check Notification'))
+    last_date = html.escape(j.get('lastDate', 'Check Notification'))
+    fee = html.escape(j.get('fee', 'As per rules'))
+    salary = html.escape(j.get('salary', 'As per Government Rules'))
+    brief = html.escape(j.get('brief', ''))
+    apply_url = html.escape(j.get('applyUrl', 'https://freejobdekho.in/'))
+    notif_url = html.escape(j.get('notificationUrl', apply_url))
+    official_url = html.escape(j.get('officialUrl', apply_url))
+    slug = j.get('id', '')
+    canonical = f'https://freejobdekho.in/job/{slug}.html'
+
+    cat_badge = 'Latest Govt Job'
+    main_btn_text = '🚀 Apply Online Direct Link'
+    main_btn_bg = '#dc2626'
+    sub_btn_text = '📄 Download Official PDF Notification'
+
+    if cat == 'admit-card':
+        cat_badge = 'Admit Card / Hall Ticket'
+        main_btn_text = '🎫 Download Admit Card Direct Link'
+        main_btn_bg = '#d97706'
+        sub_btn_text = '📅 Exam Schedule / City Slip'
+    elif cat == 'results':
+        cat_badge = 'Exam Result / Merit List'
+        main_btn_text = '🏆 Check Result / Scorecard Direct Link'
+        main_btn_bg = '#16a34a'
+        sub_btn_text = '📊 Merit List / Cutoff PDF'
+    elif cat == 'answer-key':
+        cat_badge = 'Official Answer Key'
+        main_btn_text = '🔑 Download Official Answer Key Direct Link'
+        main_btn_bg = '#0284c7'
+        sub_btn_text = '📝 Objection Notice PDF'
+
+    wa_msg = urllib.parse.quote(f'🚨 *{title}* 🚨\n\n🏢 Dept: {org}\n👥 Vacancies: {vac}\n🎓 Qualification: {qual}\n📍 Location: {state}\n📅 Last Date: {last_date}\n\n👉 *View Details & Apply Direct:*\n{canonical}\n\n🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts!')
+    tg_msg = urllib.parse.quote(f'🚨 *{title}* ({vac})\n\n🏢 {org} | 📍 {state}\n📅 Last Date: {last_date}\n\n👉 Direct Link:\n{canonical}')
+
+    schema_json = json.dumps({
+        '@context': 'https://schema.org/',
+        '@type': 'JobPosting',
+        'title': j.get('title'),
+        'description': j.get('brief'),
+        'datePosted': j.get('postedAt', '2026-11-30'),
+        'validThrough': j.get('lastDate', '2026-12-31'),
+        'employmentType': 'FULL_TIME',
+        'hiringOrganization': {
+            '@type': 'Organization',
+            'name': j.get('org'),
+            'sameAs': j.get('officialUrl', 'https://freejobdekho.in/')
+        },
+        'jobLocation': {
+            '@type': 'Place',
+            'address': {
+                '@type': 'PostalAddress',
+                'addressRegion': j.get('state'),
+                'addressCountry': 'IN'
+            }
+        },
+        'educationRequirements': j.get('qualification'),
+        'baseSalary': {
+            '@type': 'MonetaryAmount',
+            'currency': 'INR',
+            'value': {
+                '@type': 'QuantitativeValue',
+                'unitText': 'MONTH'
+            }
+        }
+    }, indent=2)
+
+    return f'''<!DOCTYPE html>
+<html lang="hi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>{title} - {vac} | FreeJobDekho.in</title>
+  <meta name="description" content="{brief[:160]}">
+  <link rel="canonical" href="{canonical}">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/favicon-192.png">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="{title} - FreeJobDekho.in">
+  <meta property="og:description" content="{brief[:160]}">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="{canonical}">
+  <meta property="og:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+{schema_json}
+  </script>
+
+  <style>
+    :root {{
+      --font-main: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --primary: #1e40af;
+      --primary-light: #3b82f6;
+      --primary-gradient: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+      --accent: #dc2626;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --card-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.08);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --radius-pill: 9999px;
+    }}
+    [data-theme="dark"] {{
+      --primary: #3b82f6;
+      --primary-light: #60a5fa;
+      --bg: #090d16;
+      --surface: #131b2e;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #1e293b;
+      --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
+    }}
+    * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+    body {{
+      font-family: var(--font-main);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 50px;
+    }}
+    header {{
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }}
+    .header-inner {{
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }}
+    .brand-link {{
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 19px;
+    }}
+    .brand-link img {{
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+    }}
+    .container {{
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 0 16px;
+    }}
+    .breadcrumb {{
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }}
+    .breadcrumb a {{
+      color: var(--primary);
+      text-decoration: none;
+    }}
+    .card {{
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      border: 1px solid var(--border);
+      box-shadow: var(--card-shadow);
+      margin-bottom: 24px;
+    }}
+    .badge {{
+      display: inline-block;
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      border-radius: var(--radius-pill);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      background: #eff6ff;
+      color: #1e40af;
+    }}
+    h1 {{
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.35;
+      margin-bottom: 12px;
+      color: var(--text);
+    }}
+    .meta-pills {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }}
+    .pill {{
+      padding: 4px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      background: rgba(59, 130, 246, 0.08);
+      color: var(--primary);
+    }}
+    .cta-box {{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin: 24px 0;
+    }}
+    @media (max-width: 600px) {{
+      .cta-box {{ grid-template-columns: 1fr; }}
+      h1 {{ font-size: 20px; }}
+    }}
+    .btn {{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 20px;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      border-radius: var(--radius-md);
+      color: #fff;
+      text-align: center;
+      transition: transform 0.15s, opacity 0.15s;
+    }}
+    .btn:hover {{ transform: translateY(-2px); opacity: 0.95; }}
+    .btn-main {{ background: {main_btn_bg}; }}
+    .btn-notif {{ background: #2563eb; }}
+    .btn-portal {{ background: #475569; }}
+    .details-table {{
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+    }}
+    .details-table th, .details-table td {{
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      font-size: 14px;
+    }}
+    .details-table th {{
+      width: 32%;
+      color: var(--text-muted);
+      background: rgba(0,0,0,0.015);
+      font-weight: 600;
+    }}
+    .tools-banner {{
+      background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      margin: 24px 0;
+    }}
+    .tools-banner h3 {{ font-size: 16px; margin-bottom: 6px; }}
+    .tools-banner p {{ font-size: 13px; color: #cbd5e1; margin-bottom: 14px; }}
+    .tools-btns {{ display: flex; flex-wrap: wrap; gap: 8px; }}
+    .tool-link {{
+      display: inline-block;
+      padding: 8px 14px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1e1b4b;
+      background: #fff;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+    }}
+    .share-grid {{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }}
+    .share-btn {{
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      border-radius: var(--radius-md);
+      text-decoration: none;
+    }}
+    .share-wa {{ background: #25d366; }}
+    .share-tg {{ background: #0088cc; }}
+    footer {{
+      text-align: center;
+      padding: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      margin-top: 40px;
+    }}
+    footer a {{ color: var(--primary); text-decoration: none; }}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="brand-link">
+        <img src="/assets/logo-badge-opt.png" alt="FreeJobDekho">
+        <span>FreeJobDekho<span style="color: var(--accent);">.in</span></span>
+      </a>
+      <a href="https://t.me/freejobdekhoin" target="_blank" class="share-btn share-tg" style="padding: 6px 14px; font-size: 12.5px;">✈️ Telegram Join</a>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="breadcrumb">
+      <a href="/">Home</a> &gt; <span>{cat_badge}</span> &gt; <span>{org}</span>
+    </div>
+
+    <div class="card">
+      <span class="badge">{cat_badge}</span>
+      <h1>{title}</h1>
+      <div class="meta-pills">
+        <span class="pill">🏢 {org}</span>
+        <span class="pill">👥 {vac}</span>
+        <span class="pill">📍 {state}</span>
+        {f'<span class="pill">📌 {district}</span>' if district != 'All Districts' else ''}
+        <span class="pill">🎓 {qual}</span>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="cta-box">
+        <a href="{apply_url}" target="_blank" rel="noopener" class="btn btn-main">{main_btn_text}</a>
+        <a href="{notif_url}" target="_blank" rel="noopener" class="btn btn-notif">{sub_btn_text}</a>
+      </div>
+
+      <!-- Summary Brief -->
+      <p style="font-size: 14.5px; margin: 16px 0; color: var(--text);">{brief}</p>
+
+      <!-- Detailed Info Table -->
+      <table class="details-table">
+        <tr><th>Recruitment Board</th><td><strong>{org}</strong></td></tr>
+        <tr><th>Total Vacancies</th><td><strong style="color: var(--primary);">{vac}</strong></td></tr>
+        <tr><th>Qualification Required</th><td>{qual} {f'({qual_detail})' if qual_detail else ''}</td></tr>
+        <tr><th>Age Limit</th><td>{age}</td></tr>
+        <tr><th>Application Start Date</th><td>{start_date}</td></tr>
+        <tr><th>Application Last Date</th><td><strong style="color: var(--accent);">{last_date}</strong></td></tr>
+        <tr><th>Application Fee</th><td>{fee}</td></tr>
+        <tr><th>Pay Scale / Salary</th><td>{salary}</td></tr>
+        <tr><th>Official Website</th><td><a href="{official_url}" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">{official_url}</a></td></tr>
+      </table>
+
+      <!-- AllToolBox Free Tools Banner -->
+      <div class="tools-banner">
+        <h3>⚡ Sarkari Form Helper Tools (Free Online)</h3>
+        <p>Form bharne se pehle photo aur signature ko sahi size aur format me banayein bina kisi cyber cafe jaye:</p>
+        <div class="tools-btns">
+          <a href="https://alltoolbox.in/exam-photo-resizer.html" target="_blank" class="tool-link">📸 Exam Photo Resizer (20-50KB)</a>
+          <a href="https://alltoolbox.in/pdf-compressor.html" target="_blank" class="tool-link">📄 PDF Compress (&lt;200KB)</a>
+          <a href="https://alltoolbox.in/name-date-on-photo.html" target="_blank" class="tool-link">✍️ Name &amp; Date on Photo</a>
+          <a href="https://alltoolbox.in/age-calculator.html" target="_blank" class="tool-link">🎂 Age Calculator (DOB)</a>
+        </div>
+      </div>
+
+      <!-- Social Share Hub -->
+      <div style="margin-top: 24px;">
+        <strong style="font-size: 14px;">📢 Share This Sarkari Bharti With Friends:</strong>
+        <div class="share-grid">
+          <a href="https://api.whatsapp.com/send?text={wa_msg}" target="_blank" class="share-btn share-wa">📲 WhatsApp</a>
+          <a href="https://t.me/share/url?url={urllib.parse.quote(canonical)}&text={tg_msg}" target="_blank" class="share-btn share-tg">✈️ Telegram</a>
+          <a href="https://www.facebook.com/sharer/sharer.php?u={urllib.parse.quote(canonical)}" target="_blank" class="share-btn" style="background: #1877f2;">Facebook</a>
+          <a href="https://twitter.com/intent/tweet?url={urllib.parse.quote(canonical)}&text={urllib.parse.quote(title)}" target="_blank" class="share-btn" style="background: #0f172a;">X / Twitter</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Portal CTA -->
+    <div style="text-align: center; margin: 30px 0;">
+      <a href="/" style="display: inline-block; padding: 12px 28px; background: var(--primary); color: #fff; font-weight: 700; border-radius: var(--radius-pill); text-decoration: none;">🔍 Sabhi Latest Sarkari Jobs Dekhein (Home)</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 FreeJobDekho.in - India's Ultra-Fast 100% Free Government Job Portal.</p>
+    <p style="margin-top: 6px;"><a href="/">Home</a> • <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> • <a href="https://alltoolbox.in/" target="_blank">Free Govt Exam Tools</a></p>
+  </footer>
+</body>
+</html>'''
+
+def generate_all_static_job_pages(jobs):
+    os.makedirs(STATIC_JOB_DIR, exist_ok=True)
+    count = 0
+    for j in jobs:
+        slug = j.get('id', '')
+        if not slug:
+            continue
+        try:
+            page_content = build_static_job_page(j)
+            file_path = os.path.join(STATIC_JOB_DIR, f"{slug}.html")
+            with open(file_path, 'w', encoding='utf-8') as f:
+                f.write(page_content)
+            count += 1
+        except Exception as e:
+            print(f"[Page Gen Error] {slug}: {e}")
+    print(f"[SEO Generator] Successfully built {count} static HTML job pages in {STATIC_JOB_DIR}")
 
 def generate_sitemap(jobs):
     today_str = datetime.now().strftime("%Y-%m-%d")
@@ -116,7 +540,7 @@ def generate_sitemap(jobs):
             continue
         xml_lines.extend([
             '  <url>',
-            f'    <loc>https://freejobdekho.in/?job={urllib.parse.quote(job_id)}</loc>',
+            f'    <loc>https://freejobdekho.in/job/{urllib.parse.quote(job_id)}.html</loc>',
             f'    <lastmod>{job.get("postedAt", today_str)}</lastmod>',
             '    <changefreq>daily</changefreq>',
             '    <priority>0.8</priority>',
@@ -126,7 +550,7 @@ def generate_sitemap(jobs):
     xml_lines.append('</urlset>')
     with open(SITEMAP_FILE, 'w', encoding='utf-8') as f:
         f.write('\n'.join(xml_lines) + '\n')
-    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + 1} URLs")
+    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + 1} static SEO URLs")
 
 def detect_state_and_district(title, org, text_content):
     combined = f"{title} {org} {text_content}".lower()
