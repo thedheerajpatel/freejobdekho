@@ -220,15 +220,21 @@ def extract_official_links(soup, fallback_url):
             elif not official_url and any(k in text for k in ['official website', 'board website', 'portal']):
                 official_url = href
 
-    # Sanitize fallbacks to ensure links never point back to competitor domains
-    competitors = ['sarkariresult.com', 'fastjobsearchers.com', 'freejobalert.com', 'rojgarresult.com']
-    clean_fallback = fallback_url
-    if any(c in clean_fallback for c in competitors):
-        clean_fallback = official_url or "https://freejobdekho.in/"
+    # Sanitize fallbacks to ensure links never point back to competitor domains or self-loop
+    competitors = ['sarkariresult.com', 'fastjobsearchers.com', 'freejobalert.com', 'rojgarresult.com', 'freejobdekho.in']
+    if not apply_url or any(c in apply_url for c in competitors):
+        apply_url = official_url if (official_url and not any(c in official_url for c in competitors)) else None
+    if not notif_url or any(c in notif_url for c in competitors):
+        notif_url = official_url if (official_url and not any(c in official_url for c in competitors)) else None
 
-    apply_url = apply_url or official_url or clean_fallback
-    notif_url = notif_url or apply_url or clean_fallback
-    official_url = official_url or apply_url or clean_fallback
+    # Fallback to official search if still empty or competitor
+    if not apply_url:
+        apply_url = "https://www.google.com/search?q=" + urllib.parse.quote_plus("official recruitment notification portal")
+    if not notif_url:
+        notif_url = apply_url
+    if not official_url or any(c in official_url for c in competitors):
+        official_url = apply_url
+
     return apply_url, notif_url, official_url
 
 def parse_date_to_comparable(date_str):

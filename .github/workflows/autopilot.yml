@@ -36,4 +36,4 @@ jobs:
           git config user.name "FreeJobDekho Autopilot Bot"
           git config user.email "bot@freejobdekho.in"
           git add jobs-data.json sitemap.xml
-          git diff --quiet && git diff --staged --quiet || (git commit -m "🤖 [Autopilot] Auto-update latest jobs, notifications & sitemap [skip ci]" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "🤖 [Autopilot] Auto-update latest jobs, notifications & sitemap" && git push)
