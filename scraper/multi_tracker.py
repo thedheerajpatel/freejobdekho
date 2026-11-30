@@ -178,10 +178,11 @@ def build_static_job_page(j):
     }, indent=2)
 
     return f'''<!DOCTYPE html>
-<html lang="hi" data-theme="light">
+<html lang="en" class="notranslate" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="google" content="notranslate">
   <title>{title} - {vac} | FreeJobDekho.in</title>
   <meta name="description" content="{brief[:160]}">
   <link rel="canonical" href="{canonical}">
@@ -467,16 +468,10 @@ def build_static_job_page(j):
         <tr><th>Official Website</th><td><a href="{official_url}" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;">{official_url}</a></td></tr>
       </table>
 
-      <!-- AllToolBox Free Tools Banner -->
-      <div class="tools-banner">
-        <h3>⚡ Sarkari Form Helper Tools (Free Online)</h3>
-        <p>Form bharne se pehle photo aur signature ko sahi size aur format me banayein bina kisi cyber cafe jaye:</p>
-        <div class="tools-btns">
-          <a href="https://alltoolbox.in/exam-photo-resizer.html" target="_blank" class="tool-link">📸 Exam Photo Resizer (20-50KB)</a>
-          <a href="https://alltoolbox.in/pdf-compressor.html" target="_blank" class="tool-link">📄 PDF Compress (&lt;200KB)</a>
-          <a href="https://alltoolbox.in/name-date-on-photo.html" target="_blank" class="tool-link">✍️ Name &amp; Date on Photo</a>
-          <a href="https://alltoolbox.in/age-calculator.html" target="_blank" class="tool-link">🎂 Age Calculator (DOB)</a>
-        </div>
+      <!-- AllToolBox Subtle Helper -->
+      <div style="margin-top: 20px; padding: 12px 16px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
+        <span style="color: #1e40af;">💡 Photo/Signature resize ya PDF compress karein:</span>
+        <a href="https://alltoolbox.in/" target="_blank" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">AllToolBox.in (Free) ↗</a>
       </div>
 
       <!-- Social Share Hub -->
@@ -605,13 +600,17 @@ def detect_state_and_district(title, org, text_content):
         matched_state = "Delhi"
     elif "haryana" in combined or "hssc" in combined or "hpsc" in combined:
         matched_state = "Haryana"
+    elif "odisha" in combined or "orissa" in combined or "opsc" in combined or "ossc" in combined or "osssc" in combined or "olm" in combined or "mission shakti" in combined:
+        matched_state = "Odisha"
 
     matched_district = "All Districts"
     district_keywords = [
         "lucknow", "varanasi", "kanpur", "prayagraj", "agra", "gorakhpur", "meerut", "patna",
         "muzaffarpur", "gaya", "bhagalpur", "jaipur", "jodhpur", "kota", "udaipur",
         "bhopal", "indore", "jabalpur", "mumbai", "pune", "nagpur", "ahmedabad", "surat",
-        "bengaluru", "kolkata", "hyderabad", "chennai", "srinagar", "jammu"
+        "bengaluru", "kolkata", "hyderabad", "chennai", "srinagar", "jammu", "bhubaneswar",
+        "cuttack", "puri", "balasore", "sambalpur", "berhampur", "rourkela", "ganjam", "mayurbhanj",
+        "koraput", "khordha", "angul", "bhadrak", "jajpur", "kendrapara"
     ]
     for d in district_keywords:
         if d in combined:
@@ -752,8 +751,7 @@ def synthesize_original_brief(title, org, state, qual, last_date):
     """
     return (
         f"{title} is officially announced by {org} under {state} recruitment board. "
-        f"Eligible candidates with {qual} can verify notifications and apply online before {last_date}. "
-        f"Keep photo and signature resized to 20-50KB using free tools on alltoolbox.in."
+        f"Eligible candidates with {qual} can verify notifications and apply online before {last_date}."
     )
 
 def call_gemini_enhancer(job):
@@ -1033,82 +1031,95 @@ def scrape_sarkariresult(existing_ids):
 def scrape_freejobalert(existing_ids):
     from bs4 import BeautifulSoup
     new_jobs = []
-    url = "https://www.freejobalert.com/government-jobs/"
-    print(f"[Source 3 - FreeJobAlert] Scanning {url}...")
+    urls = [
+        "https://www.freejobalert.com/government-jobs/",
+        "https://www.freejobalert.com/odisha-government-jobs/",
+        "https://www.freejobalert.com/up-government-jobs/",
+        "https://www.freejobalert.com/bihar-government-jobs/"
+    ]
 
-    try:
-        req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
-        with urllib.request.urlopen(req, timeout=12) as resp:
-            soup = BeautifulSoup(resp.read().decode('utf-8', errors='ignore'), 'html.parser')
-            for tr in soup.find_all('tr'):
-                tds = tr.find_all('td')
-                if len(tds) >= 4:
-                    post_date = tds[0].get_text(strip=True)
-                    org = tds[1].get_text(strip=True)
-                    post_name = clean_competitor_branding(tds[2].get_text(strip=True))
-                    qual_text = tds[3].get_text(strip=True)
+    for url in urls:
+        print(f"[Source 3 - FreeJobAlert] Scanning {url}...")
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                soup = BeautifulSoup(resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                for tr in soup.find_all('tr'):
+                    tds = tr.find_all('td')
+                    if len(tds) >= 4:
+                        post_date = tds[0].get_text(strip=True)
+                        org = tds[1].get_text(strip=True)
+                        post_name = clean_competitor_branding(tds[2].get_text(strip=True))
+                        qual_text = tds[3].get_text(strip=True)
 
-                    if not post_name or len(post_name) < 10 or 'exam' in org.lower() and 'name' in post_name.lower():
-                        continue
+                        if not post_name or len(post_name) < 10 or ('exam' in org.lower() and 'name' in post_name.lower()):
+                            continue
 
-                    # Extract vacancies
-                    vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|post)', post_name, re.IGNORECASE)
-                    vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
+                        # Extract vacancies
+                        vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|post)', post_name, re.IGNORECASE)
+                        vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
-                    # Generate slug
-                    title = f"{org} {post_name}"
-                    slug = re.sub(r'[^a-zA-Z0-9-]', '', re.sub(r'\s+', '-', title.lower()))[:45]
+                        # Generate slug
+                        title = f"{org} {post_name}"
+                        slug = re.sub(r'[^a-zA-Z0-9-]', '', re.sub(r'\s+', '-', title.lower()))[:45]
 
-                    if slug and slug not in existing_ids:
-                        link_tag = tds[2].find('a')
-                        detail_link = link_tag['href'] if link_tag and link_tag.get('href') else "https://freejobdekho.in/"
+                        if slug and slug not in existing_ids:
+                            link_tag = tds[2].find('a')
+                            detail_link = link_tag['href'] if link_tag and link_tag.get('href') else "https://freejobdekho.in/"
 
-                        apply_url = detail_link
-                        notif_url = detail_link
-                        official_url = detail_link
-                        if detail_link.startswith('http') and 'freejobalert.com' in detail_link:
-                            try:
-                                time.sleep(1)
-                                d_req = urllib.request.Request(detail_link, headers={'User-Agent': USER_AGENT})
-                                with urllib.request.urlopen(d_req, timeout=10) as d_resp:
-                                    d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
-                                    apply_url, notif_url, official_url = extract_official_links(d_soup, detail_link)
-                            except Exception:
-                                pass
+                            apply_url = detail_link
+                            notif_url = detail_link
+                            official_url = detail_link
+                            if detail_link.startswith('http') and 'freejobalert.com' in detail_link:
+                                try:
+                                    time.sleep(1)
+                                    d_req = urllib.request.Request(detail_link, headers={'User-Agent': USER_AGENT})
+                                    with urllib.request.urlopen(d_req, timeout=10) as d_resp:
+                                        d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                                        apply_url, notif_url, official_url = extract_official_links(d_soup, detail_link)
+                                except Exception:
+                                    pass
 
-                        st, dist = detect_state_and_district(title, org, qual_text)
-                        qual = detect_qualification(qual_text)
+                            st, dist = detect_state_and_district(title, org, qual_text)
+                            if 'odisha' in url:
+                                st = 'Odisha'
+                            elif 'up-' in url:
+                                st = 'Uttar Pradesh'
+                            elif 'bihar' in url:
+                                st = 'Bihar'
 
-                        job_item = {
-                            "id": slug,
-                            "title": title,
-                            "org": org,
-                            "category": "latest-jobs",
-                            "jobType": "all-india" if st == "All India" else "state-govt",
-                            "state": st,
-                            "district": dist,
-                            "vacancies": vacancies,
-                            "qualification": qual,
-                            "qualificationDetail": f"Minimum {qual} ({qual_text[:50]})",
-                            "ageLimit": "18 to 35 Years (As per rules)",
-                            "startDate": post_date or "Check Notification",
-                            "lastDate": "Check Notification",
-                            "fee": "As per official notification",
-                            "salary": "As per Government Pay Matrix Rules",
-                            "brief": synthesize_original_brief(title, org, st, qual, "prescribed dates"),
-                            "applyUrl": apply_url,
-                            "notificationUrl": notif_url,
-                            "officialUrl": official_url,
-                            "isHot": True,
-                            "postedAt": datetime.now().strftime("%Y-%m-%d")
-                        }
-                        new_jobs.append(call_gemini_enhancer(job_item))
-                        existing_ids.add(slug)
-                        print(f"[Source 3 Added] {title} ({st})")
-                        if len(new_jobs) >= 3:
-                            break
-    except Exception as e:
-        print(f"[Source 3 Failed] {e}")
+                            qual = detect_qualification(qual_text)
+
+                            job_item = {
+                                "id": slug,
+                                "title": title,
+                                "org": org,
+                                "category": "latest-jobs",
+                                "jobType": "all-india" if st == "All India" else "state-govt",
+                                "state": st,
+                                "district": dist,
+                                "vacancies": vacancies,
+                                "qualification": qual,
+                                "qualificationDetail": f"Minimum {qual} ({qual_text[:50]})",
+                                "ageLimit": "18 to 35 Years (As per rules)",
+                                "startDate": post_date or "Check Notification",
+                                "lastDate": "Check Notification",
+                                "fee": "As per official notification",
+                                "salary": "As per Government Pay Matrix Rules",
+                                "brief": synthesize_original_brief(title, org, st, qual, "prescribed dates"),
+                                "applyUrl": apply_url,
+                                "notificationUrl": notif_url,
+                                "officialUrl": official_url,
+                                "isHot": True,
+                                "postedAt": datetime.now().strftime("%Y-%m-%d")
+                            }
+                            new_jobs.append(call_gemini_enhancer(job_item))
+                            existing_ids.add(slug)
+                            print(f"[Source 3 Added] {title} ({st})")
+                            if len(new_jobs) >= 6:
+                                break
+        except Exception as e:
+            print(f"[Source 3 Failed for {url}] {e}")
 
     return new_jobs
 

@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html lang="hi" data-theme="light">
+<html lang="en" class="notranslate" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="google" content="notranslate">
   <title>FreeJobDekho.in - India's #1 Ultra-Fast Sarkari Job, Admit Card & Result Portal</title>
   <meta name="description" content="FreeJobDekho.in – India's most advanced, zero-delay government job portal. Sabse pehle verified Sarkari Naukri, State-wise, District-wise, Qualification-wise jobs, Admit Card aur Result updates.">
   <meta name="keywords" content="FreeJobDekho, FreeJobAlert, Sarkari Result, FastJobSearchers, State Wise Govt Jobs, District Wise Sarkari Bharti, 10th Pass Jobs, 12th Pass Jobs, Railway Bharti 2026, SSC CGL, Police Bharti">
@@ -1081,11 +1082,6 @@
           <span>📲</span>
           <span>Install App</span>
         </button>
-        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" class="btn-telegram-header">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
-          <span class="tg-text-desktop">Join Telegram (@freejobdekhoin)</span>
-          <span class="tg-text-mobile">Telegram</span>
-        </a>
         <button class="theme-toggle-btn" id="themeBtn" aria-label="Toggle Theme">🌙</button>
       </div>
     </div>
@@ -1132,7 +1128,7 @@
       <div class="filter-card-header">
         <div class="filter-title">
           <span>🎯 Smart Job Filter</span>
-          <span style="font-size: 11px; font-weight: 700; color: var(--text-muted); background: var(--bg); border: 1px solid var(--border); padding: 2px 8px; border-radius: 9999px;">State • District • Qualification</span>
+          <span id="filterCountBadge" style="font-size: 11px; font-weight: 800; color: #fff; background: var(--primary); padding: 3px 10px; border-radius: 9999px;">Showing All Jobs</span>
         </div>
         <button class="qual-btn" onclick="resetFilters()">🔄 Reset</button>
       </div>
@@ -1246,6 +1242,13 @@
         <span class="chip" id="chipDistrict">District: All</span>
         <span class="chip" id="chipQual">Qual: All</span>
       </div>
+
+      <!-- Jump to Filtered Results Button on Mobile -->
+      <div style="margin-top: 14px; text-align: center;">
+        <button class="btn-table-apply" id="btnScrollToTable" onclick="scrollToResults()" style="width: 100%; max-width: 420px; padding: 12px 20px; font-size: 14px; font-weight: 800; border-radius: var(--radius-md); box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25); cursor: pointer;">
+          👇 Niche Results Dekhein (<span id="resultsCountBtn">All Jobs</span>)
+        </button>
+      </div>
     </section>
 
     <!-- STATE GOVT JOBS HUB (All 36 States & UTs) -->
@@ -1259,28 +1262,13 @@
       </div>
     </section>
 
-    <!-- ALLTOOLBOX.IN EXAM FORM-FILLER TOOLKIT WIDGET -->
-    <div style="background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%); color: #fff; border-radius: var(--radius-lg); padding: 18px 22px; margin-bottom: 24px; box-shadow: 0 8px 24px -4px rgba(49, 46, 129, 0.35); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
-      <div style="max-width: 580px;">
-        <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
-          <span style="background: #ef4444; color: #fff; font-size: 10px; font-weight: 900; padding: 2px 7px; border-radius: 4px; text-transform: uppercase;">Essential Tools</span>
-          <h3 style="font-size: 16px; font-weight: 800; color: #e0e7ff;">Sarkari Form Bharne Ke Liye Free AI Tools (AllToolBox.in)</h3>
-        </div>
-        <p style="font-size: 12.5px; color: #c7d2fe; line-height: 1.4;">
-          Photo size 20-50 KB me resize karein, Name & Date print karein, aur document PDF compress karein bina cyber cafe jaye.
-        </p>
+    <!-- ALLTOOLBOX COMPACT HELPER STRIP -->
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 13px;">
+        <span>🛠️</span>
+        <span style="font-weight: 600;">Form Helper: Photo/Signature resize ya PDF compress karein</span>
       </div>
-      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-        <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="background: #4f46e5; color: #fff; padding: 9px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
-          <span>📸</span> Exam Photo Resizer
-        </a>
-        <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="background: #4338ca; color: #fff; padding: 9px 14px; border-radius: 8px; font-size: 12.5px; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
-          <span>📄</span> PDF Compressor
-        </a>
-        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="background: #ffffff; color: #312e81; padding: 9px 16px; border-radius: 8px; font-size: 12.5px; font-weight: 800; text-decoration: none;">
-          All 130+ Tools ↗
-        </a>
-      </div>
+      <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-size: 12.5px; font-weight: 700; color: var(--primary); text-decoration: none;">AllToolBox.in Free Tools ↗</a>
     </div>
 
     <!-- 3-COLUMN ULTRA-CLEAN BOARD -->
@@ -1475,32 +1463,10 @@
         </div>
       </div>
 
-      <!-- ALLTOOLBOX.IN POWERFUL FORM-FILLING TOOLKIT PROMO -->
-      <div style="background: linear-gradient(135deg, rgba(238, 242, 255, 0.95), rgba(224, 231, 255, 0.95)); border: 1.5px solid #6366f1; border-radius: 12px; padding: 16px; margin-top: 22px;">
-        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; flex-wrap: wrap; gap: 6px;">
-          <div style="display: flex; align-items: center; gap: 8px;">
-            <span style="font-size: 18px;">🛠️</span>
-            <strong style="color: #3730a3; font-size: 14px;">Form Bharne Ke Free Tools (by AllToolBox.in)</strong>
-          </div>
-          <span style="background: #4f46e5; color: #fff; font-size: 10.5px; font-weight: 800; padding: 2px 8px; border-radius: 12px; text-transform: uppercase;">100% Free & Fast</span>
-        </div>
-        <p style="font-size: 12.5px; color: #4338ca; margin-bottom: 12px; line-height: 1.4;">
-          Online form bharte samay photo aur signature size reject na ho, iske liye AllToolBox ke verified tools use karein:
-        </p>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px;">
-          <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-            <span>📸</span> 20-50KB Photo Resizer
-          </a>
-          <a href="https://alltoolbox.in/tools/name-date-on-photo" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-            <span>✍️</span> Name & Date on Photo
-          </a>
-          <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-            <span>📄</span> PDF Compress (<200KB)
-          </a>
-          <a href="https://alltoolbox.in/tools/age-calculator" target="_blank" rel="noopener" style="background: #fff; border: 1px solid #c7d2fe; border-radius: 8px; padding: 8px 10px; font-size: 12px; font-weight: 700; color: #3730a3; text-decoration: none; display: flex; align-items: center; gap: 6px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
-            <span>🧮</span> Exact Age Calculator
-          </a>
-        </div>
+      <!-- ALLTOOLBOX SHORT NOTICE -->
+      <div style="margin-top: 18px; padding: 10px 14px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 12.5px;">
+        <span style="color: #1e40af;">💡 Photo/Signature resize ya PDF compress karne ke liye:</span>
+        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">AllToolBox.in ↗</a>
       </div>
     </div>
   </dialog>
@@ -1570,7 +1536,7 @@
       "Andhra Pradesh": ["All Districts", "Vijayawada", "Visakhapatnam", "Guntur", "Nellore", "Kurnool", "Tirupati"],
       "Telangana": ["All Districts", "Hyderabad", "Warangal", "Nizamabad", "Karimnagar", "Khammam"],
       "Tamil Nadu": ["All Districts", "Chennai", "Coimbatore", "Madurai", "Tiruchirappalli", "Salem"],
-      "Odisha": ["All Districts", "Bhubaneswar", "Cuttack", "Rourkela", "Berhampur", "Sambalpur"],
+      "Odisha": ["All Districts", "Bhubaneswar", "Cuttack", "Puri", "Balasore", "Sambalpur", "Berhampur", "Rourkela", "Ganjam", "Mayurbhanj", "Koraput", "Khordha", "Angul", "Bhadrak", "Jajpur", "Kendrapara", "Dhenkanal", "Sundargarh", "Balangir", "Kalahandi"],
       "Jammu and Kashmir": ["All Districts", "Srinagar", "Jammu", "Anantnag", "Baramulla", "Udhampur"],
       "Chhattisgarh": ["All Districts", "Raipur", "Bhilai", "Bilaspur", "Korba"],
       "Jharkhand": ["All Districts", "Ranchi", "Jamshedpur", "Dhanbad", "Bokaro"],
@@ -1773,7 +1739,7 @@
     }
 
     function applyFilters() {
-      const query = document.getElementById('searchInput').value.toLowerCase().trim();
+      const rawQuery = document.getElementById('searchInput').value.toLowerCase().trim();
       const stateVal = document.getElementById('stateFilter').value;
       const districtVal = document.getElementById('districtFilter').value;
       const qualVal = document.getElementById('qualFilter').value;
@@ -1785,24 +1751,42 @@
 
       renderStateHub(allJobs);
 
+      // Multi-token smart search
+      const tokens = rawQuery.split(/\s+/).filter(Boolean);
+      // Clean tokens without filler words for high-accuracy intent matching
+      const contentTokens = tokens.filter(t => !['job', 'jobs', 'bharti', 'vacancy', 'post', 'posts', 'sarkari'].includes(t));
+      const effectiveTokens = contentTokens.length > 0 ? contentTokens : tokens;
+
       const filtered = allJobs.filter(j => {
-        const matchesQuery = !query || 
-          j.title.toLowerCase().includes(query) || 
-          j.org.toLowerCase().includes(query) || 
-          j.qualification.toLowerCase().includes(query) ||
-          (j.district && j.district.toLowerCase().includes(query)) ||
-          j.state.toLowerCase().includes(query);
+        const searchableText = `${j.title} ${j.org} ${j.qualification} ${j.qualificationDetail || ''} ${j.state} ${j.district || ''} ${j.brief || ''}`.toLowerCase();
+
+        const matchesQuery = tokens.length === 0 || 
+          effectiveTokens.every(t => searchableText.includes(t)) ||
+          searchableText.includes(rawQuery);
 
         const matchesState = stateVal === 'ALL' || j.state === stateVal;
         const matchesDistrict = districtVal === 'ALL' || (j.district && (j.district === districtVal || j.district === 'All Districts'));
-        const matchesQual = qualVal === 'ALL' || (j.qualification && j.qualification.toLowerCase().includes(qualVal.toLowerCase())) || (j.qualificationDetail && j.qualificationDetail.toLowerCase().includes(qualVal.toLowerCase()));
+        const matchesQual = qualVal === 'ALL' || 
+          (j.qualification && j.qualification.toLowerCase().includes(qualVal.toLowerCase())) || 
+          (j.qualificationDetail && j.qualificationDetail.toLowerCase().includes(qualVal.toLowerCase()));
         const matchesCat = currentCategory === 'ALL' ? (cat === 'ALL' || j.category === cat) : (j.category === currentCategory);
         const matchesType = currentJobType === 'all' || (j.jobType && j.jobType === currentJobType) || (currentJobType === 'all-india' && j.state === 'All India');
 
         return matchesQuery && matchesState && matchesDistrict && matchesQual && matchesCat && matchesType;
       });
 
+      // Update counter badge & jump button
+      const badge = document.getElementById('filterCountBadge');
+      const jumpBtnCount = document.getElementById('resultsCountBtn');
+      if (badge) badge.innerText = `${filtered.length} Jobs Found`;
+      if (jumpBtnCount) jumpBtnCount.innerText = `${filtered.length} Jobs`;
+
       renderTable(filtered);
+    }
+
+    function scrollToResults() {
+      const sec = document.getElementById('tableSection');
+      if (sec) sec.scrollIntoView({ behavior: 'smooth' });
     }
 
     function filterByText(txt) {
