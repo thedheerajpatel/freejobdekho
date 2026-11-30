@@ -1542,14 +1542,14 @@
     </div>
   </div>
 
-  <!-- TOP LEADERBOARD AD SLOT (CLS-SAFE) -->
+  <!-- TOP LEADERBOARD PROMO SLOT (CLS-SAFE) -->
   <div class="ad-slot-leaderboard-wrap">
     <div class="ad-slot-leaderboard" id="adSlotTop">
-      <span class="ad-label">Advertisement / Sponsored</span>
+      <span class="ad-label">Recommended Study Material</span>
       <div class="ad-content-box">
-        <a href="https://testbook.com/" target="_blank" rel="noopener sponsored" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;">
-          <span style="font-size: 16px;">🎯</span>
-          <span class="ad-placeholder-text">Attempt Live All-India Free Mock Tests & Previous Year Solved Papers ↗</span>
+        <a href="https://www.amazon.in/s?k=sarkari+exam+books+solved+papers&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;">
+          <span style="font-size: 18px;">📚</span>
+          <span class="ad-placeholder-text">All-India Sarkari Exams: Best Solved Papers &amp; Previous Year Practice Books ↗</span>
         </a>
       </div>
     </div>
@@ -1924,16 +1924,16 @@
       <!-- PREPARATION & STUDY MATERIAL AFFILIATE WIDGET -->
       <div class="prep-affiliate-box">
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
-          <span style="font-size: 12px; font-weight: 800; text-transform: uppercase; color: var(--primary);">📚 Exam Prep & Study Material</span>
-          <span style="font-size: 10.5px; background: rgba(37, 99, 235, 0.12); color: var(--primary); padding: 2px 7px; border-radius: 9999px; font-weight: 800;">Free / Discounted</span>
+          <span style="font-size: 12px; font-weight: 800; text-transform: uppercase; color: var(--primary);">📚 Exam Prep &amp; Study Material</span>
+          <span style="font-size: 10.5px; background: rgba(37, 99, 235, 0.12); color: var(--primary); padding: 2px 7px; border-radius: 9999px; font-weight: 800;">Amazon Verified</span>
         </div>
-        <p style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 10px;">Is vacancy ke syllabus ke anuroop Best Books aur Free Mock Test Series yahan se access karein:</p>
+        <p style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 10px;">Is vacancy ke syllabus ke anuroop Best Books aur Solved Papers yahan se order karein:</p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <a href="https://www.amazon.in/s?k=sarkari+exam+books" target="_blank" rel="noopener sponsored" class="prep-link-btn prep-amazon" id="dlgAmazonBtn">
-            📦 Amazon Exam Books ↗
+          <a href="https://www.amazon.in/s?k=sarkari+exam+books&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" class="prep-link-btn prep-amazon" id="dlgAmazonBtn">
+            📦 Best Exam Books ↗
           </a>
-          <a href="https://testbook.com/" target="_blank" rel="noopener sponsored" class="prep-link-btn prep-testbook">
-            🎯 Free Mock Test Series ↗
+          <a href="https://www.amazon.in/s?k=sarkari+solved+papers&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" class="prep-link-btn prep-testbook" id="dlgSolvedPapersBtn">
+            📝 Solved Papers ↗
           </a>
         </div>
       </div>
@@ -2310,10 +2310,10 @@
                   <span class="card-pill-qual">100% Exam Pattern</span>
                 </div>
                 <div class="card-bottom-actions">
-                  <a href="https://testbook.com/" target="_blank" rel="noopener sponsored" class="btn-card-apply" style="background: linear-gradient(135deg, #1e40af, #2563eb);">
-                    🚀 Start Free Mock Test ↗
+                  <a href="https://www.amazon.in/s?k=sarkari+exam+solved+papers&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" class="btn-card-apply" style="background: linear-gradient(135deg, #1e40af, #2563eb);">
+                    📝 Check Solved Papers ↗
                   </a>
-                  <a href="https://www.amazon.in/s?k=sarkari+exam+books" target="_blank" rel="noopener sponsored" class="btn-card-icon" title="Recommended Books">
+                  <a href="https://www.amazon.in/s?k=sarkari+exam+books&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" class="btn-card-icon" title="Recommended Books">
                     📦
                   </a>
                 </div>
@@ -2554,10 +2554,16 @@
         url: jobUrl
       };
 
+      const amazonTag = 'dheeraj141105-21';
       const amazonBtn = document.getElementById('dlgAmazonBtn');
       if (amazonBtn) {
         const bookQuery = encodeURIComponent(`${job.org || 'sarkari'} exam books`);
-        amazonBtn.href = `https://www.amazon.in/s?k=${bookQuery}`;
+        amazonBtn.href = `https://www.amazon.in/s?k=${bookQuery}&tag=${amazonTag}`;
+      }
+      const solvedBtn = document.getElementById('dlgSolvedPapersBtn');
+      if (solvedBtn) {
+        const solvedQuery = encodeURIComponent(`${job.org || 'sarkari'} previous year solved papers`);
+        solvedBtn.href = `https://www.amazon.in/s?k=${solvedQuery}&tag=${amazonTag}`;
       }
 
       document.getElementById('jobDetailDialog').showModal();
