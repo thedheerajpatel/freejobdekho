@@ -499,7 +499,15 @@ def build_static_job_page(j):
 
   <footer>
     <p>© 2026 FreeJobDekho.in - India's Ultra-Fast 100% Free Government Job Portal.</p>
-    <p style="margin-top: 6px;"><a href="/">Home</a> • <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> • <a href="https://alltoolbox.in/" target="_blank">Free Govt Exam Tools</a></p>
+    <p style="margin-top: 6px;">
+      <a href="/">Home</a> •
+      <a href="/about.html">About Us</a> •
+      <a href="/disclaimer.html">Disclaimer</a> •
+      <a href="/privacy-policy.html">Privacy Policy</a> •
+      <a href="/contact.html">Contact Us</a> •
+      <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> •
+      <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
+    </p>
   </footer>
 </body>
 </html>'''
@@ -531,6 +539,30 @@ def generate_sitemap(jobs):
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>hourly</changefreq>',
         '    <priority>1.0</priority>',
+        '  </url>',
+        '  <url>',
+        '    <loc>https://freejobdekho.in/about.html</loc>',
+        f'    <lastmod>{today_str}</lastmod>',
+        '    <changefreq>monthly</changefreq>',
+        '    <priority>0.6</priority>',
+        '  </url>',
+        '  <url>',
+        '    <loc>https://freejobdekho.in/contact.html</loc>',
+        f'    <lastmod>{today_str}</lastmod>',
+        '    <changefreq>monthly</changefreq>',
+        '    <priority>0.6</priority>',
+        '  </url>',
+        '  <url>',
+        '    <loc>https://freejobdekho.in/privacy-policy.html</loc>',
+        f'    <lastmod>{today_str}</lastmod>',
+        '    <changefreq>monthly</changefreq>',
+        '    <priority>0.6</priority>',
+        '  </url>',
+        '  <url>',
+        '    <loc>https://freejobdekho.in/disclaimer.html</loc>',
+        f'    <lastmod>{today_str}</lastmod>',
+        '    <changefreq>monthly</changefreq>',
+        '    <priority>0.6</priority>',
         '  </url>'
     ]
 

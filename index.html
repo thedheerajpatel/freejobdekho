@@ -8,9 +8,15 @@
   <meta name="keywords" content="FreeJobDekho, FreeJobAlert, Sarkari Result, FastJobSearchers, State Wise Govt Jobs, District Wise Sarkari Bharti, 10th Pass Jobs, 12th Pass Jobs, Railway Bharti 2026, SSC CGL, Police Bharti">
   <meta name="author" content="FreeJobDekho.in">
   <meta name="google-site-verification" content="46WgKMqfp00ZzqJc13zmwKzhMNqIaK3URSD_OP2ROSg">
+  <meta name="theme-color" content="#1e40af">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="FreeJobDekho">
   <link rel="canonical" href="https://freejobdekho.in/">
+  <link rel="manifest" href="/manifest.json">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
   <link rel="apple-touch-icon" href="/favicon-192.png">
 
   <!-- Open Graph / Meta -->
@@ -239,6 +245,26 @@
     .btn-telegram-header:hover {
       transform: translateY(-1px);
       box-shadow: 0 6px 18px rgba(0, 136, 204, 0.45);
+    }
+    .btn-install-header {
+      background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+      color: #fff;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.25);
+      transition: all 0.2s;
+    }
+    .btn-install-header:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(22, 163, 74, 0.45);
     }
     @media (max-width: 640px) {
       .header-inner {
@@ -1051,6 +1077,10 @@
         </div>
       </a>
       <div class="header-actions">
+        <button id="btnInstallApp" class="btn-install-header" style="display:none;" onclick="triggerAppInstall()">
+          <span>📲</span>
+          <span>Install App</span>
+        </button>
         <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" class="btn-telegram-header">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
           <span class="tg-text-desktop">Join Telegram (@freejobdekhoin)</span>
@@ -1510,12 +1540,12 @@
         <a href="#tableSection" onclick="setQuickQual('Graduate')">Graduate Jobs</a>
       </div>
       <div class="footer-col">
-        <h4>Connect & Social</h4>
+        <h4>Connect & Legal</h4>
         <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="color: #38bdf8; font-weight: 800;">👉 Telegram: @freejobdekhoin</a>
-        <a href="#" onclick="alert('About Us: India\'s fastest verified job portal.')">About FreeJobDekho</a>
-        <a href="#" onclick="alert('Contact: admin@freejobdekho.in')">Contact Us</a>
-        <a href="#" onclick="alert('Privacy Policy: No user data sold or misused.')">Privacy Policy</a>
-        <a href="#" onclick="alert('Terms: Informational fair-use guidance.')">Terms & Conditions</a>
+        <a href="/about.html">About FreeJobDekho</a>
+        <a href="/contact.html">Contact Us</a>
+        <a href="/privacy-policy.html">Privacy Policy</a>
+        <a href="/disclaimer.html">Disclaimer & Terms</a>
       </div>
     </div>
     <div class="footer-copy">
@@ -2006,6 +2036,40 @@
         console.log("%cAll proprietary algorithms, styles, schemas and datasets are copyright protected.\nUnauthorized scraping, cloning, or source code reproduction is legally prohibited and monitored.", "color: #94a3b8; font-size: 12px; font-weight: 600;");
       }, 1000);
     })();
+
+    // PWA Service Worker & Install Prompt
+    let deferredInstallPrompt = null;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredInstallPrompt = e;
+      const btn = document.getElementById('btnInstallApp');
+      if (btn) btn.style.display = 'inline-flex';
+    });
+
+    window.triggerAppInstall = async function() {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      const choice = await deferredInstallPrompt.userChoice;
+      if (choice && choice.outcome === 'accepted') {
+        const btn = document.getElementById('btnInstallApp');
+        if (btn) btn.style.display = 'none';
+      }
+      deferredInstallPrompt = null;
+    };
+
+    window.addEventListener('appinstalled', () => {
+      const btn = document.getElementById('btnInstallApp');
+      if (btn) btn.style.display = 'none';
+      deferredInstallPrompt = null;
+    });
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js').catch(err => {
+          console.log('[SW] Register failed:', err);
+        });
+      });
+    }
 
     loadJobs();
   </script>
