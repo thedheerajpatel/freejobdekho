@@ -1,0 +1,4 @@
+# FreeJobDekho Canonical Domain Redirects
+https://www.freejobdekho.in/* https://freejobdekho.in/:splat 301
+http://www.freejobdekho.in/* https://freejobdekho.in/:splat 301
+http://freejobdekho.in/* https://freejobdekho.in/:splat 301
