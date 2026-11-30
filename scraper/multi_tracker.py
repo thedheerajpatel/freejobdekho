@@ -101,7 +101,7 @@ def save_jobs(jobs):
     generate_sitemap(jobs)
 
 def build_static_job_page(j):
-    title = html.escape(j.get('title', 'Sarkari Bharti'))
+    title = html.escape(j.get('title', 'Sarkari Job'))
     org = html.escape(j.get('org', 'Govt of India'))
     cat = j.get('category', 'latest-jobs')
     state = html.escape(j.get('state', 'All India'))
@@ -476,7 +476,7 @@ def build_static_job_page(j):
 
       <!-- Social Share Hub -->
       <div style="margin-top: 24px;">
-        <strong style="font-size: 14px;">📢 Share This Sarkari Bharti With Friends:</strong>
+        <strong style="font-size: 14px;">📢 Share This Sarkari Job Alert With Friends:</strong>
         <div class="share-grid">
           <a href="https://api.whatsapp.com/send?text={wa_msg}" target="_blank" class="share-btn share-wa">📲 WhatsApp</a>
           <a href="https://t.me/share/url?url={urllib.parse.quote(canonical)}&text={tg_msg}" target="_blank" class="share-btn share-tg">✈️ Telegram</a>
@@ -797,7 +797,7 @@ def send_telegram_alert(job):
         print("[Telegram Skip] TELEGRAM_BOT_TOKEN not provided.")
         return False
 
-    category_badge = "📢 NEW SARKARI BHARTI"
+    category_badge = "📢 NEW SARKARI JOB"
     if job.get('category') == 'admit-card':
         category_badge = "🎫 ADMIT CARD RELEASED"
     elif job.get('category') == 'results':
