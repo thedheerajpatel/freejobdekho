@@ -31,10 +31,14 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
 
-  <!-- Google Font Inter -->
+  <!-- Resource Hints, Preload & Non-Blocking Font -->
+  <link rel="preload" as="fetch" href="jobs-data.json" crossorigin>
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <script async fetchpriority="low" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2002655494881412" crossorigin="anonymous"></script>
 
   <style>
     :root {
@@ -81,7 +85,12 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden !important;
+      width: 100%;
+      max-width: 100vw;
+    }
     body {
       font-family: var(--font-main);
       background: var(--bg);
@@ -90,7 +99,9 @@
       -webkit-font-smoothing: antialiased;
       padding-bottom: 75px; /* Space for mobile nav */
       position: relative;
-      overflow-x: hidden;
+      overflow-x: hidden !important;
+      width: 100%;
+      max-width: 100vw;
     }
 
     /* Ambient Mesh Gradient Glow */
@@ -1234,6 +1245,13 @@
       margin: auto;
       padding: 0;
       overflow: hidden;
+      box-sizing: border-box;
+    }
+    @media (max-width: 600px) {
+      dialog#jobDetailDialog {
+        width: 95vw;
+        max-width: 95vw;
+      }
     }
     dialog#jobDetailDialog::backdrop {
       background: rgba(2, 6, 23, 0.7);
@@ -1247,6 +1265,11 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 12px;
+    }
+    @media (max-width: 600px) {
+      .modal-head {
+        padding: 14px 16px;
+      }
     }
     .modal-head h3 {
       font-size: 18px;
@@ -1271,6 +1294,14 @@
       padding: 22px;
       max-height: 72vh;
       overflow-y: auto;
+      overflow-x: hidden;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 600px) {
+      .modal-body {
+        padding: 16px 14px;
+      }
     }
     .modal-desc {
       font-size: 14px;
@@ -2648,76 +2679,48 @@
       }
     }, { passive: true });
 
+    function toIsoDate(raw) {
+      if (!raw) return null;
+      const iso = String(raw).match(/(\d{4})-(\d{2})-(\d{2})/);
+      if (iso) return `${iso[1]}-${iso[2]}-${iso[3]}`;
+      const dmy = String(raw).match(/(\d{1,2})[/-](\d{1,2})[/-](\d{2,4})/);
+      if (!dmy) return null;
+      const year = dmy[3].length === 2 ? `20${dmy[3]}` : dmy[3];
+      return `${year}-${dmy[2].padStart(2, '0')}-${dmy[1].padStart(2, '0')}`;
+    }
+
     function generateJobSchema(jobs) {
       const schemaScript = document.createElement('script');
       schemaScript.type = 'application/ld+json';
-      const schemas = jobs.map(j => ({
-        "@context": "https://schema.org/",
-        "@type": "JobPosting",
-        "title": j.title,
-        "description": j.brief,
-        "datePosted": j.postedAt,
-        "validThrough": j.lastDate,
-        "employmentType": "FULL_TIME",
-        "hiringOrganization": {
-          "@type": "Organization",
-          "name": j.org
-        },
-        "jobLocation": {
-          "@type": "Place",
-          "address": {
-            "@type": "PostalAddress",
-            "addressCountry": "IN",
-            "addressRegion": j.state,
-            "addressLocality": j.district || j.state
+      const schemas = jobs.filter(j => !j.isExpired).slice(0, 30).map(j => {
+        const entry = {
+          "@context": "https://schema.org/",
+          "@type": "JobPosting",
+          "title": j.title,
+          "description": j.brief,
+          "datePosted": toIsoDate(j.postedAt) || "2026-11-30",
+          "employmentType": "FULL_TIME",
+          "hiringOrganization": {
+            "@type": "Organization",
+            "name": j.org
+          },
+          "jobLocation": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "IN",
+              "addressRegion": j.state,
+              "addressLocality": j.district || j.state
+            }
           }
-        }
-      }));
+        };
+        const validIso = toIsoDate(j.lastDate);
+        if (validIso) entry.validThrough = validIso;
+        return entry;
+      });
       schemaScript.text = JSON.stringify(schemas);
       document.head.appendChild(schemaScript);
     }
-
-    // FreeJobDekho Security & Anti-Clone Shield
-    (function initSecurityShield() {
-      // 1. Disable Right Click Context Menu
-      document.addEventListener('contextmenu', function(e) {
-        if (e.target.tagName !== 'INPUT' && e.target.tagName !== 'TEXTAREA') {
-          e.preventDefault();
-          return false;
-        }
-      });
-
-      // 2. Disable DevTools & View Source Shortcuts
-      document.addEventListener('keydown', function(e) {
-        // F12
-        if (e.key === 'F12' || e.keyCode === 123) {
-          e.preventDefault();
-          return false;
-        }
-        // Ctrl+U (View Source), Ctrl+S (Save Page)
-        if (e.ctrlKey && (e.key === 'u' || e.key === 'U' || e.key === 's' || e.key === 'S')) {
-          e.preventDefault();
-          return false;
-        }
-        // Ctrl+Shift+I (Inspect), Ctrl+Shift+J (Console), Ctrl+Shift+C (Element Picker)
-        if (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c')) {
-          e.preventDefault();
-          return false;
-        }
-      });
-
-      // 3. Disable Dragging of Images / Elements
-      document.addEventListener('dragstart', function(e) {
-        e.preventDefault();
-      });
-
-      // 4. Console Security Warning
-      setTimeout(function() {
-        console.clear();
-        console.log("%c⛔ FreeJobDekho Security Protocol Active", "color: #ef4444; font-size: 18px; font-weight: 900;");
-        console.log("%cAll proprietary algorithms, styles, schemas and datasets are copyright protected.\nUnauthorized scraping, cloning, or source code reproduction is legally prohibited and monitored.", "color: #94a3b8; font-size: 12px; font-weight: 600;");
-      }, 1000);
-    })();
 
     // PWA Service Worker & Install Prompt
     let deferredInstallPrompt = null;

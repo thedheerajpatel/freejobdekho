@@ -64,7 +64,7 @@ ALL_STATES = [
 EXCLUDE_WORDS = [
     'terms and condition', 'sarkari result', 'privacy policy', 'disclaimer',
     'contact us', 'android app', 'ios app', 'follow instagram', 'about us',
-    'join telegram', 'install app', 'copyright'
+    'join telegram', 'join whatsapp', 'whatsapp channel', 'install app', 'copyright'
 ]
 
 def clean_competitor_branding(title):
@@ -101,6 +101,36 @@ def save_jobs(jobs):
     generate_sitemap(jobs)
 
 AMAZON_AFFILIATE_TAG = 'dheeraj141105-21'
+ADSENSE_PUBLISHER_ID = 'ca-pub-2002655494881412'
+
+
+def _iso_date(raw):
+    if not raw or not isinstance(raw, str):
+        return None
+    cleaned = raw.strip()
+    m_iso = re.search(r'(\d{4})-(\d{2})-(\d{2})', cleaned)
+    if m_iso:
+        return f"{m_iso.group(1)}-{m_iso.group(2)}-{m_iso.group(3)}"
+    m_dmy = re.search(r'(\d{1,2})[-/](\d{1,2})[-/](\d{2,4})', cleaned)
+    if m_dmy:
+        d, m, y = m_dmy.group(1).zfill(2), m_dmy.group(2).zfill(2), m_dmy.group(3)
+        if len(y) == 2:
+            y = f"20{y}"
+        try:
+            date(int(y), int(m), int(d))
+            return f"{y}-{m}-{d}"
+        except ValueError:
+            return None
+    return None
+
+
+def _trim_desc(text, limit=155):
+    clean = re.sub(r'\s+', ' ', (text or '')).strip()
+    if len(clean) <= limit:
+        return clean
+    cut = clean[:limit - 1].rsplit(' ', 1)[0].rstrip('.,;:-')
+    return (cut or clean[:limit - 1]) + '…'
+
 
 def build_static_job_page(j):
     title = html.escape(j.get('title', 'Sarkari Job'))
@@ -147,13 +177,12 @@ def build_static_job_page(j):
     wa_msg = urllib.parse.quote(f'🚨 *{title}* 🚨\n\n🏢 Dept: {org}\n👥 Vacancies: {vac}\n🎓 Qualification: {qual}\n📍 Location: {state}\n📅 Last Date: {last_date}\n\n👉 *View Details & Apply Direct:*\n{canonical}\n\n🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts!')
     tg_msg = urllib.parse.quote(f'🚨 *{title}* ({vac})\n\n🏢 {org} | 📍 {state}\n📅 Last Date: {last_date}\n\n👉 Direct Link:\n{canonical}')
 
-    schema_json = json.dumps({
+    schema_obj = {
         '@context': 'https://schema.org/',
         '@type': 'JobPosting',
         'title': j.get('title'),
         'description': j.get('brief'),
-        'datePosted': j.get('postedAt', '2026-11-30'),
-        'validThrough': j.get('lastDate', '2026-12-31'),
+        'datePosted': _iso_date(j.get('postedAt')) or '2026-11-30',
         'employmentType': 'FULL_TIME',
         'hiringOrganization': {
             '@type': 'Organization',
@@ -167,17 +196,18 @@ def build_static_job_page(j):
                 'addressRegion': j.get('state'),
                 'addressCountry': 'IN'
             }
-        },
-        'educationRequirements': j.get('qualification'),
-        'baseSalary': {
-            '@type': 'MonetaryAmount',
-            'currency': 'INR',
-            'value': {
-                '@type': 'QuantitativeValue',
-                'unitText': 'MONTH'
-            }
         }
-    }, indent=2)
+    }
+    valid_through_iso = _iso_date(j.get('lastDate'))
+    if valid_through_iso:
+        schema_obj['validThrough'] = valid_through_iso
+    if j.get('qualification'):
+        schema_obj['educationRequirements'] = {
+            '@type': 'EducationalOccupationalCredential',
+            'credentialCategory': j.get('qualification')
+        }
+    schema_json = json.dumps(schema_obj, indent=2)
+    meta_desc = html.escape(_trim_desc(j.get('brief', ''), 155))
 
     return f'''<!DOCTYPE html>
 <html lang="en" class="notranslate" data-theme="light">
@@ -186,7 +216,7 @@ def build_static_job_page(j):
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="google" content="notranslate">
   <title>{title} - {vac} | FreeJobDekho.in</title>
-  <meta name="description" content="{brief[:160]}">
+  <meta name="description" content="{meta_desc}">
   <link rel="canonical" href="{canonical}">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -194,17 +224,20 @@ def build_static_job_page(j):
 
   <!-- Open Graph / Social Meta -->
   <meta property="og:title" content="{title} - FreeJobDekho.in">
-  <meta property="og:description" content="{brief[:160]}">
+  <meta property="og:description" content="{meta_desc}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="{canonical}">
   <meta property="og:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
 
-  <!-- Google Font -->
+  <!-- Resource Hints & Non-Blocking Font -->
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <script async fetchpriority="low" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADSENSE_PUBLISHER_ID}" crossorigin="anonymous"></script>
 
   <script type="application/ld+json">
 {schema_json}
@@ -239,12 +272,20 @@ def build_static_job_page(j):
       --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
     }}
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
+    html {{
+      overflow-x: hidden !important;
+      width: 100%;
+      max-width: 100vw;
+    }}
     body {{
       font-family: var(--font-main);
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
       padding-bottom: 50px;
+      overflow-x: hidden !important;
+      width: 100%;
+      max-width: 100vw;
     }}
     header {{
       background: var(--surface);
@@ -361,18 +402,37 @@ def build_static_job_page(j):
       width: 100%;
       border-collapse: collapse;
       margin: 20px 0;
+      table-layout: fixed;
     }}
     .details-table th, .details-table td {{
-      padding: 12px 16px;
+      padding: 12px 14px;
       border-bottom: 1px solid var(--border);
       text-align: left;
-      font-size: 14px;
+      font-size: 13.5px;
+      word-break: break-word;
+      overflow-wrap: anywhere;
     }}
     .details-table th {{
-      width: 32%;
+      width: 36%;
       color: var(--text-muted);
       background: rgba(0,0,0,0.015);
       font-weight: 600;
+    }}
+    .details-table td a {{
+      word-break: break-all;
+      overflow-wrap: anywhere;
+    }}
+    @media (max-width: 600px) {{
+      .card {{
+        padding: 16px 12px;
+      }}
+      .details-table th, .details-table td {{
+        padding: 10px 8px;
+        font-size: 12px;
+      }}
+      .details-table th {{
+        width: 38%;
+      }}
     }}
     .tools-banner {{
       background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
@@ -492,10 +552,14 @@ def build_static_job_page(j):
         </div>
       </div>
 
-      <!-- AllToolBox Subtle Helper -->
+      <!-- AllToolBox Deep-Linked Exam Helpers -->
       <div style="margin-top: 20px; padding: 12px 16px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
-        <span style="color: #1e40af;">💡 Photo/Signature resize ya PDF compress karein:</span>
-        <a href="https://alltoolbox.in/" target="_blank" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">AllToolBox.in (Free) ↗</a>
+        <span style="color: #1e40af; font-weight: 600;">💡 Form ke liye free tools:</span>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Photo 20-50KB ↗</a>
+          <a href="https://alltoolbox.in/tools/signature-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Signature 10-20KB ↗</a>
+          <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Compress PDF ↗</a>
+        </div>
       </div>
 
       <!-- Social Share Hub -->
@@ -1071,10 +1135,60 @@ def scrape_freejobalert(existing_ids):
                 for tr in soup.find_all('tr'):
                     tds = tr.find_all('td')
                     if len(tds) >= 4:
-                        post_date = tds[0].get_text(strip=True)
-                        org = tds[1].get_text(strip=True)
-                        post_name = clean_competitor_branding(tds[2].get_text(strip=True))
-                        qual_text = tds[3].get_text(strip=True)
+                        post_date_raw = ""
+                        last_date_raw = ""
+                        org_raw = ""
+                        title_raw = ""
+                        qual_text = ""
+
+                        for td in tds:
+                            label = td.get('data-label', '').lower()
+                            classes = ' '.join(td.get('class', []))
+                            if 'post date' in label or 'kar-c-date' in classes:
+                                post_date_raw = td.get_text(separator=' ', strip=True)
+                            elif 'last date' in label or 'kar-c-last' in classes or 'latclb' in classes:
+                                last_date_raw = td.get_text(separator=' ', strip=True)
+                            elif 'board' in label or 'kar-c-board' in classes or 'latcr' in classes:
+                                org_raw = td.get_text(strip=True)
+                            elif 'job title' in label or 'kar-c-title' in classes or 'latceb' in classes:
+                                desk = td.find('span', class_='kar-t-desk')
+                                title_raw = desk.get_text(strip=True) if desk else td.get_text(strip=True)
+                            elif 'qualification' in label or 'kar-c-qual' in classes or 'latcqb' in classes:
+                                qual_text = td.get_text(strip=True)
+
+                        # Fallback for standard 6+ col tables
+                        if not post_date_raw and len(tds) >= 6:
+                            post_date_raw = tds[0].get_text(separator=' ', strip=True)
+                            org_raw = tds[1].get_text(strip=True)
+                            title_raw = tds[2].get_text(strip=True)
+                            qual_text = tds[3].get_text(strip=True)
+                            last_date_raw = tds[5].get_text(separator=' ', strip=True)
+
+                        # Clean start date (extract single DD-MM-YYYY)
+                        s_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{4})', post_date_raw)
+                        if not s_m:
+                            s_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{2})', post_date_raw)
+                        post_date = s_m.group(1).replace('/', '-') if s_m else "Check Notification"
+
+                        # Clean last date
+                        last_date = "Check Notification"
+                        if last_date_raw:
+                            is_ext = 'extend' in last_date_raw.lower()
+                            ld_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{4})', last_date_raw)
+                            if not ld_m:
+                                ld_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{2})', last_date_raw)
+                            if ld_m:
+                                ld_str = ld_m.group(1).replace('/', '-')
+                                last_date = f"Extended: {ld_str}" if is_ext else ld_str
+
+                        org = org_raw or tds[1].get_text(strip=True)
+                        post_name = clean_competitor_branding(title_raw or tds[2].get_text(strip=True))
+                        # Remove glued tail repetition like PostsDistrict
+                        if 'Posts' in post_name:
+                            m_g = re.search(r'Posts([A-Z])', post_name)
+                            if m_g:
+                                idx = post_name.find('Posts')
+                                post_name = post_name[:idx+5].strip()
 
                         if not post_name or len(post_name) < 10 or ('exam' in org.lower() and 'name' in post_name.lower()):
                             continue
@@ -1083,8 +1197,12 @@ def scrape_freejobalert(existing_ids):
                         vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|post)', post_name, re.IGNORECASE)
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
-                        # Generate slug
-                        title = f"{org} {post_name}"
+                        # Generate title without duplicating org
+                        if org and org.lower() in post_name.lower():
+                            title = post_name
+                        else:
+                            title = f"{org} {post_name}".strip()
+
                         slug = re.sub(r'[^a-zA-Z0-9-]', '', re.sub(r'\s+', '-', title.lower()))[:45]
 
                         if slug and slug not in existing_ids:
@@ -1127,10 +1245,10 @@ def scrape_freejobalert(existing_ids):
                                 "qualificationDetail": f"Minimum {qual} ({qual_text[:50]})",
                                 "ageLimit": "18 to 35 Years (As per rules)",
                                 "startDate": post_date or "Check Notification",
-                                "lastDate": "Check Notification",
+                                "lastDate": last_date,
                                 "fee": "As per official notification",
                                 "salary": "As per Government Pay Matrix Rules",
-                                "brief": synthesize_original_brief(title, org, st, qual, "prescribed dates"),
+                                "brief": synthesize_original_brief(title, org, st, qual, last_date),
                                 "applyUrl": apply_url,
                                 "notificationUrl": notif_url,
                                 "officialUrl": official_url,

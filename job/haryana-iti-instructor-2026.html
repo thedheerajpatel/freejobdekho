@@ -20,10 +20,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
 
-  <!-- Google Font -->
+  <!-- Resource Hints & Non-Blocking Font -->
+  <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <script async fetchpriority="low" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2002655494881412" crossorigin="anonymous"></script>
 
   <script type="application/ld+json">
 {
@@ -32,7 +35,6 @@
   "title": "Haryana HSSC ITI Instructor & Technical Assistant Form",
   "description": "HSSC invites online applications for Instructor posts across Government ITIs in Haryana.",
   "datePosted": "2026-11-29",
-  "validThrough": "27-12-2026",
   "employmentType": "FULL_TIME",
   "hiringOrganization": {
     "@type": "Organization",
@@ -47,14 +49,10 @@
       "addressCountry": "IN"
     }
   },
-  "educationRequirements": "ITI / Diploma",
-  "baseSalary": {
-    "@type": "MonetaryAmount",
-    "currency": "INR",
-    "value": {
-      "@type": "QuantitativeValue",
-      "unitText": "MONTH"
-    }
+  "validThrough": "2026-12-27",
+  "educationRequirements": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "ITI / Diploma"
   }
 }
   </script>
@@ -88,12 +86,20 @@
       --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      overflow-x: hidden !important;
+      width: 100%;
+      max-width: 100vw;
+    }
     body {
       font-family: var(--font-main);
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
       padding-bottom: 50px;
+      overflow-x: hidden !important;
+      width: 100%;
+      max-width: 100vw;
     }
     header {
       background: var(--surface);
@@ -210,18 +216,37 @@
       width: 100%;
       border-collapse: collapse;
       margin: 20px 0;
+      table-layout: fixed;
     }
     .details-table th, .details-table td {
-      padding: 12px 16px;
+      padding: 12px 14px;
       border-bottom: 1px solid var(--border);
       text-align: left;
-      font-size: 14px;
+      font-size: 13.5px;
+      word-break: break-word;
+      overflow-wrap: anywhere;
     }
     .details-table th {
-      width: 32%;
+      width: 36%;
       color: var(--text-muted);
       background: rgba(0,0,0,0.015);
       font-weight: 600;
+    }
+    .details-table td a {
+      word-break: break-all;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 600px) {
+      .card {
+        padding: 16px 12px;
+      }
+      .details-table th, .details-table td {
+        padding: 10px 8px;
+        font-size: 12px;
+      }
+      .details-table th {
+        width: 38%;
+      }
     }
     .tools-banner {
       background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
@@ -341,10 +366,14 @@
         </div>
       </div>
 
-      <!-- AllToolBox Subtle Helper -->
+      <!-- AllToolBox Deep-Linked Exam Helpers -->
       <div style="margin-top: 20px; padding: 12px 16px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
-        <span style="color: #1e40af;">💡 Photo/Signature resize ya PDF compress karein:</span>
-        <a href="https://alltoolbox.in/" target="_blank" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">AllToolBox.in (Free) ↗</a>
+        <span style="color: #1e40af; font-weight: 600;">💡 Form ke liye free tools:</span>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Photo 20-50KB ↗</a>
+          <a href="https://alltoolbox.in/tools/signature-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Signature 10-20KB ↗</a>
+          <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Compress PDF ↗</a>
+        </div>
       </div>
 
       <!-- Social Share Hub -->
