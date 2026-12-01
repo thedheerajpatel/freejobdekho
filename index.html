@@ -1027,6 +1027,86 @@
       background: rgba(239, 68, 68, 0.15);
       color: #f87171;
     }
+    .status-badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: var(--radius-pill);
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+    }
+    .status-open { background: rgba(22, 163, 74, 0.12); color: #15803d; border: 1px solid rgba(22, 163, 74, 0.25); }
+    .status-closed { background: rgba(220, 38, 38, 0.1); color: #dc2626; border: 1px solid rgba(220, 38, 38, 0.25); }
+    .status-admit { background: rgba(217, 119, 6, 0.12); color: #b45309; border: 1px solid rgba(217, 119, 6, 0.25); }
+    .status-result { background: rgba(5, 150, 105, 0.12); color: #047857; border: 1px solid rgba(5, 150, 105, 0.25); }
+    .status-key { background: rgba(2, 132, 199, 0.12); color: #0369a1; border: 1px solid rgba(2, 132, 199, 0.25); }
+    [data-theme="dark"] .status-open { color: #4ade80; }
+    [data-theme="dark"] .status-closed { color: #f87171; }
+    [data-theme="dark"] .status-admit { color: #fbbf24; }
+    [data-theme="dark"] .status-result { color: #34d399; }
+    [data-theme="dark"] .status-key { color: #38bdf8; }
+    .job-modern-card.is-closed {
+      border-style: dashed;
+      opacity: 0.92;
+    }
+    .search-input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
+    }
+    .search-input-wrap .field-input {
+      padding-right: 34px;
+    }
+    .clear-search-btn {
+      position: absolute;
+      right: 8px;
+      background: var(--border);
+      color: var(--text);
+      border: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+    .search-summary-strip {
+      display: none;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 14px;
+      padding: 10px 12px;
+      background: var(--bg);
+      border: 1.5px solid rgba(37, 99, 235, 0.2);
+      border-radius: var(--radius-md);
+      font-size: 12px;
+    }
+    .summary-tab-pill {
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .summary-tab-pill.active, .summary-tab-pill:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
     .card-bottom-actions {
       display: flex;
       align-items: center;
@@ -1680,8 +1760,11 @@
       <div class="filter-row">
         <!-- Keyword Search -->
         <div class="form-field">
-          <label class="field-label">🔍 Search Keyword</label>
-          <input type="text" id="searchInput" class="field-input" placeholder="Job name, board, qualification...">
+          <label class="field-label">🔍 Search Job / Exam</label>
+          <div class="search-input-wrap">
+            <input type="text" id="searchInput" class="field-input" placeholder="e.g. SSC, Railway, BPSC, Police...">
+            <button type="button" id="clearSearchBtn" class="clear-search-btn" onclick="clearSearch()" aria-label="Clear search">&times;</button>
+          </div>
         </div>
 
         <!-- 1. State Selector -->
@@ -1757,15 +1840,27 @@
 
         <!-- 4. Category Selector -->
         <div class="form-field">
-          <label class="field-label">📋 Category</label>
+          <label class="field-label">📋 Category & Status</label>
           <select id="catSelect" class="field-select">
-            <option value="ALL">All Categories</option>
-            <option value="latest-jobs">Latest Jobs</option>
-            <option value="admit-card">Admit Card</option>
-            <option value="results">Results</option>
-            <option value="answer-key">Answer Key</option>
+            <option value="ALL">🟢 All Active Updates</option>
+            <option value="latest-jobs">🟢 Current Opening Jobs</option>
+            <option value="admit-card">🎫 Admit Card</option>
+            <option value="results">🏆 Results</option>
+            <option value="answer-key">🔑 Answer Key</option>
+            <option value="closed">🔒 Closed / Date Over Archive</option>
           </select>
         </div>
+      </div>
+
+      <!-- Quick 1-Tap Popular Searches & Qualification Pills -->
+      <div class="quick-qual-strip" style="margin-bottom: 0; border-top: 1px dashed var(--border);">
+        <span style="font-size: 11.5px; font-weight: 800; color: var(--text-muted);">Popular Search:</span>
+        <button class="qual-btn" onclick="quickSearchTopic('SSC')">⚡ SSC</button>
+        <button class="qual-btn" onclick="quickSearchTopic('Railway')">🚆 Railway</button>
+        <button class="qual-btn" onclick="quickSearchTopic('Police')">👮 Police</button>
+        <button class="qual-btn" onclick="quickSearchTopic('BPSC')">🏛️ BPSC</button>
+        <button class="qual-btn" onclick="quickSearchTopic('Bank')">🏦 Bank</button>
+        <button class="qual-btn" onclick="filterByCat('closed')" style="border-color: rgba(220,38,38,0.3); color: #dc2626;">🔒 Closed Jobs</button>
       </div>
 
       <!-- Quick 1-Tap Qualification Buttons -->
@@ -1821,7 +1916,7 @@
       <div class="board-column">
         <div class="column-banner col-banner-latest">
           <span>📢 Latest Jobs</span>
-          <span style="font-size: 11.5px; opacity: 0.9; font-weight: 600;">New Jobs</span>
+          <span style="font-size: 11.5px; opacity: 0.9; font-weight: 600;">Current Openings</span>
         </div>
         <ul class="column-scroll-list" id="latestJobsList">
           <!-- Injected via JS -->
@@ -1855,7 +1950,7 @@
     <section class="table-section" id="tableSection">
       <div class="table-section-head">
         <div>
-          <h2 id="tableHeadingText">⚡ All Government Job Notifications & Alerts</h2>
+          <h2 id="tableHeadingText">🟢 Current Opening Government Jobs</h2>
           <span style="font-size: 12.5px; font-weight: 700; color: var(--text-muted);" id="jobCountText">Loading jobs...</span>
         </div>
         <div class="view-toggle-wrap">
@@ -1867,6 +1962,9 @@
           </button>
         </div>
       </div>
+
+      <!-- Unified Job Search Lifecycle Breakdown Bar -->
+      <div class="search-summary-strip" id="searchLifecycleBar"></div>
 
       <!-- Modern Job Cards Grid -->
       <div class="job-cards-grid" id="jobCardsContainer">
@@ -1943,7 +2041,10 @@
       <div style="display: flex; align-items: center; gap: 12px; min-width: 0;">
         <img src="/assets/logo-badge-opt.png" alt="FreeJobDekho" style="width: 44px; height: 44px; border-radius: 50%; background: #fff; padding: 2px; flex-shrink: 0; box-shadow: 0 2px 8px rgba(0,0,0,0.2);">
         <div style="min-width: 0;">
-          <span id="dlgOrg" style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.9; display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;"></span>
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:2px;">
+            <span id="dlgOrg" style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; opacity: 0.9; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 180px;"></span>
+            <span id="dlgStatusPill" style="font-size:10px;font-weight:800;padding:2px 7px;border-radius:9999px;background:rgba(255,255,255,0.2);color:#fff;white-space:nowrap;"></span>
+          </div>
           <h3 id="dlgTitle" style="font-size: 17px; line-height: 1.3;">Job Title</h3>
         </div>
       </div>
@@ -2147,10 +2248,50 @@
     let currentCategory = 'ALL';
     let currentJobType = 'all';
 
+    function parseJobDate(raw) {
+      if (!raw || typeof raw !== 'string') return null;
+      const m = raw.match(/(\d{1,2})[-/](\d{1,2})[-/](\d{2,4})/);
+      if (!m) return null;
+      const d = parseInt(m[1], 10);
+      const mon = parseInt(m[2], 10) - 1;
+      let y = parseInt(m[3], 10);
+      if (y < 100) y += 2000;
+      const dt = new Date(y, mon, d);
+      return Number.isNaN(dt.getTime()) ? null : dt;
+    }
+
+    function isJobClosed(j) {
+      if (!j) return false;
+      const cat = j.category || 'latest-jobs';
+      if (cat !== 'latest-jobs') return false;
+      if (j.isExpired || j.status === 'Closed') return true;
+      const ld = parseJobDate(j.lastDate);
+      if (!ld) return false;
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      return ld < today;
+    }
+
+    function getJobLifecycleStatus(j) {
+      if (isJobClosed(j)) {
+        return { key: 'closed', label: '🔒 Date Closed', cls: 'status-closed' };
+      }
+      if (j.category === 'admit-card') {
+        return { key: 'admit-card', label: '🎫 Admit Card', cls: 'status-admit' };
+      }
+      if (j.category === 'results') {
+        return { key: 'results', label: '🏆 Result', cls: 'status-result' };
+      }
+      if (j.category === 'answer-key') {
+        return { key: 'answer-key', label: '🔑 Answer Key', cls: 'status-key' };
+      }
+      return { key: 'latest-jobs', label: '🟢 Current Opening', cls: 'status-open' };
+    }
+
     function renderStateHub(jobs) {
       const container = document.getElementById('stateButtonsGrid');
       const counts = {};
-      jobs.forEach(j => {
+      jobs.filter(j => !isJobClosed(j)).forEach(j => {
         counts[j.state] = (counts[j.state] || 0) + 1;
       });
 
@@ -2188,7 +2329,7 @@
       }
       renderStateHub(allJobs);
       renderColumns(allJobs);
-      renderTable(allJobs);
+      applyFilters();
       generateJobSchema(allJobs);
       updateSavedBadges();
 
@@ -2205,7 +2346,7 @@
       const admitList = document.getElementById('admitCardList');
       const resultList = document.getElementById('resultList');
 
-      const latest = jobs.filter(j => j.category === 'latest-jobs');
+      const latest = jobs.filter(j => j.category === 'latest-jobs' && !isJobClosed(j));
       const admit = jobs.filter(j => j.category === 'admit-card');
       const result = jobs.filter(j => j.category === 'results' || j.category === 'answer-key');
 
@@ -2218,7 +2359,7 @@
       return `
         <li class="job-item-card" onclick="openJobModal('${j.id}')">
           <div class="job-item-title">
-            ${j.isHot ? '<span class="tag-new">NEW</span>' : ''}
+            ${j.isHot && !isJobClosed(j) ? '<span class="tag-new">NEW</span>' : ''}
             <span>${j.title}</span>
           </div>
           <div class="job-item-details">
@@ -2239,14 +2380,12 @@
     }
 
     function checkIsUrgent(lastDateStr) {
-      if (!lastDateStr) return false;
-      const parts = lastDateStr.split('/');
-      if (parts.length === 3) {
-        const d = new Date(parts[2], parts[1] - 1, parts[0]);
-        const diffDays = Math.ceil((d - new Date()) / (1000 * 60 * 60 * 24));
-        return diffDays >= 0 && diffDays <= 4;
-      }
-      return false;
+      const d = parseJobDate(lastDateStr);
+      if (!d) return false;
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      const diffDays = Math.ceil((d - today) / (1000 * 60 * 60 * 24));
+      return diffDays >= 0 && diffDays <= 4;
     }
 
     let currentViewMode = 'cards';
@@ -2334,29 +2473,32 @@
 
     function renderCardItem(j) {
       const isSaved = isJobSaved(j.id);
-      const isUrgent = checkIsUrgent(j.lastDate);
-      const actionText = j.category === 'admit-card' ? '🎫 Get Admit Card' : (j.category === 'results' ? '🏆 View Result' : (j.category === 'answer-key' ? '🔑 Answer Key' : '🚀 View & Apply'));
+      const isClosed = isJobClosed(j);
+      const stInfo = getJobLifecycleStatus(j);
+      const isUrgent = !isClosed && checkIsUrgent(j.lastDate);
+      const actionText = j.category === 'admit-card' ? '🎫 Get Admit Card' : (j.category === 'results' ? '🏆 View Result' : (j.category === 'answer-key' ? '🔑 Answer Key' : (isClosed ? '🔒 View Archive Details' : '🚀 View & Apply')));
       const shareWaUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent('🚨 *NEW SARKARI JOB ALERT* 🚨\n\n📌 *Job:* ' + j.title + '\n🏢 *Dept:* ' + j.org + '\n👥 *Vacancies:* ' + j.vacancies + '\n📅 *Last Date:* ' + j.lastDate + '\n\n👉 Apply Online & Details:\nhttps://freejobdekho.in/?job=' + encodeURIComponent(j.id))}`;
 
       return `
-        <div class="job-modern-card" onclick="openJobModal('${j.id}')">
+        <div class="job-modern-card ${isClosed ? 'is-closed' : ''}" onclick="openJobModal('${j.id}')">
           <div class="card-top-meta">
             <span class="card-org-tag">${escapeHtml(j.org)}</span>
-            <span class="card-location-badge">📍 ${escapeHtml(j.state)}${j.district && j.district !== 'All Districts' ? ' (' + escapeHtml(j.district) + ')' : ''}</span>
+            <span class="status-badge-pill ${stInfo.cls}">${stInfo.label}</span>
           </div>
           <div>
             <h3 class="card-job-title">
-              ${j.isHot ? '<span class="tag-new">NEW</span>' : ''}
+              ${j.isHot && !isClosed ? '<span class="tag-new">NEW</span>' : ''}
               <span>${escapeHtml(j.title)}</span>
             </h3>
           </div>
           <div class="card-pills-row">
             <span class="card-pill-vac">👥 ${escapeHtml(j.vacancies)}</span>
+            <span class="card-location-badge">📍 ${escapeHtml(j.state)}${j.district && j.district !== 'All Districts' ? ' (' + escapeHtml(j.district) + ')' : ''}</span>
             <span class="card-pill-qual">🎓 ${escapeHtml(j.qualification)}</span>
-            <span class="card-pill-deadline ${isUrgent ? 'urgent' : ''}">⏳ Last: ${escapeHtml(j.lastDate)}</span>
+            <span class="card-pill-deadline ${isUrgent ? 'urgent' : ''}">⏳ Last: ${escapeHtml(j.lastDate || 'Check Notification')}</span>
           </div>
           <div class="card-bottom-actions" onclick="event.stopPropagation()">
-            <button class="btn-card-apply" onclick="openJobModal('${j.id}')">
+            <button class="btn-card-apply" ${isClosed ? 'style="background:#475569;"' : ''} onclick="openJobModal('${j.id}')">
               ${actionText} →
             </button>
             <a href="${shareWaUrl}" target="_blank" rel="noopener" class="btn-card-icon btn-card-wa" title="Share on WhatsApp">
@@ -2375,13 +2517,26 @@
       const tbody = document.getElementById('jobTableBody');
       const countEl = document.getElementById('jobCountText');
       const headingEl = document.getElementById('tableHeadingText');
-      
-      let heading = "⚡ Filtered Government Jobs";
+      const rawQuery = (document.getElementById('searchInput')?.value || '').trim();
+      const activeCat = currentCategory !== 'ALL' ? currentCategory : (document.getElementById('catSelect')?.value || 'ALL');
+
+      let heading = "🟢 Current Opening Government Jobs";
+      if (rawQuery) {
+        heading = `🔍 Search Results for "${rawQuery}"`;
+      } else if (activeCat === 'closed') {
+        heading = "🔒 Closed / Date Over Archive Jobs";
+      } else if (activeCat === 'admit-card') {
+        heading = "🎫 Active Admit Cards & Exam Dates";
+      } else if (activeCat === 'results') {
+        heading = "🏆 Exam Results & Merit Lists";
+      } else if (activeCat === 'answer-key') {
+        heading = "🔑 Official Answer Keys";
+      }
       if (activeState !== 'ALL') heading += ` in ${activeState}`;
       if (activeDistrict !== 'ALL') heading += ` (${activeDistrict})`;
       if (activeQual !== 'ALL') heading += ` for ${activeQual}`;
       headingEl.innerText = heading;
-      countEl.innerText = `Showing ${jobs.length} Active Jobs`;
+      countEl.innerText = activeCat === 'closed' ? `Showing ${jobs.length} Closed Jobs` : `Showing ${jobs.length} Matching Alerts`;
 
       document.getElementById('chipState').innerText = `State: ${activeState === 'ALL' ? 'All India' : activeState}`;
       document.getElementById('chipDistrict').innerText = `District: ${activeDistrict === 'ALL' ? 'All' : activeDistrict}`;
@@ -2391,11 +2546,11 @@
         const emptyHtml = `
           <div style="grid-column: 1 / -1; text-align: center; padding: 40px 20px; background: var(--bg); border: 1.5px dashed var(--border); border-radius: var(--radius-lg);">
             <p style="font-size: 16px; font-weight: 700; color: var(--text-muted); margin-bottom: 12px;">Is filter ke liye abhi koi alert nahi mila.</p>
-            <button class="qual-btn" onclick="resetFilters()" style="background: var(--primary); color: #fff; padding: 8px 18px;">Sabhi Jobs Reset Karein</button>
+            <button class="qual-btn" onclick="resetFilters()" style="background: var(--primary); color: #fff; padding: 8px 18px;">Sabhi Current Jobs Reset Karein</button>
           </div>
         `;
         if (cardsCont) cardsCont.innerHTML = emptyHtml;
-        if (tbody) tbody.innerHTML = `<tr><td colspan="5" style="text-align: center; padding: 30px; color: var(--text-muted);">Is filter ke liye abhi koi alert nahi mila.<br><button class="qual-btn" style="margin-top: 10px;" onclick="resetFilters()">Sabhi Jobs Reset Karein</button></td></tr>`;
+        if (tbody) tbody.innerHTML = `<tr><td colspan="5" style="text-align: center; padding: 30px; color: var(--text-muted);">Is filter ke liye abhi koi alert nahi mila.<br><button class="qual-btn" style="margin-top: 10px;" onclick="resetFilters()">Sabhi Current Jobs Reset Karein</button></td></tr>`;
         return;
       }
 
@@ -2436,11 +2591,14 @@
 
       // Render Table View
       if (tbody) {
-        tbody.innerHTML = jobs.map(j => `
+        tbody.innerHTML = jobs.map(j => {
+          const stInfo = getJobLifecycleStatus(j);
+          return `
           <tr onclick="openJobModal('${j.id}')">
             <td>
               <strong>${j.postedAt}</strong><br>
-              <span style="font-size: 11px; color: var(--text-muted);">Last: ${j.lastDate}</span>
+              <span style="font-size: 11px; color: var(--text-muted);">Last: ${j.lastDate}</span><br>
+              <span class="status-badge-pill ${stInfo.cls}" style="margin-top:4px;font-size:9.5px;">${stInfo.label}</span>
             </td>
             <td>
               <strong>${j.org}</strong><br>
@@ -2457,11 +2615,12 @@
             </td>
             <td>
               <button class="btn-table-apply" onclick="event.stopPropagation(); openJobModal('${j.id}')">
-                ${j.category === 'admit-card' ? '🎫 Get Admit Card' : (j.category === 'results' ? '🏆 View Result' : (j.category === 'answer-key' ? '🔑 Answer Key' : '🚀 Apply Online'))}
+                ${j.category === 'admit-card' ? '🎫 Get Admit Card' : (j.category === 'results' ? '🏆 View Result' : (j.category === 'answer-key' ? '🔑 Answer Key' : (isJobClosed(j) ? '🔒 View Closed' : '🚀 Apply Online')))}
               </button>
             </td>
           </tr>
-        `).join('');
+        `;
+        }).join('');
       }
     }
 
@@ -2506,12 +2665,47 @@
       applyFilters();
     }
 
+    function renderSearchLifecycleBar(baseMatches, rawQuery, targetCat) {
+      const bar = document.getElementById('searchLifecycleBar');
+      if (!bar) return;
+      if (!rawQuery) {
+        bar.style.display = 'none';
+        bar.innerHTML = '';
+        return;
+      }
+      const counts = { all: baseMatches.length, open: 0, admit: 0, results: 0, key: 0, closed: 0 };
+      baseMatches.forEach(j => {
+        const st = getJobLifecycleStatus(j).key;
+        if (st === 'closed') counts.closed++;
+        else if (st === 'admit-card') counts.admit++;
+        else if (st === 'results') counts.results++;
+        else if (st === 'answer-key') counts.key++;
+        else counts.open++;
+      });
+      const pill = (catVal, label, count) => {
+        const isActive = targetCat === catVal ? 'active' : '';
+        return `<button type="button" class="summary-tab-pill ${isActive}" onclick="filterByCat('${catVal}', false)">${label} (${count})</button>`;
+      };
+      bar.innerHTML = `<span style="font-weight:800;color:var(--primary);margin-right:4px;">Status for "${escapeHtml(rawQuery)}":</span>` +
+        pill('ALL', 'All', counts.all) +
+        pill('latest-jobs', '🟢 Current Opening', counts.open) +
+        pill('admit-card', '🎫 Admit Card', counts.admit) +
+        pill('results', '🏆 Result', counts.results) +
+        pill('answer-key', '🔑 Answer Key', counts.key) +
+        pill('closed', '🔒 Closed', counts.closed);
+      bar.style.display = 'flex';
+    }
+
     function applyFilters() {
-      const rawQuery = document.getElementById('searchInput').value.toLowerCase().trim();
+      const searchEl = document.getElementById('searchInput');
+      const rawQuery = searchEl.value.toLowerCase().trim();
+      const clearBtn = document.getElementById('clearSearchBtn');
+      if (clearBtn) clearBtn.style.display = rawQuery ? 'inline-flex' : 'none';
+
       const stateVal = document.getElementById('stateFilter').value;
       const districtVal = document.getElementById('districtFilter').value;
       const qualVal = document.getElementById('qualFilter').value;
-      const cat = document.getElementById('catSelect').value;
+      const cat = currentCategory !== 'ALL' ? currentCategory : document.getElementById('catSelect').value;
 
       activeState = stateVal;
       activeDistrict = districtVal;
@@ -2519,34 +2713,47 @@
 
       renderStateHub(allJobs);
 
-      // Multi-token smart search
       const tokens = rawQuery.split(/\s+/).filter(Boolean);
-      // Clean tokens without filler words for high-accuracy intent matching
       const contentTokens = tokens.filter(t => !['job', 'jobs', 'bharti', 'vacancy', 'post', 'posts', 'sarkari'].includes(t));
       const effectiveTokens = contentTokens.length > 0 ? contentTokens : tokens;
 
-      const filtered = allJobs.filter(j => {
+      // Step 1: Match query, state, district, qual, jobType across entire database
+      const baseMatches = allJobs.filter(j => {
         const searchableText = `${j.title} ${j.org} ${j.qualification} ${j.qualificationDetail || ''} ${j.state} ${j.district || ''} ${j.brief || ''}`.toLowerCase();
-
-        const matchesQuery = tokens.length === 0 || 
+        const matchesQuery = tokens.length === 0 ||
           effectiveTokens.every(t => searchableText.includes(t)) ||
           searchableText.includes(rawQuery);
-
         const matchesState = stateVal === 'ALL' || j.state === stateVal;
         const matchesDistrict = districtVal === 'ALL' || (j.district && (j.district === districtVal || j.district === 'All Districts'));
-        const matchesQual = qualVal === 'ALL' || 
-          (j.qualification && j.qualification.toLowerCase().includes(qualVal.toLowerCase())) || 
+        const matchesQual = qualVal === 'ALL' ||
+          (j.qualification && j.qualification.toLowerCase().includes(qualVal.toLowerCase())) ||
           (j.qualificationDetail && j.qualificationDetail.toLowerCase().includes(qualVal.toLowerCase()));
-        const matchesCat = currentCategory === 'ALL' ? (cat === 'ALL' || j.category === cat) : (j.category === currentCategory);
         const matchesType = currentJobType === 'all' || (j.jobType && j.jobType === currentJobType) || (currentJobType === 'all-india' && j.state === 'All India');
-
-        return matchesQuery && matchesState && matchesDistrict && matchesQual && matchesCat && matchesType;
+        return matchesQuery && matchesState && matchesDistrict && matchesQual && matchesType;
       });
 
-      // Update counter badge & jump button
+      renderSearchLifecycleBar(baseMatches, rawQuery, cat);
+
+      // Step 2: Filter by active lifecycle/category
+      let filtered = baseMatches.filter(j => {
+        const closed = isJobClosed(j);
+        if (cat === 'closed') return closed;
+        if (cat === 'ALL') {
+          // When searching, show BOTH active and closed (sorted active first);
+          // when browsing normally (empty search), show ONLY active Current Openings!
+          return rawQuery ? true : !closed;
+        }
+        return !closed && j.category === cat;
+      });
+
+      // Step 3: When searching All, prioritize Active Current Opening -> Admit/Result -> Closed
+      if (rawQuery && cat === 'ALL') {
+        filtered.sort((a, b) => (isJobClosed(a) ? 1 : 0) - (isJobClosed(b) ? 1 : 0));
+      }
+
       const badge = document.getElementById('filterCountBadge');
       const jumpBtnCount = document.getElementById('resultsCountBtn');
-      if (badge) badge.innerText = `${filtered.length} Jobs Found`;
+      if (badge) badge.innerText = `${filtered.length} ${cat === 'closed' ? 'Closed' : (rawQuery ? 'Matches' : 'Current')} Jobs`;
       if (jumpBtnCount) jumpBtnCount.innerText = `${filtered.length} Jobs`;
 
       renderTable(filtered);
@@ -2557,15 +2764,29 @@
       if (sec) sec.scrollIntoView({ behavior: 'smooth' });
     }
 
+    function clearSearch() {
+      document.getElementById('searchInput').value = '';
+      applyFilters();
+    }
+
+    function quickSearchTopic(txt) {
+      document.getElementById('searchInput').value = txt;
+      currentCategory = 'ALL';
+      document.getElementById('catSelect').value = 'ALL';
+      applyFilters();
+      scrollToResults();
+    }
+
     function filterByText(txt) {
       document.getElementById('searchInput').value = txt;
       applyFilters();
     }
 
-    function filterByCat(cat) {
+    function filterByCat(cat, shouldScroll = true) {
       currentCategory = cat;
       document.getElementById('catSelect').value = cat;
       applyFilters();
+      if (shouldScroll) scrollToResults();
     }
 
     function resetFilters() {
@@ -2609,6 +2830,12 @@
       updateModalBookmarkBtn(id);
 
       document.getElementById('dlgOrg').innerText = job.org;
+      const statusPill = document.getElementById('dlgStatusPill');
+      if (statusPill) {
+        const stInfo = getJobLifecycleStatus(job);
+        statusPill.innerText = stInfo.label;
+        statusPill.style.background = stInfo.key === 'closed' ? 'rgba(220,38,38,0.85)' : (stInfo.key === 'latest-jobs' ? 'rgba(22,163,74,0.85)' : 'rgba(255,255,255,0.22)');
+      }
       document.getElementById('dlgTitle').innerText = job.title;
       document.getElementById('dlgBrief').innerText = job.brief;
       document.getElementById('dlgDetailOrg').innerText = job.org;
@@ -2645,6 +2872,10 @@
         applyBtn.innerHTML = '🔑 Download Official Answer Key Direct Link';
         applyBtn.style.background = '#0284c7';
         notifBtn.innerHTML = '📝 Objection Notice PDF';
+      } else if (isJobClosed(job)) {
+        applyBtn.innerHTML = '🔒 Date Closed (Official Portal Archive)';
+        applyBtn.style.background = '#475569';
+        notifBtn.innerHTML = '📄 View Official Notification PDF';
       } else {
         applyBtn.innerHTML = '🚀 Apply Online Direct Link';
         applyBtn.style.background = '#dc2626';
@@ -2753,7 +2984,10 @@
       activeQual = e.target.value;
       applyFilters();
     });
-    document.getElementById('catSelect').addEventListener('change', applyFilters);
+    document.getElementById('catSelect').addEventListener('change', (e) => {
+      currentCategory = e.target.value;
+      applyFilters();
+    });
 
     window.addEventListener('scroll', () => {
       const btn = document.getElementById('btnBackToTop');

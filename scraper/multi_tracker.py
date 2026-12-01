@@ -174,6 +174,15 @@ def build_static_job_page(j):
         main_btn_bg = '#0284c7'
         sub_btn_text = '📝 Objection Notice PDF'
 
+    if j.get('isExpired'):
+        status_badge_html = '<span class="badge" style="background:#fef2f2;color:#dc2626;margin-left:6px;">🔒 Date Closed</span>'
+    elif 'extended' in str(j.get('lastDate', '')).lower():
+        status_badge_html = '<span class="badge" style="background:#fffbeb;color:#b45309;margin-left:6px;">📅 Date Extended</span>'
+    elif cat == 'latest-jobs':
+        status_badge_html = '<span class="badge" style="background:#dcfce7;color:#15803d;margin-left:6px;">🟢 Current Opening</span>'
+    else:
+        status_badge_html = '<span class="badge" style="background:#dcfce7;color:#15803d;margin-left:6px;">✅ Active Update</span>'
+
     wa_msg = urllib.parse.quote(f'🚨 *{title}* 🚨\n\n🏢 Dept: {org}\n👥 Vacancies: {vac}\n🎓 Qualification: {qual}\n📍 Location: {state}\n📅 Last Date: {last_date}\n\n👉 *View Details & Apply Direct:*\n{canonical}\n\n🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts!')
     tg_msg = urllib.parse.quote(f'🚨 *{title}* ({vac})\n\n🏢 {org} | 📍 {state}\n📅 Last Date: {last_date}\n\n👉 Direct Link:\n{canonical}')
 
@@ -506,7 +515,10 @@ def build_static_job_page(j):
     </div>
 
     <div class="card">
-      <span class="badge">{cat_badge}</span>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px;">
+        <span class="badge" style="margin-bottom:0;">{cat_badge}</span>
+        {status_badge_html}
+      </div>
       <h1>{title}</h1>
       <div class="meta-pills">
         <span class="pill">🏢 {org}</span>
@@ -942,7 +954,7 @@ def classify_job_category(title, href):
 
     if any(w in tl for w in ['answer key', 'answer sheet', 'ans key', 'objection']):
         return 'answer-key'
-    if any(w in tl for w in ['admit card', 'hall ticket', 'call letter', 'exam city', 'city details', 'city slip', 'exam date', 'exam schedule', 'city intimation', 'physical test', 'pet/pst', 'pet exam', 'skill test', 'interview letter']) or any(w in path for w in ['admit-card', 'admitcard', 'hall-ticket']):
+    if any(w in tl for w in ['admit card', 'hall ticket', 'call letter', 'exam city', 'city details', 'city slip', 'exam date', 'exam schedule', 'exam cancelled', 'exam postponed', 'city intimation', 'physical test', 'pet/pst', 'pet exam', 'skill test', 'interview letter']) or any(w in path for w in ['admit-card', 'admitcard', 'hall-ticket']):
         return 'admit-card'
     if any(w in tl for w in ['result', 'score card', 'scorecard', 'merit list', 'selection list', 'cutoff', 'cut-off', 'cut off']):
         return 'results'
@@ -958,14 +970,19 @@ def check_and_mark_expired(jobs):
     today = date.today()
     expired_count = 0
     for j in jobs:
+        cat = j.get('category', 'latest-jobs')
+        if cat != 'latest-jobs':
+            j['isExpired'] = False
+            j['status'] = 'Active'
+            continue
         last_date_str = j.get('lastDate', '')
         parsed = parse_date_to_comparable(last_date_str)
         if parsed and parsed < today:
             if not j.get('isExpired'):
-                j['isExpired'] = True
-                j['status'] = 'Closed'
-                j['isHot'] = False
                 expired_count += 1
+            j['isExpired'] = True
+            j['status'] = 'Closed'
+            j['isHot'] = False
         else:
             j['isExpired'] = False
             j['status'] = 'Active'
