@@ -86,9 +86,8 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html {
-      overflow-x: hidden !important;
+      overflow-x: clip;
       width: 100%;
-      max-width: 100vw;
     }
     body {
       font-family: var(--font-main);
@@ -96,9 +95,8 @@
       color: var(--text);
       line-height: 1.6;
       padding-bottom: 50px;
-      overflow-x: hidden !important;
+      overflow-x: clip;
       width: 100%;
-      max-width: 100vw;
     }
     header {
       background: var(--surface);
@@ -134,11 +132,13 @@
       max-width: 900px;
       margin: 24px auto;
       padding: 0 16px;
+      width: 100%;
     }
     .breadcrumb {
       font-size: 13px;
       color: var(--text-muted);
       margin-bottom: 16px;
+      overflow-wrap: anywhere;
     }
     .breadcrumb a {
       color: var(--primary);
@@ -151,6 +151,9 @@
       border: 1px solid var(--border);
       box-shadow: var(--card-shadow);
       margin-bottom: 24px;
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
     .badge {
       display: inline-block;
@@ -169,12 +172,14 @@
       line-height: 1.35;
       margin-bottom: 12px;
       color: var(--text);
+      overflow-wrap: anywhere;
     }
     .meta-pills {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 20px;
+      min-width: 0;
     }
     .pill {
       padding: 4px 12px;
@@ -183,16 +188,19 @@
       border-radius: var(--radius-sm);
       background: rgba(59, 130, 246, 0.08);
       color: var(--primary);
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
     .cta-box {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       gap: 12px;
       margin: 24px 0;
     }
     @media (max-width: 600px) {
-      .cta-box { grid-template-columns: 1fr; }
-      h1 { font-size: 20px; }
+      .container { margin: 14px auto; padding: 0 10px; }
+      .cta-box { grid-template-columns: minmax(0, 1fr); }
+      h1 { font-size: 19px; }
     }
     .btn {
       display: flex;
@@ -345,7 +353,7 @@
         <tr><th>Total Vacancies</th><td><strong style="color: var(--primary);">1 Posts</strong></td></tr>
         <tr><th>Qualification Required</th><td>Graduate (Minimum Graduate ())</td></tr>
         <tr><th>Age Limit</th><td>18 to 35 Years (As per rules)</td></tr>
-        <tr><th>Application Start Date</th><td>19/11/2026</td></tr>
+        <tr><th>Application Start Date</th><td>19-11-2026</td></tr>
         <tr><th>Application Last Date</th><td><strong style="color: var(--accent);">Check Notification</strong></td></tr>
         <tr><th>Application Fee</th><td>As per official notification</td></tr>
         <tr><th>Pay Scale / Salary</th><td>As per Government Pay Matrix Rules</td></tr>

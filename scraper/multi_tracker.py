@@ -273,9 +273,8 @@ def build_static_job_page(j):
     }}
     * {{ box-sizing: border-box; margin: 0; padding: 0; }}
     html {{
-      overflow-x: hidden !important;
+      overflow-x: clip;
       width: 100%;
-      max-width: 100vw;
     }}
     body {{
       font-family: var(--font-main);
@@ -283,9 +282,8 @@ def build_static_job_page(j):
       color: var(--text);
       line-height: 1.6;
       padding-bottom: 50px;
-      overflow-x: hidden !important;
+      overflow-x: clip;
       width: 100%;
-      max-width: 100vw;
     }}
     header {{
       background: var(--surface);
@@ -321,11 +319,13 @@ def build_static_job_page(j):
       max-width: 900px;
       margin: 24px auto;
       padding: 0 16px;
+      width: 100%;
     }}
     .breadcrumb {{
       font-size: 13px;
       color: var(--text-muted);
       margin-bottom: 16px;
+      overflow-wrap: anywhere;
     }}
     .breadcrumb a {{
       color: var(--primary);
@@ -338,6 +338,9 @@ def build_static_job_page(j):
       border: 1px solid var(--border);
       box-shadow: var(--card-shadow);
       margin-bottom: 24px;
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }}
     .badge {{
       display: inline-block;
@@ -356,12 +359,14 @@ def build_static_job_page(j):
       line-height: 1.35;
       margin-bottom: 12px;
       color: var(--text);
+      overflow-wrap: anywhere;
     }}
     .meta-pills {{
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 20px;
+      min-width: 0;
     }}
     .pill {{
       padding: 4px 12px;
@@ -370,16 +375,19 @@ def build_static_job_page(j):
       border-radius: var(--radius-sm);
       background: rgba(59, 130, 246, 0.08);
       color: var(--primary);
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }}
     .cta-box {{
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       gap: 12px;
       margin: 24px 0;
     }}
     @media (max-width: 600px) {{
-      .cta-box {{ grid-template-columns: 1fr; }}
-      h1 {{ font-size: 20px; }}
+      .container {{ margin: 14px auto; padding: 0 10px; }}
+      .cta-box {{ grid-template-columns: minmax(0, 1fr); }}
+      h1 {{ font-size: 19px; }}
     }}
     .btn {{
       display: flex;
@@ -795,6 +803,139 @@ def parse_date_to_comparable(date_str):
             pass
     return None
 
+MONTH_MAP = {
+    'jan': 1, 'january': 1, 'feb': 2, 'february': 2, 'mar': 3, 'march': 3,
+    'apr': 4, 'april': 4, 'may': 5, 'jun': 6, 'june': 6, 'jul': 7, 'july': 7,
+    'aug': 8, 'august': 8, 'sep': 9, 'sept': 9, 'september': 9,
+    'oct': 10, 'october': 10, 'nov': 11, 'november': 11, 'dec': 12, 'december': 12
+}
+
+def normalize_date_str(raw, allow_extended=False):
+    if not raw or not isinstance(raw, str):
+        return None
+    cleaned = re.sub(r'\s+', ' ', raw).strip()
+    if 'check notification' in cleaned.lower():
+        return None
+    is_ext = allow_extended and ('extend' in cleaned.lower())
+
+    date_str = None
+    # Prefer 4-digit year DD/MM/YYYY
+    m4 = re.search(r'(\d{1,2})[-/](\d{1,2})[-/](20[2-3]\d)', cleaned)
+    if m4:
+        d, m, y = int(m4.group(1)), int(m4.group(2)), int(m4.group(3))
+        try:
+            date(y, m, d)
+            date_str = f"{d:02d}-{m:02d}-{y}"
+        except ValueError:
+            pass
+
+    # Fallback 2-digit year DD/MM/YY
+    if not date_str:
+        m2 = re.search(r'(\d{1,2})[-/](\d{1,2})[-/]([2-3]\d)\b', cleaned)
+        if m2:
+            d, m, y = int(m2.group(1)), int(m2.group(2)), 2000 + int(m2.group(3))
+            try:
+                date(y, m, d)
+                date_str = f"{d:02d}-{m:02d}-{y}"
+            except ValueError:
+                pass
+
+    # Fallback named month e.g. 15 Dec 2026
+    if not date_str:
+        mm = re.search(r'(\d{1,2})\s+([A-Za-z]{3,9})\s+(20[2-3]\d)', cleaned)
+        if mm:
+            mon = MONTH_MAP.get(mm.group(2).lower())
+            if mon:
+                d, y = int(mm.group(1)), int(mm.group(3))
+                try:
+                    date(y, mon, d)
+                    date_str = f"{d:02d}-{mon:02d}-{y}"
+                except ValueError:
+                    pass
+
+    if not date_str:
+        return None
+    return f"Extended: {date_str}" if is_ext else date_str
+
+def extract_dates_from_page_text(page_text):
+    start_match = re.search(
+        r'(?:application\s*begin|apply\s*start|start\s*date|starting\s*date|online\s*apply\s*start)[\s:\-–]*'
+        r'([0-9]{1,2}[-/][0-9]{1,2}[-/][0-9]{2,4}|[0-9]{1,2}\s+[A-Za-z]{3,9}\s+[0-9]{4})',
+        page_text, re.IGNORECASE
+    )
+    last_match = re.search(
+        r'(?:extended\s*last\s*date|last\s*date\s*(?:for|to)\s*apply(?:\s*online)?|last\s*date|closing\s*date)[\s:\-–]*'
+        r'((?:extended[\s:]*)?(?:[0-9]{1,2}[-/][0-9]{1,2}[-/][0-9]{2,4}|[0-9]{1,2}\s+[A-Za-z]{3,9}\s+[0-9]{4}))',
+        page_text, re.IGNORECASE
+    )
+    start_val = normalize_date_str(start_match.group(1), False) if start_match else None
+    last_raw = f"{last_match.group(0)}" if last_match else ""
+    last_val = normalize_date_str(last_raw, True) if last_match else None
+    return (start_val or "Check Notification", last_val or "Check Notification")
+
+def clean_fja_title_and_org(org_raw, title_raw):
+    org = re.sub(r'\s+', ' ', (org_raw or '')).strip()
+    post_name = clean_competitor_branding(title_raw or '')
+    # Remove glued tail repetition like "PostsDistrict Programme Officer..."
+    m_glue = re.search(r'Posts([A-Z])', post_name)
+    if m_glue:
+        idx = post_name.find('Posts')
+        post_name = post_name[:idx + 5].strip()
+    # Deduplicate consecutive org prefixes
+    if org:
+        pat = rf'^(?:{re.escape(org)}\s+)+'
+        stripped = re.sub(pat, f"{org} ", post_name, flags=re.IGNORECASE).strip()
+        if org.lower() in stripped.lower():
+            title = stripped
+        else:
+            title = f"{org} {stripped}".strip()
+    else:
+        title = post_name
+    return org, re.sub(r'\s+', ' ', title).strip()
+
+def apply_job_updates(existing_job, new_start=None, new_last=None, new_vacancies=None):
+    changed = False
+    if new_vacancies and new_vacancies != "Various Posts" and existing_job.get('vacancies') in (None, "", "Various Posts", "Check Notification"):
+        existing_job['vacancies'] = new_vacancies
+        changed = True
+
+    s_norm = normalize_date_str(new_start or '', False)
+    if s_norm and existing_job.get('startDate') in (None, "", "Check Notification"):
+        existing_job['startDate'] = s_norm
+        changed = True
+
+    l_norm = normalize_date_str(new_last or '', True)
+    if l_norm:
+        old_last = existing_job.get('lastDate', '') or ''
+        old_dt = parse_date_to_comparable(old_last)
+        new_dt = parse_date_to_comparable(l_norm)
+        clean_new_d = re.sub(r'^Extended:\s*', '', l_norm, flags=re.IGNORECASE).strip()
+
+        if old_dt is None:
+            existing_job['lastDate'] = l_norm
+            existing_job['brief'] = synthesize_original_brief(
+                existing_job.get('title', ''), existing_job.get('org', ''),
+                existing_job.get('state', 'All India'), existing_job.get('qualification', 'Graduate'),
+                l_norm
+            )
+            changed = True
+        elif new_dt and new_dt > old_dt:
+            existing_job['lastDate'] = f"Extended: {clean_new_d}"
+            existing_job['isExpired'] = False
+            existing_job['status'] = 'Active'
+            existing_job['brief'] = synthesize_original_brief(
+                existing_job.get('title', ''), existing_job.get('org', ''),
+                existing_job.get('state', 'All India'), existing_job.get('qualification', 'Graduate'),
+                existing_job['lastDate']
+            )
+            print(f"[Extended Date Updated] {existing_job.get('id')}: {old_last} -> {existing_job['lastDate']}")
+            changed = True
+        elif new_dt and new_dt == old_dt and 'extend' in l_norm.lower() and 'extend' not in old_last.lower():
+            existing_job['lastDate'] = f"Extended: {clean_new_d}"
+            changed = True
+
+    return changed
+
 def classify_job_category(title, href):
     tl = title.lower()
     path = urllib.parse.urlparse(href).path.lower()
@@ -949,7 +1090,7 @@ def send_telegram_error_alert(error_message):
         pass
 
 # ================= SOURCE 1: FastJobSearchers =================
-def scrape_fastjobsearchers(existing_ids):
+def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
     from bs4 import BeautifulSoup
     new_jobs = []
     url = "https://www.fastjobsearchers.com/"
@@ -989,9 +1130,7 @@ def scrape_fastjobsearchers(existing_ids):
                         vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|vacancy|padas)', page_text, re.IGNORECASE)
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
-                        date_match = re.search(r'(last date|last date to apply|closing date)[\s:]*([0-9]{1,2}[-/][0-9]{1,2}[-/][0-9]{2,4}|[0-9]{1,2}\s+[a-zA-Z]{3,9}\s+[0-9]{4})', page_text, re.IGNORECASE)
-                        last_date = date_match.group(2) if date_match else "Check Notification"
-
+                        start_date, last_date = extract_dates_from_page_text(page_text)
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
@@ -1010,14 +1149,14 @@ def scrape_fastjobsearchers(existing_ids):
                             "qualification": qual,
                             "qualificationDetail": f"Minimum {qual} from recognized board/university",
                             "ageLimit": "18 to 35 Years (Relaxation as per rules)",
-                            "startDate": "Check Notification",
+                            "startDate": start_date,
                             "lastDate": last_date,
                             "fee": "General/OBC: ₹100 | SC/ST: ₹0",
                             "salary": "As per Government Pay Matrix Rules",
                             "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
-                            "officialUrl": apply_url,
+                            "officialUrl": official_url,
                             "isHot": True,
                             "postedAt": datetime.now().strftime("%Y-%m-%d")
                         }
@@ -1032,7 +1171,7 @@ def scrape_fastjobsearchers(existing_ids):
     return new_jobs
 
 # ================= SOURCE 2: SarkariResult =================
-def scrape_sarkariresult(existing_ids):
+def scrape_sarkariresult(existing_ids, existing_by_id=None):
     from bs4 import BeautifulSoup
     new_jobs = []
     url = "https://www.sarkariresult.com/"
@@ -1073,9 +1212,7 @@ def scrape_sarkariresult(existing_ids):
                         vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|post|padas)', page_text, re.IGNORECASE)
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
-                        date_match = re.search(r'(last date for apply online|last date|closing date)[\s:]*([0-9]{1,2}[-/][0-9]{1,2}[-/][0-9]{2,4})', page_text, re.IGNORECASE)
-                        last_date = date_match.group(2) if date_match else "Check Notification"
-
+                        start_date, last_date = extract_dates_from_page_text(page_text)
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
@@ -1094,14 +1231,14 @@ def scrape_sarkariresult(existing_ids):
                             "qualification": qual,
                             "qualificationDetail": f"Minimum {qual} from recognized board/university",
                             "ageLimit": "18 to 35 Years (Relaxation as per rules)",
-                            "startDate": "Check Notification",
+                            "startDate": start_date,
                             "lastDate": last_date,
                             "fee": "General/OBC: ₹100 | SC/ST: ₹0",
                             "salary": "As per Government Pay Matrix Rules",
                             "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
-                            "officialUrl": apply_url,
+                            "officialUrl": official_url,
                             "isHot": True,
                             "postedAt": datetime.now().strftime("%Y-%m-%d")
                         }
@@ -1116,7 +1253,7 @@ def scrape_sarkariresult(existing_ids):
     return new_jobs
 
 # ================= SOURCE 3: FreeJobAlert =================
-def scrape_freejobalert(existing_ids):
+def scrape_freejobalert(existing_ids, existing_by_id=None):
     from bs4 import BeautifulSoup
     new_jobs = []
     urls = [
@@ -1140,11 +1277,12 @@ def scrape_freejobalert(existing_ids):
                         org_raw = ""
                         title_raw = ""
                         qual_text = ""
+                        vac_raw = ""
 
                         for td in tds:
                             label = td.get('data-label', '').lower()
                             classes = ' '.join(td.get('class', []))
-                            if 'post date' in label or 'kar-c-date' in classes:
+                            if 'post date' in label or 'kar-c-date' in classes or 'latcpb' in classes:
                                 post_date_raw = td.get_text(separator=' ', strip=True)
                             elif 'last date' in label or 'kar-c-last' in classes or 'latclb' in classes:
                                 last_date_raw = td.get_text(separator=' ', strip=True)
@@ -1153,6 +1291,8 @@ def scrape_freejobalert(existing_ids):
                             elif 'job title' in label or 'kar-c-title' in classes or 'latceb' in classes:
                                 desk = td.find('span', class_='kar-t-desk')
                                 title_raw = desk.get_text(strip=True) if desk else td.get_text(strip=True)
+                            elif 'vacancies' in label or 'kar-c-vac' in classes:
+                                vac_raw = td.get_text(strip=True)
                             elif 'qualification' in label or 'kar-c-qual' in classes or 'latcqb' in classes:
                                 qual_text = td.get_text(strip=True)
 
@@ -1164,109 +1304,97 @@ def scrape_freejobalert(existing_ids):
                             qual_text = tds[3].get_text(strip=True)
                             last_date_raw = tds[5].get_text(separator=' ', strip=True)
 
-                        # Clean start date (extract single DD-MM-YYYY)
-                        s_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{4})', post_date_raw)
-                        if not s_m:
-                            s_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{2})', post_date_raw)
-                        post_date = s_m.group(1).replace('/', '-') if s_m else "Check Notification"
+                        post_date = normalize_date_str(post_date_raw, allow_extended=False) or "Check Notification"
+                        last_date = normalize_date_str(last_date_raw, allow_extended=True) or "Check Notification"
 
-                        # Clean last date
-                        last_date = "Check Notification"
-                        if last_date_raw:
-                            is_ext = 'extend' in last_date_raw.lower()
-                            ld_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{4})', last_date_raw)
-                            if not ld_m:
-                                ld_m = re.search(r'(\d{1,2}[/-]\d{1,2}[/-]\d{2})', last_date_raw)
-                            if ld_m:
-                                ld_str = ld_m.group(1).replace('/', '-')
-                                last_date = f"Extended: {ld_str}" if is_ext else ld_str
+                        org, title = clean_fja_title_and_org(
+                            org_raw or tds[1].get_text(strip=True),
+                            title_raw or tds[2].get_text(strip=True)
+                        )
 
-                        org = org_raw or tds[1].get_text(strip=True)
-                        post_name = clean_competitor_branding(title_raw or tds[2].get_text(strip=True))
-                        # Remove glued tail repetition like PostsDistrict
-                        if 'Posts' in post_name:
-                            m_g = re.search(r'Posts([A-Z])', post_name)
-                            if m_g:
-                                idx = post_name.find('Posts')
-                                post_name = post_name[:idx+5].strip()
-
-                        if not post_name or len(post_name) < 10 or ('exam' in org.lower() and 'name' in post_name.lower()):
+                        if not title or len(title) < 10 or ('exam' in org.lower() and 'name' in title.lower()):
                             continue
 
-                        # Extract vacancies
-                        vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|post)', post_name, re.IGNORECASE)
-                        vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
-
-                        # Generate title without duplicating org
-                        if org and org.lower() in post_name.lower():
-                            title = post_name
-                        else:
-                            title = f"{org} {post_name}".strip()
+                        vac_match = re.search(r'(\d+[\d,]*)\s*(?:posts|vacancies|post)', vac_raw or title, re.IGNORECASE)
+                        if not vac_match:
+                            vac_match = re.search(r'vacancy\s*20\d{2}\s*[-–]\s*(\d+[\d,]*)', title, re.IGNORECASE)
+                        vac_num = (vac_match.group(1) if vac_match else None)
+                        vacancies = f"{vac_num} Posts" if vac_num else "Various Posts"
 
                         slug = re.sub(r'[^a-zA-Z0-9-]', '', re.sub(r'\s+', '-', title.lower()))[:45]
+                        if not slug:
+                            continue
 
-                        if slug and slug not in existing_ids:
-                            link_tag = tds[2].find('a')
-                            detail_link = link_tag['href'] if link_tag and link_tag.get('href') else "https://freejobdekho.in/"
+                        # Update existing jobs if dates were missing or extended
+                        if slug in existing_ids:
+                            if existing_by_id and slug in existing_by_id:
+                                apply_job_updates(existing_by_id[slug], post_date, last_date, vacancies)
+                            continue
 
-                            apply_url = detail_link
-                            notif_url = detail_link
-                            official_url = detail_link
-                            if detail_link.startswith('http') and 'freejobalert.com' in detail_link:
-                                try:
-                                    time.sleep(1)
-                                    d_req = urllib.request.Request(detail_link, headers={'User-Agent': USER_AGENT})
-                                    with urllib.request.urlopen(d_req, timeout=10) as d_resp:
-                                        d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
-                                        apply_url, notif_url, official_url = extract_official_links(d_soup, detail_link)
-                                except Exception:
-                                    pass
+                        link_tag = tds[2].find('a')
+                        detail_link = link_tag['href'] if link_tag and link_tag.get('href') else "https://freejobdekho.in/"
 
-                            st, dist = detect_state_and_district(title, org, qual_text)
-                            if 'odisha' in url:
-                                st = 'Odisha'
-                            elif 'up-' in url:
-                                st = 'Uttar Pradesh'
-                            elif 'bihar' in url:
-                                st = 'Bihar'
+                        apply_url = detail_link
+                        notif_url = detail_link
+                        official_url = detail_link
+                        if detail_link.startswith('http') and 'freejobalert.com' in detail_link:
+                            try:
+                                time.sleep(1)
+                                d_req = urllib.request.Request(detail_link, headers={'User-Agent': USER_AGENT})
+                                with urllib.request.urlopen(d_req, timeout=10) as d_resp:
+                                    d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                                    apply_url, notif_url, official_url = extract_official_links(d_soup, detail_link)
+                            except Exception:
+                                pass
 
-                            qual = detect_qualification(qual_text)
+                        st, dist = detect_state_and_district(title, org, qual_text)
+                        if 'odisha' in url:
+                            st = 'Odisha'
+                        elif 'up-' in url:
+                            st = 'Uttar Pradesh'
+                        elif 'bihar' in url:
+                            st = 'Bihar'
 
-                            job_item = {
-                                "id": slug,
-                                "title": title,
-                                "org": org,
-                                "category": "latest-jobs",
-                                "jobType": "all-india" if st == "All India" else "state-govt",
-                                "state": st,
-                                "district": dist,
-                                "vacancies": vacancies,
-                                "qualification": qual,
-                                "qualificationDetail": f"Minimum {qual} ({qual_text[:50]})",
-                                "ageLimit": "18 to 35 Years (As per rules)",
-                                "startDate": post_date or "Check Notification",
-                                "lastDate": last_date,
-                                "fee": "As per official notification",
-                                "salary": "As per Government Pay Matrix Rules",
-                                "brief": synthesize_original_brief(title, org, st, qual, last_date),
-                                "applyUrl": apply_url,
-                                "notificationUrl": notif_url,
-                                "officialUrl": official_url,
-                                "isHot": True,
-                                "postedAt": datetime.now().strftime("%Y-%m-%d")
-                            }
-                            new_jobs.append(call_gemini_enhancer(job_item))
-                            existing_ids.add(slug)
-                            print(f"[Source 3 Added] {title} ({st})")
-                            if len(new_jobs) >= 6:
-                                break
+                        qual = detect_qualification(qual_text)
+                        clean_q_det = re.sub(r'\s+', ' ', qual_text).strip()[:50].rstrip('(- ')
+
+                        job_item = {
+                            "id": slug,
+                            "title": title,
+                            "org": org,
+                            "category": "latest-jobs",
+                            "jobType": "all-india" if st == "All India" else "state-govt",
+                            "state": st,
+                            "district": dist,
+                            "vacancies": vacancies,
+                            "qualification": qual,
+                            "qualificationDetail": f"Minimum {qual}" + (f" ({clean_q_det})" if clean_q_det else ""),
+                            "ageLimit": "18 to 35 Years (As per rules)",
+                            "startDate": post_date,
+                            "lastDate": last_date,
+                            "fee": "As per official notification",
+                            "salary": "As per Government Pay Matrix Rules",
+                            "brief": synthesize_original_brief(title, org, st, qual, last_date),
+                            "applyUrl": apply_url,
+                            "notificationUrl": notif_url,
+                            "officialUrl": official_url,
+                            "isHot": True,
+                            "postedAt": datetime.now().strftime("%Y-%m-%d")
+                        }
+                        new_jobs.append(call_gemini_enhancer(job_item))
+                        existing_ids.add(slug)
+                        if existing_by_id is not None:
+                            existing_by_id[slug] = job_item
+                        print(f"[Source 3 Added] {title} ({st}) | Start: {post_date} | Last: {last_date}")
+                        if len(new_jobs) >= 6:
+                            break
         except Exception as e:
             print(f"[Source 3 Failed for {url}] {e}")
 
     return new_jobs
 
 # ================= SOURCE 4: RojgarResult =================
-def scrape_rojgarresult(existing_ids):
+def scrape_rojgarresult(existing_ids, existing_by_id=None):
     from bs4 import BeautifulSoup
     new_jobs = []
     url = "https://www.rojgarresult.com/"
@@ -1301,9 +1429,12 @@ def scrape_rojgarresult(existing_ids):
                     time.sleep(1)
                     d_req = urllib.request.Request(link, headers={'User-Agent': USER_AGENT})
                     apply_url, notif_url, official_url = link, link, link
+                    start_date, last_date = "Check Notification", "Check Notification"
                     try:
                         with urllib.request.urlopen(d_req, timeout=10) as d_resp:
                             d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                            page_text = d_soup.get_text(" ", strip=True)
+                            start_date, last_date = extract_dates_from_page_text(page_text)
                             apply_url, notif_url, official_url = extract_official_links(d_soup, link)
                     except Exception:
                         pass
@@ -1324,11 +1455,11 @@ def scrape_rojgarresult(existing_ids):
                         "qualification": qual,
                         "qualificationDetail": f"Minimum {qual} from recognized board/university",
                         "ageLimit": "18 to 35 Years",
-                        "startDate": "Check Notification",
-                        "lastDate": "Check Notification",
+                        "startDate": start_date,
+                        "lastDate": last_date,
                         "fee": "General/OBC: ₹100 | SC/ST: ₹0",
                         "salary": "As per Government Pay Matrix Rules",
-                        "brief": synthesize_original_brief(title, org_name, st, qual, "last date"),
+                        "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
                         "applyUrl": apply_url,
                         "notificationUrl": notif_url,
                         "officialUrl": official_url,
@@ -1357,13 +1488,14 @@ def run_autonomous_autopilot():
     existing = load_existing_jobs()
     existing = check_and_mark_expired(existing)
     existing_ids = {j['id'] for j in existing}
+    existing_by_id = {j['id']: j for j in existing}
     print(f"[Database] Loaded {len(existing)} existing records.")
 
     all_new_jobs = []
 
     # Run Source 1: FastJobSearchers
     try:
-        s1_jobs = scrape_fastjobsearchers(existing_ids)
+        s1_jobs = scrape_fastjobsearchers(existing_ids, existing_by_id)
         all_new_jobs.extend(s1_jobs)
     except Exception as e:
         print(f"[Source 1 Exception] {e}")
@@ -1371,7 +1503,7 @@ def run_autonomous_autopilot():
 
     # Run Source 2: SarkariResult
     try:
-        s2_jobs = scrape_sarkariresult(existing_ids)
+        s2_jobs = scrape_sarkariresult(existing_ids, existing_by_id)
         all_new_jobs.extend(s2_jobs)
     except Exception as e:
         print(f"[Source 2 Exception] {e}")
@@ -1379,7 +1511,7 @@ def run_autonomous_autopilot():
 
     # Run Source 3: FreeJobAlert
     try:
-        s3_jobs = scrape_freejobalert(existing_ids)
+        s3_jobs = scrape_freejobalert(existing_ids, existing_by_id)
         all_new_jobs.extend(s3_jobs)
     except Exception as e:
         print(f"[Source 3 Exception] {e}")
@@ -1387,7 +1519,7 @@ def run_autonomous_autopilot():
 
     # Run Source 4: RojgarResult
     try:
-        s4_jobs = scrape_rojgarresult(existing_ids)
+        s4_jobs = scrape_rojgarresult(existing_ids, existing_by_id)
         all_new_jobs.extend(s4_jobs)
     except Exception as e:
         print(f"[Source 4 Exception] {e}")
@@ -1400,11 +1532,12 @@ def run_autonomous_autopilot():
             send_telegram_alert(job)
             time.sleep(1)
 
-        updated_database = all_new_jobs + existing
+        updated_database = check_and_mark_expired(all_new_jobs + existing)
         save_jobs(updated_database)
     else:
+        existing = check_and_mark_expired(existing)
         save_jobs(existing)
-        print("[Status] No new jobs detected. Expired vacancies cleaned, sitemap synchronized.")
+        print("[Status] No new jobs detected. Dates/expired vacancies synchronized.")
 
     # Generate Health Report (replaces admin dashboard)
     elapsed = round(time.time() - start_time, 2)

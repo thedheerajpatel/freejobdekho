@@ -87,9 +87,8 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html {
       scroll-behavior: smooth;
-      overflow-x: hidden !important;
+      overflow-x: clip;
       width: 100%;
-      max-width: 100vw;
     }
     body {
       font-family: var(--font-main);
@@ -99,9 +98,8 @@
       -webkit-font-smoothing: antialiased;
       padding-bottom: 75px; /* Space for mobile nav */
       position: relative;
-      overflow-x: hidden !important;
+      overflow-x: clip;
       width: 100%;
-      max-width: 100vw;
     }
 
     /* Ambient Mesh Gradient Glow */
@@ -111,7 +109,7 @@
       top: 0;
       left: 50%;
       transform: translateX(-50%);
-      width: 100vw;
+      width: 100%;
       max-width: 1300px;
       height: 420px;
       background: radial-gradient(circle at 50% -10%, rgba(37, 99, 235, 0.08) 0%, rgba(99, 102, 241, 0.04) 45%, transparent 70%);
@@ -504,12 +502,12 @@
       gap: 12px;
     }
     @media (max-width: 1024px) {
-      .filter-row { grid-template-columns: 1fr 1fr; }
+      .filter-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
     }
     @media (max-width: 640px) {
-      .filter-row { grid-template-columns: 1fr; }
+      .filter-row { grid-template-columns: minmax(0, 1fr); }
       .filter-card {
-        padding: 14px;
+        padding: 14px 12px;
         margin-bottom: 16px;
       }
       .filter-title {
@@ -526,6 +524,7 @@
       display: flex;
       flex-direction: column;
       gap: 5px;
+      min-width: 0;
     }
     .field-label {
       font-size: 11.5px;
@@ -544,6 +543,9 @@
       font-size: 14px;
       outline: none;
       transition: all 0.15s;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
     }
     .field-input:focus, .field-select:focus {
       border-color: var(--border-focus);
@@ -627,6 +629,24 @@
       grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
       gap: 8px;
     }
+    @media (max-width: 640px) {
+      .state-hub { padding: 14px 12px; }
+      .state-buttons-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+      }
+      .state-card-btn {
+        padding: 8px 9px;
+        font-size: 11.5px;
+        min-width: 0;
+        gap: 4px;
+      }
+      .state-card-btn > span:first-child {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+    }
     .state-card-btn {
       background: var(--bg);
       border: 1px solid var(--border);
@@ -640,6 +660,7 @@
       align-items: center;
       cursor: pointer;
       transition: all 0.15s;
+      min-width: 0;
     }
     .state-card-btn:hover, .state-card-btn.active {
       background: var(--primary);
@@ -653,6 +674,7 @@
       padding: 1px 6px;
       border-radius: var(--radius-pill);
       font-weight: 800;
+      flex-shrink: 0;
     }
     .state-card-btn.active .state-badge-count, .state-card-btn:hover .state-badge-count {
       background: #ffd54f;
@@ -662,12 +684,12 @@
     /* 3-COLUMN ULTRA-CLEAN BOARD (SarkariResult + FreeJobAlert Style) */
     .three-col-board {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 18px;
       margin-bottom: 28px;
     }
     @media (max-width: 960px) {
-      .three-col-board { grid-template-columns: 1fr; }
+      .three-col-board { grid-template-columns: minmax(0, 1fr); }
     }
 
     .board-column {
@@ -678,6 +700,7 @@
       display: flex;
       flex-direction: column;
       overflow: hidden;
+      min-width: 0;
       transition: box-shadow 0.2s;
     }
     .board-column:hover {
@@ -739,6 +762,9 @@
       border-radius: 3px;
       text-transform: uppercase;
       letter-spacing: 0.5px;
+      flex-shrink: 0;
+      white-space: nowrap;
+      margin-top: 2px;
     }
     .job-item-details {
       display: flex;
@@ -771,6 +797,13 @@
       box-shadow: var(--card-shadow);
       padding: 20px;
       margin-bottom: 28px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    @media (max-width: 640px) {
+      .table-section {
+        padding: 14px 10px;
+      }
     }
     .table-section-head {
       display: flex;
@@ -861,13 +894,14 @@
     /* MODERN JOB CARDS GRID (SaaS / Mobile Native Experience) */
     .job-cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr));
       gap: 14px;
       margin-top: 6px;
+      width: 100%;
     }
     @media (max-width: 640px) {
       .job-cards-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 12px;
       }
     }
@@ -885,6 +919,16 @@
       position: relative;
       cursor: pointer;
       animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+    @media (max-width: 640px) {
+      .job-modern-card {
+        padding: 13px 12px;
+      }
     }
     .job-modern-card:hover {
       transform: translateY(-3px);
@@ -899,7 +943,10 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 8px;
+      flex-wrap: wrap;
+      gap: 6px;
+      min-width: 0;
+      max-width: 100%;
     }
     .card-org-tag {
       font-size: 11px;
@@ -911,6 +958,8 @@
       background: rgba(37, 99, 235, 0.08);
       padding: 3px 8px;
       border-radius: 4px;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
     .card-location-badge {
       display: inline-flex;
@@ -923,8 +972,9 @@
       padding: 3px 8px;
       border-radius: var(--radius-pill);
       border: 1px solid var(--border);
-      white-space: nowrap;
-      flex-shrink: 0;
+      max-width: 100%;
+      white-space: normal;
+      word-break: break-word;
     }
     .card-job-title {
       font-size: 15px;
@@ -935,6 +985,9 @@
       display: flex;
       align-items: flex-start;
       gap: 6px;
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
     .job-modern-card:hover .card-job-title {
       color: var(--primary);
@@ -1087,7 +1140,10 @@
       opacity: 0;
       pointer-events: none;
       transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-      white-space: nowrap;
+      max-width: calc(100vw - 24px);
+      width: max-content;
+      white-space: normal;
+      text-align: center;
     }
     .toast-pill.show {
       opacity: 1;
@@ -1249,8 +1305,9 @@
     }
     @media (max-width: 600px) {
       dialog#jobDetailDialog {
-        width: 95vw;
-        max-width: 95vw;
+        width: calc(100vw - 16px);
+        max-width: calc(100vw - 16px);
+        max-height: 92dvh;
       }
     }
     dialog#jobDetailDialog::backdrop {
@@ -1265,11 +1322,6 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 12px;
-    }
-    @media (max-width: 600px) {
-      .modal-head {
-        padding: 14px 16px;
-      }
     }
     .modal-head h3 {
       font-size: 18px;
@@ -1289,6 +1341,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
     }
     .modal-body {
       padding: 22px;
@@ -1299,8 +1352,30 @@
       overflow-wrap: anywhere;
     }
     @media (max-width: 600px) {
+      .modal-head {
+        padding: 12px 14px;
+        gap: 8px;
+      }
+      .modal-head img {
+        width: 32px !important;
+        height: 32px !important;
+      }
+      .modal-head h3 {
+        font-size: 14.5px !important;
+        line-height: 1.3 !important;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      .modal-close-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 17px;
+      }
       .modal-body {
-        padding: 16px 14px;
+        padding: 14px 12px;
+        max-height: 76dvh;
       }
     }
     .modal-desc {
@@ -1424,12 +1499,13 @@
       bottom: 0;
       left: 0;
       right: 0;
+      width: 100%;
       background: var(--surface);
       border-top: 1px solid var(--border);
       box-shadow: 0 -4px 16px rgba(0,0,0,0.06);
       z-index: 999;
       justify-content: space-around;
-      padding: 8px 0;
+      padding: 6px 2px;
     }
     @media (max-width: 768px) {
       .mobile-bottom-nav { display: flex; }
@@ -1438,12 +1514,15 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 3px;
+      gap: 2px;
       color: var(--text-muted);
       text-decoration: none;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 700;
       cursor: pointer;
+      flex: 1;
+      min-width: 0;
+      text-align: center;
     }
     .mobile-nav-item.active, .mobile-nav-item:hover {
       color: var(--primary);
@@ -2538,7 +2617,14 @@
       document.getElementById('dlgState').innerText = job.state;
       document.getElementById('dlgDistrict').innerText = job.district || 'All Districts';
       document.getElementById('dlgAgeLimit').innerText = job.ageLimit;
-      document.getElementById('dlgDates').innerText = `Start: ${job.startDate} | Last Date: ${job.lastDate}`;
+      const sDate = job.startDate || 'Check Notification';
+      const lDate = job.lastDate || 'Check Notification';
+      const dlgDatesEl = document.getElementById('dlgDates');
+      if (String(lDate).toLowerCase().includes('extended')) {
+        dlgDatesEl.innerHTML = `Start: ${escapeHtml(sDate)} | Last Date: <span style="color:#d97706;font-weight:800;">${escapeHtml(lDate)}</span>`;
+      } else {
+        dlgDatesEl.innerText = `Start: ${sDate} | Last Date: ${lDate}`;
+      }
       document.getElementById('dlgFee').innerText = job.fee;
       document.getElementById('dlgSalary').innerText = job.salary;
 
