@@ -6,13 +6,22 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about.html | https://freejobdekho.in/contact.html | https://freejobdekho.in/disclaimer.html | https://freejobdekho.in/privacy-policy.html
-- **Live Tracking Summary**: 436 active notifications (251 Latest Jobs, 119 Admit Cards, 44 Results, 22 Answer Keys).
+- **Live Tracking Summary**: 449 active notifications (260 Latest Jobs, 123 Admit Cards, 44 Results, 22 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
 - [AllToolBox.in](https://alltoolbox.in/): Free 100% client-side exam form utilities for candidates applying to jobs listed on FreeJobDekho.in — including SSC/UPSC Photo Resizer (20KB-50KB), Signature Resizer (10KB-20KB), Passport Photo Maker, PDF Compressor, and Merge PDF.
 
-## Latest Government Jobs (Sarkari Naukri) (251 Active)
+## Latest Government Jobs (Sarkari Naukri) (260 Active)
+- [UPSC Specialist – 8 Posts](https://freejobdekho.in/job/upsc-specialist--8-posts.html): Org: UPSC | Region: All India | Vacancies: 8 Posts | Eligibility: Post Graduate | Last Date: 18-12-2026
+- [PLL MTS, Manager and More](https://freejobdekho.in/job/pll-mts-manager-and-more.html): Org: PLL | Region: All India | Eligibility: B.Tech / Degree | Last Date: 17-12-2026
+- [RBI Grade A Officer – 40 Posts](https://freejobdekho.in/job/rbi-grade-a-officer--40-posts.html): Org: RBI | Region: All India | Vacancies: 40 Posts | Eligibility: Graduate | Last Date: 24-12-2026
+- [Vikram Dev University Vacancy 2026 - 3 Part-time Faculty Posts](https://freejobdekho.in/job/vikram-dev-university-vacancy-2026---3-part-t.html): Org: Vikram Dev University | Region: Odisha | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 17-12-2026
+- [NIT Rourkela Vacancy 2026 - 1 Professor Posts](https://freejobdekho.in/job/nit-rourkela-vacancy-2026---1-professor-posts.html): Org: NIT Rourkela | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 20-12-2026
+- [ICAR-CRRI Vacancy 2026 - 2 Young Professional-II Posts](https://freejobdekho.in/job/icar-crri-vacancy-2026---2-young-professional.html): Org: ICAR-CRRI | Region: Odisha | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 02-12-2026
+- [KGBV Maharajganj Vacancy 2026 - 96 Principal, PGT and More Posts](https://freejobdekho.in/job/kgbv-maharajganj-vacancy-2026---96-principal-.html): Org: KGBV Maharajganj | Region: Uttar Pradesh | Vacancies: 96 Posts | Eligibility: 12th Pass | Last Date: 10-12-2026
+- [NNM Vacancy 2026 - 1 Conservation Laboratory Assistant Posts](https://freejobdekho.in/job/nnm-vacancy-2026---1-conservation-laboratory-.html): Org: NNM | Region: Bihar | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 05-12-2026
+- [HSSC CET Group C Post Exam Notice 2026 Re Open](https://freejobdekho.in/job/hssc-cet-group-c-2026.html): Org: HSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
 - [OHRC Vacancy 2026 - 1 Internship Programme Posts](https://freejobdekho.in/job/ohrc-vacancy-2026---1-internship-programme-po.html): Org: OHRC | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 11-12-2026
 - [ICAR-CRRI Vacancy 2026 - 1 Consultant Medical Officer Posts](https://freejobdekho.in/job/icar-crri-vacancy-2026---1-consultant-medical.html): Org: ICAR-CRRI | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 08-12-2026
 - [IISER Berhampur Vacancy 2026 - 1 PDRF Posts](https://freejobdekho.in/job/iiser-berhampur-vacancy-2026---1-pdrf-posts.html): Org: IISER Berhampur | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 02-12-2026
@@ -44,17 +53,12 @@
 - [District Court, Jharsuguda Vacancy 2026 - 1 Persons on Daily Wages Basis (Group-'D') Posts](https://freejobdekho.in/job/district-court-jharsuguda-vacancy-2026---1-pe.html): Org: District Court, Jharsuguda | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 08-12-2026
 - [IISER Berhampur Vacancy 2026 - 14 Assistant Professor, Associate Professor and More Posts](https://freejobdekho.in/job/iiser-berhampur-vacancy-2026---14-assistant-p.html): Org: IISER Berhampur | Region: Odisha | Vacancies: 14 Posts | Eligibility: Graduate | Last Date: 07-01-2027
 - [District Programme Officer, Jhansi Vacancy 2026 - 57 Anganwadi Sahayika Posts](https://freejobdekho.in/job/district-programme-officer-jhansi-vacancy-202.html): Org: District Programme Officer, Jhansi | Region: Uttar Pradesh | Vacancies: 57 Posts | Eligibility: 12th Pass | Last Date: 16-12-2026
-- [Saran District Court Vacancy 2026 - 3 Clerk/Stenographer/Peon Posts](https://freejobdekho.in/job/saran-district-court-vacancy-2026---3-clerkst.html): Org: Saran District Court | Region: Bihar | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 14-12-2026
-- [KV Gunupur Vacancy 2026 - 1 TGT (Sanskrit) Posts](https://freejobdekho.in/job/kv-gunupur-vacancy-2026---1-tgt-sanskrit-post.html): Org: KV Gunupur | Region: Odisha | Vacancies: 1 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 04-12-2026
-- [OCAC Vacancy 2026 - 9 Software Engineer, Assistant Manager (IT Infrastructure) Posts](https://freejobdekho.in/job/ocac-vacancy-2026---9-software-engineer-assis.html): Org: OCAC | Region: Odisha | Vacancies: 9 Posts | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
-- [Utkal University Vacancy 2026 - 1 Academic Coordinator Posts](https://freejobdekho.in/job/utkal-university-vacancy-2026---1-academic-co.html): Org: Utkal University | Region: Odisha | Vacancies: 1 Posts | Eligibility: Post Graduate | Last Date: 11-12-2026
-- [ICMR NIHR Vacancy 2026 - 1 Junior Consultant Posts](https://freejobdekho.in/job/icmr-nihr-vacancy-2026---1-junior-consultant-.html): Org: ICMR NIHR | Region: Odisha | Vacancies: 1 Posts | Eligibility: B.Tech / Degree | Last Date: 10-12-2026
-- [ADUPHO Vacancy 2026 - 1 ASHA Posts](https://freejobdekho.in/job/adupho-vacancy-2026---1-asha-posts.html): Org: ADUPHO | Region: Odisha | Vacancies: 1 Posts | Eligibility: 10th Pass | Last Date: 16-12-2026
-- [FMU Vacancy 2026 - 19 Assistant Professor, Associate Professor and More Posts](https://freejobdekho.in/job/fmu-vacancy-2026---19-assistant-professor-ass.html): Org: FMU | Region: Odisha | Vacancies: 19 Posts | Eligibility: ITI / Diploma | Last Date: 04-12-2026
-- [District Programme Officer, Sultanpur Vacancy 2026 - 106 Anganwadi Sahayika Posts](https://freejobdekho.in/job/district-programme-officer-sultanpur-vacancy-.html): Org: District Programme Officer, Sultanpur | Region: Uttar Pradesh | Vacancies: 106 Posts | Eligibility: 12th Pass | Last Date: 19-12-2026
-- [District Court, Lakhisarai Vacancy 2026 - 3 Clerk/Stenographer/Peon Posts](https://freejobdekho.in/job/district-court-lakhisarai-vacancy-2026---3-cl.html): Org: District Court, Lakhisarai | Region: Bihar | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 14-12-2026
 
-## Admit Cards & Exam City Intimation (119 Active)
+## Admit Cards & Exam City Intimation (123 Active)
+- [RPSC APO Admit Card 2026](https://freejobdekho.in/job/rpsc-apo-admit-card-2026.html): Org: RPSC | Region: Rajasthan | Vacancies: 371 Posts | Eligibility: ITI / Diploma
+- [RPSC Statistical Officer Admit Card 2026](https://freejobdekho.in/job/rpsc-statistical-officer-vacancy-2025.html): Org: RPSC | Region: Rajasthan | Vacancies: 113 Posts | Eligibility: 12th Pass | Last Date: 26-11-2025
+- [Supreme Court of India Senior Personal Assistant Admit Card 2026](https://freejobdekho.in/job/sca-senior-personal-assistant-oct26.html): Org: Supreme | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-11-2026
+- [HSSC CET Stenographer Skill Test Exam Notice 2026](https://freejobdekho.in/job/hssc-cet-stenographer-2026.html): Org: HSSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate
 - [CISF ASI Paramedical Staff Admit Card 2026](https://freejobdekho.in/job/cisf-asi-paramedical-staff-admit-card-2026.html): Org: CISF | Region: All India | Vacancies: 24 Posts | Eligibility: Graduate
 - [MPPSC State Service Exam Mains Admit Card 2026](https://freejobdekho.in/job/mppsc-state-service-exam-sse-2026.html): Org: MPPSC | Region: Madhya Pradesh | Vacancies: 155 Posts | Eligibility: 10th Pass | Last Date: 09-02-2026
 - [Bihar Police Constable GD Close Cadre PST Admit Card 2026](https://freejobdekho.in/job/bihar-police-constable-gd-close-cadre-vacancy-2026.html): Org: Bihar | Region: Bihar | Vacancies: 83 Posts | Eligibility: 12th Pass | Last Date: 05-03-2026
@@ -76,10 +80,6 @@
 - [RCFL Management Trainee Admit Card 2026](https://freejobdekho.in/job/rcfl-management-trainee-2026.html): Org: RCFL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 24-08-2026
 - [SSC CGL Admit Card 2026](https://freejobdekho.in/job/ssc-cgl-admit-card-2026.html): Org: SSC | Region: Uttar Pradesh | Eligibility: ITI / Diploma
 - [RPSC School Lecturer Special Education Exam City 2026 for 121 Post](https://freejobdekho.in/job/rpsc-school-lecturer-special-education-2026.html): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate
-- [IBPS Clerk Admit Card 2026](https://freejobdekho.in/job/ibps-crp-csa-xvi-clerk-admit-card-2026.html): Org: IBPS | Region: All India | Eligibility: Graduate
-- [RRB ALP CBAT Exam Date 01/2025](https://freejobdekho.in/job/rrb-alp-admit-card.html): Org: RRB | Region: All India | Vacancies: 9970 Posts | Eligibility: 10th Pass
-- [NTA RIMCEE Admission 2027 Admit Card Details](https://freejobdekho.in/job/nta-rimcee-2027.html): Org: NTA | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [CG Vyapam CGSSB Assistant Teacher Admit Card 2026](https://freejobdekho.in/job/cg-vyapam-cgssb-assistant-teacher-admit-card-2026.html): Org: CG | Region: Chhattisgarh | Vacancies: 2292 Posts | Eligibility: Graduate
 
 ## Exam Results & Merit Lists (44 Active)
 - [UPSSSC Female Health Worker ANM 2024 Final Result](https://freejobdekho.in/job/upsssc-fhw-11-exam-2024.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 5272 Posts | Eligibility: 12th Pass | Last Date: 27-11-2024

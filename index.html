@@ -2147,6 +2147,9 @@
           <a href="https://www.amazon.in/s?k=sarkari+solved+papers&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" class="prep-link-btn prep-testbook" id="dlgSolvedPapersBtn">
             📝 Solved Papers ↗
           </a>
+          <a href="https://t.me/LootBazaarOfficialIn" target="_blank" rel="noopener" class="prep-link-btn" style="background: #0f172a; color: #fff;">
+            🎁 Student Deals ↗
+          </a>
         </div>
       </div>
 
@@ -2195,6 +2198,8 @@
       <div class="footer-col">
         <h4>Connect & Legal</h4>
         <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="color: #38bdf8; font-weight: 800;">👉 Telegram: @freejobdekhoin</a>
+        <a href="https://t.me/LootBazaarOfficialIn" target="_blank" rel="noopener" style="color: #fbbf24; font-weight: 700;">🎁 Student &amp; Tech Deals (@LootBazaar)</a>
+        <a href="https://alltoolbox.in/" target="_blank" rel="noopener">Free Exam Photo/PDF Tools</a>
         <a href="/about.html">About FreeJobDekho</a>
         <a href="/contact.html">Contact Us</a>
         <a href="/privacy-policy.html">Privacy Policy</a>
@@ -2904,15 +2909,44 @@
       };
 
       const amazonTag = 'dheeraj141105-21';
+      const prepBlob = `${job.title || ''} ${job.org || ''} ${job.qualification || ''}`.toLowerCase();
+      let bookQueryStr = 'Lucent General Knowledge RS Aggarwal Quantitative Aptitude Reasoning Sarkari Exam';
+      let solvedQueryStr = 'Sarkari Govt Exam General Competition previous year solved papers';
+      if (/ssc|cgl|chsl|mts|gd constable|stenographer|cpo/.test(prepBlob)) {
+        bookQueryStr = 'SSC CGL CHSL MTS General Awareness Quantitative Aptitude Arihant Kiran';
+        solvedQueryStr = 'SSC previous year solved papers Kiran Publication';
+      } else if (/railway|rrb|ntpc|group d|alp|technician|rpf/.test(prepBlob)) {
+        bookQueryStr = 'RRB NTPC Group D Railway exam books Rukmini Youth Competition';
+        solvedQueryStr = 'Railway RRB previous year solved papers Youth Competition';
+      } else if (/bank|ibps|sbi|rbi|nabard|\bpo\b|clerk/.test(prepBlob)) {
+        bookQueryStr = 'IBPS SBI PO Clerk Banking Quantitative Aptitude Reasoning Adda247';
+        solvedQueryStr = 'IBPS SBI Bank PO Clerk previous year solved papers';
+      } else if (/upsc|ias|ips|cds|nda|capf|cse/.test(prepBlob)) {
+        bookQueryStr = 'UPSC CSE IAS Prelims General Studies Laxmikanth Spectrum books';
+        solvedQueryStr = 'UPSC Civil Services previous year solved papers Disha';
+      } else if (/police|constable|sub inspector|\bsi\b|daroga|bsf|crpf|cisf|agniveer|army|navy|airforce|defence/.test(prepBlob)) {
+        bookQueryStr = 'Police Constable SI Defence Agniveer exam guide book Lucent GK';
+        solvedQueryStr = 'Police Constable SI Agniveer previous year solved papers';
+      } else if (/tet|ctet|stet|tgt|pgt|prt|teacher|teaching|kvs|nvs|dsssb/.test(prepBlob)) {
+        bookQueryStr = 'CTET TET Teaching PRT TGT Pedagogy Child Development books Arihant';
+        solvedQueryStr = 'CTET TET DSSSB previous year solved papers';
+      } else if (/nurse|nursing|aiims|anm|gnm|pharmacist|medical|\bcho\b|health/.test(prepBlob)) {
+        bookQueryStr = 'Staff Nurse AIIMS NORCET CHO Nursing competitive exam books PR Yadav';
+        solvedQueryStr = 'AIIMS NORCET Staff Nurse previous year solved papers';
+      } else if (/\bje\b|junior engineer|gate|iti|apprentice|diploma|fitter|electrician/.test(prepBlob)) {
+        bookQueryStr = 'SSC JE ITI Diploma Electrician Fitter Technical exam books Youth';
+        solvedQueryStr = 'Junior Engineer ITI Apprentice previous year solved papers';
+      } else if (/psc|uppsc|bpsc|mppsc|rpsc|ras|pcs|patwari|lekhpal|vdo/.test(prepBlob)) {
+        bookQueryStr = `${job.org || 'State PSC'} General Studies Lucent GK book`;
+        solvedQueryStr = `${job.org || 'State PCS'} previous year solved papers`;
+      }
       const amazonBtn = document.getElementById('dlgAmazonBtn');
       if (amazonBtn) {
-        const bookQuery = encodeURIComponent(`${job.org || 'sarkari'} exam books`);
-        amazonBtn.href = `https://www.amazon.in/s?k=${bookQuery}&tag=${amazonTag}`;
+        amazonBtn.href = `https://www.amazon.in/s?k=${encodeURIComponent(bookQueryStr)}&tag=${amazonTag}`;
       }
       const solvedBtn = document.getElementById('dlgSolvedPapersBtn');
       if (solvedBtn) {
-        const solvedQuery = encodeURIComponent(`${job.org || 'sarkari'} previous year solved papers`);
-        solvedBtn.href = `https://www.amazon.in/s?k=${solvedQuery}&tag=${amazonTag}`;
+        solvedBtn.href = `https://www.amazon.in/s?k=${encodeURIComponent(solvedQueryStr)}&tag=${amazonTag}`;
       }
 
       document.getElementById('jobDetailDialog').showModal();

@@ -102,6 +102,31 @@ def save_jobs(jobs):
 
 AMAZON_AFFILIATE_TAG = 'dheeraj141105-21'
 ADSENSE_PUBLISHER_ID = 'ca-pub-2002655494881412'
+LOOT_BAZAAR_URL = 'https://t.me/LootBazaarOfficialIn'
+
+
+def get_exam_prep_queries(title, org, qual=''):
+    """Return high-converting Amazon search queries tailored to the exam category."""
+    blob = f"{title} {org} {qual}".lower()
+    if any(k in blob for k in ('ssc', 'cgl', 'chsl', 'mts', 'gd constable', 'stenographer', 'cpo')):
+        return 'SSC CGL CHSL MTS General Awareness Quantitative Aptitude Arihant Kiran', 'SSC previous year solved papers Kiran Publication'
+    if any(k in blob for k in ('railway', 'rrb', 'ntpc', 'group d', 'alp', 'technician', 'rpf')):
+        return 'RRB NTPC Group D Railway exam books Rukmini Youth Competition', 'Railway RRB previous year solved papers Youth Competition'
+    if any(k in blob for k in ('bank', 'ibps', 'sbi', 'rbi', 'nabard', 'po ', 'clerk')):
+        return 'IBPS SBI PO Clerk Banking Quantitative Aptitude Reasoning Adda247', 'IBPS SBI Bank PO Clerk previous year solved papers'
+    if any(k in blob for k in ('upsc', 'ias', 'ips', 'cds', 'nda', 'capf', 'cse')):
+        return 'UPSC CSE IAS Prelims General Studies Laxmikanth Spectrum books', 'UPSC Civil Services previous year solved papers Disha'
+    if any(k in blob for k in ('police', 'constable', 'sub inspector', 'si ', 'daroga', 'home guard', 'bsf', 'crpf', 'cisf', 'itbp', 'agniveer', 'army', 'navy', 'airforce', 'defence')):
+        return 'Police Constable SI Defence Agniveer exam guide book Lucent GK', 'Police Constable SI Agniveer previous year solved papers'
+    if any(k in blob for k in ('tet', 'ctet', 'stet', 'tgt', 'pgt', 'prt', 'teacher', 'teaching', 'kvs', 'nvs', 'dsssb', 'shikshak')):
+        return 'CTET TET Teaching PRT TGT Pedagogy Child Development books Arihant', 'CTET TET DSSSB previous year solved papers'
+    if any(k in blob for k in ('nurse', 'nursing', 'aiims', 'anm', 'gnm', 'pharmacist', 'medical', 'cho ', 'health', 'doctor')):
+        return 'Staff Nurse AIIMS NORCET CHO Nursing competitive exam books PR Yadav', 'AIIMS NORCET Staff Nurse previous year solved papers'
+    if any(k in blob for k in ('je ', 'junior engineer', 'gate', 'iti', 'apprentice', 'polytechnic', 'diploma', 'fitter', 'electrician')):
+        return 'SSC JE ITI Diploma Electrician Fitter Technical exam books Youth', 'Junior Engineer ITI Apprentice previous year solved papers'
+    if any(k in blob for k in ('psc', 'uppsc', 'bpsc', 'mppsc', 'rpsc', 'ras', 'pcs', 'patwari', 'lekhpal', 'vdo', 'group c')):
+        return f'{org} State PSC General Studies Lucent GK Hindi English book', f'{org} State PCS previous year solved papers'
+    return 'Lucent General Knowledge RS Aggarwal Quantitative Aptitude Reasoning Sarkari Exam', 'Sarkari Govt Exam General Competition previous year solved papers'
 
 
 def _iso_date(raw):
@@ -132,7 +157,31 @@ def _trim_desc(text, limit=155):
     return (cut or clean[:limit - 1]) + '…'
 
 
-def build_static_job_page(j):
+def _pick_related_jobs(target, all_jobs, limit=6):
+    """Select active related jobs prioritizing same state/category to cut bounce rate."""
+    if not all_jobs:
+        return []
+    tid = target.get('id', '')
+    t_state = (target.get('state') or '').lower()
+    t_cat = target.get('category', 'latest-jobs')
+    scored = []
+    for item in all_jobs:
+        iid = item.get('id', '')
+        if not iid or iid == tid or item.get('isExpired'):
+            continue
+        score = 0
+        if (item.get('state') or '').lower() == t_state:
+            score += 3
+        if item.get('category') == t_cat:
+            score += 2
+        if item.get('category') == 'latest-jobs':
+            score += 1
+        scored.append((score, item))
+    scored.sort(key=lambda x: x[0], reverse=True)
+    return [x[1] for x in scored[:limit]]
+
+
+def build_static_job_page(j, related_jobs=None):
     title = html.escape(j.get('title', 'Sarkari Job'))
     org = html.escape(j.get('org', 'Govt of India'))
     cat = j.get('category', 'latest-jobs')
@@ -152,6 +201,12 @@ def build_static_job_page(j):
     official_url = html.escape(j.get('officialUrl', apply_url))
     slug = j.get('id', '')
     canonical = f'https://freejobdekho.in/job/{slug}.html'
+
+    book_query, solved_query = get_exam_prep_queries(
+        j.get('title', ''), j.get('org', ''), j.get('qualification', '')
+    )
+    book_q_enc = urllib.parse.quote(book_query)
+    solved_q_enc = urllib.parse.quote(solved_query)
 
     cat_badge = 'Latest Govt Job'
     main_btn_text = '🚀 Apply Online Direct Link'
@@ -218,6 +273,69 @@ def build_static_job_page(j):
     schema_json = json.dumps(schema_obj, indent=2)
     meta_desc = html.escape(_trim_desc(j.get('brief', ''), 155))
 
+    faq_items = [
+        (
+            f"What is the last date to apply for {j.get('title', 'this recruitment')}?",
+            f"The application/last date is {j.get('lastDate', 'as per official notification')}. Candidates should submit forms before the deadline on {j.get('officialUrl', 'the official portal')}."
+        ),
+        (
+            f"What is the required qualification and age limit for {j.get('org', 'this post')}?",
+            f"Minimum qualification required is {j.get('qualification', 'as per notification')} and the age limit is {j.get('ageLimit', 'as per government norms')}."
+        ),
+        (
+            "How to resize photo, signature, and compress PDF for online application?",
+            "Use AllToolBox.in free in-browser tools to resize passport photos (20-50KB), signatures (10-20KB), and compress PDFs with zero server uploads."
+        ),
+    ]
+    faq_schema_json = json.dumps({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        'mainEntity': [
+            {
+                '@type': 'Question',
+                'name': q,
+                'acceptedAnswer': {'@type': 'Answer', 'text': a}
+            }
+            for q, a in faq_items
+        ]
+    }, indent=2)
+
+    faq_cards_html = ''.join(
+        f'<div style="padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--bg);">'
+        f'<div style="font-size:13.5px;font-weight:700;color:var(--text);margin-bottom:4px;">{html.escape(q)}</div>'
+        f'<div style="font-size:12.5px;color:var(--text-muted);line-height:1.5;">{html.escape(a)}</div>'
+        f'</div>'
+        for q, a in faq_items
+    )
+
+    related_cards = []
+    for rj in (related_jobs or []):
+        r_slug = rj.get('id', '')
+        if not r_slug:
+            continue
+        r_title = html.escape(rj.get('title', 'Sarkari Job'))
+        r_org = html.escape(rj.get('org', ''))
+        r_state = html.escape(rj.get('state', 'All India'))
+        r_last = html.escape(rj.get('lastDate', 'Check Notice'))
+        related_cards.append(
+            f'<a href="/job/{r_slug}.html" style="display:block;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);text-decoration:none;transition:transform 0.15s;">'
+            f'<div style="font-size:13px;font-weight:700;color:var(--primary);margin-bottom:4px;line-height:1.35;">{r_title}</div>'
+            f'<div style="font-size:11.5px;color:var(--text-muted);">🏢 {r_org} • 📍 {r_state} • 📅 {r_last}</div>'
+            f'</a>'
+        )
+    related_html = ''
+    if related_cards:
+        related_html = (
+            '<div class="card" style="margin-top: 20px;">'
+            '<div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px;">'
+            '<h2 style="font-size:16px;font-weight:800;color:var(--text);">🔥 Related Active Govt Jobs</h2>'
+            '<a href="/" style="font-size:12px;font-weight:700;color:var(--primary);text-decoration:none;">View All Jobs →</a>'
+            '</div>'
+            '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;">'
+            + ''.join(related_cards)
+            + '</div></div>'
+        )
+
     return f'''<!DOCTYPE html>
 <html lang="en" class="notranslate" data-theme="light">
 <head>
@@ -250,6 +368,9 @@ def build_static_job_page(j):
 
   <script type="application/ld+json">
 {schema_json}
+  </script>
+  <script type="application/ld+json">
+{faq_schema_json}
   </script>
 
   <style>
@@ -534,7 +655,7 @@ def build_static_job_page(j):
           <span style="font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.5px; background: rgba(30, 64, 175, 0.08); color: var(--primary); font-weight: 800; padding: 2px 6px; border-radius: 4px;">Top Study Material</span>
           <span style="font-size: 13px; font-weight: 700; color: var(--text);">Attempt Solved Papers &amp; Practice Workbooks</span>
         </div>
-        <a href="https://www.amazon.in/s?k={urllib.parse.quote(org)}+solved+papers&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 6px 14px; background: #ff9900; color: #111; text-decoration: none; font-weight: 800; font-size: 12px; border-radius: 6px; box-shadow: 0 2px 6px rgba(255, 153, 0, 0.25);">Check Solved Papers ↗</a>
+        <a href="https://www.amazon.in/s?k={solved_q_enc}&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 6px 14px; background: #ff9900; color: #111; text-decoration: none; font-weight: 800; font-size: 12px; border-radius: 6px; box-shadow: 0 2px 6px rgba(255, 153, 0, 0.25);">Check Solved Papers ↗</a>
       </div>
 
       <!-- Action Buttons -->
@@ -567,8 +688,9 @@ def build_static_job_page(j):
         </div>
         <p style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px;">Is vacancy ke syllabus ke anuroop Best Solved Papers aur Guide Books yahan se order karein:</p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <a href="https://www.amazon.in/s?k={urllib.parse.quote(org)}+exam+books&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 7px 14px; background: #ff9900; color: #111; font-weight: 700; font-size: 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">📦 Best Exam Books ↗</a>
-          <a href="https://www.amazon.in/s?k={urllib.parse.quote(org)}+previous+year+solved+papers&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 7px 14px; background: #0284c7; color: #fff; font-weight: 700; font-size: 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">📝 Solved Papers ↗</a>
+          <a href="https://www.amazon.in/s?k={book_q_enc}&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 7px 14px; background: #ff9900; color: #111; font-weight: 700; font-size: 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">📦 Best Exam Books ↗</a>
+          <a href="https://www.amazon.in/s?k={solved_q_enc}&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 7px 14px; background: #0284c7; color: #fff; font-weight: 700; font-size: 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">📝 Solved Papers ↗</a>
+          <a href="{LOOT_BAZAAR_URL}" target="_blank" rel="noopener" style="padding: 7px 14px; background: #0f172a; color: #fff; font-weight: 700; font-size: 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">🎁 Student Laptop &amp; Book Deals ↗</a>
         </div>
       </div>
 
@@ -594,6 +716,16 @@ def build_static_job_page(j):
       </div>
     </div>
 
+    <!-- Quick FAQs for Aspirants & Google Rich Snippets -->
+    <div class="card" style="margin-top: 20px;">
+      <h2 style="font-size:16px;font-weight:800;color:var(--text);margin-bottom:12px;">❓ Frequently Asked Questions</h2>
+      <div style="display:grid;gap:10px;">
+        {faq_cards_html}
+      </div>
+    </div>
+
+    {related_html}
+
     <!-- Back to Portal CTA -->
     <div style="text-align: center; margin: 30px 0;">
       <a href="/" style="display: inline-block; padding: 12px 28px; background: var(--primary); color: #fff; font-weight: 700; border-radius: var(--radius-pill); text-decoration: none;">🔍 Sabhi Latest Sarkari Jobs Dekhein (Home)</a>
@@ -609,6 +741,7 @@ def build_static_job_page(j):
       <a href="/privacy-policy.html">Privacy Policy</a> •
       <a href="/contact.html">Contact Us</a> •
       <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> •
+      <a href="{LOOT_BAZAAR_URL}" target="_blank">Student Deals</a> •
       <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
     </p>
   </footer>
@@ -623,7 +756,8 @@ def generate_all_static_job_pages(jobs):
         if not slug:
             continue
         try:
-            page_content = build_static_job_page(j)
+            related = _pick_related_jobs(j, jobs, limit=6)
+            page_content = build_static_job_page(j, related_jobs=related)
             file_path = os.path.join(STATIC_JOB_DIR, f"{slug}.html")
             with open(file_path, 'w', encoding='utf-8') as f:
                 f.write(page_content)
