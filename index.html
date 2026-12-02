@@ -1845,6 +1845,7 @@
           <select id="catSelect" class="field-select">
             <option value="ALL">🟢 All Active Updates</option>
             <option value="latest-jobs">🟢 Current Opening Jobs</option>
+            <option value="closing-soon">🔥 Closing Soon (≤ 3 Days)</option>
             <option value="admit-card">🎫 Admit Card</option>
             <option value="results">🏆 Results</option>
             <option value="answer-key">🔑 Answer Key</option>
@@ -1861,6 +1862,7 @@
         <button class="qual-btn" onclick="quickSearchTopic('Police')">👮 Police</button>
         <button class="qual-btn" onclick="quickSearchTopic('BPSC')">🏛️ BPSC</button>
         <button class="qual-btn" onclick="quickSearchTopic('Bank')">🏦 Bank</button>
+        <button class="qual-btn" onclick="filterByCat('closing-soon')" style="border-color: rgba(234,88,12,0.4); color: #ea580c;">🔥 Closing Soon</button>
         <button class="qual-btn" onclick="filterByCat('closed')" style="border-color: rgba(220,38,38,0.3); color: #dc2626;">🔒 Closed Jobs</button>
       </div>
 
@@ -2256,7 +2258,7 @@
 
     function parseJobDate(raw) {
       if (!raw || typeof raw !== 'string') return null;
-      const m = raw.match(/(\d{1,2})[-/](\d{1,2})[-/](\d{2,4})/);
+      const m = raw.match(/(\d{1,2})[-/.](\d{1,2})[-/.](\d{2,4})/);
       if (!m) return null;
       const d = parseInt(m[1], 10);
       const mon = parseInt(m[2], 10) - 1;
@@ -2264,6 +2266,14 @@
       if (y < 100) y += 2000;
       const dt = new Date(y, mon, d);
       return Number.isNaN(dt.getTime()) ? null : dt;
+    }
+
+    function getDaysRemaining(lastDateStr) {
+      const d = parseJobDate(lastDateStr);
+      if (!d) return null;
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+      return Math.ceil((d - today) / (1000 * 60 * 60 * 24));
     }
 
     function isJobClosed(j) {
@@ -2386,12 +2396,8 @@
     }
 
     function checkIsUrgent(lastDateStr) {
-      const d = parseJobDate(lastDateStr);
-      if (!d) return false;
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
-      const diffDays = Math.ceil((d - today) / (1000 * 60 * 60 * 24));
-      return diffDays >= 0 && diffDays <= 4;
+      const diffDays = getDaysRemaining(lastDateStr);
+      return diffDays !== null && diffDays >= 0 && diffDays <= 3;
     }
 
     let currentViewMode = 'cards';
@@ -2481,7 +2487,9 @@
       const isSaved = isJobSaved(j.id);
       const isClosed = isJobClosed(j);
       const stInfo = getJobLifecycleStatus(j);
-      const isUrgent = !isClosed && checkIsUrgent(j.lastDate);
+      const daysLeft = !isClosed && j.category === 'latest-jobs' ? getDaysRemaining(j.lastDate) : null;
+      const isUrgent = daysLeft !== null && daysLeft >= 0 && daysLeft <= 3;
+      const deadlineLabel = isUrgent ? (daysLeft === 0 ? `🔥 Last Day Today (${j.lastDate})` : `🔥 ${daysLeft}d Left (${j.lastDate})`) : `⏳ Last: ${j.lastDate || 'Check Notification'}`;
       const actionText = j.category === 'admit-card' ? '🎫 Get Admit Card' : (j.category === 'results' ? '🏆 View Result' : (j.category === 'answer-key' ? '🔑 Answer Key' : (isClosed ? '🔒 View Archive Details' : '🚀 View & Apply')));
       const shareWaUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent('🚨 *NEW SARKARI JOB ALERT* 🚨\n\n📌 *Job:* ' + j.title + '\n🏢 *Dept:* ' + j.org + '\n👥 *Vacancies:* ' + j.vacancies + '\n📅 *Last Date:* ' + j.lastDate + '\n\n👉 Apply Online & Details:\nhttps://freejobdekho.in/?job=' + encodeURIComponent(j.id))}`;
 
@@ -2501,7 +2509,7 @@
             <span class="card-pill-vac">👥 ${escapeHtml(j.vacancies)}</span>
             <span class="card-location-badge">📍 ${escapeHtml(j.state)}${j.district && j.district !== 'All Districts' ? ' (' + escapeHtml(j.district) + ')' : ''}</span>
             <span class="card-pill-qual">🎓 ${escapeHtml(j.qualification)}</span>
-            <span class="card-pill-deadline ${isUrgent ? 'urgent' : ''}">⏳ Last: ${escapeHtml(j.lastDate || 'Check Notification')}</span>
+            <span class="card-pill-deadline ${isUrgent ? 'urgent' : ''}">${escapeHtml(deadlineLabel)}</span>
           </div>
           <div class="card-bottom-actions" onclick="event.stopPropagation()">
             <button class="btn-card-apply" ${isClosed ? 'style="background:#475569;"' : ''} onclick="openJobModal('${j.id}')">
@@ -2529,6 +2537,8 @@
       let heading = "🟢 Current Opening Government Jobs";
       if (rawQuery) {
         heading = `🔍 Search Results for "${rawQuery}"`;
+      } else if (activeCat === 'closing-soon') {
+        heading = "🔥 Closing Soon Jobs (Last Date in ≤ 3 Days)";
       } else if (activeCat === 'closed') {
         heading = "🔒 Closed / Date Over Archive Jobs";
       } else if (activeCat === 'admit-card') {
@@ -2679,14 +2689,18 @@
         bar.innerHTML = '';
         return;
       }
-      const counts = { all: baseMatches.length, open: 0, admit: 0, results: 0, key: 0, closed: 0 };
+      const counts = { all: baseMatches.length, open: 0, closing: 0, admit: 0, results: 0, key: 0, closed: 0 };
       baseMatches.forEach(j => {
         const st = getJobLifecycleStatus(j).key;
         if (st === 'closed') counts.closed++;
         else if (st === 'admit-card') counts.admit++;
         else if (st === 'results') counts.results++;
         else if (st === 'answer-key') counts.key++;
-        else counts.open++;
+        else {
+          counts.open++;
+          const dLeft = getDaysRemaining(j.lastDate);
+          if (dLeft !== null && dLeft >= 0 && dLeft <= 3) counts.closing++;
+        }
       });
       const pill = (catVal, label, count) => {
         const isActive = targetCat === catVal ? 'active' : '';
@@ -2695,6 +2709,7 @@
       bar.innerHTML = `<span style="font-weight:800;color:var(--primary);margin-right:4px;">Status for "${escapeHtml(rawQuery)}":</span>` +
         pill('ALL', 'All', counts.all) +
         pill('latest-jobs', '🟢 Current Opening', counts.open) +
+        (counts.closing > 0 ? pill('closing-soon', '🔥 Closing Soon', counts.closing) : '') +
         pill('admit-card', '🎫 Admit Card', counts.admit) +
         pill('results', '🏆 Result', counts.results) +
         pill('answer-key', '🔑 Answer Key', counts.key) +
@@ -2744,6 +2759,10 @@
       let filtered = baseMatches.filter(j => {
         const closed = isJobClosed(j);
         if (cat === 'closed') return closed;
+        if (cat === 'closing-soon') {
+          const dLeft = getDaysRemaining(j.lastDate);
+          return !closed && j.category === 'latest-jobs' && dLeft !== null && dLeft >= 0 && dLeft <= 3;
+        }
         if (cat === 'ALL') {
           // When searching, show BOTH active and closed (sorted active first);
           // when browsing normally (empty search), show ONLY active Current Openings!
@@ -2752,14 +2771,16 @@
         return !closed && j.category === cat;
       });
 
-      // Step 3: When searching All, prioritize Active Current Opening -> Admit/Result -> Closed
-      if (rawQuery && cat === 'ALL') {
+      // Step 3: Sort Closing Soon soonest first, or search results active first
+      if (cat === 'closing-soon') {
+        filtered.sort((a, b) => (getDaysRemaining(a.lastDate) ?? 99) - (getDaysRemaining(b.lastDate) ?? 99));
+      } else if (rawQuery && cat === 'ALL') {
         filtered.sort((a, b) => (isJobClosed(a) ? 1 : 0) - (isJobClosed(b) ? 1 : 0));
       }
 
       const badge = document.getElementById('filterCountBadge');
       const jumpBtnCount = document.getElementById('resultsCountBtn');
-      if (badge) badge.innerText = `${filtered.length} ${cat === 'closed' ? 'Closed' : (rawQuery ? 'Matches' : 'Current')} Jobs`;
+      if (badge) badge.innerText = `${filtered.length} ${cat === 'closed' ? 'Closed' : (cat === 'closing-soon' ? 'Closing Soon' : (rawQuery ? 'Matches' : 'Current'))} Jobs`;
       if (jumpBtnCount) jumpBtnCount.innerText = `${filtered.length} Jobs`;
 
       renderTable(filtered);

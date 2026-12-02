@@ -51,6 +51,32 @@ if os.path.exists(env_path):
         print(f"[Warning] Could not load .env: {e}")
 
 USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36'
+INDEXNOW_KEY = 'fjd9ae475ed3f299791ed55ca043743ea41'
+
+
+def ping_indexnow(urls):
+    """Notify Bing/Yandex/IndexNow immediately when new or updated job pages are published."""
+    clean_urls = [u for u in dict.fromkeys(urls or []) if u and u.startswith('https://freejobdekho.in/')]
+    if not clean_urls:
+        return 0
+    payload = json.dumps({
+        'host': 'freejobdekho.in',
+        'key': INDEXNOW_KEY,
+        'keyLocation': f'https://freejobdekho.in/{INDEXNOW_KEY}.txt',
+        'urlList': clean_urls[:500]
+    }).encode('utf-8')
+    try:
+        req = urllib.request.Request(
+            'https://api.indexnow.org/indexnow',
+            data=payload,
+            headers={'Content-Type': 'application/json; charset=utf-8', 'User-Agent': USER_AGENT}
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            print(f"[IndexNow] Submitted {len(clean_urls[:500])} URLs -> HTTP {resp.status}")
+            return len(clean_urls[:500])
+    except Exception as e:
+        print(f"[IndexNow Warn] Ping skipped/failed: {e}")
+        return 0
 
 ALL_STATES = [
     "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh", "Goa",
@@ -366,8 +392,13 @@ def build_static_job_page(j, related_jobs=None):
     elif not _is_direct_doc_url(raw_notif_url):
         sub_btn_text = '📄 Official Notification / Website'
 
+    _last_dt = parse_date_to_comparable(j.get('lastDate', ''))
+    _days_left = (_last_dt - date.today()).days if _last_dt else None
     if j.get('isExpired'):
         status_badge_html = '<span class="badge" style="background:#fef2f2;color:#dc2626;margin-left:6px;">🔒 Date Closed</span>'
+    elif cat == 'latest-jobs' and _days_left is not None and 0 <= _days_left <= 3:
+        _urg_lbl = '🔥 Last Day Today' if _days_left == 0 else f'🔥 Closing in {_days_left}d'
+        status_badge_html = f'<span class="badge" style="background:#fff7ed;color:#c2410c;margin-left:6px;border:1px solid #fdba74;">{_urg_lbl}</span>'
     elif 'extended' in str(j.get('lastDate', '')).lower():
         status_badge_html = '<span class="badge" style="background:#fffbeb;color:#b45309;margin-left:6px;">📅 Date Extended</span>'
     elif cat == 'latest-jobs':
@@ -1201,7 +1232,7 @@ def parse_date_to_comparable(date_str):
     if not date_str:
         return None
     cleaned = date_str.strip()
-    match = re.search(r'(\d{1,2})[-/](\d{1,2})[-/](\d{2,4})', cleaned)
+    match = re.search(r'(\d{1,2})[-/.](\d{1,2})[-/.](\d{2,4})', cleaned)
     if match:
         d, m, y = match.group(1), match.group(2), match.group(3)
         if len(y) == 2:
@@ -1228,8 +1259,8 @@ def normalize_date_str(raw, allow_extended=False):
     is_ext = allow_extended and ('extend' in cleaned.lower())
 
     date_str = None
-    # Prefer 4-digit year DD/MM/YYYY
-    m4 = re.search(r'(\d{1,2})[-/](\d{1,2})[-/](20[2-3]\d)', cleaned)
+    # Prefer 4-digit year DD/MM/YYYY or DD.MM.YYYY
+    m4 = re.search(r'(\d{1,2})[-/.](\d{1,2})[-/.](20[2-3]\d)', cleaned)
     if m4:
         d, m, y = int(m4.group(1)), int(m4.group(2)), int(m4.group(3))
         try:
@@ -1240,7 +1271,7 @@ def normalize_date_str(raw, allow_extended=False):
 
     # Fallback 2-digit year DD/MM/YY
     if not date_str:
-        m2 = re.search(r'(\d{1,2})[-/](\d{1,2})[-/]([2-3]\d)\b', cleaned)
+        m2 = re.search(r'(\d{1,2})[-/.](\d{1,2})[-/]([2-3]\d)\b', cleaned)
         if m2:
             d, m, y = int(m2.group(1)), int(m2.group(2)), 2000 + int(m2.group(3))
             try:
@@ -1249,9 +1280,9 @@ def normalize_date_str(raw, allow_extended=False):
             except ValueError:
                 pass
 
-    # Fallback named month e.g. 15 Dec 2026
+    # Fallback named month e.g. 15 Dec 2026 / 22nd December, 2026
     if not date_str:
-        mm = re.search(r'(\d{1,2})\s+([A-Za-z]{3,9})\s+(20[2-3]\d)', cleaned)
+        mm = re.search(r'(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,9}),?\s+(20[2-3]\d)', cleaned)
         if mm:
             mon = MONTH_MAP.get(mm.group(2).lower())
             if mon:
@@ -1262,25 +1293,227 @@ def normalize_date_str(raw, allow_extended=False):
                 except ValueError:
                     pass
 
+    # Fallback Month DD, YYYY e.g. December 22, 2026
+    if not date_str:
+        mm2 = re.search(r'\b([A-Za-z]{3,9})\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20[2-3]\d)', cleaned)
+        if mm2:
+            mon = MONTH_MAP.get(mm2.group(1).lower())
+            if mon:
+                d, y = int(mm2.group(2)), int(mm2.group(3))
+                try:
+                    date(y, mon, d)
+                    date_str = f"{d:02d}-{mon:02d}-{y}"
+                except ValueError:
+                    pass
+
     if not date_str:
         return None
     return f"Extended: {date_str}" if is_ext else date_str
 
-def extract_dates_from_page_text(page_text):
-    start_match = re.search(
-        r'(?:application\s*begin|apply\s*start|start\s*date|starting\s*date|online\s*apply\s*start)[\s:\-–]*'
-        r'([0-9]{1,2}[-/][0-9]{1,2}[-/][0-9]{2,4}|[0-9]{1,2}\s+[A-Za-z]{3,9}\s+[0-9]{4})',
-        page_text, re.IGNORECASE
-    )
-    last_match = re.search(
-        r'(?:extended\s*last\s*date|last\s*date\s*(?:for|to)\s*apply(?:\s*online)?|last\s*date|closing\s*date)[\s:\-–]*'
-        r'((?:extended[\s:]*)?(?:[0-9]{1,2}[-/][0-9]{1,2}[-/][0-9]{2,4}|[0-9]{1,2}\s+[A-Za-z]{3,9}\s+[0-9]{4}))',
-        page_text, re.IGNORECASE
-    )
-    start_val = normalize_date_str(start_match.group(1), False) if start_match else None
-    last_raw = f"{last_match.group(0)}" if last_match else ""
-    last_val = normalize_date_str(last_raw, True) if last_match else None
+def extract_dates_from_page_text(page_text, soup=None):
+    date_token = r'(?:\d{1,2}[-/.]\d{1,2}[-/.]\d{2,4}|\d{1,2}(?:st|nd|rd|th)?\s+[A-Za-z]{3,9},?\s+20[2-3]\d|[A-Za-z]{3,9}\s+\d{1,2}(?:st|nd|rd|th)?,?\s+20[2-3]\d)'
+    start_val, last_val = None, None
+
+    if soup is not None:
+        for el in soup.find_all(['tr', 'li']):
+            # Skip sidebar/related-jobs list items that link to other articles
+            if el.name == 'li' and el.find('a', href=lambda h: h and '/articles/' in h):
+                continue
+            txt = el.get_text(' ', strip=True)
+            low = txt.lower()
+            if len(txt) > 220:
+                continue
+            if el.name == 'li' and re.search(r'\bposts?\b', low) and 'last date:' in low:
+                continue
+            if not start_val and any(k in low for k in ('application begin', 'apply start', 'start date', 'starting date', 'opening date', 'applications opened on', 'online registration - start', 'registration start', 'notification date')):
+                m = re.search(date_token, txt)
+                if m:
+                    cand = normalize_date_str(m.group(0), False)
+                    if cand and int(cand[-4:]) <= date.today().year + 1:
+                        start_val = cand
+            if not last_val and any(k in low for k in ('extended last date', 'last date to apply', 'last date for apply', 'application last date', 'last date for submission', 'last date for receipt', 'last date of receipt', 'last date of application', 'closing date', 'submit application by', 'walk-in date', 'interview date', 'last date')) and 'fee payment' not in low and 'correction' not in low and 'proof of passing' not in low:
+                m = re.search(date_token, txt)
+                if m:
+                    cand = normalize_date_str(('Extended: ' if 'extend' in low else '') + m.group(0), True)
+                    cand_dt = parse_date_to_comparable(cand) if cand else None
+                    if cand and cand_dt and cand_dt.year <= date.today().year + 1:
+                        last_val = cand
+
+    if not start_val:
+        start_match = re.search(
+            r'(?:application\s*begin|apply\s*start|start\s*date|starting\s*date|opening\s*date|online\s*apply\s*start|applications\s*opened\s*on)[\s:\-–]*'
+            rf'({date_token})',
+            page_text, re.IGNORECASE
+        )
+        start_val = normalize_date_str(start_match.group(1), False) if start_match else None
+
+    if not last_val:
+        last_match = re.search(
+            r'(?:extended\s*last\s*date|last\s*date\s*(?:for|to|of)\s*(?:apply(?:\s*online)?|submission|receipt(?:\s*of\s*application)?|application)|application\s*last\s*date|closing\s*date|walk-in\s*date|last\s*date)[\s:\-–]*'
+            rf'((?:extended[\s:]*)?{date_token})',
+            page_text, re.IGNORECASE
+        )
+        last_raw = f"{last_match.group(0)}" if last_match else ""
+        last_val = normalize_date_str(last_raw, True) if last_match else None
+
     return (start_val or "Check Notification", last_val or "Check Notification")
+
+
+def is_generic_meta(field, val):
+    v = (val or '').strip().lower()
+    if not v:
+        return True
+    if field == 'fee':
+        return v in ('as per official notification', 'as per rules', 'general/obc: ₹100 | sc/st: ₹0', 'general/obc: rs. 100 | sc/st: rs. 0')
+    if field == 'ageLimit':
+        return v in ('18 to 35 years (as per rules)', '18 to 35 years (relaxation as per rules)', '18 to 35 years')
+    if field == 'salary':
+        return v in ('as per government pay matrix rules', 'as per government rules', 'as per rules')
+    return False
+
+
+def _clean_currency(text):
+    t = re.sub(r'\s+', ' ', (text or '')).strip()
+    t = re.sub(r'\bRs\.?\s*', '₹', t, flags=re.IGNORECASE)
+    return t
+
+
+def extract_job_metadata(soup, category="latest-jobs"):
+    """Extract concise, factual Application Fee, Age Limit, Salary/Pay Scale from detail page HTML."""
+    if soup is None:
+        return None, None, None
+    if category in ('admit-card', 'results', 'answer-key'):
+        return None, None, None
+
+    fee_parts = []
+    min_age, max_age, age_direct = None, None, None
+    salary_cand = None
+
+    skip_fee_noise = (
+        'pay the exam', 'pay exam fee', 'through upi', 'debit card', 'credit card', 'net banking',
+        'last date', 'start date', 'closing date', 'opening date', 'exam date', 'fee payment',
+        'not specified', 'will not be refunded', 'no fee details', 'exemption details',
+        'payment mode', 'bank account', 'refunded', 'click here', 'what is the application fee',
+        'application start', 'application end'
+    )
+    fee_val_re = re.compile(r'(?:₹|/-|\brs\.?\b|\brupees\b|\bno\s+fee\b|\bfree\b|\bnil\b|\bexempt)', re.IGNORECASE)
+    fee_cat_re = re.compile(r'\b(?:gen|general|ur|unreserved|obc|ews|sc|st|pwd|female|women|all\s+candidates|others?)\b', re.IGNORECASE)
+
+    # 1. Inspect heading-based lists (SarkariResult / FastJobSearchers style)
+    for h in soup.find_all(['h2', 'h3']):
+        ht = h.get_text(' ', strip=True).lower()
+        nxt = h.find_next_sibling(['ul', 'table', 'div', 'p'])
+        if not nxt:
+            continue
+        if 'application fee' in ht or 'exam fee' in ht:
+            for item in nxt.find_all(['li', 'tr']):
+                it = item.get_text(' ', strip=True)
+                il = it.lower()
+                if il.startswith('category ') or il in ('category application fee', 'category fee'):
+                    continue
+                if 4 < len(it) < 110 and not any(b in il for b in skip_fee_noise) and (fee_val_re.search(it) or (fee_cat_re.search(it) and re.search(r'\d', it))):
+                    if it not in fee_parts:
+                        fee_parts.append(it)
+                    if len(fee_parts) >= 2:
+                        break
+        elif 'age limit' in ht and not age_direct:
+            for item in nxt.find_all(['li', 'tr']):
+                it = item.get_text(' ', strip=True)
+                il = it.lower()
+                m_min = re.search(r'minimum\s*age\s*[:\-–]?\s*(\d{2})\s*years?', il)
+                m_max = re.search(r'(?:maximum|upper)\s*age(?:\s*limit)?\s*[:\-–]?\s*(\d{2}(?:\s*/\s*\d{2})?)\s*years?', il)
+                if m_min and not min_age:
+                    min_age = m_min.group(1)
+                if m_max and not max_age:
+                    max_age = m_max.group(1)
+
+    # 2. Scan tables, lists, and clean paragraphs (FreeJobAlert & general govt boards)
+    for el in soup.find_all(['tr', 'li', 'p']):
+        txt = el.get_text(' ', strip=True)
+        if not txt or len(txt) > 260:
+            continue
+        low = txt.lower()
+
+        # Fee extraction
+        if not fee_parts or len(fee_parts) < 2:
+            if el.name == 'tr':
+                cells = [c.get_text(' ', strip=True) for c in el.find_all(['th', 'td'])]
+                if len(cells) >= 2:
+                    c0_low = cells[0].lower()
+                    val = ' | '.join(cells[1:]).strip()
+                    vl = val.lower()
+                    if any(b in c0_low for b in ('start date', 'last date', 'closing date', 'payment')) or vl in ('application fee', 'exam fee', 'fee'):
+                        pass
+                    elif any(k in c0_low for k in ('application fee', 'exam fee', 'examination fee')):
+                        if 2 <= len(val) <= 130 and not any(b in vl for b in skip_fee_noise) and (fee_val_re.search(val) or re.search(r'\d', val)):
+                            fee_parts.append(val)
+                    elif len(cells) == 2 and fee_cat_re.search(c0_low) and fee_val_re.search(vl):
+                        seg = f"{cells[0]}: {cells[1]}"
+                        if seg not in fee_parts and len(seg) <= 90 and not any(b in seg.lower() for b in skip_fee_noise):
+                            fee_parts.append(seg)
+            elif (low.startswith('fee:') or 'application fee is' in low or 'examination fee is' in low) and fee_val_re.search(txt):
+                clean_f = re.sub(r'^fee:\s*', '', txt, flags=re.IGNORECASE).strip()
+                clean_f = re.sub(r'^the\s+(?:application|examination)\s+fee\s+(?:for\s+[^.]+\s+)?is\s+', '', clean_f, flags=re.IGNORECASE).strip()
+                if 3 <= len(clean_f) <= 135 and not any(b in clean_f.lower() for b in skip_fee_noise):
+                    fee_parts.append(clean_f)
+
+        # Age extraction
+        if not age_direct:
+            m_min = re.search(r'minimum\s*age\s*[:\-–]?\s*(\d{2})\s*years?', low)
+            m_max = re.search(r'(?:maximum|upper)\s*age(?:\s*limit)?\s*[:\-–]?\s*(\d{2}(?:\s*/\s*\d{2})?)\s*years?', low)
+            if m_min and not min_age:
+                min_age = m_min.group(1)
+            if m_max and not max_age:
+                max_age = m_max.group(1)
+
+            if 'born between' in low:
+                mb = re.search(r'born\s+between\s+[^.;()\n]{8,75}', txt, re.IGNORECASE)
+                if mb:
+                    age_direct = mb.group(0).strip()
+            elif 'age limit' in low and 'varies' not in low and 'what is' not in low:
+                mr = re.search(r'(\d{2}\s*(?:to|-|–)\s*\d{2}\s*years?)', txt, re.IGNORECASE)
+                if mr:
+                    age_direct = f"{mr.group(1).strip()} (Relaxation as per rules)"
+            elif 'upper age limit' in low and 'what is' not in low:
+                mu = re.search(r'upper\s*age\s*limit\s*[:\-–]?\s*(?:is\s*)?([0-9/\s]+years?)', txt, re.IGNORECASE)
+                if mu:
+                    age_direct = f"Max {mu.group(1).strip()} (Relaxation as per rules)"
+
+        # Salary extraction
+        if not salary_cand:
+            if any(k in low for k in ('pay level', 'pay scale', 'pay:', 'monthly remuneration', 'fixed stipend', 'stipend', 'emolument', 'salary', 'pay matrix')) and not any(b in low for b in ('what is', 'depend on', 'prevailing government', 'depends on grade', 'refer to the detailed', 'shown for each post')):
+                if el.name == 'tr':
+                    cells = [c.get_text(' ', strip=True) for c in el.find_all(['th', 'td'])]
+                    if len(cells) >= 2 and any(k in cells[0].lower() for k in ('salary', 'pay scale', 'pay level', 'remuneration', 'stipend', 'emolument')) and 'particular' not in cells[0].lower():
+                        val = ' | '.join(cells[1:]).strip()
+                        if 3 <= len(val) <= 90 and any(ch.isdigit() for ch in val):
+                            salary_cand = val
+                if not salary_cand:
+                    ms = re.search(r'((?:₹|\bRs\.?)\s*\d[\d,]*(?:\.\d+)?(?:\s*(?:Lakh|Lakhs|Cr|Crore|per\s*month|/-\s*p\.?m\.?|/\s*month))?(?:\s*(?:-|to|–)\s*(?:₹|\bRs\.?)?\s*\d[\d,]*(?:\.\d+)?(?:\s*(?:Lakh|Lakhs|per\s*month|/\s*month))?)?|(?:Pay\s+)?Level[-\s]*\d+(?:\s*\([^\)]+\))?(?:\s+of\s+[A-Z0-9,\s]{3,20})?)', txt, re.IGNORECASE)
+                    if ms:
+                        cand_s = ms.group(1).strip(' .,-')
+                        digits_only = ''.join(re.findall(r'\d', cand_s))
+                        if ('level' in cand_s.lower() and len(digits_only) >= 1) or 'lakh' in cand_s.lower() or len(digits_only) >= 4:
+                            salary_cand = cand_s
+
+    fee_out = None
+    if fee_parts:
+        joined_fee = ' | '.join(dict.fromkeys(fee_parts))
+        fee_out = _clean_currency(joined_fee)[:165].rstrip(' |,;:-')
+
+    age_out = None
+    if age_direct:
+        age_out = re.sub(r'\s+', ' ', age_direct).strip()[:100]
+    elif min_age and max_age:
+        age_out = f"{min_age} to {max_age} Years (Relaxation as per rules)"
+    elif max_age:
+        age_out = f"Max {max_age} Years (Relaxation as per rules)"
+    elif min_age:
+        age_out = f"Min {min_age} Years (Relaxation as per rules)"
+
+    salary_out = _clean_currency(salary_cand)[:95] if salary_cand else None
+
+    return fee_out, age_out, salary_out
 
 def clean_fja_title_and_org(org_raw, title_raw):
     org = re.sub(r'\s+', ' ', (org_raw or '')).strip()
@@ -1302,10 +1535,22 @@ def clean_fja_title_and_org(org_raw, title_raw):
         title = post_name
     return org, re.sub(r'\s+', ' ', title).strip()
 
-def apply_job_updates(existing_job, new_start=None, new_last=None, new_vacancies=None):
+def apply_job_updates(existing_job, new_start=None, new_last=None, new_vacancies=None, new_fee=None, new_age=None, new_salary=None):
     changed = False
     if new_vacancies and new_vacancies != "Various Posts" and existing_job.get('vacancies') in (None, "", "Various Posts", "Check Notification"):
         existing_job['vacancies'] = new_vacancies
+        changed = True
+
+    if new_fee and is_generic_meta('fee', existing_job.get('fee', '')) and not is_generic_meta('fee', new_fee):
+        existing_job['fee'] = new_fee
+        changed = True
+
+    if new_age and is_generic_meta('ageLimit', existing_job.get('ageLimit', '')) and not is_generic_meta('ageLimit', new_age):
+        existing_job['ageLimit'] = new_age
+        changed = True
+
+    if new_salary and is_generic_meta('salary', existing_job.get('salary', '')) and not is_generic_meta('salary', new_salary):
+        existing_job['salary'] = new_salary
         changed = True
 
     s_norm = normalize_date_str(new_start or '', False)
@@ -1531,7 +1776,7 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                         candidates.append((slug, title, href, cat))
 
             print(f"[Source 1] Found {len(candidates)} candidate items.")
-            for slug, title, link, cat in candidates[:3]:
+            for slug, title, link, cat in candidates[:5]:
                 if slug in existing_ids:
                     continue
                 try:
@@ -1544,9 +1789,10 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                         vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|vacancy|padas)', page_text, re.IGNORECASE)
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
-                        start_date, last_date = extract_dates_from_page_text(page_text)
+                        start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
                         org_name = title.split()[0] if title else "Govt Board"
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
+                        ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, cat)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
                         qual = detect_qualification(page_text[:2000])
@@ -1562,11 +1808,11 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                             "vacancies": vacancies,
                             "qualification": qual,
                             "qualificationDetail": f"Minimum {qual} from recognized board/university",
-                            "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+                            "ageLimit": ext_age or "18 to 35 Years (Relaxation as per rules)",
                             "startDate": start_date,
                             "lastDate": last_date,
-                            "fee": "General/OBC: ₹100 | SC/ST: ₹0",
-                            "salary": "As per Government Pay Matrix Rules",
+                            "fee": ext_fee or ("Not Applicable / Check Portal" if cat in ('admit-card', 'results', 'answer-key') else "As per official notification"),
+                            "salary": ext_sal or "As per Government Pay Matrix Rules",
                             "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
@@ -1613,7 +1859,7 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                         candidates.append((slug, title, href, cat))
 
             print(f"[Source 2] Found {len(candidates)} candidate items.")
-            for slug, title, link, cat in candidates[:3]:
+            for slug, title, link, cat in candidates[:5]:
                 if slug in existing_ids:
                     continue
                 try:
@@ -1626,9 +1872,10 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                         vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|post|padas)', page_text, re.IGNORECASE)
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
-                        start_date, last_date = extract_dates_from_page_text(page_text)
+                        start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
                         org_name = title.split()[0] if title else "Govt Board"
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
+                        ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, cat)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
                         qual = detect_qualification(page_text[:2000])
@@ -1644,11 +1891,11 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                             "vacancies": vacancies,
                             "qualification": qual,
                             "qualificationDetail": f"Minimum {qual} from recognized board/university",
-                            "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+                            "ageLimit": ext_age or "18 to 35 Years (Relaxation as per rules)",
                             "startDate": start_date,
                             "lastDate": last_date,
-                            "fee": "General/OBC: ₹100 | SC/ST: ₹0",
-                            "salary": "As per Government Pay Matrix Rules",
+                            "fee": ext_fee or ("Not Applicable / Check Portal" if cat in ('admit-card', 'results', 'answer-key') else "As per official notification"),
+                            "salary": ext_sal or "As per Government Pay Matrix Rules",
                             "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
@@ -1788,6 +2035,7 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                             _build_targeted_search_fallback(title, org, "pdf"),
                             _build_targeted_search_fallback(title, org, "official"),
                         )
+                        ext_fee, ext_age, ext_sal = None, None, None
                         if detail_link and 'freejobalert.com' in detail_link:
                             for attempt in range(2):
                                 try:
@@ -1798,6 +2046,12 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                                         apply_url, notif_url, official_url = extract_official_links(
                                             d_soup, detail_link, title=title, org=org, category="latest-jobs"
                                         )
+                                        d_start, d_last = extract_dates_from_page_text(d_soup.get_text(" ", strip=True), d_soup)
+                                        if post_date == "Check Notification" and d_start != "Check Notification":
+                                            post_date = d_start
+                                        if last_date == "Check Notification" and d_last != "Check Notification":
+                                            last_date = d_last
+                                        ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, "latest-jobs")
                                         break
                                 except Exception:
                                     continue
@@ -1824,11 +2078,11 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                             "vacancies": vacancies,
                             "qualification": qual,
                             "qualificationDetail": f"Minimum {qual}" + (f" ({clean_q_det})" if clean_q_det else ""),
-                            "ageLimit": "18 to 35 Years (As per rules)",
+                            "ageLimit": ext_age or "18 to 35 Years (As per rules)",
                             "startDate": post_date,
                             "lastDate": last_date,
-                            "fee": "As per official notification",
-                            "salary": "As per Government Pay Matrix Rules",
+                            "fee": ext_fee or "As per official notification",
+                            "salary": ext_sal or "As per Government Pay Matrix Rules",
                             "brief": synthesize_original_brief(title, org, st, qual, last_date),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
@@ -1845,6 +2099,86 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                             break
         except Exception as e:
             print(f"[Source 3 Failed for {url}] {e}")
+
+    # Also scan FreeJobAlert Admit Card & Exam Results quick links for fast student updates
+    for q_url, default_cat in [
+        ("https://www.freejobalert.com/admit-card/", "admit-card"),
+        ("https://www.freejobalert.com/exam-results/", "results"),
+    ]:
+        added_sec = 0
+        try:
+            req = urllib.request.Request(q_url, headers={'User-Agent': USER_AGENT})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                qsoup = BeautifulSoup(resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                q_links = []
+                for td in qsoup.find_all('td'):
+                    classes = ' '.join(td.get('class', []))
+                    if 'qlink' in classes:
+                        a = td.find('a', href=True)
+                        if a and '/articles/' in a['href']:
+                            q_links.append((a.get_text(' ', strip=True), a['href'].strip()))
+                for t_raw, d_link in q_links[:12]:
+                    title = clean_competitor_branding(t_raw)
+                    if not title or len(title) < 10:
+                        continue
+                    slug = re.sub(r'[^a-zA-Z0-9-]', '', re.sub(r'\s+', '-', title.lower()))[:45]
+                    if not slug or slug in existing_ids:
+                        continue
+                    cat = classify_job_category(title, d_link)
+                    if cat == 'latest-jobs':
+                        cat = default_cat
+                    org_name = title.split()[0] if title else "Govt Board"
+                    apply_url = _build_targeted_search_fallback(title, org_name, "apply")
+                    notif_url = _build_targeted_search_fallback(title, org_name, "pdf")
+                    official_url = _build_targeted_search_fallback(title, org_name, "official")
+                    s_date, l_date = "Check Notification", "Check Notification"
+                    try:
+                        time.sleep(0.8)
+                        d_req = urllib.request.Request(d_link, headers={'User-Agent': USER_AGENT})
+                        with urllib.request.urlopen(d_req, timeout=12) as d_resp:
+                            d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                            p_txt = d_soup.get_text(" ", strip=True)
+                            s_date, l_date = extract_dates_from_page_text(p_txt, d_soup)
+                            apply_url, notif_url, official_url = extract_official_links(
+                                d_soup, d_link, title=title, org=org_name, category=cat
+                            )
+                    except Exception:
+                        pass
+                    st, dist = detect_state_and_district(title, org_name, "")
+                    qual = detect_qualification(title)
+                    item = {
+                        "id": slug,
+                        "title": title,
+                        "org": org_name,
+                        "category": cat,
+                        "jobType": "all-india" if st == "All India" else "state-govt",
+                        "state": st,
+                        "district": dist,
+                        "vacancies": "Check Notification",
+                        "qualification": qual,
+                        "qualificationDetail": f"As per official {org_name} notification",
+                        "ageLimit": "As per official notification",
+                        "startDate": s_date,
+                        "lastDate": l_date,
+                        "fee": "Not Applicable / Check Portal",
+                        "salary": "As per Government Pay Matrix Rules",
+                        "brief": synthesize_original_brief(title, org_name, st, qual, l_date),
+                        "applyUrl": apply_url,
+                        "notificationUrl": notif_url,
+                        "officialUrl": official_url,
+                        "isHot": True,
+                        "postedAt": datetime.now().strftime("%Y-%m-%d")
+                    }
+                    new_jobs.append(call_gemini_enhancer(item))
+                    existing_ids.add(slug)
+                    if existing_by_id is not None:
+                        existing_by_id[slug] = item
+                    added_sec += 1
+                    print(f"[Source 3 {cat.upper()} Added] {title} ({st})")
+                    if added_sec >= 3:
+                        break
+        except Exception as e:
+            print(f"[Source 3 Section Warn {q_url}] {e}")
 
     return new_jobs
 
@@ -1877,7 +2211,7 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                         candidates.append((slug, title, href, cat))
 
             print(f"[Source 4] Found {len(candidates)} candidate items.")
-            for slug, title, link, cat in candidates[:3]:
+            for slug, title, link, cat in candidates[:5]:
                 if slug in existing_ids:
                     continue
                 try:
@@ -1890,14 +2224,16 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                         _build_targeted_search_fallback(title, org_name, "official"),
                     )
                     start_date, last_date = "Check Notification", "Check Notification"
+                    ext_fee, ext_age, ext_sal = None, None, None
                     try:
                         with urllib.request.urlopen(d_req, timeout=10) as d_resp:
                             d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
                             page_text = d_soup.get_text(" ", strip=True)
-                            start_date, last_date = extract_dates_from_page_text(page_text)
+                            start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
                             apply_url, notif_url, official_url = extract_official_links(
                                 d_soup, link, title=title, org=org_name, category=cat
                             )
+                            ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, cat)
                     except Exception:
                         pass
 
@@ -1915,11 +2251,11 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                         "vacancies": "Check Notification",
                         "qualification": qual,
                         "qualificationDetail": f"Minimum {qual} from recognized board/university",
-                        "ageLimit": "18 to 35 Years",
+                        "ageLimit": ext_age or "18 to 35 Years (Relaxation as per rules)",
                         "startDate": start_date,
                         "lastDate": last_date,
-                        "fee": "General/OBC: ₹100 | SC/ST: ₹0",
-                        "salary": "As per Government Pay Matrix Rules",
+                        "fee": ext_fee or ("Not Applicable / Check Portal" if cat in ('admit-card', 'results', 'answer-key') else "As per official notification"),
+                        "salary": ext_sal or "As per Government Pay Matrix Rules",
                         "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
                         "applyUrl": apply_url,
                         "notificationUrl": notif_url,
@@ -1987,6 +2323,7 @@ def run_autonomous_autopilot():
         send_telegram_error_alert(f"RojgarResult error: {e}")
 
     # Process and Broadcast
+    indexnow_pinged = 0
     if all_new_jobs:
         print(f"\n[Processing] Found {len(all_new_jobs)} brand new verified vacancies!")
         for job in all_new_jobs:
@@ -1995,6 +2332,11 @@ def run_autonomous_autopilot():
 
         updated_database = check_and_mark_expired(all_new_jobs + existing)
         save_jobs(updated_database)
+        new_page_urls = ["https://freejobdekho.in/"] + [
+            f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}.html"
+            for j in all_new_jobs if j.get('id')
+        ]
+        indexnow_pinged = ping_indexnow(new_page_urls)
     else:
         existing = check_and_mark_expired(existing)
         save_jobs(existing)
@@ -2010,6 +2352,7 @@ def run_autonomous_autopilot():
         "newJobsFound": len(all_new_jobs),
         "sources": ["FastJobSearchers", "SarkariResult", "FreeJobAlert", "RojgarResult"],
         "telegramBroadcasts": len(all_new_jobs),
+        "indexNowPinged": indexnow_pinged,
         "geminiAIEnabled": bool(GEMINI_API_KEY)
     }
     with open(HEALTH_FILE, 'w', encoding='utf-8') as f:
