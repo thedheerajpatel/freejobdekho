@@ -157,6 +157,137 @@ def _trim_desc(text, limit=155):
     return (cut or clean[:limit - 1]) + '…'
 
 
+COMPETITOR_HTML_DOMAINS = (
+    'sarkariresult.com', 'sarkariresult.cm', 'sarkariresult.app',
+    'sarkariresults.org.in', 'fastjobsearchers.com', 'freejobalert.com',
+    'rojgarresult.com', 'freejobdekho.in', 'sarkariresultportal.com',
+    'sarkariresult.tools'
+)
+
+LINK_NOISE_DOMAINS = (
+    'telegram', 't.me', 'whatsapp', 'facebook', 'instagram', 'youtube',
+    'youtu.be', 'twitter', 'x.com', 'play.google', 'itunes.apple',
+    'apps.apple', 'pinterest', 'linkedin.com', 'reddit.com',
+    'sarkariresultportal.com', 'sarkariresult.tools',
+    'slate.freejobalert.com', 'onlinesbi.sbi', 'sbicollect'
+)
+
+GENERIC_FILE_HOSTS = (
+    's3waas.gov.in', 'drive.google.com', 'docs.google.com', 'tinyurl.com',
+    'bit.ly', 'cloudfront.net', 'googleapis.com', 'img2.freejobalert.com',
+    'img.freejobalert.com', 'doc.sarkariresults.org.in'
+)
+
+
+def _is_direct_doc_url(u):
+    if not u:
+        return False
+    low = u.strip().lower().split('#')[0]
+    path = low.split('?')[0]
+    if any(path.endswith(ext) for ext in ('.pdf', '.doc', '.docx', '.jpg', '.jpeg', '.png', '.webp')):
+        return True
+    if '.pdf' in low:
+        return True
+    if any(ep in low for ep in ('viewpdf', 'viewnotice', 'view_enclosure', 'viewfile', 'downloadpdf', 'drive.google.com/file')):
+        return True
+    return False
+
+
+def _get_host(u):
+    try:
+        return urllib.parse.urlparse(u).netloc.lower().split(':')[0]
+    except Exception:
+        return ''
+
+
+def _is_competitor_host(u):
+    host = _get_host(u)
+    if not host:
+        return False
+    return any(host == d or host.endswith('.' + d) for d in COMPETITOR_HTML_DOMAINS)
+
+
+def _is_govt_or_official_domain(u):
+    host = _get_host(u)
+    if not host or _is_competitor_host(u):
+        return False
+    return any(host.endswith(sfx) for sfx in ('.gov.in', '.nic.in', '.ac.in', '.edu.in', '.res.in', '.org.in', '.co.in', '.gov', '.bank.in'))
+
+
+def _is_broken_or_placeholder_url(u):
+    if not u:
+        return True
+    s = str(u).strip()
+    low = s.lower()
+    if s == '#' or not low.startswith('http'):
+        return True
+    if 'freejobdekho.in' in low or 'google.com/search' in low:
+        return True
+    if _is_competitor_host(s) and not _is_direct_doc_url(s):
+        return True
+    return False
+
+
+def _derive_portal_home(u):
+    if not u or not str(u).startswith('http'):
+        return ''
+    host = _get_host(u)
+    if not host or _is_competitor_host(u):
+        return ''
+    if any(g in host for g in GENERIC_FILE_HOSTS):
+        return ''
+    scheme = urllib.parse.urlparse(u).scheme or 'https'
+    return f"{scheme}://{host}/"
+
+
+def _build_targeted_search_fallback(title="", org="", kind="apply"):
+    t = (title or '').strip()
+    o = (org or '').strip()
+    if o and o.lower() not in t.lower():
+        base = f"{o} {t}".strip()
+    else:
+        base = t or o or "Sarkari Government Recruitment"
+    suffix_map = {
+        "apply": "official apply online portal",
+        "pdf": "official notification pdf",
+        "official": "official recruitment website"
+    }
+    return "https://www.google.com/search?q=" + urllib.parse.quote_plus(f"{base} {suffix_map.get(kind, 'official notification')}")
+
+
+def resolve_job_action_urls(j):
+    """Return guaranteed non-self-loop (apply_raw, notif_raw, official_raw) for display/export."""
+    title = j.get('title', '')
+    org = j.get('org', '')
+    raw_a = (j.get('applyUrl') or '').strip()
+    raw_n = (j.get('notificationUrl') or '').strip()
+    raw_o = (j.get('officialUrl') or '').strip()
+
+    a_ok = '' if _is_broken_or_placeholder_url(raw_a) else raw_a
+    n_ok = '' if _is_broken_or_placeholder_url(raw_n) else raw_n
+    o_ok = '' if (_is_broken_or_placeholder_url(raw_o) or _is_competitor_host(raw_o)) else raw_o
+
+    if not o_ok:
+        o_ok = _derive_portal_home(a_ok) or _derive_portal_home(n_ok) or (a_ok if (a_ok and not _is_competitor_host(a_ok) and not _is_direct_doc_url(a_ok)) else '')
+
+    if not a_ok:
+        a_ok = o_ok or n_ok or _build_targeted_search_fallback(title, org, 'apply')
+    if not n_ok:
+        n_ok = a_ok if (a_ok and not 'google.com/search' in a_ok) else (o_ok or _build_targeted_search_fallback(title, org, 'pdf'))
+    if not o_ok:
+        o_ok = a_ok if (a_ok and not _is_competitor_host(a_ok)) else _build_targeted_search_fallback(title, org, 'official')
+
+    return a_ok, n_ok, o_ok
+
+
+def url_needs_repair(j):
+    return (
+        _is_broken_or_placeholder_url(j.get('applyUrl', ''))
+        or _is_broken_or_placeholder_url(j.get('notificationUrl', ''))
+        or _is_broken_or_placeholder_url(j.get('officialUrl', ''))
+    )
+
+
 def _pick_related_jobs(target, all_jobs, limit=6):
     """Select active related jobs prioritizing same state/category to cut bounce rate."""
     if not all_jobs:
@@ -196,9 +327,10 @@ def build_static_job_page(j, related_jobs=None):
     fee = html.escape(j.get('fee', 'As per rules'))
     salary = html.escape(j.get('salary', 'As per Government Rules'))
     brief = html.escape(j.get('brief', ''))
-    apply_url = html.escape(j.get('applyUrl', 'https://freejobdekho.in/'))
-    notif_url = html.escape(j.get('notificationUrl', apply_url))
-    official_url = html.escape(j.get('officialUrl', apply_url))
+    raw_apply_url, raw_notif_url, raw_official_url = resolve_job_action_urls(j)
+    apply_url = html.escape(raw_apply_url)
+    notif_url = html.escape(raw_notif_url)
+    official_url = html.escape(raw_official_url)
     slug = j.get('id', '')
     canonical = f'https://freejobdekho.in/job/{slug}.html'
 
@@ -228,6 +360,11 @@ def build_static_job_page(j, related_jobs=None):
         main_btn_text = '🔑 Download Official Answer Key Direct Link'
         main_btn_bg = '#0284c7'
         sub_btn_text = '📝 Objection Notice PDF'
+    elif j.get('isExpired'):
+        main_btn_text = '🔒 Date Closed (Official Portal Archive)'
+        main_btn_bg = '#475569'
+    elif not _is_direct_doc_url(raw_notif_url):
+        sub_btn_text = '📄 Official Notification / Website'
 
     if j.get('isExpired'):
         status_badge_html = '<span class="badge" style="background:#fef2f2;color:#dc2626;margin-left:6px;">🔒 Date Closed</span>'
@@ -251,7 +388,7 @@ def build_static_job_page(j, related_jobs=None):
         'hiringOrganization': {
             '@type': 'Organization',
             'name': j.get('org'),
-            'sameAs': j.get('officialUrl', 'https://freejobdekho.in/')
+            'sameAs': raw_official_url
         },
         'jobLocation': {
             '@type': 'Place',
@@ -276,7 +413,7 @@ def build_static_job_page(j, related_jobs=None):
     faq_items = [
         (
             f"What is the last date to apply for {j.get('title', 'this recruitment')}?",
-            f"The application/last date is {j.get('lastDate', 'as per official notification')}. Candidates should submit forms before the deadline on {j.get('officialUrl', 'the official portal')}."
+            f"The application/last date is {j.get('lastDate', 'as per official notification')}. Candidates should submit forms before the deadline on {raw_official_url}."
         ),
         (
             f"What is the required qualification and age limit for {j.get('org', 'this post')}?",
@@ -879,60 +1016,186 @@ def detect_qualification(text):
         return "Graduate"
     return "Graduate"
 
-def extract_official_links(soup, fallback_url):
+def extract_official_links(soup, fallback_url="", title="", org="", category="latest-jobs"):
     """
-    Extracts 100% real, direct government & official board apply links, admit card links, results, and notification PDFs.
-    Zero dead links, zero competitor referral loops.
+    Extracts real, direct government & official board apply/admit/result links,
+    official notification PDFs, and board websites using candidate scoring.
+    Allows direct CDN notice PDFs as lower-priority fallback while blocking competitor HTML pages.
     """
-    apply_url, notif_url, official_url = None, None, None
+    if soup is None:
+        return (
+            _build_targeted_search_fallback(title, org, "apply"),
+            _build_targeted_search_fallback(title, org, "pdf"),
+            _build_targeted_search_fallback(title, org, "official"),
+        )
+
+    candidates = []
+    seen_pairs = set()
+
+    def add_candidate(ctx_text, anchor_text, href):
+        href = (href or '').strip()
+        if not href.startswith('http'):
+            return
+        low_href = href.lower()
+        if any(b in low_href for b in LINK_NOISE_DOMAINS):
+            return
+        a_low = (anchor_text or '').strip().lower()
+        c_low = (ctx_text or '').strip().lower()
+        if any(n in a_low for n in ('join telegram', 'join whatsapp', 'download app', 'android app', 'ios app', 'watch video', 'hindi video', 'latest government jobs', 'view latest job', 'view all', 'latest notifications', 'pdf to word', 'image to pdf', 'word to pdf', 'excel to pdf')):
+            return
+        if _is_competitor_host(href) and not _is_direct_doc_url(href):
+            return
+        key = (href, c_low[:100])
+        if key not in seen_pairs:
+            seen_pairs.add(key)
+            candidates.append((c_low, a_low, href))
+
     for tr in soup.find_all('tr'):
-        row_text = tr.get_text(' ', strip=True).lower()
-        a_tags = tr.find_all('a')
-        for a in a_tags:
-            href = a.get('href', '').strip()
-            if not href.startswith('http') or any(b in href for b in ['telegram', 't.me', 'whatsapp', 'facebook', 'instagram', 'youtube', 'twitter', 'x.com', 'play.google']):
-                continue
-            # Apply / Admit Card / Result / Answer Key direct link
-            if any(k in row_text for k in ['apply online', 'online apply', 'registration', 'login to apply', 'click here to apply', 'download admit card', 'admit card', 'hall ticket', 'exam city', 'city slip', 'physical test', 'download result', 'check result', 'score card', 'scorecard', 'download answer key', 'answer key']):
-                if not apply_url:
-                    apply_url = href
-            elif any(k in row_text for k in ['download notification', 'notification pdf', 'official notification', 'advertisement', 'detailed notification', 'notice pdf', 'download notice', 'merit list', 'cutoff']):
-                if not notif_url:
-                    notif_url = href
-            elif any(k in row_text for k in ['official website', 'board website', 'official portal', 'portal link']):
-                if not official_url:
-                    official_url = href
+        row_text = tr.get_text(' ', strip=True)
+        for a in tr.find_all('a'):
+            add_candidate(row_text, a.get_text(' ', strip=True), a.get('href', ''))
 
-    # Strategy 2: Direct anchor text fallback
-    if not apply_url or not notif_url:
-        for a in soup.find_all('a'):
-            href = a.get('href', '').strip()
-            text = a.get_text(' ', strip=True).lower()
-            if not href.startswith('http') or any(b in href for b in ['telegram', 't.me', 'whatsapp', 'facebook', 'instagram', 'youtube', 'twitter', 'x.com']):
-                continue
-            if not apply_url and any(k in text for k in ['apply online', 'click here to apply', 'registration link', 'download admit card', 'hall ticket', 'download result', 'answer key']):
-                apply_url = href
-            elif not notif_url and any(k in text for k in ['download notification', 'notification pdf', 'official notification', 'notice pdf']):
-                notif_url = href
-            elif not official_url and any(k in text for k in ['official website', 'board website', 'portal']):
-                official_url = href
+    for block in soup.find_all(['p', 'li']):
+        b_text = block.get_text(' ', strip=True)
+        for a in block.find_all('a'):
+            add_candidate(b_text, a.get_text(' ', strip=True), a.get('href', ''))
 
-    # Sanitize fallbacks to ensure links never point back to competitor domains or self-loop
-    competitors = ['sarkariresult.com', 'fastjobsearchers.com', 'freejobalert.com', 'rojgarresult.com', 'freejobdekho.in']
-    if not apply_url or any(c in apply_url for c in competitors):
-        apply_url = official_url if (official_url and not any(c in official_url for c in competitors)) else None
-    if not notif_url or any(c in notif_url for c in competitors):
-        notif_url = official_url if (official_url and not any(c in official_url for c in competitors)) else None
+    for a in soup.find_all('a'):
+        at = a.get_text(' ', strip=True)
+        add_candidate(at, at, a.get('href', ''))
 
-    # Fallback to official search if still empty or competitor
-    if not apply_url:
-        apply_url = "https://www.google.com/search?q=" + urllib.parse.quote_plus("official recruitment notification portal")
-    if not notif_url:
-        notif_url = apply_url
-    if not official_url or any(c in official_url for c in competitors):
-        official_url = apply_url
+    apply_scored = []
+    notif_scored = []
+    official_scored = []
 
-    return apply_url, notif_url, official_url
+    notif_kws = [
+        'download notification', 'notification pdf', 'official notification',
+        'check official notification', 'view official examination notification',
+        'view official advertisement', 'view official vacancy page',
+        'official advertisement', 'detailed notification', 'advertisement',
+        'advt', 'notice pdf', 'download notice', 'official notice',
+        'official pdf', 'recruitment notification', 'recruitment notice',
+        'information brochure', 'brochure', 'short notification', 'short notice',
+        'date extended', 'corrigendum', 'application format', 'exam notice',
+        'exam calendar', 'merit list', 'cutoff', 'cut off', 'cut-off'
+    ]
+    official_kws = [
+        'official website', 'board website', 'official portal', 'portal link',
+        'careers website', 'recruitment portal', 'recruitment updates', 'visit official website'
+    ]
+
+    for c_low, a_low, href in candidates:
+        doc = _is_direct_doc_url(href)
+        is_comp = _is_competitor_host(href)
+        is_gov = _is_govt_or_official_domain(href)
+        ctx = f"{c_low} {a_low}"
+        low_href = href.lower()
+
+        if any(skip in ctx for skip in ('sbi collect', 'pay exam fee', 'fee payment', 'how to check', 'how to fill', 'hindi video')):
+            continue
+
+        # 1. Score Apply / Main Action
+        a_score = 0
+        if not is_comp:
+            if category == 'admit-card':
+                if any(k in ctx for k in ('download admit card', 'admit card', 'hall ticket', 'call letter', 'exam city', 'city slip', 'city intimation', 'exam schedule', 'exam date', 'pet/pst', 'skill test', 'interview letter')):
+                    a_score = 100
+                    if 'admit card' in ctx or 'hall ticket' in ctx:
+                        a_score += 20
+            elif category == 'results':
+                if any(k in ctx for k in ('download result', 'check result', 'score card', 'scorecard', 'final result', 'merit list', 'selection list', 'cutoff', 'cut off', 'cut-off')):
+                    a_score = 100
+            elif category == 'answer-key':
+                if any(k in ctx for k in ('download answer key', 'answer key', 'objection', 'response sheet')):
+                    a_score = 100
+            else:
+                if any(k in ctx for k in ('apply online', 'online apply', 'apply link', 'click here to apply', 'online application portal', 'registration', 'register yourself', 'otr', 'application form', 'walk-in details', 'walk-in')):
+                    a_score = 100
+                elif 'apply' in ctx and 'offline' not in ctx and 'notice' not in ctx:
+                    a_score = 70
+
+            if a_score > 0:
+                if not doc:
+                    a_score += 40
+                if 'apply online' in ctx or 'click here to apply' in ctx:
+                    a_score += 25
+                if any(w in ctx for w in ('correction', 'edit form', 'reprint', 're-print', 'forgot')):
+                    a_score -= 40
+                if is_gov:
+                    a_score += 15
+                apply_scored.append((a_score, href))
+
+        # 2. Score Notification PDF / Notice
+        n_score = 0
+        matched_notif_kw = any(k in ctx for k in notif_kws)
+        if matched_notif_kw:
+            n_score = 70
+        elif doc and 'syllabus' not in ctx and 'syllabus' not in low_href and not is_comp:
+            n_score = 55
+
+        if n_score > 0:
+            if doc:
+                n_score += 80
+            if '.pdf' in low_href:
+                n_score += 30
+            if not is_comp:
+                n_score += 60
+            if is_gov:
+                n_score += 20
+            if any(k in ctx for k in ('detailed', 'official notification', 'official advertisement', 'download notification', 'notification pdf')):
+                n_score += 15
+            if 'short' in ctx:
+                n_score -= 10
+            if 'syllabus' in ctx or 'syllabus' in low_href:
+                n_score -= 80
+            notif_scored.append((n_score, href))
+
+        # 3. Score Official Website
+        if not is_comp and not doc:
+            o_score = 0
+            if any(k in ctx for k in official_kws):
+                o_score = 100
+            elif is_gov and len(urllib.parse.urlparse(href).path.strip('/')) <= 25:
+                o_score = 50
+            if o_score > 0:
+                if is_gov:
+                    o_score += 20
+                official_scored.append((o_score, href))
+
+    best_apply = max(apply_scored, key=lambda x: x[0])[1] if apply_scored else None
+    best_notif = max(notif_scored, key=lambda x: x[0])[1] if notif_scored else None
+    best_official = max(official_scored, key=lambda x: x[0])[1] if official_scored else None
+
+    if not best_official:
+        best_official = (
+            _derive_portal_home(best_apply)
+            or _derive_portal_home(best_notif)
+            or (best_apply if (best_apply and not _is_competitor_host(best_apply) and not _is_direct_doc_url(best_apply)) else None)
+        )
+
+    if not best_apply:
+        if best_official:
+            best_apply = best_official
+        elif best_notif and not _is_competitor_host(best_notif):
+            best_apply = _derive_portal_home(best_notif) or best_notif
+        else:
+            best_apply = _build_targeted_search_fallback(title, org, "apply")
+
+    if not best_notif:
+        if best_official and 'google.com/search' not in best_official:
+            best_notif = best_official
+        elif best_apply and 'google.com/search' not in best_apply:
+            best_notif = best_apply
+        else:
+            best_notif = _build_targeted_search_fallback(title, org, "pdf")
+
+    if not best_official or _is_competitor_host(best_official):
+        if 'google.com/search' not in best_apply and not _is_competitor_host(best_apply):
+            best_official = _derive_portal_home(best_apply) or best_apply
+        else:
+            best_official = _build_targeted_search_fallback(title, org, "official")
+
+    return best_apply, best_notif, best_official
 
 def parse_date_to_comparable(date_str):
     if not date_str:
@@ -1282,11 +1545,11 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
                         start_date, last_date = extract_dates_from_page_text(page_text)
-                        apply_url, notif_url, official_url = extract_official_links(d_soup, link)
+                        org_name = title.split()[0] if title else "Govt Board"
+                        apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
                         qual = detect_qualification(page_text[:2000])
-                        org_name = title.split()[0] if title else "Govt Board"
 
                         job_item = {
                             "id": slug,
@@ -1364,11 +1627,11 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
                         start_date, last_date = extract_dates_from_page_text(page_text)
-                        apply_url, notif_url, official_url = extract_official_links(d_soup, link)
+                        org_name = title.split()[0] if title else "Govt Board"
+                        apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
                         qual = detect_qualification(page_text[:2000])
-                        org_name = title.split()[0] if title else "Govt Board"
 
                         job_item = {
                             "id": slug,
@@ -1414,6 +1677,9 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
         "https://www.freejobalert.com/bihar-government-jobs/"
     ]
 
+    heal_budget = 6
+    healed_count = 0
+
     for url in urls:
         print(f"[Source 3 - FreeJobAlert] Scanning {url}...")
         try:
@@ -1429,6 +1695,8 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                         title_raw = ""
                         qual_text = ""
                         vac_raw = ""
+                        title_cell = None
+                        act_cell = None
 
                         for td in tds:
                             label = td.get('data-label', '').lower()
@@ -1442,10 +1710,13 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                             elif 'job title' in label or 'kar-c-title' in classes or 'latceb' in classes:
                                 desk = td.find('span', class_='kar-t-desk')
                                 title_raw = desk.get_text(strip=True) if desk else td.get_text(strip=True)
+                                title_cell = td
                             elif 'vacancies' in label or 'kar-c-vac' in classes:
                                 vac_raw = td.get_text(strip=True)
                             elif 'qualification' in label or 'kar-c-qual' in classes or 'latcqb' in classes:
                                 qual_text = td.get_text(strip=True)
+                            elif 'notification' in label or 'kar-c-act' in classes or 'latcmb' in classes:
+                                act_cell = td
 
                         # Fallback for standard 6+ col tables
                         if not post_date_raw and len(tds) >= 6:
@@ -1476,27 +1747,60 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                         if not slug:
                             continue
 
-                        # Update existing jobs if dates were missing or extended
+                        # Locate FJA detail page link across title cell, action cell, or any cell in the row
+                        detail_link = ""
+                        for candidate_cell in (title_cell, act_cell, tds[2], tds[-1]):
+                            if candidate_cell:
+                                a_tag = candidate_cell.find('a', href=True)
+                                if a_tag and a_tag['href'].strip().startswith('http'):
+                                    detail_link = a_tag['href'].strip()
+                                    break
+                        if not detail_link:
+                            for a_tag in tr.find_all('a', href=True):
+                                h = a_tag['href'].strip()
+                                if h.startswith('http') and ('freejobalert.com/articles/' in h or 'freejobalert.com/' in h):
+                                    detail_link = h
+                                    break
+
+                        # Update existing jobs if dates were missing/extended OR heal broken URLs
                         if slug in existing_ids:
                             if existing_by_id and slug in existing_by_id:
-                                apply_job_updates(existing_by_id[slug], post_date, last_date, vacancies)
+                                ex_job = existing_by_id[slug]
+                                apply_job_updates(ex_job, post_date, last_date, vacancies)
+                                if healed_count < heal_budget and detail_link and url_needs_repair(ex_job):
+                                    try:
+                                        time.sleep(0.8)
+                                        d_req = urllib.request.Request(detail_link, headers={'User-Agent': USER_AGENT})
+                                        with urllib.request.urlopen(d_req, timeout=12) as d_resp:
+                                            d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                                            na, nn, no = extract_official_links(d_soup, detail_link, title=title, org=org, category=ex_job.get('category', 'latest-jobs'))
+                                            ex_job['applyUrl'] = na
+                                            ex_job['notificationUrl'] = nn
+                                            ex_job['officialUrl'] = no
+                                            healed_count += 1
+                                            print(f"[Source 3 Link Healed] {title} -> {na} | {nn}")
+                                    except Exception:
+                                        pass
                             continue
 
-                        link_tag = tds[2].find('a')
-                        detail_link = link_tag['href'] if link_tag and link_tag.get('href') else "https://freejobdekho.in/"
-
-                        apply_url = detail_link
-                        notif_url = detail_link
-                        official_url = detail_link
-                        if detail_link.startswith('http') and 'freejobalert.com' in detail_link:
-                            try:
-                                time.sleep(1)
-                                d_req = urllib.request.Request(detail_link, headers={'User-Agent': USER_AGENT})
-                                with urllib.request.urlopen(d_req, timeout=10) as d_resp:
-                                    d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
-                                    apply_url, notif_url, official_url = extract_official_links(d_soup, detail_link)
-                            except Exception:
-                                pass
+                        apply_url, notif_url, official_url = (
+                            _build_targeted_search_fallback(title, org, "apply"),
+                            _build_targeted_search_fallback(title, org, "pdf"),
+                            _build_targeted_search_fallback(title, org, "official"),
+                        )
+                        if detail_link and 'freejobalert.com' in detail_link:
+                            for attempt in range(2):
+                                try:
+                                    time.sleep(0.8 if attempt == 0 else 1.5)
+                                    d_req = urllib.request.Request(detail_link, headers={'User-Agent': USER_AGENT})
+                                    with urllib.request.urlopen(d_req, timeout=12) as d_resp:
+                                        d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
+                                        apply_url, notif_url, official_url = extract_official_links(
+                                            d_soup, detail_link, title=title, org=org, category="latest-jobs"
+                                        )
+                                        break
+                                except Exception:
+                                    continue
 
                         st, dist = detect_state_and_district(title, org, qual_text)
                         if 'odisha' in url:
@@ -1579,20 +1883,26 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                 try:
                     time.sleep(1)
                     d_req = urllib.request.Request(link, headers={'User-Agent': USER_AGENT})
-                    apply_url, notif_url, official_url = link, link, link
+                    org_name = title.split()[0] if title else "Govt Board"
+                    apply_url, notif_url, official_url = (
+                        _build_targeted_search_fallback(title, org_name, "apply"),
+                        _build_targeted_search_fallback(title, org_name, "pdf"),
+                        _build_targeted_search_fallback(title, org_name, "official"),
+                    )
                     start_date, last_date = "Check Notification", "Check Notification"
                     try:
                         with urllib.request.urlopen(d_req, timeout=10) as d_resp:
                             d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
                             page_text = d_soup.get_text(" ", strip=True)
                             start_date, last_date = extract_dates_from_page_text(page_text)
-                            apply_url, notif_url, official_url = extract_official_links(d_soup, link)
+                            apply_url, notif_url, official_url = extract_official_links(
+                                d_soup, link, title=title, org=org_name, category=cat
+                            )
                     except Exception:
                         pass
 
                     st, dist = detect_state_and_district(title, "", "")
                     qual = detect_qualification(title)
-                    org_name = title.split()[0] if title else "Govt Board"
 
                     job_item = {
                         "id": slug,

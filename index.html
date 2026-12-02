@@ -2863,8 +2863,25 @@
 
       const applyBtn = document.getElementById('dlgApplyBtn');
       const notifBtn = document.getElementById('dlgNotifBtn');
-      applyBtn.href = job.applyUrl || job.apply_url || job.officialUrl || '#';
-      notifBtn.href = job.notificationUrl || job.pdf_url || job.applyUrl || job.officialUrl || '#';
+      const isBadUrl = (u) => {
+        if (!u) return true;
+        const s = String(u).trim();
+        const low = s.toLowerCase();
+        return s === '#' || !low.startsWith('http') || low.includes('freejobdekho.in') || low.includes('google.com/search?q=official+recruitment+notification+portal');
+      };
+      const isDirectDocUrl = (u) => {
+        const low = String(u || '').toLowerCase();
+        return low.includes('.pdf') || low.includes('viewpdf') || low.includes('viewnotice') || low.includes('view_enclosure') || low.includes('advertisement') || low.includes('notice') || low.includes('drive.google.com/file');
+      };
+      const qBase = `${(job.org && !String(job.title || '').toLowerCase().includes(String(job.org).toLowerCase())) ? job.org + ' ' : ''}${job.title || ''}`.trim() || 'Sarkari Govt Job';
+      const fallbackApply = `https://www.google.com/search?q=${encodeURIComponent(qBase + ' official apply online portal')}`;
+      const fallbackPdf = `https://www.google.com/search?q=${encodeURIComponent(qBase + ' official notification pdf')}`;
+
+      const safeApply = [job.applyUrl, job.apply_url, job.officialUrl].find(u => !isBadUrl(u));
+      const safeNotif = [job.notificationUrl, job.pdf_url, job.officialUrl, safeApply].find(u => !isBadUrl(u));
+
+      applyBtn.href = safeApply || fallbackApply;
+      notifBtn.href = safeNotif || fallbackPdf;
 
       if (job.category === 'admit-card') {
         applyBtn.innerHTML = '🎫 Download Admit Card Direct Link';
@@ -2881,11 +2898,11 @@
       } else if (isJobClosed(job)) {
         applyBtn.innerHTML = '🔒 Date Closed (Official Portal Archive)';
         applyBtn.style.background = '#475569';
-        notifBtn.innerHTML = '📄 View Official Notification PDF';
+        notifBtn.innerHTML = isDirectDocUrl(notifBtn.href) ? '📄 View Official Notification PDF' : '📄 Official Portal / Notice';
       } else {
         applyBtn.innerHTML = '🚀 Apply Online Direct Link';
         applyBtn.style.background = '#dc2626';
-        notifBtn.innerHTML = '📄 Download Official PDF Notification';
+        notifBtn.innerHTML = isDirectDocUrl(notifBtn.href) ? '📄 Download Official PDF Notification' : '📄 Official Notification / Portal';
       }
 
       const jobUrl = `https://freejobdekho.in/?job=${encodeURIComponent(job.id)}`;
