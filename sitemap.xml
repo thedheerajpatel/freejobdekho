@@ -31,6 +31,132 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freejobdekho.in/hub/latest-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/admit-card.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/results.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/answer-key.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/central-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/ssc-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/railway-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/upsc-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/bank-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/police-defence-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/teaching-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/10th-pass-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/12th-pass-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/iti-diploma-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/graduate-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/up-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/bihar-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/odisha-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/rajasthan-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/mp-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://freejobdekho.in/hub/delhi-govt-jobs.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://freejobdekho.in/job/upessc-up-lecturer-pgt-recruitment-2026.html</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
@@ -147,8 +273,8 @@
   <url>
     <loc>https://freejobdekho.in/job/htet-2026-application-form.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/nta-invigilator--1-posts.html</loc>
@@ -507,8 +633,8 @@
   <url>
     <loc>https://freejobdekho.in/job/up-special-tet-exam.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/army-agniveer-2026.html</loc>
@@ -621,14 +747,14 @@
   <url>
     <loc>https://freejobdekho.in/job/gate-2027.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/lic-golden-jubilee-scholarship-2026.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/cbse-group-a-b-c-recruitment-2025.html</loc>
@@ -711,8 +837,8 @@
   <url>
     <loc>https://freejobdekho.in/job/nta-shrestha-nets-admission-2027.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/nvs-class-6th-admissions.html</loc>
@@ -723,8 +849,8 @@
   <url>
     <loc>https://freejobdekho.in/job/nsp-national-scholarship.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ib-multi-tasking-staff-mts-general-recruitment-2025.html</loc>
@@ -795,8 +921,8 @@
   <url>
     <loc>https://freejobdekho.in/job/nta-all-india-sainik-school-aissee-2027.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/up-polytechnic-jeecup-2027.html</loc>
@@ -813,8 +939,8 @@
   <url>
     <loc>https://freejobdekho.in/job/nta-niftee-admission-2027.html</loc>
     <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/cmat-2027.html</loc>
@@ -921,14 +1047,14 @@
   <url>
     <loc>https://freejobdekho.in/job/india-post-artisan-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/iim-shillong-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/nhpc-trainee-engineers-2026.html</loc>
@@ -945,14 +1071,14 @@
   <url>
     <loc>https://freejobdekho.in/job/ssc-head-constable-ministerial-hcm-2025.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bihar-board-dummy-registration-card-2027.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/rrb-alp-vacancy-2025-apply-online.html</loc>
@@ -1095,8 +1221,8 @@
   <url>
     <loc>https://freejobdekho.in/job/jssc-jharkhand-kakshpal-vacancy-jkce-2025.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/rlbcau-vacancy-2026---82-professor-associate-.html</loc>
@@ -1185,14 +1311,14 @@
   <url>
     <loc>https://freejobdekho.in/job/upsssc-lower-pcs-inter-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/centraln-railway-rrc-apprentices-nov26.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ipa-je-2026.html</loc>
@@ -1209,8 +1335,8 @@
   <url>
     <loc>https://freejobdekho.in/job/rpsc-si-telecom-vacancy.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/mppsc-state-service-exam-sse-2025.html</loc>
@@ -1569,8 +1695,8 @@
   <url>
     <loc>https://freejobdekho.in/job/bpsc-boiler-inspector-vacancy-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/upsssc-excise-constable-abkari-sipahi-recruitment-2026.html</loc>
@@ -1641,8 +1767,8 @@
   <url>
     <loc>https://freejobdekho.in/job/hssc-group-d-cet-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/rpsc-apo-admit-card-2026.html</loc>
@@ -1689,8 +1815,8 @@
   <url>
     <loc>https://freejobdekho.in/job/icar-crri-vacancy-2026---2-young-professional.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/kgbv-maharajganj-vacancy-2026---96-principal-.html</loc>
@@ -1713,8 +1839,8 @@
   <url>
     <loc>https://freejobdekho.in/job/hssc-cet-group-c-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/hssc-cet-stenographer-2026.html</loc>
@@ -1749,8 +1875,8 @@
   <url>
     <loc>https://freejobdekho.in/job/iiser-berhampur-vacancy-2026---1-pdrf-posts.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/icar-crri-vacancy-2026---1-senior-medical-off.html</loc>
@@ -1815,8 +1941,8 @@
   <url>
     <loc>https://freejobdekho.in/job/upessc-up-tgt-07-2026.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/upsssc-fhw-11-exam-2024.html</loc>
@@ -1857,8 +1983,8 @@
   <url>
     <loc>https://freejobdekho.in/job/aiims-bhubaneswar-vacancy-2026---2-junior-con.html</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bric-ils-vacancy-2026---1-accountant-posts.html</loc>
@@ -1899,14 +2025,14 @@
   <url>
     <loc>https://freejobdekho.in/job/bpssc-bihar-havildar-clerk-vacancy-2026.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bpssc-bihar-havildar-instructor-vacancy-2026.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/iiser-berhampur-vacancy-2026---1-operator-pos.html</loc>
@@ -2115,8 +2241,8 @@
   <url>
     <loc>https://freejobdekho.in/job/iffco-phulpur-trainee-post-2026.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/jmi-non-teaching-2026.html</loc>
@@ -2139,8 +2265,8 @@
   <url>
     <loc>https://freejobdekho.in/job/bihar-police-driver-constable-vacancy-2025.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/dsssb-je-elect-mts-06-2026.html</loc>
@@ -2151,8 +2277,8 @@
   <url>
     <loc>https://freejobdekho.in/job/aees-teaching-various-post-nov26.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/uppsc-civil-judge-pcs-j-nov-26.html</loc>
@@ -2403,14 +2529,14 @@
   <url>
     <loc>https://freejobdekho.in/job/bpssc-bihar-police-si-vacancy-advt-05-2025.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bpsc-project-manager-vacancy-2025.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/dic-senior-developer--team-lead--1-posts.html</loc>
@@ -2451,8 +2577,8 @@
   <url>
     <loc>https://freejobdekho.in/job/gsvm-vacancy-2026---135-senior-resident-non-p.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bpsc-vacancy-2026---935-assistant-education-d.html</loc>
@@ -2607,8 +2733,8 @@
   <url>
     <loc>https://freejobdekho.in/job/icar-crri-icar-crri-vacancy-2026---2-young-pr.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ouat-ouat-vacancy-2026---10-assistant-profess.html</loc>
@@ -2673,8 +2799,8 @@
   <url>
     <loc>https://freejobdekho.in/job/bu-bu-vacancy-2026---2-junior-research-fellow.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bric-ils-bric-ils-vacancy-2026---1-accountant.html</loc>
@@ -2919,8 +3045,8 @@
   <url>
     <loc>https://freejobdekho.in/job/haryana-htet-dec2026.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/uptet-10-2026-feb27exam.html</loc>
@@ -3153,8 +3279,8 @@
   <url>
     <loc>https://freejobdekho.in/job/delhi-dsssb-various-post-adv-no-04-2026.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ssc-sub-inspector-cpo-si-2025.html</loc>
@@ -3177,8 +3303,8 @@
   <url>
     <loc>https://freejobdekho.in/job/upsc-engineering-serice-exam-ese-2027.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/cbse-date-sheet-class-10th-12th.html</loc>
@@ -3195,8 +3321,8 @@
   <url>
     <loc>https://freejobdekho.in/job/apeda-director-secretary--more--7-posts.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/moefcc-adgf-ddgf-and-more--81-posts.html</loc>
@@ -3309,8 +3435,8 @@
   <url>
     <loc>https://freejobdekho.in/job/sai-high-performance-coach--17-posts.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/district-programme-officer-sambhal-district-p.html</loc>
@@ -3363,8 +3489,8 @@
   <url>
     <loc>https://freejobdekho.in/job/isro-sac-graduate-apprentice-technician-appre.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bsf-sub-inspector-gd--1167-posts.html</loc>
@@ -3411,8 +3537,8 @@
   <url>
     <loc>https://freejobdekho.in/job/rrb-je-apply-online.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ssc-cpo-si-recruitment-2026.html</loc>
@@ -3459,8 +3585,8 @@
   <url>
     <loc>https://freejobdekho.in/job/railway-rrb-ntpc-under-graduate-2026.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bsf-tradesman-admit-card-2026.html</loc>
@@ -3489,8 +3615,8 @@
   <url>
     <loc>https://freejobdekho.in/job/wcl-clerk-junior-deo-and-more--514-posts.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/pmi-new-york-clerktypist--1-posts.html</loc>
@@ -3513,8 +3639,8 @@
   <url>
     <loc>https://freejobdekho.in/job/railway-rrb-ntpc-graduate-level-06-2026.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ssc-cpo-si-in-delhi-police-capf-2025.html</loc>
@@ -3585,8 +3711,8 @@
   <url>
     <loc>https://freejobdekho.in/job/rssb-jamadar-grade-2-recruitment-2025.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/crpf-specialist-medical-officer-surgeon--19-p.html</loc>
@@ -3597,14 +3723,14 @@
   <url>
     <loc>https://freejobdekho.in/job/rrc-central-railway-act-apprentice--2861-post.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/gbpnihe-nursing-assistant-pharmacist--1-posts.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/rrb-group-d-2026.html</loc>
@@ -3675,8 +3801,8 @@
   <url>
     <loc>https://freejobdekho.in/job/ssc-chsl-june-2025.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/upessc-up-assistant-teacher-vacancy-2026.html</loc>
@@ -3897,8 +4023,8 @@
   <url>
     <loc>https://freejobdekho.in/job/rrb-ntpc-graduate-recruitment-2026.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ugc-net-admit-card-december-2026.html</loc>
@@ -3993,8 +4119,8 @@
   <url>
     <loc>https://freejobdekho.in/job/upessc-up-special-tet-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/join-indian-army-agniveer-2026.html</loc>
@@ -4047,8 +4173,8 @@
   <url>
     <loc>https://freejobdekho.in/job/up-ecce-educator-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/up-tet-feb-2027.html</loc>
@@ -4095,20 +4221,20 @@
   <url>
     <loc>https://freejobdekho.in/job/upessc-up-tgt-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/hcl-apprentice-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/nta-jee-mains-2027-session-1.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ibps-rrb.html</loc>
@@ -4137,8 +4263,8 @@
   <url>
     <loc>https://freejobdekho.in/job/gbpnihe-field-assistant--1-posts.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/precizioniq-research-assistant-in-metabolomic.html</loc>
@@ -4155,14 +4281,14 @@
   <url>
     <loc>https://freejobdekho.in/job/uppsc-ro-aro-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/up-scholarship-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/rtps-bihar.html</loc>
@@ -4173,8 +4299,8 @@
   <url>
     <loc>https://freejobdekho.in/job/nsp-scholarship-portal-2026-27.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bric-cdfd-junior-managerial-assistant-adminis.html</loc>
@@ -4275,8 +4401,8 @@
   <url>
     <loc>https://freejobdekho.in/job/ssc-delhi-police-hc-ministerial-2025.html</loc>
     <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/afcathtml.html</loc>
@@ -4287,14 +4413,14 @@
   <url>
     <loc>https://freejobdekho.in/job/rrb-station-master-recruitment-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/supreme-court-of-india-junior-court-attendant-recruitment-2026.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bsf-hcm-result-2026.html</loc>
@@ -4311,8 +4437,8 @@
   <url>
     <loc>https://freejobdekho.in/job/upsssc-lower-pcs-26-exam-oct26.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/ctet-september-2026.html</loc>
@@ -4323,8 +4449,8 @@
   <url>
     <loc>https://freejobdekho.in/job/pms-online-bihar-post-matric-scholarship-2026-27.html</loc>
     <lastmod>2026-11-29</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/bpsc-aedo-recruitment-2026.html</loc>

@@ -19,9 +19,12 @@ from datetime import datetime, date
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOBS_DATA_FILE = os.path.join(BASE_DIR, 'jobs-data.json')
+JOBS_INDEX_FILE = os.path.join(BASE_DIR, 'jobs-index.json')
 HEALTH_FILE = os.path.join(BASE_DIR, 'health-report.json')
 SITEMAP_FILE = os.path.join(BASE_DIR, 'sitemap.xml')
 STATIC_JOB_DIR = os.path.join(BASE_DIR, 'job')
+STATIC_HUB_DIR = os.path.join(BASE_DIR, 'hub')
+INDEX_HTML_FILE = os.path.join(BASE_DIR, 'index.html')
 
 # Secrets & Environment
 TELEGRAM_BOT_TOKEN = os.environ.get('TELEGRAM_BOT_TOKEN')
@@ -123,8 +126,52 @@ def save_jobs(jobs):
     with open(JOBS_DATA_FILE, 'w', encoding='utf-8') as f:
         json.dump(jobs, f, indent=2, ensure_ascii=False)
     print(f"[Success] Saved {len(jobs)} jobs to {JOBS_DATA_FILE}")
+    generate_jobs_index(jobs)
     generate_all_static_job_pages(jobs)
-    generate_sitemap(jobs)
+    hub_specs = generate_static_hub_pages(jobs)
+    inject_home_ssr(jobs, hub_specs)
+    generate_sitemap(jobs, [h['slug'] for h in hub_specs])
+
+
+def _clean_slug(raw, max_len=65):
+    s = re.sub(r'\.(html?|php|aspx?|jsp)$', '', str(raw or '').strip().lower())
+    s = re.sub(r'\s+', '-', s)
+    s = re.sub(r'[^a-z0-9-]', '', s)
+    s = re.sub(r'-{2,}', '-', s).strip('-')
+    parts = s.split('-')
+    if len(parts) >= 2 and parts[0] == parts[1]:
+        s = '-'.join(parts[1:])
+    return s[:max_len].strip('-')
+
+
+def _infer_org_name(title, fallback='Govt Board'):
+    t = str(title or '').strip()
+    if not t:
+        return fallback
+    low = t.lower()
+    known_phrases = [
+        ('indian air force', 'Indian Air Force'),
+        ('indian navy', 'Indian Navy'),
+        ('indian army', 'Indian Army'),
+        ('indian coast guard', 'Indian Coast Guard'),
+        ('state bank of india', 'State Bank of India (SBI)'),
+        ('reserve bank of india', 'Reserve Bank of India (RBI)'),
+        ('union public service commission', 'UPSC'),
+        ('staff selection commission', 'SSC'),
+        ('supreme court', 'Supreme Court of India'),
+        ('high court', 'High Court'),
+        ('district court', 'District Court'),
+        ('assam rifles', 'Assam Rifles'),
+        ('india post', 'India Post'),
+        ('coal india', 'Coal India'),
+    ]
+    for phrase, label in known_phrases:
+        if phrase in low:
+            return label
+    first = t.split()[0]
+    if first.lower() in ('indian', 'govt', 'government', 'ministry', 'office', 'department', 'directorate') and len(t.split()) >= 2:
+        return ' '.join(t.split()[:2])
+    return first
 
 AMAZON_AFFILIATE_TAG = 'dheeraj141105-21'
 ADSENSE_PUBLISHER_ID = 'ca-pub-2002655494881412'
@@ -477,37 +524,73 @@ def build_static_job_page(j, related_jobs=None):
     wa_msg = urllib.parse.quote(f'🚨 *{title}* 🚨\n\n🏢 Dept: {org}\n👥 Vacancies: {vac}\n🎓 Qualification: {qual}\n📍 Location: {state}\n📅 Last Date: {last_date}\n\n👉 *View Details & Apply Direct:*\n{canonical}\n\n🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts!')
     tg_msg = urllib.parse.quote(f'🚨 *{title}* ({vac})\n\n🏢 {org} | 📍 {state}\n📅 Last Date: {last_date}\n\n👉 Direct Link:\n{canonical}')
 
-    schema_obj = {
-        '@context': 'https://schema.org/',
-        '@type': 'JobPosting',
-        'title': raw_title_str,
-        'description': brief_text,
-        'datePosted': _iso_date(j.get('postedAt')) or '2026-11-30',
-        'employmentType': 'FULL_TIME',
-        'hiringOrganization': {
-            '@type': 'Organization',
-            'name': j.get('org'),
-            'sameAs': raw_official_url
-        },
-        'jobLocation': {
-            '@type': 'Place',
-            'address': {
-                '@type': 'PostalAddress',
-                'addressRegion': j.get('state'),
-                'addressCountry': 'IN'
+    posted_iso = _iso_date(j.get('postedAt')) or '2026-11-30'
+    is_active_job_posting = (cat == 'latest-jobs' and not j.get('isExpired'))
+    if is_active_job_posting:
+        schema_obj = {
+            '@context': 'https://schema.org/',
+            '@type': 'JobPosting',
+            'identifier': {
+                '@type': 'PropertyValue',
+                'name': 'FreeJobDekho.in',
+                'value': slug
+            },
+            'title': raw_title_str,
+            'description': brief_text,
+            'datePosted': posted_iso,
+            'employmentType': 'FULL_TIME',
+            'hiringOrganization': {
+                '@type': 'Organization',
+                'name': j.get('org'),
+                'sameAs': raw_official_url
+            },
+            'jobLocation': {
+                '@type': 'Place',
+                'address': {
+                    '@type': 'PostalAddress',
+                    'addressRegion': j.get('state'),
+                    'addressCountry': 'IN'
+                }
             }
         }
-    }
-    valid_through_iso = _iso_date(j.get('lastDate'))
-    if valid_through_iso:
-        schema_obj['validThrough'] = valid_through_iso
-    if j.get('qualification'):
-        schema_obj['educationRequirements'] = {
-            '@type': 'EducationalOccupationalCredential',
-            'credentialCategory': j.get('qualification')
+        valid_through_iso = _iso_date(j.get('lastDate'))
+        if valid_through_iso:
+            schema_obj['validThrough'] = valid_through_iso
+        if j.get('qualification'):
+            schema_obj['educationRequirements'] = {
+                '@type': 'EducationalOccupationalCredential',
+                'credentialCategory': j.get('qualification')
+            }
+    else:
+        schema_obj = {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            'headline': raw_title_str,
+            'description': brief_text,
+            'datePublished': posted_iso,
+            'dateModified': datetime.now().strftime('%Y-%m-%d'),
+            'mainEntityOfPage': {'@type': 'WebPage', '@id': canonical},
+            'author': {'@type': 'Organization', 'name': 'FreeJobDekho.in'},
+            'publisher': {
+                '@type': 'Organization',
+                'name': 'FreeJobDekho.in',
+                'url': 'https://freejobdekho.in',
+                'logo': {'@type': 'ImageObject', 'url': 'https://freejobdekho.in/favicon-192.png'}
+            }
         }
     schema_json = json.dumps(schema_obj, indent=2)
     meta_desc = html.escape(_trim_desc(brief_text, 155))
+
+    hub_cat_slug = cat if cat in ('latest-jobs', 'admit-card', 'results', 'answer-key') else 'latest-jobs'
+    breadcrumb_schema_json = json.dumps({
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://freejobdekho.in/'},
+            {'@type': 'ListItem', 'position': 2, 'name': cat_badge, 'item': f'https://freejobdekho.in/hub/{hub_cat_slug}.html'},
+            {'@type': 'ListItem', 'position': 3, 'name': raw_title_str, 'item': canonical},
+        ]
+    }, indent=2)
 
     if cat == 'results':
         intro_h2 = f"{title} – Result PDF, Merit List &amp; Cut Off"
@@ -661,6 +744,9 @@ def build_static_job_page(j, related_jobs=None):
   </script>
   <script type="application/ld+json">
 {faq_schema_json}
+  </script>
+  <script type="application/ld+json">
+{breadcrumb_schema_json}
   </script>
 
   <style>
@@ -922,7 +1008,7 @@ def build_static_job_page(j, related_jobs=None):
 
   <div class="container">
     <div class="breadcrumb">
-      <a href="/">Home</a> &gt; <span>{cat_badge}</span> &gt; <span>{org}</span>
+      <a href="/">Home</a> &gt; <a href="/hub/{hub_cat_slug}.html">{cat_badge}</a> &gt; <span>{org}</span>
     </div>
 
     <div class="card">
@@ -1040,6 +1126,319 @@ def build_static_job_page(j, related_jobs=None):
 </body>
 </html>'''
 
+def generate_jobs_index(jobs):
+    """Write lightweight jobs-index.json for fast mobile homepage loading."""
+    index_fields = (
+        'id', 'title', 'org', 'category', 'jobType', 'state', 'district',
+        'vacancies', 'qualification', 'qualificationDetail',
+        'startDate', 'lastDate', 'postedAt', 'isHot', 'isExpired', 'status'
+    )
+    compact = [{k: j.get(k) for k in index_fields if k in j} for j in jobs]
+    with open(JOBS_INDEX_FILE, 'w', encoding='utf-8') as f:
+        json.dump(compact, f, ensure_ascii=False, separators=(',', ':'))
+    print(f"[Speed] Built compact {JOBS_INDEX_FILE} ({len(compact)} records, {os.path.getsize(JOBS_INDEX_FILE) // 1024} KB)")
+
+
+def _job_blob(j):
+    return f"{j.get('title','')} {j.get('org','')} {j.get('qualification','')} {j.get('jobType','')}".lower()
+
+
+def _hub_definitions():
+    return [
+        ('latest-jobs', 'Latest Sarkari Jobs 2026–2027', 'Latest Govt Jobs Online Form, Vacancies & Last Date',
+         lambda j: j.get('category') == 'latest-jobs' and not j.get('isExpired'), True),
+        ('admit-card', 'Sarkari Admit Card 2026', 'Official Hall Ticket, Exam Date & City Slip Direct Links',
+         lambda j: j.get('category') == 'admit-card', True),
+        ('results', 'Sarkari Exam Results 2026', 'Official Merit List, Scorecard & Category-Wise Cut Off PDF',
+         lambda j: j.get('category') == 'results', True),
+        ('answer-key', 'Official Answer Key 2026', 'Provisional Answer Key PDF, Response Sheet & Objection Links',
+         lambda j: j.get('category') == 'answer-key', True),
+        ('central-govt-jobs', 'Central Govt Jobs 2026–2027', 'All India Central Government Recruitment & UPSC/SSC/Defence Alerts',
+         lambda j: j.get('state') == 'All India' and not j.get('isExpired'), False),
+        ('ssc-jobs', 'SSC Jobs & Exam Updates 2026', 'SSC CGL, CHSL, MTS, GD Constable, CPO & Selection Post Alerts',
+         lambda j: 'ssc' in _job_blob(j), False),
+        ('railway-jobs', 'Railway RRB Jobs 2026', 'RRB NTPC, Group D, ALP, Technician & RPF Recruitment Updates',
+         lambda j: any(k in _job_blob(j) for k in ('railway', 'rrb', 'rrc', 'ntpc', 'alp', 'rpf')), False),
+        ('upsc-jobs', 'UPSC Recruitment & Exams 2026–2027', 'UPSC CSE, NDA, CDS, ESE & Specialist Officer Notifications',
+         lambda j: 'upsc' in _job_blob(j), False),
+        ('bank-jobs', 'Bank Jobs 2026 (IBPS / SBI / RBI)', 'IBPS PO/Clerk, SBI CBO/PO, RBI & SIDBI Recruitment Alerts',
+         lambda j: any(k in _job_blob(j) for k in ('bank', 'ibps', 'sbi', 'rbi', 'nabard', 'sidbi')), False),
+        ('police-defence-jobs', 'Police & Defence Jobs 2026', 'State Police Constable, SI, Army Agniveer, Navy, Air Force, BSF & CISF',
+         lambda j: any(k in _job_blob(j) for k in ('police', 'constable', 'bsf', 'crpf', 'cisf', 'ssb', 'agniveer', 'army', 'navy', 'air force', 'nda', 'cds', 'afcat', 'assam rifles')), False),
+        ('teaching-jobs', 'Teaching Govt Jobs 2026 (TET / TGT / PGT)', 'CTET, State TET, TGT, PGT, PRT, Professor & Lecturer Vacancies',
+         lambda j: any(k in _job_blob(j) for k in ('tet', 'ctet', 'stet', 'tgt', 'pgt', 'prt', 'teacher', 'teaching', 'professor', 'lecturer', 'kvs', 'nvs')), False),
+        ('10th-pass-govt-jobs', '10th Pass Govt Jobs 2026', 'Matric Pass Sarkari Naukri, Constable, Tradesman & MTS Vacancies',
+         lambda j: '10th' in _job_blob(j), False),
+        ('12th-pass-govt-jobs', '12th Pass Govt Jobs 2026', 'Intermediate (10+2) Sarkari Recruitment, CHSL, Defence & Clerk Alerts',
+         lambda j: '12th' in _job_blob(j), False),
+        ('iti-diploma-govt-jobs', 'ITI & Diploma Govt Jobs 2026', 'Technician, Junior Engineer (JE), Apprentice & Trade Recruitment',
+         lambda j: any(k in _job_blob(j) for k in ('iti', 'diploma', 'apprentice', 'polytechnic')), False),
+        ('graduate-govt-jobs', 'Graduate Govt Jobs 2026', 'Degree Holder Officer, Assistant, PSC & Bank Vacancies',
+         lambda j: 'graduate' in _job_blob(j), False),
+        ('up-govt-jobs', 'UP Govt Jobs 2026 (Uttar Pradesh)', 'UPPSC, UPSSSC, UP Police, UPESSC & District Vacancy Updates',
+         lambda j: j.get('state') == 'Uttar Pradesh', False),
+        ('bihar-govt-jobs', 'Bihar Govt Jobs 2026 (BPSC / BSSC)', 'BPSC, BPSSC, BSSC, Bihar Police & District Court Vacancies',
+         lambda j: j.get('state') == 'Bihar', False),
+        ('odisha-govt-jobs', 'Odisha Govt Jobs 2026 (OPSC / OSSC)', 'Odisha State Recruitment, OSSSC, OSSC & University Alerts',
+         lambda j: j.get('state') == 'Odisha', False),
+        ('rajasthan-govt-jobs', 'Rajasthan Govt Jobs 2026 (RPSC / RSSB)', 'RPSC, RSMSSB/RSSB, Rajasthan Police & State Exam Updates',
+         lambda j: j.get('state') == 'Rajasthan', False),
+        ('mp-govt-jobs', 'MP Govt Jobs 2026 (MPPSC / MPESB)', 'MPPSC, MP Vyapam / ESB & Madhya Pradesh Govt Recruitment',
+         lambda j: j.get('state') == 'Madhya Pradesh', False),
+        ('delhi-govt-jobs', 'Delhi Govt Jobs 2026 (DSSSB / Delhi)', 'DSSSB, Delhi Police, AIIMS Delhi & Central Ministry Vacancies',
+         lambda j: j.get('state') == 'Delhi', False),
+        ('haryana-govt-jobs', 'Haryana Govt Jobs 2026 (HSSC / HPSC)', 'HSSC CET, HPSC & Haryana District Vacancy Updates',
+         lambda j: j.get('state') == 'Haryana', False),
+        ('maharashtra-govt-jobs', 'Maharashtra Govt Jobs 2026 (MPSC)', 'MPSC, Maharashtra Police & State Recruitment Updates',
+         lambda j: j.get('state') == 'Maharashtra', False),
+        ('gujarat-govt-jobs', 'Gujarat Govt Jobs 2026 (GPSC / OJAS)', 'GPSC, GSSSB, Gujarat Police & OJAS Recruitment Alerts',
+         lambda j: j.get('state') == 'Gujarat', False),
+        ('west-bengal-govt-jobs', 'West Bengal Govt Jobs 2026 (WBPSC)', 'WBPSC, WB Police & West Bengal State Recruitment Updates',
+         lambda j: j.get('state') == 'West Bengal', False),
+    ]
+
+
+def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
+    canonical = f'https://freejobdekho.in/hub/{slug}.html'
+    today_iso = datetime.now().strftime('%Y-%m-%d')
+    seo_title = html.escape(f"{heading} – {len(matched_jobs)} Active Updates | FreeJobDekho.in")
+    meta_desc = html.escape(_trim_desc(
+        f"{heading}: Check {len(matched_jobs)} verified updates — {subheading}. Direct official apply links, PDF notifications, exam dates & results on FreeJobDekho.in.",
+        155
+    ))
+    h1_esc = html.escape(heading)
+    sub_esc = html.escape(subheading)
+
+    items_html = []
+    for j in matched_jobs[:120]:
+        jid = j.get('id', '')
+        if not jid:
+            continue
+        jt = html.escape(j.get('title', 'Sarkari Job'))
+        jo = html.escape(j.get('org', 'Govt'))
+        jv = html.escape(j.get('vacancies', 'Check Notice'))
+        js = html.escape(j.get('state', 'All India'))
+        jq = html.escape(j.get('qualification', 'Check Notice'))
+        jl = html.escape(j.get('lastDate', 'Check Notice'))
+        badge = 'Closed' if j.get('isExpired') else ('Admit Card' if j.get('category') == 'admit-card' else ('Result' if j.get('category') == 'results' else ('Answer Key' if j.get('category') == 'answer-key' else 'Active')))
+        items_html.append(
+            f'<a class="hub-card" href="/job/{urllib.parse.quote(jid)}.html">'
+            f'<div class="hub-card-top"><span class="hub-org">{jo}</span><span class="hub-status">{badge}</span></div>'
+            f'<h3>{jt}</h3>'
+            f'<div class="hub-meta"><span>👥 {jv}</span><span>📍 {js}</span><span>🎓 {jq}</span><span>📅 {jl}</span></div>'
+            f'</a>'
+        )
+
+    sibling_links = ''.join(
+        f'<a class="hub-chip{" active" if h["slug"] == slug else ""}" href="/hub/{h["slug"]}.html">{html.escape(h["short"])} ({h["count"]})</a>'
+        for h in all_hubs
+    )
+
+    collection_ld = json.dumps({
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        'name': heading,
+        'description': subheading,
+        'url': canonical,
+        'dateModified': today_iso,
+        'isPartOf': {'@type': 'WebSite', 'name': 'FreeJobDekho.in', 'url': 'https://freejobdekho.in/'},
+        'mainEntity': {
+            '@type': 'ItemList',
+            'numberOfItems': min(len(matched_jobs), 50),
+            'itemListElement': [
+                {'@type': 'ListItem', 'position': idx + 1, 'name': j.get('title', ''), 'url': f'https://freejobdekho.in/job/{urllib.parse.quote(j["id"])}.html'}
+                for idx, j in enumerate(matched_jobs[:50]) if j.get('id')
+            ]
+        }
+    }, indent=2)
+
+    breadcrumb_ld = json.dumps({
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://freejobdekho.in/'},
+            {'@type': 'ListItem', 'position': 2, 'name': heading, 'item': canonical},
+        ]
+    }, indent=2)
+
+    template = '''<!DOCTYPE html>
+<html lang="en" class="notranslate" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="google" content="notranslate">
+  <title>__SEO_TITLE__</title>
+  <meta name="description" content="__META_DESC__">
+  <link rel="canonical" href="__CANONICAL__">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <meta property="og:title" content="__SEO_TITLE__">
+  <meta property="og:description" content="__META_DESC__">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="__CANONICAL__">
+  <meta property="og:image" content="https://freejobdekho.in/assets/logo-horizontal.jpg">
+  <script async fetchpriority="low" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=__ADSENSE__" crossorigin="anonymous"></script>
+  <script type="application/ld+json">__COLLECTION_LD__</script>
+  <script type="application/ld+json">__BREADCRUMB_LD__</script>
+  <style>
+    :root { --primary:#1e40af; --accent:#dc2626; --bg:#f8fafc; --surface:#ffffff; --text:#0f172a; --muted:#64748b; --border:#e2e8f0; }
+    *{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55;}
+    header{background:var(--surface);border-bottom:1px solid var(--border);padding:12px 16px;position:sticky;top:0;z-index:50;}
+    .h-in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;}
+    .brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--text);font-weight:800;font-size:18px;}
+    .wrap{max-width:1100px;margin:20px auto;padding:0 16px;}
+    .crumb{font-size:12.5px;color:var(--muted);margin-bottom:12px;}
+    .crumb a{color:var(--primary);text-decoration:none;font-weight:600;}
+    .hero{background:linear-gradient(135deg,#1e3a8a,#2563eb);color:#fff;border-radius:12px;padding:22px 20px;margin-bottom:18px;}
+    .hero h1{font-size:clamp(20px,3.2vw,28px);font-weight:800;margin-bottom:6px;line-height:1.25;}
+    .hero p{font-size:14px;opacity:.93;}
+    .chips{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 20px;}
+    .hub-chip{font-size:12px;font-weight:700;padding:6px 11px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--text);text-decoration:none;}
+    .hub-chip.active,.hub-chip:hover{background:var(--primary);color:#fff;border-color:var(--primary);}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;}
+    .hub-card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s;}
+    .hub-card:hover{border-color:var(--primary);transform:translateY(-2px);}
+    .hub-card-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;}
+    .hub-org{font-size:11px;font-weight:800;color:var(--primary);background:rgba(30,64,175,.08);padding:2px 8px;border-radius:999px;}
+    .hub-status{font-size:11px;font-weight:700;color:#15803d;background:#dcfce7;padding:2px 8px;border-radius:999px;}
+    .hub-card h3{font-size:14.5px;font-weight:800;line-height:1.35;margin-bottom:8px;color:var(--text);}
+    .hub-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--muted);}
+    .cta-bar{margin-top:24px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;font-size:13px;}
+    footer{text-align:center;padding:26px 16px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--border);margin-top:36px;}
+    footer a{color:var(--primary);text-decoration:none;}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="h-in">
+      <a href="/" class="brand">
+        <img src="/assets/logo-badge-opt.png" alt="FreeJobDekho" width="34" height="34">
+        <span>FreeJobDekho<span style="color:var(--accent);">.in</span></span>
+      </a>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="font-size:12px;font-weight:800;color:#fff;background:#0284c7;padding:6px 11px;border-radius:6px;text-decoration:none;">Telegram Alerts</a>
+        <a href="/" style="font-size:12.5px;font-weight:700;color:var(--primary);padding:6px 11px;background:rgba(30,64,175,.08);border-radius:6px;text-decoration:none;">← All Jobs</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="crumb"><a href="/">Home</a> &gt; <span>__H1__</span></div>
+    <section class="hero">
+      <h1>__H1__</h1>
+      <p>__SUB__ • Total __COUNT__ verified listings (Updated __TODAY__)</p>
+    </section>
+    <h2 style="font-size:15px;font-weight:800;margin-bottom:8px;">Browse Govt Job Categories, States &amp; Qualifications</h2>
+    <nav class="chips" aria-label="Job Categories and Hubs">__SIBLINGS__</nav>
+    <h2 style="font-size:16px;font-weight:800;margin-bottom:12px;">__H1__ – Direct Official Links List</h2>
+    <div class="grid">__CARDS__</div>
+    <div class="cta-bar">
+      <span><strong>💡 Online Form Tools:</strong> Resize Photo (20-50KB), Signature (10-20KB) &amp; Compress PDF free.</span>
+      <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">Open AllToolBox.in ↗</a>
+    </div>
+  </main>
+  <footer>
+    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs.html">Latest Jobs</a> • <a href="/hub/admit-card.html">Admit Card</a> • <a href="/hub/results.html">Results</a> • <a href="/about.html">About</a> • <a href="/contact.html">Contact</a></p>
+  </footer>
+</body>
+</html>'''
+    return (
+        template
+        .replace('__SEO_TITLE__', seo_title)
+        .replace('__META_DESC__', meta_desc)
+        .replace('__CANONICAL__', canonical)
+        .replace('__ADSENSE__', ADSENSE_PUBLISHER_ID)
+        .replace('__COLLECTION_LD__', collection_ld)
+        .replace('__BREADCRUMB_LD__', breadcrumb_ld)
+        .replace('__H1__', h1_esc)
+        .replace('__SUB__', sub_esc)
+        .replace('__COUNT__', str(len(matched_jobs)))
+        .replace('__TODAY__', today_iso)
+        .replace('__SIBLINGS__', sibling_links)
+        .replace('__CARDS__', ''.join(items_html))
+    )
+
+
+def generate_static_hub_pages(jobs):
+    """Build crawlable static category, board, qualification, and state hub HTML pages."""
+    os.makedirs(STATIC_HUB_DIR, exist_ok=True)
+    raw_defs = _hub_definitions()
+    hub_entries = []
+    for slug, heading, subheading, pred, always_include in raw_defs:
+        matched = [j for j in jobs if pred(j)]
+        if always_include or len(matched) >= 5:
+            short = heading.split('(')[0].replace(' 2026–2027', '').replace(' 2026', '').strip()
+            hub_entries.append({
+                'slug': slug, 'heading': heading, 'subheading': subheading,
+                'short': short, 'jobs': matched, 'count': len(matched)
+            })
+
+    active_slugs = {h['slug'] for h in hub_entries}
+    for fname in os.listdir(STATIC_HUB_DIR):
+        if fname.endswith('.html') and fname[:-5] not in active_slugs:
+            try:
+                os.remove(os.path.join(STATIC_HUB_DIR, fname))
+            except OSError:
+                pass
+
+    for h in hub_entries:
+        html_str = _build_hub_html(h['slug'], h['heading'], h['subheading'], h['jobs'], hub_entries)
+        with open(os.path.join(STATIC_HUB_DIR, f"{h['slug']}.html"), 'w', encoding='utf-8') as f:
+            f.write(html_str)
+    print(f"[SEO Hubs] Built {len(hub_entries)} static hub pages in {STATIC_HUB_DIR}")
+    return hub_entries
+
+
+def _render_ssr_li(j):
+    jid = urllib.parse.quote(j.get('id', ''))
+    title = html.escape(j.get('title', 'Sarkari Job'))
+    vac = html.escape(j.get('vacancies', 'Various Posts'))
+    state = html.escape(j.get('state', 'All India'))
+    qual = html.escape(j.get('qualification', 'Graduate'))
+    hot = '<span class="tag-new">NEW</span>' if (j.get('isHot') and not j.get('isExpired')) else ''
+    return (
+        f'<li class="job-item-card">'
+        f'<a href="/job/{jid}.html" style="display:block;text-decoration:none;color:inherit;">'
+        f'<div class="job-item-title">{hot}<span>{title}</span></div>'
+        f'<div class="job-item-details"><span class="pill-vacancies">{vac}</span><span>📍 {state}</span><span>🎓 {qual}</span></div>'
+        f'</a></li>'
+    )
+
+
+def inject_home_ssr(jobs, hub_specs=None):
+    """Inject static crawlable job links and hub links into index.html between SSR markers."""
+    if not os.path.exists(INDEX_HTML_FILE):
+        return
+    with open(INDEX_HTML_FILE, 'r', encoding='utf-8') as f:
+        doc = f.read()
+
+    latest = [j for j in jobs if j.get('category') == 'latest-jobs' and not j.get('isExpired')][:25]
+    admit = [j for j in jobs if j.get('category') == 'admit-card'][:25]
+    result = [j for j in jobs if j.get('category') in ('results', 'answer-key')][:25]
+
+    replacements = {
+        'LATEST': '\n'.join(_render_ssr_li(j) for j in latest),
+        'ADMIT': '\n'.join(_render_ssr_li(j) for j in admit),
+        'RESULT': '\n'.join(_render_ssr_li(j) for j in result),
+    }
+    if hub_specs is not None:
+        hub_links = ' '.join(
+            f'<a href="/hub/{h["slug"]}.html" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">{html.escape(h["short"])} <span style="opacity:.7;">({h["count"]})</span></a>'
+            for h in hub_specs
+        )
+        replacements['HUBS'] = hub_links
+
+    updated = doc
+    for key, body in replacements.items():
+        pattern = re.compile(rf'(<!-- SSR:{key}_START -->).*?(<!-- SSR:{key}_END -->)', re.DOTALL)
+        updated = pattern.sub(rf'\1\n          {body}\n          \2', updated, count=1)
+
+    if updated != doc:
+        with open(INDEX_HTML_FILE, 'w', encoding='utf-8') as f:
+            f.write(updated)
+        print(f"[SEO SSR] Updated {INDEX_HTML_FILE} with {len(latest)+len(admit)+len(result)} static /job/ links")
+
+
 def generate_all_static_job_pages(jobs):
     os.makedirs(STATIC_JOB_DIR, exist_ok=True)
     count = 0
@@ -1058,7 +1457,7 @@ def generate_all_static_job_pages(jobs):
             print(f"[Page Gen Error] {slug}: {e}")
     print(f"[SEO Generator] Successfully built {count} static HTML job pages in {STATIC_JOB_DIR}")
 
-def generate_sitemap(jobs):
+def generate_sitemap(jobs, hub_slugs=None):
     today_str = datetime.now().strftime("%Y-%m-%d")
     xml_lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
@@ -1095,23 +1494,35 @@ def generate_sitemap(jobs):
         '  </url>'
     ]
 
+    for h_slug in (hub_slugs or []):
+        xml_lines.extend([
+            '  <url>',
+            f'    <loc>https://freejobdekho.in/hub/{urllib.parse.quote(h_slug)}.html</loc>',
+            f'    <lastmod>{today_str}</lastmod>',
+            '    <changefreq>hourly</changefreq>',
+            '    <priority>0.9</priority>',
+            '  </url>'
+        ])
+
     for job in jobs:
         job_id = job.get('id', '')
         if not job_id:
             continue
+        prio = '0.5' if job.get('isExpired') else '0.8'
+        freq = 'weekly' if job.get('isExpired') else 'daily'
         xml_lines.extend([
             '  <url>',
             f'    <loc>https://freejobdekho.in/job/{urllib.parse.quote(job_id)}.html</loc>',
             f'    <lastmod>{job.get("postedAt", today_str)}</lastmod>',
-            '    <changefreq>daily</changefreq>',
-            '    <priority>0.8</priority>',
+            f'    <changefreq>{freq}</changefreq>',
+            f'    <priority>{prio}</priority>',
             '  </url>'
         ])
 
     xml_lines.append('</urlset>')
     with open(SITEMAP_FILE, 'w', encoding='utf-8') as f:
         f.write('\n'.join(xml_lines) + '\n')
-    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + 1} static SEO URLs")
+    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + len(hub_slugs or []) + 5} static SEO URLs")
 
 def detect_state_and_district(title, org, text_content):
     combined = f"{title} {org} {text_content}".lower()
@@ -1915,7 +2326,7 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
 
                 cat = classify_job_category(title, href)
                 if cat and href.startswith('http'):
-                    slug = re.sub(r'[^a-zA-Z0-9-]', '', href.rstrip('/').split('/')[-1].lower())
+                    slug = _clean_slug(href.rstrip('/').split('/')[-1])
                     if slug and slug not in existing_ids:
                         candidates.append((slug, title, href, cat))
 
@@ -1934,7 +2345,7 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
                         start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
-                        org_name = title.split()[0] if title else "Govt Board"
+                        org_name = _infer_org_name(title)
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
                         ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, cat)
 
@@ -1998,7 +2409,7 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                 cat = classify_job_category(title, href)
                 if cat and href.startswith('http') and 'sarkariresult.com/' in href:
                     slug_part = href.rstrip('/').split('/')[-1].replace('.php', '')
-                    slug = re.sub(r'[^a-zA-Z0-9-]', '', slug_part.lower())
+                    slug = _clean_slug(slug_part)
                     if slug and slug not in existing_ids and len(slug) > 4:
                         candidates.append((slug, title, href, cat))
 
@@ -2017,7 +2428,7 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                         vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
 
                         start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
-                        org_name = title.split()[0] if title else "Govt Board"
+                        org_name = _infer_org_name(title)
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
                         ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, cat)
 
@@ -2134,7 +2545,7 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                         vac_num = (vac_match.group(1) if vac_match else None)
                         vacancies = f"{vac_num} Posts" if vac_num else "Various Posts"
 
-                        slug = re.sub(r'[^a-zA-Z0-9-]', '', re.sub(r'\s+', '-', title.lower()))[:45]
+                        slug = _clean_slug(title, 45)
                         if not slug:
                             continue
 
@@ -2265,13 +2676,13 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                     title = clean_competitor_branding(t_raw)
                     if not title or len(title) < 10:
                         continue
-                    slug = re.sub(r'[^a-zA-Z0-9-]', '', re.sub(r'\s+', '-', title.lower()))[:45]
+                    slug = _clean_slug(title, 45)
                     if not slug or slug in existing_ids:
                         continue
                     cat = classify_job_category(title, d_link)
                     if cat == 'latest-jobs':
                         cat = default_cat
-                    org_name = title.split()[0] if title else "Govt Board"
+                    org_name = _infer_org_name(title)
                     apply_url = _build_targeted_search_fallback(title, org_name, "apply")
                     notif_url = _build_targeted_search_fallback(title, org_name, "pdf")
                     official_url = _build_targeted_search_fallback(title, org_name, "official")
@@ -2350,7 +2761,7 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                 cat = classify_job_category(title, href)
                 if cat and href.startswith('http') and 'rojgarresult.com/' in href:
                     slug_part = href.rstrip('/').split('/')[-1]
-                    slug = re.sub(r'[^a-zA-Z0-9-]', '', slug_part.lower())
+                    slug = _clean_slug(slug_part)
                     if slug and slug not in existing_ids and len(slug) > 4:
                         candidates.append((slug, title, href, cat))
 
@@ -2361,7 +2772,7 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                 try:
                     time.sleep(1)
                     d_req = urllib.request.Request(link, headers={'User-Agent': USER_AGENT})
-                    org_name = title.split()[0] if title else "Govt Board"
+                    org_name = _infer_org_name(title)
                     apply_url, notif_url, official_url = (
                         _build_targeted_search_fallback(title, org_name, "apply"),
                         _build_targeted_search_fallback(title, org_name, "pdf"),
@@ -2476,7 +2887,13 @@ def run_autonomous_autopilot():
 
         updated_database = check_and_mark_expired(all_new_jobs + existing)
         save_jobs(updated_database)
-        new_page_urls = ["https://freejobdekho.in/"] + [
+        new_page_urls = [
+            "https://freejobdekho.in/",
+            "https://freejobdekho.in/hub/latest-jobs.html",
+            "https://freejobdekho.in/hub/admit-card.html",
+            "https://freejobdekho.in/hub/results.html",
+            "https://freejobdekho.in/hub/answer-key.html",
+        ] + [
             f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}.html"
             for j in all_new_jobs if j.get('id')
         ]
