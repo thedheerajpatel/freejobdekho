@@ -183,6 +183,70 @@ def _trim_desc(text, limit=155):
     return (cut or clean[:limit - 1]) + '…'
 
 
+_GENERIC_VAC_TOKENS = {'', 'check notification', 'various posts', 'n/a', 'na', 'check notice', 'as per rules'}
+
+
+def _has_meaningful_vac(vac):
+    return bool(vac and str(vac).strip().lower() not in _GENERIC_VAC_TOKENS)
+
+
+def _title_has_vac(raw_title, raw_vac):
+    if not raw_title or not raw_vac:
+        return False
+    t_low = raw_title.lower()
+    v_low = str(raw_vac).strip().lower()
+    if v_low in t_low:
+        return True
+    m = re.search(r'\b(\d+)\b', v_low)
+    if m and re.search(r'\b' + re.escape(m.group(1)) + r'\b', t_low) and re.search(r'\b(posts?|vacanc(?:y|ies))\b', t_low):
+        return True
+    return bool(re.search(r'\b\d+\s+(?:\w+\s+){0,3}(posts?|vacanc(?:y|ies))\b', t_low))
+
+
+def _build_seo_title(raw_title, raw_vac, cat):
+    base = re.sub(r'\s+', ' ', (raw_title or 'Sarkari Job')).strip()
+    low = base.lower()
+    if cat == 'results':
+        if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) <= 58:
+            base = f"{base} – Merit List & Cut Off"
+        elif 'download' not in low and 'link' not in low and len(base) <= 64:
+            base = f"{base} Direct Link"
+    elif cat == 'admit-card':
+        if not any(k in low for k in ('exam date', 'download', 'city slip')) and len(base) <= 55:
+            base = f"{base} – Exam Date & Download Link"
+        elif 'download' not in low and len(base) <= 64:
+            base = f"{base} Download"
+    elif cat == 'answer-key':
+        if not any(k in low for k in ('pdf', 'objection', 'download')) and len(base) <= 58:
+            base = f"{base} – PDF & Objection Link"
+    else:
+        if _has_meaningful_vac(raw_vac) and not _title_has_vac(base, raw_vac):
+            base = f"{base} ({str(raw_vac).strip()})"
+        if not any(k in low for k in ('online form', 'apply online', 'recruitment', 'vacancy', 'bharti')) and len(base) <= 58:
+            base = f"{base} – Apply Online"
+    return f"{base} | FreeJobDekho.in"
+
+
+def _resolve_seo_brief(j):
+    existing = re.sub(r'\s+', ' ', str(j.get('brief', '') or '')).strip()
+    is_old_boilerplate = (
+        not existing
+        or ('is officially announced by ' in existing and 'recruitment board.' in existing)
+        or 'before Check Notification' in existing
+    )
+    if is_old_boilerplate:
+        return synthesize_original_brief(
+            j.get('title', 'Sarkari Job'),
+            j.get('org', 'Govt of India'),
+            j.get('state', 'All India'),
+            j.get('qualification', 'Graduate'),
+            j.get('lastDate', 'Check Notification'),
+            cat=j.get('category', 'latest-jobs'),
+            vac=j.get('vacancies', ''),
+        )
+    return existing
+
+
 COMPETITOR_HTML_DOMAINS = (
     'sarkariresult.com', 'sarkariresult.cm', 'sarkariresult.app',
     'sarkariresults.org.in', 'fastjobsearchers.com', 'freejobalert.com',
@@ -352,7 +416,11 @@ def build_static_job_page(j, related_jobs=None):
     last_date = html.escape(j.get('lastDate', 'Check Notification'))
     fee = html.escape(j.get('fee', 'As per rules'))
     salary = html.escape(j.get('salary', 'As per Government Rules'))
-    brief = html.escape(j.get('brief', ''))
+    brief_text = _resolve_seo_brief(j)
+    brief = html.escape(brief_text)
+    raw_title_str = j.get('title', 'Sarkari Job')
+    raw_vac_str = j.get('vacancies', 'Various Posts')
+    seo_title = html.escape(_build_seo_title(raw_title_str, raw_vac_str, cat))
     raw_apply_url, raw_notif_url, raw_official_url = resolve_job_action_urls(j)
     apply_url = html.escape(raw_apply_url)
     notif_url = html.escape(raw_notif_url)
@@ -412,8 +480,8 @@ def build_static_job_page(j, related_jobs=None):
     schema_obj = {
         '@context': 'https://schema.org/',
         '@type': 'JobPosting',
-        'title': j.get('title'),
-        'description': j.get('brief'),
+        'title': raw_title_str,
+        'description': brief_text,
         'datePosted': _iso_date(j.get('postedAt')) or '2026-11-30',
         'employmentType': 'FULL_TIME',
         'hiringOrganization': {
@@ -439,22 +507,76 @@ def build_static_job_page(j, related_jobs=None):
             'credentialCategory': j.get('qualification')
         }
     schema_json = json.dumps(schema_obj, indent=2)
-    meta_desc = html.escape(_trim_desc(j.get('brief', ''), 155))
+    meta_desc = html.escape(_trim_desc(brief_text, 155))
 
-    faq_items = [
-        (
-            f"What is the last date to apply for {j.get('title', 'this recruitment')}?",
-            f"The application/last date is {j.get('lastDate', 'as per official notification')}. Candidates should submit forms before the deadline on {raw_official_url}."
-        ),
-        (
-            f"What is the required qualification and age limit for {j.get('org', 'this post')}?",
-            f"Minimum qualification required is {j.get('qualification', 'as per notification')} and the age limit is {j.get('ageLimit', 'as per government norms')}."
-        ),
-        (
-            "How to resize photo, signature, and compress PDF for online application?",
-            "Use AllToolBox.in free in-browser tools to resize passport photos (20-50KB), signatures (10-20KB), and compress PDFs with zero server uploads."
-        ),
-    ]
+    if cat == 'results':
+        intro_h2 = f"{title} – Result PDF, Merit List &amp; Cut Off"
+        overview_h2 = f"{org} Result Overview &amp; Official Links"
+        faq_items = [
+            (
+                f"How to check and download {raw_title_str} PDF?",
+                f"Click the Check Result / Scorecard Direct Link above or visit {raw_official_url} to download the official merit list and cut off PDF."
+            ),
+            (
+                f"What details are required to check {j.get('org', 'this exam')} scorecard?",
+                f"Keep your Roll Number / Registration Number and Date of Birth ready to view your marks and qualifying status."
+            ),
+            (
+                "How to resize photo, signature, and compress PDF for online verification?",
+                "Use AllToolBox.in free in-browser tools to resize passport photos (20-50KB), signatures (10-20KB), and compress PDFs with zero server uploads."
+            ),
+        ]
+    elif cat == 'admit-card':
+        intro_h2 = f"{title} – Exam Date, Hall Ticket &amp; Download Link"
+        overview_h2 = f"{org} Exam Schedule &amp; Call Letter Details"
+        faq_items = [
+            (
+                f"How to download {raw_title_str} online?",
+                f"Use the Download Admit Card Direct Link above or visit {raw_official_url}, enter your registration number and DOB/password, and save the hall ticket PDF."
+            ),
+            (
+                f"What documents must be carried with the {j.get('org', 'exam')} Admit Card?",
+                f"Carry a printed copy of the admit card along with a valid original photo ID (Aadhaar, Voter ID, PAN, or Driving Licence) to the exam center."
+            ),
+            (
+                "How to resize photo, signature, and compress PDF for exam forms?",
+                "Use AllToolBox.in free in-browser tools to resize passport photos (20-50KB), signatures (10-20KB), and compress PDFs with zero server uploads."
+            ),
+        ]
+    elif cat == 'answer-key':
+        intro_h2 = f"{title} – Official Answer Key PDF &amp; Objection Link"
+        overview_h2 = f"{org} Answer Key &amp; Response Sheet Overview"
+        faq_items = [
+            (
+                f"How to download {raw_title_str} PDF and response sheet?",
+                f"Click the Official Answer Key Direct Link above or visit {raw_official_url} to download the provisional key and calculate your expected score."
+            ),
+            (
+                f"When is the last date to challenge {j.get('org', 'the official')} answer key?",
+                f"Objection submission schedule is {j.get('lastDate', 'as per official notification')}. Verify question IDs and proof before submitting on {raw_official_url}."
+            ),
+            (
+                "How to compress supporting PDF files for online objection or form?",
+                "Use AllToolBox.in free in-browser PDF compressor and image resizer tools with zero server uploads."
+            ),
+        ]
+    else:
+        intro_h2 = f"{title} – Vacancy Details, Eligibility &amp; Online Form"
+        overview_h2 = f"{org} Recruitment Overview, Age Limit &amp; Important Dates"
+        faq_items = [
+            (
+                f"What is the last date to apply online for {raw_title_str}?",
+                f"The application/last date is {j.get('lastDate', 'as per official notification')}. Candidates should submit forms before the deadline on {raw_official_url}."
+            ),
+            (
+                f"What is the required qualification, age limit, and fee for {j.get('org', 'this post')}?",
+                f"Minimum qualification required is {j.get('qualification', 'as per notification')}, age limit is {j.get('ageLimit', 'as per government norms')}, and application fee is {j.get('fee', 'as per rules')}."
+            ),
+            (
+                "How to resize photo, signature, and compress PDF for online application?",
+                "Use AllToolBox.in free in-browser tools to resize passport photos (20-50KB), signatures (10-20KB), and compress PDFs with zero server uploads."
+            ),
+        ]
     faq_schema_json = json.dumps({
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
@@ -510,7 +632,7 @@ def build_static_job_page(j, related_jobs=None):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="google" content="notranslate">
-  <title>{title} - {vac} | FreeJobDekho.in</title>
+  <title>{seo_title}</title>
   <meta name="description" content="{meta_desc}">
   <link rel="canonical" href="{canonical}">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -833,9 +955,11 @@ def build_static_job_page(j, related_jobs=None):
       </div>
 
       <!-- Summary Brief -->
-      <p style="font-size: 14.5px; margin: 16px 0; color: var(--text);">{brief}</p>
+      <h2 style="font-size:15.5px;font-weight:800;color:var(--text);margin:16px 0 8px;line-height:1.4;">{intro_h2}</h2>
+      <p style="font-size: 14.5px; margin: 0 0 16px 0; color: var(--text); line-height: 1.65;">{brief}</p>
 
       <!-- Detailed Info Table -->
+      <h2 style="font-size:15px;font-weight:800;color:var(--text);margin:18px 0 10px;line-height:1.4;">📋 {overview_h2}</h2>
       <table class="details-table">
         <tr><th>Recruitment Board</th><td><strong>{org}</strong></td></tr>
         <tr><th>Total Vacancies</th><td><strong style="color: var(--primary);">{vac}</strong></td></tr>
@@ -1570,7 +1694,7 @@ def apply_job_updates(existing_job, new_start=None, new_last=None, new_vacancies
             existing_job['brief'] = synthesize_original_brief(
                 existing_job.get('title', ''), existing_job.get('org', ''),
                 existing_job.get('state', 'All India'), existing_job.get('qualification', 'Graduate'),
-                l_norm
+                l_norm, cat=existing_job.get('category', 'latest-jobs'), vac=existing_job.get('vacancies', '')
             )
             changed = True
         elif new_dt and new_dt > old_dt:
@@ -1580,7 +1704,7 @@ def apply_job_updates(existing_job, new_start=None, new_last=None, new_vacancies
             existing_job['brief'] = synthesize_original_brief(
                 existing_job.get('title', ''), existing_job.get('org', ''),
                 existing_job.get('state', 'All India'), existing_job.get('qualification', 'Graduate'),
-                existing_job['lastDate']
+                existing_job['lastDate'], cat=existing_job.get('category', 'latest-jobs'), vac=existing_job.get('vacancies', '')
             )
             print(f"[Extended Date Updated] {existing_job.get('id')}: {old_last} -> {existing_job['lastDate']}")
             changed = True
@@ -1632,14 +1756,34 @@ def check_and_mark_expired(jobs):
         print(f"[Expired Monitor] Marked {expired_count} jobs as expired/closed.")
     return jobs
 
-def synthesize_original_brief(title, org, state, qual, last_date):
+def synthesize_original_brief(title, org, state, qual, last_date, cat='latest-jobs', vac=''):
     """
-    100% Original Factual Synthesis - Copyright Safe.
+    100% Original Factual Synthesis - Copyright Safe & Search-Intent Aware.
     Zero text is copied from competitor websites.
     """
+    ld = str(last_date or '').strip()
+    has_ld = bool(ld and ld.lower() not in {'check notification', 'as per rules', 'n/a', 'na', 'check notice'})
+    if cat == 'results':
+        return (
+            f"{title} has been released by {org} ({state}). "
+            f"Candidates can check the official result PDF, merit list, scorecard, and cut off marks via the direct link below."
+        )
+    if cat == 'admit-card':
+        return (
+            f"{title} has been issued by {org} ({state}). "
+            f"Eligible applicants can download the official hall ticket / call letter and check exam date and city slip details below."
+        )
+    if cat == 'answer-key':
+        tail = f"before {ld}" if has_ld else "as per the official notification schedule"
+        return (
+            f"{title} official response sheet and answer key PDF has been published by {org} ({state}). "
+            f"Candidates can match responses and submit objections {tail}."
+        )
+    vac_part = f" for {vac}" if _has_meaningful_vac(vac) and not _title_has_vac(title, vac) else ""
+    deadline_part = f"before the last date {ld}" if has_ld else "as per the official notification schedule"
     return (
-        f"{title} is officially announced by {org} under {state} recruitment board. "
-        f"Eligible candidates with {qual} can verify notifications and apply online before {last_date}."
+        f"{title} official notification{vac_part} has been announced by {org} ({state}). "
+        f"Eligible candidates with {qual} qualification can verify age limit, fee, selection details, and apply online {deadline_part}."
     )
 
 def call_gemini_enhancer(job):
@@ -1813,7 +1957,7 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                             "lastDate": last_date,
                             "fee": ext_fee or ("Not Applicable / Check Portal" if cat in ('admit-card', 'results', 'answer-key') else "As per official notification"),
                             "salary": ext_sal or "As per Government Pay Matrix Rules",
-                            "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
+                            "brief": synthesize_original_brief(title, org_name, st, qual, last_date, cat=cat, vac=vacancies),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
                             "officialUrl": official_url,
@@ -1896,7 +2040,7 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                             "lastDate": last_date,
                             "fee": ext_fee or ("Not Applicable / Check Portal" if cat in ('admit-card', 'results', 'answer-key') else "As per official notification"),
                             "salary": ext_sal or "As per Government Pay Matrix Rules",
-                            "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
+                            "brief": synthesize_original_brief(title, org_name, st, qual, last_date, cat=cat, vac=vacancies),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
                             "officialUrl": official_url,
@@ -2083,7 +2227,7 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                             "lastDate": last_date,
                             "fee": ext_fee or "As per official notification",
                             "salary": ext_sal or "As per Government Pay Matrix Rules",
-                            "brief": synthesize_original_brief(title, org, st, qual, last_date),
+                            "brief": synthesize_original_brief(title, org, st, qual, last_date, cat='latest-jobs', vac=vacancies),
                             "applyUrl": apply_url,
                             "notificationUrl": notif_url,
                             "officialUrl": official_url,
@@ -2162,7 +2306,7 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                         "lastDate": l_date,
                         "fee": "Not Applicable / Check Portal",
                         "salary": "As per Government Pay Matrix Rules",
-                        "brief": synthesize_original_brief(title, org_name, st, qual, l_date),
+                        "brief": synthesize_original_brief(title, org_name, st, qual, l_date, cat=cat),
                         "applyUrl": apply_url,
                         "notificationUrl": notif_url,
                         "officialUrl": official_url,
@@ -2256,7 +2400,7 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                         "lastDate": last_date,
                         "fee": ext_fee or ("Not Applicable / Check Portal" if cat in ('admit-card', 'results', 'answer-key') else "As per official notification"),
                         "salary": ext_sal or "As per Government Pay Matrix Rules",
-                        "brief": synthesize_original_brief(title, org_name, st, qual, last_date),
+                        "brief": synthesize_original_brief(title, org_name, st, qual, last_date, cat=cat),
                         "applyUrl": apply_url,
                         "notificationUrl": notif_url,
                         "officialUrl": official_url,
