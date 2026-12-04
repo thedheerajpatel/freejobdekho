@@ -176,7 +176,6 @@ def _infer_org_name(title, fallback='Govt Board'):
 AMAZON_AFFILIATE_TAG = 'dheeraj141105-21'
 ADSENSE_PUBLISHER_ID = 'ca-pub-2002655494881412'
 LOOT_BAZAAR_URL = 'https://t.me/LootBazaarOfficialIn'
-FINANCE_FINDER_URL = 'https://freejobdekho.in/finance/'
 
 
 def get_exam_prep_queries(title, org, qual=''):
@@ -251,8 +250,90 @@ def _title_has_vac(raw_title, raw_vac):
     return bool(re.search(r'\b\d+\s+(?:\w+\s+){0,3}(posts?|vacanc(?:y|ies))\b', t_low))
 
 
+_GSC_SEO_OVERRIDES = {
+    'bsf-hcm-result-2026': {
+        'title': 'BSF HCM Sarkari Result 2026 – Merit List PDF, Cut Off & Direct Link | FreeJobDekho.in',
+        'h1': 'BSF HCM Sarkari Result 2026 – Merit List & Direct Link',
+        'brief': 'BSF HCM Sarkari Result 2026 (1526 Posts) has been released by BSF. Check official BSF Head Constable Ministerial merit list PDF, scorecard & cut off direct link.',
+    },
+    'tripura-high-court-group-d-admit-card-2026': {
+        'org': 'Tripura High Court',
+        'state': 'Tripura',
+        'title': 'Tripura High Court Group D Admit Card 2026 Download – Direct Hall Ticket PDF | FreeJobDekho.in',
+        'h1': 'Tripura High Court Group D Admit Card 2026 Download',
+        'brief': 'Tripura High Court Group D Admit Card 2026 Download link is active on the official portal. Get Group-D hall ticket PDF, exam date, shift & exam city slip details.',
+    },
+    'join-indian-army-agniveer-2026': {
+        'org': 'Indian Army',
+        'state': 'All India',
+        'title': 'Join Indian Army Agniveer Result 2026 Download – Final Merit List PDF | FreeJobDekho.in',
+        'h1': 'Join Indian Army Agniveer Result 2026 (Final Merit List)',
+        'brief': 'Join Indian Army Agniveer Result 2026 declared by Indian Army (All India). Download ARO-wise final merit list PDF, cut off marks & scorecard on joinindianarmy.nic.in.',
+    },
+    'indian-navy-ssr-medical-assistant-result-2026': {
+        'org': 'Indian Navy',
+        'state': 'All India',
+        'title': 'Indian Navy SSR Medical Assistant Result 2026 – Stage 1 Merit List & Status | FreeJobDekho.in',
+        'h1': 'Indian Navy SSR Medical Assistant Result 2026 (Stage 1)',
+        'brief': 'Indian Navy SSR Medical Assistant Result 2026 update: Check Stage 1 merit list PDF, Navy Medical Assistant result status (kab aayega) & official cut off direct link.',
+    },
+    'ctet-admit-card-2026-download': {
+        'org': 'CBSE CTET',
+        'state': 'All India',
+        'title': 'CTET Admit Card 2026 Download & Exam City Slip (examsysctet) | FreeJobDekho.in',
+        'h1': 'CTET Admit Card 2026 Download & Exam City Slip',
+        'brief': 'Download CBSE CTET Admit Card 2026 and Advance Exam City Intimation Slip (examinationservices.nic.in/examsysctet). Check exam date, center & shift hall ticket PDF.',
+    },
+    'bhel-engineerexecutive-trainee--supervisor-tr': {
+        'title': 'BHEL Recruitment 2026 (415 Posts) – Engineer & Supervisor Trainee Apply Online | FreeJobDekho.in',
+        'h1': 'BHEL Recruitment 2026 – Engineer & Supervisor Trainee (415 Posts)',
+        'brief': 'BHEL Recruitment 2026 Free Job Alert for 415 Engineer Trainee, Executive Trainee & Supervisor Trainee posts. Apply online before 28-12-2026 and check eligibility.',
+    },
+    'gujarat-police-bharti-2026': {
+        'title': 'Gujarat Police Jail Sepoy & Constable Bharti 2026 (13,152 Posts) Apply Online | FreeJobDekho.in',
+        'h1': 'Gujarat Police Bharti 2026 – Jail Sepoy, Constable & PSI (13,152 Posts)',
+        'brief': 'Gujarat Police Bharti 2026 (LRD/PSI): 13,152 Jail Sepoy, Lokrakshak Constable & PSI vacancies. Check eligibility, salary, application form & last date 23-12-2026.',
+    },
+    'nda-na-1-2026': {
+        'title': 'UPSC NDA & NA (I) 2026 Online Form (400+ Posts) – Free Job Alert | FreeJobDekho.in',
+        'h1': 'UPSC NDA & NA (I) 2026 Online Application Form (400+ Posts)',
+        'brief': 'UPSC NDA & NA (I) 2026 Free Job Alert for 400+ Army, Navy & Air Force wing posts. Check eligibility, age limit, exam pattern & apply online before 31-12-2026.',
+    },
+    'west-bengal-wbpsc-clerkship': {
+        'title': 'WBPSC Clerkship Admit Card 2026 Download – Part 1 Exam Date & Hall Ticket | FreeJobDekho.in',
+        'h1': 'WBPSC Clerkship Part-I Exam Admit Card 2026',
+    },
+    'delhi-dsssb-various-2026': {
+        'title': 'DSSSB Vacancy 2026 Non-Teaching & Teaching Posts – Free Job Alert | FreeJobDekho.in',
+        'h1': 'Delhi DSSSB Vacancy 2026 – Non-Teaching & Teaching Online Form',
+    },
+    'ap-dsc-teacher-2026': {
+        'title': 'AP DSC Teacher Recruitment 2026 (2,721 Posts) – Free Job Alert Apply Online | FreeJobDekho.in',
+        'h1': 'AP DSC Teacher Recruitment 2026 – 2,721 SGT & School Assistant Form',
+    },
+    'up-varanasi-anganwadi-2026': {
+        'title': 'UP Varanasi Anganwadi Worker & Helper Recruitment 2026 – Online Form | FreeJobDekho.in',
+        'h1': 'UP Varanasi Anganwadi Worker & Helper Recruitment 2026',
+    },
+    'mp-esb-constable-2026': {
+        'title': 'MP ESB Police Constable 2026 Physical Test & PET Admit Card | FreeJobDekho.in',
+        'h1': 'MP ESB Police Constable 2026 PET Schedule & Admit Card',
+    },
+    'rms-rashtriya-military-school-admit-card-2027': {
+        'title': 'RMS Admit Card 2027 & CET Exam City Slip Download – Class 6 & 9 | FreeJobDekho.in',
+        'h1': 'RMS Admit Card 2027 & CET Exam City Intimation Slip',
+    },
+}
+
+
+def _dedupe_title_tokens(text):
+    t = re.sub(r'\s+', ' ', (text or '')).strip()
+    t = re.sub(r'\b([A-Za-z&]+(?:\s+[A-Za-z&]+)?)\s+\1\b', r'\1', t, flags=re.IGNORECASE)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 def _build_seo_title(raw_title, raw_vac, cat):
-    base = re.sub(r'\s+', ' ', (raw_title or 'Sarkari Job')).strip()
+    base = _dedupe_title_tokens(raw_title or 'Sarkari Job')
     low = base.lower()
     if cat == 'results':
         if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) <= 58:
@@ -451,10 +532,15 @@ def _pick_related_jobs(target, all_jobs, limit=6):
 
 
 def build_static_job_page(j, related_jobs=None):
-    title = html.escape(j.get('title', 'Sarkari Job'))
-    org = html.escape(j.get('org', 'Govt of India'))
+    slug = j.get('id', '')
+    seo_override = _GSC_SEO_OVERRIDES.get(slug, {})
+    raw_h1_str = seo_override.get('h1') or j.get('title', 'Sarkari Job')
+    raw_org_str = seo_override.get('org') or j.get('org', 'Govt of India')
+    raw_state_str = seo_override.get('state') or j.get('state', 'All India')
+    title = html.escape(raw_h1_str)
+    org = html.escape(raw_org_str)
     cat = j.get('category', 'latest-jobs')
-    state = html.escape(j.get('state', 'All India'))
+    state = html.escape(raw_state_str)
     district = html.escape(j.get('district', 'All Districts'))
     vac = html.escape(j.get('vacancies', 'Various Posts'))
     qual = html.escape(j.get('qualification', 'Graduate'))
@@ -464,17 +550,16 @@ def build_static_job_page(j, related_jobs=None):
     last_date = html.escape(j.get('lastDate', 'Check Notification'))
     fee = html.escape(j.get('fee', 'As per rules'))
     salary = html.escape(j.get('salary', 'As per Government Rules'))
-    brief_text = _resolve_seo_brief(j)
+    brief_text = seo_override.get('brief') or _resolve_seo_brief({**j, 'org': raw_org_str, 'state': raw_state_str})
     brief = html.escape(brief_text)
     raw_title_str = j.get('title', 'Sarkari Job')
     raw_vac_str = j.get('vacancies', 'Various Posts')
-    seo_title = html.escape(_build_seo_title(raw_title_str, raw_vac_str, cat))
+    seo_title = html.escape(seo_override.get('title') or _build_seo_title(raw_title_str, raw_vac_str, cat))
     raw_apply_url, raw_notif_url, raw_official_url = resolve_job_action_urls(j)
     apply_url = html.escape(raw_apply_url)
     notif_url = html.escape(raw_notif_url)
     official_url = html.escape(raw_official_url)
-    slug = j.get('id', '')
-    canonical = f'https://freejobdekho.in/job/{urllib.parse.quote(slug)}'
+    canonical = f'https://freejobdekho.in/job/{slug}.html'
 
     book_query, solved_query = get_exam_prep_queries(
         j.get('title', ''), j.get('org', ''), j.get('qualification', '')
@@ -588,7 +673,7 @@ def build_static_job_page(j, related_jobs=None):
         '@type': 'BreadcrumbList',
         'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://freejobdekho.in/'},
-            {'@type': 'ListItem', 'position': 2, 'name': cat_badge, 'item': f'https://freejobdekho.in/hub/{hub_cat_slug}'},
+            {'@type': 'ListItem', 'position': 2, 'name': cat_badge, 'item': f'https://freejobdekho.in/hub/{hub_cat_slug}.html'},
             {'@type': 'ListItem', 'position': 3, 'name': raw_title_str, 'item': canonical},
         ]
     }, indent=2)
@@ -692,7 +777,7 @@ def build_static_job_page(j, related_jobs=None):
         r_state = html.escape(rj.get('state', 'All India'))
         r_last = html.escape(rj.get('lastDate', 'Check Notice'))
         related_cards.append(
-            f'<a href="/job/{urllib.parse.quote(r_slug)}" style="display:block;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);text-decoration:none;transition:transform 0.15s;">'
+            f'<a href="/job/{r_slug}.html" style="display:block;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);text-decoration:none;transition:transform 0.15s;">'
             f'<div style="font-size:13px;font-weight:700;color:var(--primary);margin-bottom:4px;line-height:1.35;">{r_title}</div>'
             f'<div style="font-size:11.5px;color:var(--text-muted);">🏢 {r_org} • 📍 {r_state} • 📅 {r_last}</div>'
             f'</a>'
@@ -724,7 +809,7 @@ def build_static_job_page(j, related_jobs=None):
   <link rel="apple-touch-icon" href="/favicon-192.png">
 
   <!-- Open Graph / Social Meta -->
-  <meta property="og:title" content="{title} - FreeJobDekho.in">
+  <meta property="og:title" content="{seo_title}">
   <meta property="og:description" content="{meta_desc}">
   <meta property="og:type" content="article">
   <meta property="og:url" content="{canonical}">
@@ -1009,7 +1094,7 @@ def build_static_job_page(j, related_jobs=None):
 
   <div class="container">
     <div class="breadcrumb">
-      <a href="/">Home</a> &gt; <a href="/hub/{hub_cat_slug}">{cat_badge}</a> &gt; <span>{org}</span>
+      <a href="/">Home</a> &gt; <a href="/hub/{hub_cat_slug}.html">{cat_badge}</a> &gt; <span>{org}</span>
     </div>
 
     <div class="card">
@@ -1083,18 +1168,6 @@ def build_static_job_page(j, related_jobs=None):
         </div>
       </div>
 
-      <!-- Student Finance & Zero-Balance Account Box -->
-      <div style="margin-top: 12px; padding: 14px 16px; background: linear-gradient(135deg, rgba(22, 163, 74, 0.08), rgba(30, 64, 175, 0.06)); border: 1.5px solid rgba(22, 163, 74, 0.25); border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
-        <div>
-          <strong style="color: #15803d; display: block; margin-bottom: 2px;">🏦 Exam Fee &amp; Student Finance Helper</strong>
-          <span style="font-size: 12px; color: var(--text-muted);">₹0 Minimum Balance Digital Bank Account, No-CIBIL FD Card ya RuPay UPI Cashback check karein:</span>
-        </div>
-        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <a href="{FINANCE_FINDER_URL}?profile=student&amp;need=zero-balance" style="padding: 6px 12px; background: #16a34a; color: #fff; font-weight: 800; font-size: 12px; border-radius: 6px; text-decoration: none;">0-Balance Account →</a>
-          <a href="{FINANCE_FINDER_URL}?profile=no-cibil&amp;need=no-cibil" style="padding: 6px 12px; background: #1e40af; color: #fff; font-weight: 800; font-size: 12px; border-radius: 6px; text-decoration: none;">No-CIBIL Card →</a>
-        </div>
-      </div>
-
       <!-- Social Share Hub -->
       <div style="margin-top: 24px;">
         <strong style="font-size: 14px;">📢 Share This Sarkari Job Alert With Friends:</strong>
@@ -1127,13 +1200,12 @@ def build_static_job_page(j, related_jobs=None):
     <p>© 2026 FreeJobDekho.in - India's Ultra-Fast 100% Free Government Job Portal.</p>
     <p style="margin-top: 6px;">
       <a href="/">Home</a> •
-      <a href="/about">About Us</a> •
-      <a href="/disclaimer">Disclaimer</a> •
-      <a href="/privacy-policy">Privacy Policy</a> •
-      <a href="/contact">Contact Us</a> •
+      <a href="/about.html">About Us</a> •
+      <a href="/disclaimer.html">Disclaimer</a> •
+      <a href="/privacy-policy.html">Privacy Policy</a> •
+      <a href="/contact.html">Contact Us</a> •
       <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> •
       <a href="{LOOT_BAZAAR_URL}" target="_blank">Student Deals</a> •
-      <a href="{FINANCE_FINDER_URL}?profile=student">0-Balance Account &amp; Cards</a> •
       <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
     </p>
   </footer>
@@ -1213,7 +1285,7 @@ def _hub_definitions():
 
 
 def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
-    canonical = f'https://freejobdekho.in/hub/{urllib.parse.quote(slug)}'
+    canonical = f'https://freejobdekho.in/hub/{slug}.html'
     today_iso = datetime.now().strftime('%Y-%m-%d')
     seo_title = html.escape(f"{heading} – {len(matched_jobs)} Active Updates | FreeJobDekho.in")
     meta_desc = html.escape(_trim_desc(
@@ -1236,7 +1308,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
         jl = html.escape(j.get('lastDate', 'Check Notice'))
         badge = 'Closed' if j.get('isExpired') else ('Admit Card' if j.get('category') == 'admit-card' else ('Result' if j.get('category') == 'results' else ('Answer Key' if j.get('category') == 'answer-key' else 'Active')))
         items_html.append(
-            f'<a class="hub-card" href="/job/{urllib.parse.quote(jid)}">'
+            f'<a class="hub-card" href="/job/{urllib.parse.quote(jid)}.html">'
             f'<div class="hub-card-top"><span class="hub-org">{jo}</span><span class="hub-status">{badge}</span></div>'
             f'<h3>{jt}</h3>'
             f'<div class="hub-meta"><span>👥 {jv}</span><span>📍 {js}</span><span>🎓 {jq}</span><span>📅 {jl}</span></div>'
@@ -1244,7 +1316,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
         )
 
     sibling_links = ''.join(
-        f'<a class="hub-chip{" active" if h["slug"] == slug else ""}" href="/hub/{h["slug"]}">{html.escape(h["short"])} ({h["count"]})</a>'
+        f'<a class="hub-chip{" active" if h["slug"] == slug else ""}" href="/hub/{h["slug"]}.html">{html.escape(h["short"])} ({h["count"]})</a>'
         for h in all_hubs
     )
 
@@ -1260,7 +1332,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
             '@type': 'ItemList',
             'numberOfItems': min(len(matched_jobs), 50),
             'itemListElement': [
-                {'@type': 'ListItem', 'position': idx + 1, 'name': j.get('title', ''), 'url': f'https://freejobdekho.in/job/{urllib.parse.quote(j["id"])}'}
+                {'@type': 'ListItem', 'position': idx + 1, 'name': j.get('title', ''), 'url': f'https://freejobdekho.in/job/{urllib.parse.quote(j["id"])}.html'}
                 for idx, j in enumerate(matched_jobs[:50]) if j.get('id')
             ]
         }
@@ -1347,15 +1419,12 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     <h2 style="font-size:16px;font-weight:800;margin-bottom:12px;">__H1__ – Direct Official Links List</h2>
     <div class="grid">__CARDS__</div>
     <div class="cta-bar">
-      <span><strong>💡 Online Form Tools &amp; Finance:</strong> Resize Photo/PDF free on AllToolBox or find ₹0-Balance Student Bank Accounts.</span>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="/finance/?profile=student" style="font-weight:800;color:#15803d;text-decoration:none;">🏦 0-Balance Account &amp; Cards →</a>
-        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">Open AllToolBox.in ↗</a>
-      </div>
+      <span><strong>💡 Online Form Tools:</strong> Resize Photo (20-50KB), Signature (10-20KB) &amp; Compress PDF free.</span>
+      <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">Open AllToolBox.in ↗</a>
     </div>
   </main>
   <footer>
-    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
+    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs.html">Latest Jobs</a> • <a href="/hub/admit-card.html">Admit Card</a> • <a href="/hub/results.html">Results</a> • <a href="/about.html">About</a> • <a href="/contact.html">Contact</a></p>
   </footer>
 </body>
 </html>'''
@@ -1415,7 +1484,7 @@ def _render_ssr_li(j):
     hot = '<span class="tag-new">NEW</span>' if (j.get('isHot') and not j.get('isExpired')) else ''
     return (
         f'<li class="job-item-card">'
-        f'<a href="/job/{jid}" style="display:block;text-decoration:none;color:inherit;">'
+        f'<a href="/job/{jid}.html" style="display:block;text-decoration:none;color:inherit;">'
         f'<div class="job-item-title">{hot}<span>{title}</span></div>'
         f'<div class="job-item-details"><span class="pill-vacancies">{vac}</span><span>📍 {state}</span><span>🎓 {qual}</span></div>'
         f'</a></li>'
@@ -1440,7 +1509,7 @@ def inject_home_ssr(jobs, hub_specs=None):
     }
     if hub_specs is not None:
         hub_links = ' '.join(
-            f'<a href="/hub/{h["slug"]}" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">{html.escape(h["short"])} <span style="opacity:.7;">({h["count"]})</span></a>'
+            f'<a href="/hub/{h["slug"]}.html" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">{html.escape(h["short"])} <span style="opacity:.7;">({h["count"]})</span></a>'
             for h in hub_specs
         )
         replacements['HUBS'] = hub_links
@@ -1486,41 +1555,35 @@ def generate_sitemap(jobs, hub_slugs=None):
         '    <priority>1.0</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/about</loc>',
+        '    <loc>https://freejobdekho.in/about.html</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/contact</loc>',
+        '    <loc>https://freejobdekho.in/contact.html</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/privacy-policy</loc>',
+        '    <loc>https://freejobdekho.in/privacy-policy.html</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/disclaimer</loc>',
+        '    <loc>https://freejobdekho.in/disclaimer.html</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
-        '  </url>',
-        '  <url>',
-        '    <loc>https://freejobdekho.in/finance/</loc>',
-        f'    <lastmod>{today_str}</lastmod>',
-        '    <changefreq>weekly</changefreq>',
-        '    <priority>0.9</priority>',
         '  </url>'
     ]
 
     for h_slug in (hub_slugs or []):
         xml_lines.extend([
             '  <url>',
-            f'    <loc>https://freejobdekho.in/hub/{urllib.parse.quote(h_slug)}</loc>',
+            f'    <loc>https://freejobdekho.in/hub/{urllib.parse.quote(h_slug)}.html</loc>',
             f'    <lastmod>{today_str}</lastmod>',
             '    <changefreq>hourly</changefreq>',
             '    <priority>0.9</priority>',
@@ -1535,7 +1598,7 @@ def generate_sitemap(jobs, hub_slugs=None):
         freq = 'weekly' if job.get('isExpired') else 'daily'
         xml_lines.extend([
             '  <url>',
-            f'    <loc>https://freejobdekho.in/job/{urllib.parse.quote(job_id)}</loc>',
+            f'    <loc>https://freejobdekho.in/job/{urllib.parse.quote(job_id)}.html</loc>',
             f'    <lastmod>{job.get("postedAt", today_str)}</lastmod>',
             f'    <changefreq>{freq}</changefreq>',
             f'    <priority>{prio}</priority>',
@@ -1545,31 +1608,44 @@ def generate_sitemap(jobs, hub_slugs=None):
     xml_lines.append('</urlset>')
     with open(SITEMAP_FILE, 'w', encoding='utf-8') as f:
         f.write('\n'.join(xml_lines) + '\n')
-    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + len(hub_slugs or []) + 6} static SEO URLs")
+    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + len(hub_slugs or []) + 5} static SEO URLs")
 
 def detect_state_and_district(title, org, text_content):
     combined = f"{title} {org} {text_content}".lower()
 
     matched_state = "All India"
     for st in ALL_STATES:
-        if st.lower() in combined:
+        if re.search(r'\b' + re.escape(st.lower()) + r'\b', combined):
             matched_state = st
             break
 
-    if "up " in combined or "uttar pradesh" in combined or "uppsc" in combined or "upsssc" in combined or "upprpb" in combined:
+    if re.search(r'\b(uttar pradesh|uppsc|upsssc|upprpb|upessc|uppbpb|upcisb|upmsp|uptet|upmscl|uppcl)\b', combined):
         matched_state = "Uttar Pradesh"
-    elif "bihar" in combined or "bpsc" in combined or "bssc" in combined:
+    elif re.search(r'\b(bihar|bpsc|bssc|bpssc|btsc)\b', combined):
         matched_state = "Bihar"
-    elif "rajasthan" in combined or "rpsc" in combined or "rsmssb" in combined:
+    elif re.search(r'\b(rajasthan|rpsc|rsmssb|rssb)\b', combined):
         matched_state = "Rajasthan"
-    elif "mp " in combined or "madhya pradesh" in combined or "mppsc" in combined or "mpesb" in combined:
+    elif re.search(r'\b(madhya pradesh|mppsc|mpesb)\b', combined):
         matched_state = "Madhya Pradesh"
-    elif "delhi" in combined or "dsssb" in combined:
+    elif re.search(r'\b(delhi|dsssb)\b', combined):
         matched_state = "Delhi"
-    elif "haryana" in combined or "hssc" in combined or "hpsc" in combined:
+    elif re.search(r'\b(haryana|hssc|hpsc)\b', combined):
         matched_state = "Haryana"
-    elif "odisha" in combined or "orissa" in combined or "opsc" in combined or "ossc" in combined or "osssc" in combined or "olm" in combined or "mission shakti" in combined:
+    elif re.search(r'\b(odisha|orissa|opsc|ossc|osssc|mission shakti)\b', combined):
         matched_state = "Odisha"
+    elif re.search(r'\b(west bengal|wbpsc|wbssc|wbprb)\b', combined):
+        matched_state = "West Bengal"
+    elif re.search(r'\b(gujarat|gpsc|gsssb)\b', combined):
+        matched_state = "Gujarat"
+    elif re.search(r'\b(uttarakhand|ukpsc|uksssc)\b', combined):
+        matched_state = "Uttarakhand"
+    elif re.search(r'\b(punjab|psssb|ppsc)\b', combined):
+        matched_state = "Punjab"
+    elif matched_state == "All India":
+        if re.search(r'\bup\b', f"{title} {org}".lower()):
+            matched_state = "Uttar Pradesh"
+        elif re.search(r'\bmp\b', f"{title} {org}".lower()):
+            matched_state = "Madhya Pradesh"
 
     matched_district = "All Districts"
     district_keywords = [
@@ -2271,7 +2347,7 @@ def send_telegram_alert(job):
     elif job.get('category') == 'answer-key':
         category_badge = "🔑 ANSWER KEY OUT"
 
-    direct_job_url = f"https://freejobdekho.in/job/{urllib.parse.quote(job.get('id', ''))}"
+    direct_job_url = f"https://freejobdekho.in/?job={urllib.parse.quote(job.get('id', ''))}"
 
     text = (
         f"🚨 *{category_badge}* 🚨\n\n"
@@ -2284,8 +2360,7 @@ def send_telegram_alert(job):
         f"💰 *Salary / Pay:* {job.get('salary', 'As per rules')}\n\n"
         f"👉 *Apply Online & Full Details:*\n"
         f"{direct_job_url}\n\n"
-        f"🛠️ *Photo/PDF Resizer Tool:* https://alltoolbox.in/ (Free)\n"
-        f"🏦 *0-Balance Account / Student Card:* {FINANCE_FINDER_URL}?profile=student\n\n"
+        f"🛠️ *Photo/PDF Resizer Tool:* https://alltoolbox.in/ (Free)\n\n"
         f"🔔 Join *{TELEGRAM_CHAT_ID}* for fastest 24x7 Sarkari Alerts!"
     )
 
@@ -2913,12 +2988,12 @@ def run_autonomous_autopilot():
         save_jobs(updated_database)
         new_page_urls = [
             "https://freejobdekho.in/",
-            "https://freejobdekho.in/hub/latest-jobs",
-            "https://freejobdekho.in/hub/admit-card",
-            "https://freejobdekho.in/hub/results",
-            "https://freejobdekho.in/hub/answer-key",
+            "https://freejobdekho.in/hub/latest-jobs.html",
+            "https://freejobdekho.in/hub/admit-card.html",
+            "https://freejobdekho.in/hub/results.html",
+            "https://freejobdekho.in/hub/answer-key.html",
         ] + [
-            f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}"
+            f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}.html"
             for j in all_new_jobs if j.get('id')
         ]
         indexnow_pinged = ping_indexnow(new_page_urls)
