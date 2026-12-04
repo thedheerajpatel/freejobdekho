@@ -176,6 +176,7 @@ def _infer_org_name(title, fallback='Govt Board'):
 AMAZON_AFFILIATE_TAG = 'dheeraj141105-21'
 ADSENSE_PUBLISHER_ID = 'ca-pub-2002655494881412'
 LOOT_BAZAAR_URL = 'https://t.me/LootBazaarOfficialIn'
+FINANCE_FINDER_URL = 'https://freejobdekho.in/finance/'
 
 
 def get_exam_prep_queries(title, org, qual=''):
@@ -473,7 +474,7 @@ def build_static_job_page(j, related_jobs=None):
     notif_url = html.escape(raw_notif_url)
     official_url = html.escape(raw_official_url)
     slug = j.get('id', '')
-    canonical = f'https://freejobdekho.in/job/{slug}.html'
+    canonical = f'https://freejobdekho.in/job/{urllib.parse.quote(slug)}'
 
     book_query, solved_query = get_exam_prep_queries(
         j.get('title', ''), j.get('org', ''), j.get('qualification', '')
@@ -587,7 +588,7 @@ def build_static_job_page(j, related_jobs=None):
         '@type': 'BreadcrumbList',
         'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': 'https://freejobdekho.in/'},
-            {'@type': 'ListItem', 'position': 2, 'name': cat_badge, 'item': f'https://freejobdekho.in/hub/{hub_cat_slug}.html'},
+            {'@type': 'ListItem', 'position': 2, 'name': cat_badge, 'item': f'https://freejobdekho.in/hub/{hub_cat_slug}'},
             {'@type': 'ListItem', 'position': 3, 'name': raw_title_str, 'item': canonical},
         ]
     }, indent=2)
@@ -691,7 +692,7 @@ def build_static_job_page(j, related_jobs=None):
         r_state = html.escape(rj.get('state', 'All India'))
         r_last = html.escape(rj.get('lastDate', 'Check Notice'))
         related_cards.append(
-            f'<a href="/job/{r_slug}.html" style="display:block;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);text-decoration:none;transition:transform 0.15s;">'
+            f'<a href="/job/{urllib.parse.quote(r_slug)}" style="display:block;padding:12px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);text-decoration:none;transition:transform 0.15s;">'
             f'<div style="font-size:13px;font-weight:700;color:var(--primary);margin-bottom:4px;line-height:1.35;">{r_title}</div>'
             f'<div style="font-size:11.5px;color:var(--text-muted);">🏢 {r_org} • 📍 {r_state} • 📅 {r_last}</div>'
             f'</a>'
@@ -1008,7 +1009,7 @@ def build_static_job_page(j, related_jobs=None):
 
   <div class="container">
     <div class="breadcrumb">
-      <a href="/">Home</a> &gt; <a href="/hub/{hub_cat_slug}.html">{cat_badge}</a> &gt; <span>{org}</span>
+      <a href="/">Home</a> &gt; <a href="/hub/{hub_cat_slug}">{cat_badge}</a> &gt; <span>{org}</span>
     </div>
 
     <div class="card">
@@ -1082,6 +1083,18 @@ def build_static_job_page(j, related_jobs=None):
         </div>
       </div>
 
+      <!-- Student Finance & Zero-Balance Account Box -->
+      <div style="margin-top: 12px; padding: 14px 16px; background: linear-gradient(135deg, rgba(22, 163, 74, 0.08), rgba(30, 64, 175, 0.06)); border: 1.5px solid rgba(22, 163, 74, 0.25); border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
+        <div>
+          <strong style="color: #15803d; display: block; margin-bottom: 2px;">🏦 Exam Fee &amp; Student Finance Helper</strong>
+          <span style="font-size: 12px; color: var(--text-muted);">₹0 Minimum Balance Digital Bank Account, No-CIBIL FD Card ya RuPay UPI Cashback check karein:</span>
+        </div>
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="{FINANCE_FINDER_URL}?profile=student&amp;need=zero-balance" style="padding: 6px 12px; background: #16a34a; color: #fff; font-weight: 800; font-size: 12px; border-radius: 6px; text-decoration: none;">0-Balance Account →</a>
+          <a href="{FINANCE_FINDER_URL}?profile=no-cibil&amp;need=no-cibil" style="padding: 6px 12px; background: #1e40af; color: #fff; font-weight: 800; font-size: 12px; border-radius: 6px; text-decoration: none;">No-CIBIL Card →</a>
+        </div>
+      </div>
+
       <!-- Social Share Hub -->
       <div style="margin-top: 24px;">
         <strong style="font-size: 14px;">📢 Share This Sarkari Job Alert With Friends:</strong>
@@ -1114,12 +1127,13 @@ def build_static_job_page(j, related_jobs=None):
     <p>© 2026 FreeJobDekho.in - India's Ultra-Fast 100% Free Government Job Portal.</p>
     <p style="margin-top: 6px;">
       <a href="/">Home</a> •
-      <a href="/about.html">About Us</a> •
-      <a href="/disclaimer.html">Disclaimer</a> •
-      <a href="/privacy-policy.html">Privacy Policy</a> •
-      <a href="/contact.html">Contact Us</a> •
+      <a href="/about">About Us</a> •
+      <a href="/disclaimer">Disclaimer</a> •
+      <a href="/privacy-policy">Privacy Policy</a> •
+      <a href="/contact">Contact Us</a> •
       <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> •
       <a href="{LOOT_BAZAAR_URL}" target="_blank">Student Deals</a> •
+      <a href="{FINANCE_FINDER_URL}?profile=student">0-Balance Account &amp; Cards</a> •
       <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
     </p>
   </footer>
@@ -1199,7 +1213,7 @@ def _hub_definitions():
 
 
 def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
-    canonical = f'https://freejobdekho.in/hub/{slug}.html'
+    canonical = f'https://freejobdekho.in/hub/{urllib.parse.quote(slug)}'
     today_iso = datetime.now().strftime('%Y-%m-%d')
     seo_title = html.escape(f"{heading} – {len(matched_jobs)} Active Updates | FreeJobDekho.in")
     meta_desc = html.escape(_trim_desc(
@@ -1222,7 +1236,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
         jl = html.escape(j.get('lastDate', 'Check Notice'))
         badge = 'Closed' if j.get('isExpired') else ('Admit Card' if j.get('category') == 'admit-card' else ('Result' if j.get('category') == 'results' else ('Answer Key' if j.get('category') == 'answer-key' else 'Active')))
         items_html.append(
-            f'<a class="hub-card" href="/job/{urllib.parse.quote(jid)}.html">'
+            f'<a class="hub-card" href="/job/{urllib.parse.quote(jid)}">'
             f'<div class="hub-card-top"><span class="hub-org">{jo}</span><span class="hub-status">{badge}</span></div>'
             f'<h3>{jt}</h3>'
             f'<div class="hub-meta"><span>👥 {jv}</span><span>📍 {js}</span><span>🎓 {jq}</span><span>📅 {jl}</span></div>'
@@ -1230,7 +1244,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
         )
 
     sibling_links = ''.join(
-        f'<a class="hub-chip{" active" if h["slug"] == slug else ""}" href="/hub/{h["slug"]}.html">{html.escape(h["short"])} ({h["count"]})</a>'
+        f'<a class="hub-chip{" active" if h["slug"] == slug else ""}" href="/hub/{h["slug"]}">{html.escape(h["short"])} ({h["count"]})</a>'
         for h in all_hubs
     )
 
@@ -1246,7 +1260,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
             '@type': 'ItemList',
             'numberOfItems': min(len(matched_jobs), 50),
             'itemListElement': [
-                {'@type': 'ListItem', 'position': idx + 1, 'name': j.get('title', ''), 'url': f'https://freejobdekho.in/job/{urllib.parse.quote(j["id"])}.html'}
+                {'@type': 'ListItem', 'position': idx + 1, 'name': j.get('title', ''), 'url': f'https://freejobdekho.in/job/{urllib.parse.quote(j["id"])}'}
                 for idx, j in enumerate(matched_jobs[:50]) if j.get('id')
             ]
         }
@@ -1333,12 +1347,15 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     <h2 style="font-size:16px;font-weight:800;margin-bottom:12px;">__H1__ – Direct Official Links List</h2>
     <div class="grid">__CARDS__</div>
     <div class="cta-bar">
-      <span><strong>💡 Online Form Tools:</strong> Resize Photo (20-50KB), Signature (10-20KB) &amp; Compress PDF free.</span>
-      <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">Open AllToolBox.in ↗</a>
+      <span><strong>💡 Online Form Tools &amp; Finance:</strong> Resize Photo/PDF free on AllToolBox or find ₹0-Balance Student Bank Accounts.</span>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="/finance/?profile=student" style="font-weight:800;color:#15803d;text-decoration:none;">🏦 0-Balance Account &amp; Cards →</a>
+        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">Open AllToolBox.in ↗</a>
+      </div>
     </div>
   </main>
   <footer>
-    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs.html">Latest Jobs</a> • <a href="/hub/admit-card.html">Admit Card</a> • <a href="/hub/results.html">Results</a> • <a href="/about.html">About</a> • <a href="/contact.html">Contact</a></p>
+    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
   </footer>
 </body>
 </html>'''
@@ -1398,7 +1415,7 @@ def _render_ssr_li(j):
     hot = '<span class="tag-new">NEW</span>' if (j.get('isHot') and not j.get('isExpired')) else ''
     return (
         f'<li class="job-item-card">'
-        f'<a href="/job/{jid}.html" style="display:block;text-decoration:none;color:inherit;">'
+        f'<a href="/job/{jid}" style="display:block;text-decoration:none;color:inherit;">'
         f'<div class="job-item-title">{hot}<span>{title}</span></div>'
         f'<div class="job-item-details"><span class="pill-vacancies">{vac}</span><span>📍 {state}</span><span>🎓 {qual}</span></div>'
         f'</a></li>'
@@ -1423,7 +1440,7 @@ def inject_home_ssr(jobs, hub_specs=None):
     }
     if hub_specs is not None:
         hub_links = ' '.join(
-            f'<a href="/hub/{h["slug"]}.html" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">{html.escape(h["short"])} <span style="opacity:.7;">({h["count"]})</span></a>'
+            f'<a href="/hub/{h["slug"]}" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">{html.escape(h["short"])} <span style="opacity:.7;">({h["count"]})</span></a>'
             for h in hub_specs
         )
         replacements['HUBS'] = hub_links
@@ -1469,35 +1486,41 @@ def generate_sitemap(jobs, hub_slugs=None):
         '    <priority>1.0</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/about.html</loc>',
+        '    <loc>https://freejobdekho.in/about</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/contact.html</loc>',
+        '    <loc>https://freejobdekho.in/contact</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/privacy-policy.html</loc>',
+        '    <loc>https://freejobdekho.in/privacy-policy</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
         '  </url>',
         '  <url>',
-        '    <loc>https://freejobdekho.in/disclaimer.html</loc>',
+        '    <loc>https://freejobdekho.in/disclaimer</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>monthly</changefreq>',
         '    <priority>0.6</priority>',
+        '  </url>',
+        '  <url>',
+        '    <loc>https://freejobdekho.in/finance/</loc>',
+        f'    <lastmod>{today_str}</lastmod>',
+        '    <changefreq>weekly</changefreq>',
+        '    <priority>0.9</priority>',
         '  </url>'
     ]
 
     for h_slug in (hub_slugs or []):
         xml_lines.extend([
             '  <url>',
-            f'    <loc>https://freejobdekho.in/hub/{urllib.parse.quote(h_slug)}.html</loc>',
+            f'    <loc>https://freejobdekho.in/hub/{urllib.parse.quote(h_slug)}</loc>',
             f'    <lastmod>{today_str}</lastmod>',
             '    <changefreq>hourly</changefreq>',
             '    <priority>0.9</priority>',
@@ -1512,7 +1535,7 @@ def generate_sitemap(jobs, hub_slugs=None):
         freq = 'weekly' if job.get('isExpired') else 'daily'
         xml_lines.extend([
             '  <url>',
-            f'    <loc>https://freejobdekho.in/job/{urllib.parse.quote(job_id)}.html</loc>',
+            f'    <loc>https://freejobdekho.in/job/{urllib.parse.quote(job_id)}</loc>',
             f'    <lastmod>{job.get("postedAt", today_str)}</lastmod>',
             f'    <changefreq>{freq}</changefreq>',
             f'    <priority>{prio}</priority>',
@@ -1522,7 +1545,7 @@ def generate_sitemap(jobs, hub_slugs=None):
     xml_lines.append('</urlset>')
     with open(SITEMAP_FILE, 'w', encoding='utf-8') as f:
         f.write('\n'.join(xml_lines) + '\n')
-    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + len(hub_slugs or []) + 5} static SEO URLs")
+    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + len(hub_slugs or []) + 6} static SEO URLs")
 
 def detect_state_and_district(title, org, text_content):
     combined = f"{title} {org} {text_content}".lower()
@@ -2248,7 +2271,7 @@ def send_telegram_alert(job):
     elif job.get('category') == 'answer-key':
         category_badge = "🔑 ANSWER KEY OUT"
 
-    direct_job_url = f"https://freejobdekho.in/?job={urllib.parse.quote(job.get('id', ''))}"
+    direct_job_url = f"https://freejobdekho.in/job/{urllib.parse.quote(job.get('id', ''))}"
 
     text = (
         f"🚨 *{category_badge}* 🚨\n\n"
@@ -2261,7 +2284,8 @@ def send_telegram_alert(job):
         f"💰 *Salary / Pay:* {job.get('salary', 'As per rules')}\n\n"
         f"👉 *Apply Online & Full Details:*\n"
         f"{direct_job_url}\n\n"
-        f"🛠️ *Photo/PDF Resizer Tool:* https://alltoolbox.in/ (Free)\n\n"
+        f"🛠️ *Photo/PDF Resizer Tool:* https://alltoolbox.in/ (Free)\n"
+        f"🏦 *0-Balance Account / Student Card:* {FINANCE_FINDER_URL}?profile=student\n\n"
         f"🔔 Join *{TELEGRAM_CHAT_ID}* for fastest 24x7 Sarkari Alerts!"
     )
 
@@ -2889,12 +2913,12 @@ def run_autonomous_autopilot():
         save_jobs(updated_database)
         new_page_urls = [
             "https://freejobdekho.in/",
-            "https://freejobdekho.in/hub/latest-jobs.html",
-            "https://freejobdekho.in/hub/admit-card.html",
-            "https://freejobdekho.in/hub/results.html",
-            "https://freejobdekho.in/hub/answer-key.html",
+            "https://freejobdekho.in/hub/latest-jobs",
+            "https://freejobdekho.in/hub/admit-card",
+            "https://freejobdekho.in/hub/results",
+            "https://freejobdekho.in/hub/answer-key",
         ] + [
-            f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}.html"
+            f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}"
             for j in all_new_jobs if j.get('id')
         ]
         indexnow_pinged = ping_indexnow(new_page_urls)

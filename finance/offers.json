@@ -1,0 +1,93 @@
+{
+  "updatedAt": "2026-12-04",
+  "ownerNote": "High-Conversion Lineup Only (3 High-Approval Products — Zero Rejection Fatigue). Paste your highest-paying shortlink from GroMo, BankSathi, ZET Partner, PickMyWork, or WeRize into each offer's applyUrl field.",
+  "offers": [
+    {
+      "id": "zero-balance-digital-account",
+      "title": "Zero-Balance Digital Savings Account",
+      "subtitle": "₹0 Minimum Balance • Instant Virtual Debit Card for Exam Fees & UPI",
+      "category": "account",
+      "partnerApp": "BankSathi / GroMo / ZET",
+      "payoutTier": "₹300 - ₹550 per approved account (High 90%+ Approval)",
+      "needs": ["zero-balance", "all"],
+      "badge": "90%+ High Approval",
+      "highlightMetric": "₹0 Min Balance",
+      "approvalSpeed": "5 Min Video KYC",
+      "highlights": [
+        "No minimum balance fine ever — best for SSC, Railway & Govt exam form fees",
+        "Instant Virtual Debit Card + PhonePe/GPay UPI activation on Day 1",
+        "No CIBIL score or salary slip required — just PAN + Aadhaar"
+      ],
+      "eligibility": [
+        "Age 18+ Indian Resident",
+        "Original PAN Card + Aadhaar linked with Mobile Number",
+        "Good light & quiet room for 2-min Video KYC"
+      ],
+      "kycSteps": [
+        "Keep original PAN Card and Aadhaar-linked mobile number ready.",
+        "Enter Aadhaar-linked mobile number and complete OTP verification.",
+        "Select the Zero-Balance Digital Savings variant (₹0 maintenance).",
+        "Finish the 2-minute Video KYC call immediately so account activates instantly."
+      ],
+      "applyUrl": ""
+    },
+    {
+      "id": "fd-backed-no-cibil-card",
+      "title": "Guaranteed No-CIBIL FD Credit Card",
+      "subtitle": "Zero Rejection Card • No Income Proof Needed • Builds CIBIL Fast",
+      "category": "card",
+      "partnerApp": "WeRize Partner",
+      "payoutTier": "High approval rate for Tier-2/3, students & thin CIBIL (95%+ Approval)",
+      "needs": ["no-cibil", "all"],
+      "badge": "Zero Rejection Rate",
+      "highlightMetric": "No CIBIL Needed",
+      "approvalSpeed": "10 Min Digital Setup",
+      "highlights": [
+        "Guaranteed approval against a small Fixed Deposit — zero credit rejection risk",
+        "Your FD keeps earning bank interest while you get an active Credit Card",
+        "Builds strong CIBIL score in 3-6 months for future premium cards & loans"
+      ],
+      "eligibility": [
+        "Age 18+ with PAN Card & Aadhaar",
+        "No salary slip, ITR, or existing CIBIL score needed",
+        "Active UPI / Netbanking account to fund your refundable FD"
+      ],
+      "kycSteps": [
+        "Choose your preferred FD amount (earns regular bank FD interest).",
+        "Complete Aadhaar + PAN digital KYC in 3 minutes.",
+        "Pay FD amount securely via UPI or Netbanking.",
+        "Virtual Credit Card activates right away for shopping & CIBIL building."
+      ],
+      "applyUrl": ""
+    },
+    {
+      "id": "zero-amc-demat-account",
+      "title": "Free Demat & ₹100 SIP Account",
+      "subtitle": "₹0 Account Opening • Paperless DigiLocker KYC • Instant UPI",
+      "category": "demat",
+      "partnerApp": "GroMo / BankSathi / PickMyWork",
+      "payoutTier": "₹250 - ₹600 per account + first trade (85%+ Approval)",
+      "needs": ["demat", "all"],
+      "badge": "₹0 Opening Fee",
+      "highlightMetric": "SIP from ₹100",
+      "approvalSpeed": "5 Min DigiLocker KYC",
+      "highlights": [
+        "Zero account opening fee — start investing in Mutual Funds or Stocks from ₹100",
+        "No CIBIL check or income proof required for basic equity delivery & SIPs",
+        "Fast 5-minute DigiLocker verification with instant UPI deposits"
+      ],
+      "eligibility": [
+        "Age 18+ with PAN Card & Aadhaar",
+        "Active bank account in your own name (with IFSC)",
+        "Aadhaar-linked phone number for DigiLocker OTP"
+      ],
+      "kycSteps": [
+        "Keep PAN, bank IFSC/account number & Aadhaar-linked phone ready.",
+        "Complete DigiLocker KYC and upload clear white-paper signature photo.",
+        "Finish 5-second selfie & Aadhaar e-Sign verification.",
+        "After activation (within 24 hrs), complete 1 small ₹100 SIP/trade."
+      ],
+      "applyUrl": ""
+    }
+  ]
+}
