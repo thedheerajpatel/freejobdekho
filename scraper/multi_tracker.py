@@ -669,6 +669,12 @@ def build_static_job_page(j, related_jobs=None):
     meta_desc = html.escape(_trim_desc(brief_text, 155))
 
     hub_cat_slug = cat if cat in ('latest-jobs', 'admit-card', 'results', 'answer-key') else 'latest-jobs'
+    if cat == 'admit-card':
+        tg_cta_text = f'🔔 Get {org} Answer Key, Cut Off &amp; Result Alert on Telegram'
+    elif cat in ('results', 'answer-key'):
+        tg_cta_text = f'🔔 Get Next {org} Vacancy, Merit List &amp; Sarkari Alerts on Telegram'
+    else:
+        tg_cta_text = f'🔔 Get {org} Admit Card, Exam Date &amp; Result Alert on Telegram'
     breadcrumb_schema_json = json.dumps({
         '@context': 'https://schema.org',
         '@type': 'BreadcrumbList',
@@ -1089,7 +1095,10 @@ def build_static_job_page(j, related_jobs=None):
         <img src="/assets/logo-badge-opt.png" alt="FreeJobDekho" width="38" height="38" fetchpriority="high">
         <span>FreeJobDekho<span style="color: var(--accent);">.in</span></span>
       </a>
-      <a href="/" style="font-size: 13px; font-weight: 700; color: var(--primary); text-decoration: none; padding: 6px 12px; background: rgba(30, 64, 175, 0.08); border-radius: var(--radius-sm);">← All Jobs</a>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="font-size: 12px; font-weight: 800; color: #fff; text-decoration: none; padding: 6px 11px; background: #0284c7; border-radius: var(--radius-sm);">✈️ Telegram</a>
+        <a href="/" style="font-size: 13px; font-weight: 700; color: var(--primary); text-decoration: none; padding: 6px 12px; background: rgba(30, 64, 175, 0.08); border-radius: var(--radius-sm);">← All Jobs</a>
+      </div>
     </div>
   </header>
 
@@ -1125,6 +1134,12 @@ def build_static_job_page(j, related_jobs=None):
       <div class="cta-box">
         <a href="{apply_url}" target="_blank" rel="noopener" class="btn btn-main">{main_btn_text}</a>
         <a href="{notif_url}" target="_blank" rel="noopener" class="btn btn-notif">{sub_btn_text}</a>
+      </div>
+
+      <!-- High-Conversion Telegram Exam Alert Strip -->
+      <div style="margin: 0 0 18px 0; padding: 11px 14px; background: rgba(2, 132, 199, 0.08); border: 1.5px solid rgba(2, 132, 199, 0.28); border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+        <span style="font-size: 13px; font-weight: 700; color: var(--text);">{tg_cta_text}</span>
+        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="padding: 7px 14px; background: #0284c7; color: #fff; font-weight: 800; font-size: 12.5px; border-radius: 6px; text-decoration: none; white-space: nowrap;">Join @freejobdekhoin →</a>
       </div>
 
       <!-- Summary Brief -->
