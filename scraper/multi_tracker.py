@@ -81,6 +81,54 @@ def ping_indexnow(urls):
         print(f"[IndexNow Warn] Ping skipped/failed: {e}")
         return 0
 
+
+def ping_google_indexing(urls, notification_type='URL_UPDATED'):
+    """Notify Google Indexing API for fresh/updated JobPosting URLs when GOOGLE_INDEXING_SA_JSON is set."""
+    sa_raw = (os.environ.get('GOOGLE_INDEXING_SA_JSON') or '').strip()
+    clean_urls = [u for u in dict.fromkeys(urls or []) if u and u.startswith('https://freejobdekho.in/job/')]
+    if not sa_raw or not clean_urls:
+        return 0
+    try:
+        from google.oauth2 import service_account
+        from google.auth.transport.requests import Request as GoogleAuthRequest
+    except ImportError:
+        print("[Google Indexing Skip] google-auth not installed.")
+        return 0
+
+    try:
+        info = json.loads(sa_raw)
+        creds = service_account.Credentials.from_service_account_info(
+            info, scopes=['https://www.googleapis.com/auth/indexing']
+        )
+        creds.refresh(GoogleAuthRequest())
+    except Exception as e:
+        print(f"[Google Indexing Warn] Auth failed: {e}")
+        return 0
+
+    sent = 0
+    failed = 0
+    endpoint = 'https://indexing.googleapis.com/v3/urlNotifications:publish'
+    for target_url in clean_urls[:40]:
+        body = json.dumps({'url': target_url, 'type': notification_type}).encode('utf-8')
+        try:
+            req = urllib.request.Request(
+                endpoint,
+                data=body,
+                headers={
+                    'Content-Type': 'application/json',
+                    'Authorization': f'Bearer {creds.token}'
+                }
+            )
+            with urllib.request.urlopen(req, timeout=10) as resp:
+                if resp.status == 200:
+                    sent += 1
+        except Exception as ex:
+            failed += 1
+            if failed == 1:
+                print(f"[Google Indexing Warn] First error on {target_url}: {ex}")
+    print(f"[Google Indexing] Submitted {sent}/{len(clean_urls[:40])} JobPosting URLs (failed: {failed})")
+    return sent
+
 ALL_STATES = [
     "Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh", "Goa",
     "Gujarat", "Haryana", "Himachal Pradesh", "Jharkhand", "Karnataka", "Kerala",
@@ -1539,7 +1587,18 @@ def inject_home_ssr(jobs, hub_specs=None):
     admit = [j for j in jobs if j.get('category') == 'admit-card'][:25]
     result = [j for j in jobs if j.get('category') in ('results', 'answer-key')][:25]
 
+    ticker_picks = latest[:4] + admit[:3] + result[:3]
+    ticker_items = []
+    for tj in ticker_picks:
+        t_cat = tj.get('category', 'latest-jobs')
+        t_icon = '🎫' if t_cat == 'admit-card' else ('🏆' if t_cat == 'results' else ('🔑' if t_cat == 'answer-key' else '🔥'))
+        t_href = f"/job/{urllib.parse.quote(tj.get('id', ''))}"
+        ticker_items.append(f'<a href="{t_href}">{t_icon} {html.escape(tj.get("title", ""))}</a>')
+    ticker_items.append('<a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts</a>')
+    ticker_chunk = '\n          '.join(ticker_items)
+
     replacements = {
+        'TICKER': f"{ticker_chunk}\n          {ticker_chunk}",
         'LATEST': '\n'.join(_render_ssr_li(j) for j in latest),
         'ADMIT': '\n'.join(_render_ssr_li(j) for j in admit),
         'RESULT': '\n'.join(_render_ssr_li(j) for j in result),
@@ -3022,6 +3081,7 @@ def run_autonomous_autopilot():
 
     # Process and Broadcast
     indexnow_pinged = 0
+    google_indexing_pinged = 0
     if all_new_jobs:
         print(f"\n[Processing] Found {len(all_new_jobs)} brand new verified vacancies!")
         for job in all_new_jobs:
@@ -3041,6 +3101,12 @@ def run_autonomous_autopilot():
             for j in all_new_jobs if j.get('id')
         ]
         indexnow_pinged = ping_indexnow(new_page_urls)
+        google_job_urls = [
+            f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}"
+            for j in all_new_jobs
+            if j.get('id') and j.get('category') == 'latest-jobs' and not j.get('isExpired')
+        ]
+        google_indexing_pinged = ping_google_indexing(google_job_urls)
     else:
         existing = check_and_mark_expired(existing)
         save_jobs(existing)
@@ -3057,6 +3123,7 @@ def run_autonomous_autopilot():
         "sources": ["FastJobSearchers", "SarkariResult", "FreeJobAlert", "RojgarResult"],
         "telegramBroadcasts": len(all_new_jobs),
         "indexNowPinged": indexnow_pinged,
+        "googleIndexingPinged": google_indexing_pinged,
         "geminiAIEnabled": bool(GEMINI_API_KEY)
     }
     with open(HEALTH_FILE, 'w', encoding='utf-8') as f:

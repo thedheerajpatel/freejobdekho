@@ -509,6 +509,17 @@
       white-space: nowrap;
       animation: ticker-slide 32s linear infinite;
     }
+    .ticker-container:hover .ticker-track {
+      animation-play-state: paused;
+    }
+    .ticker-track a {
+      color: inherit;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .ticker-track a:hover {
+      text-decoration: underline;
+    }
     @keyframes ticker-slide {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
@@ -1773,13 +1784,30 @@
     <div class="ticker-title">Breaking Alerts</div>
     <div class="ticker-content">
       <div class="ticker-track" id="tickerTrack">
-        <span>🔥 SSC CGL 2026 Notification Out (17,727 Vacancies) – Apply Online</span>
-        <span>⚡ Railway RRB NTPC Application Form Active (11,558 Posts)</span>
-        <span>🎯 UP Police Constable Re-Exam Result & Cutoff List Declared</span>
-        <span>📢 Assam Rifles Technical & Tradesman Recruitment Rally 2026 Out</span>
-        <span>🏛️ Bihar BPSC 70th CCE Admit Card & Exam Date Released</span>
-        <span>👮 Gujarat Police 13,152 PSI & Constable Application Active</span>
-        <span>🔔 Join @freejobdekhoin on Telegram for 24x7 Fastest Alerts</span>
+        <!-- SSR:TICKER_START -->
+          <a href="/job/utkal-university-vacancy-2026-1-principal-pos">🔥 Utkal University Vacancy 2026 - 1 Principal Posts</a>
+          <a href="/job/utkal-university-vacancy-2026-2-research-assi">🔥 Utkal University Vacancy 2026 - 2 Research Assistant Posts</a>
+          <a href="/job/orissa-high-court-vacancy-2026-1-research-ass">🔥 Orissa High Court Vacancy 2026 - 1 Research Assistant Posts</a>
+          <a href="/job/ordnance-factory-badmal-vacancy-2026-4-gradua">🔥 Ordnance Factory Badmal Vacancy 2026 - 4 Graduate/Diploma Project Engineer Posts</a>
+          <a href="/job/crpf-tradesman-admit-card-2026">🎫 CRPF Tradesman Admit Card 2026</a>
+          <a href="/job/cisf-paramedical-staff-2026">🎫 CISF ASI Paramedical Staff Exam Date 2026</a>
+          <a href="/job/crpf-constable-tradesman-2026">🎫 CRPF Constable Tradesman PET / PST Admit Card 2026 for 9175 Post</a>
+          <a href="/job/bihar-slet-answer-key-2026">🔑 Bihar SLET Answer Key 2026Soon</a>
+          <a href="/job/cg-forest-guard-written-exam-candidate-list-2">🏆 CG Forest Guard Written Exam Candidate List 2026</a>
+          <a href="/job/bsf-water-wing-result-2026">🏆 BSF Water Wing Result 2026</a>
+          <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts</a>
+          <a href="/job/utkal-university-vacancy-2026-1-principal-pos">🔥 Utkal University Vacancy 2026 - 1 Principal Posts</a>
+          <a href="/job/utkal-university-vacancy-2026-2-research-assi">🔥 Utkal University Vacancy 2026 - 2 Research Assistant Posts</a>
+          <a href="/job/orissa-high-court-vacancy-2026-1-research-ass">🔥 Orissa High Court Vacancy 2026 - 1 Research Assistant Posts</a>
+          <a href="/job/ordnance-factory-badmal-vacancy-2026-4-gradua">🔥 Ordnance Factory Badmal Vacancy 2026 - 4 Graduate/Diploma Project Engineer Posts</a>
+          <a href="/job/crpf-tradesman-admit-card-2026">🎫 CRPF Tradesman Admit Card 2026</a>
+          <a href="/job/cisf-paramedical-staff-2026">🎫 CISF ASI Paramedical Staff Exam Date 2026</a>
+          <a href="/job/crpf-constable-tradesman-2026">🎫 CRPF Constable Tradesman PET / PST Admit Card 2026 for 9175 Post</a>
+          <a href="/job/bihar-slet-answer-key-2026">🔑 Bihar SLET Answer Key 2026Soon</a>
+          <a href="/job/cg-forest-guard-written-exam-candidate-list-2">🏆 CG Forest Guard Written Exam Candidate List 2026</a>
+          <a href="/job/bsf-water-wing-result-2026">🏆 BSF Water Wing Result 2026</a>
+          <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts</a>
+          <!-- SSR:TICKER_END -->
       </div>
     </div>
   </div>
@@ -2524,6 +2552,7 @@
         }
       }
       renderStateHub(allJobs);
+      renderTicker(allJobs);
       renderColumns(allJobs);
       applyFilters();
       generateJobSchema(allJobs);
@@ -2535,6 +2564,23 @@
       if (targetJobId) {
         setTimeout(() => openJobModal(targetJobId), 200);
       }
+    }
+
+    function renderTicker(jobs) {
+      const track = document.getElementById('tickerTrack');
+      if (!track || !Array.isArray(jobs) || jobs.length === 0) return;
+      const urgent = jobs.filter(j => j.category === 'latest-jobs' && !isJobClosed(j)).slice(0, 4);
+      const admit = jobs.filter(j => j.category === 'admit-card').slice(0, 3);
+      const res = jobs.filter(j => j.category === 'results' || j.category === 'answer-key').slice(0, 3);
+      const picks = [...urgent, ...admit, ...res].slice(0, 10);
+      if (picks.length === 0) return;
+      const items = picks.map(j => {
+        const icon = j.category === 'admit-card' ? '🎫' : (j.category === 'results' ? '🏆' : (j.category === 'answer-key' ? '🔑' : '🔥'));
+        return `<a href="/job/${encodeURIComponent(j.id)}">${icon} ${escapeHtml(j.title)}</a>`;
+      });
+      items.push('<a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts</a>');
+      const chunk = items.join('');
+      track.innerHTML = chunk + chunk;
     }
 
     function renderColumns(jobs) {
