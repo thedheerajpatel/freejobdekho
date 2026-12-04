@@ -316,17 +316,42 @@
     }
     @media (max-width: 640px) {
       .header-inner {
-        padding: 8px 12px;
+        padding: 8px 10px;
+        gap: 6px;
+      }
+      .brand-link {
+        gap: 7px;
+        min-width: 0;
+      }
+      .brand-text {
+        min-width: 0;
       }
       .brand-text h1 {
-        font-size: 17px;
+        font-size: 15.5px;
+        gap: 3px;
+      }
+      .verified-icon {
+        width: 14px;
+        height: 14px;
       }
       .brand-text p {
-        font-size: 9.5px;
+        font-size: 9px;
       }
       .brand-logo-img {
-        width: 36px;
-        height: 36px;
+        width: 32px;
+        height: 32px;
+      }
+      .header-actions {
+        gap: 5px;
+      }
+      .btn-tg-header {
+        padding: 5px 8px !important;
+        font-size: 11px !important;
+      }
+      .theme-toggle-btn {
+        width: 34px;
+        height: 34px;
+        font-size: 15px;
       }
       .btn-install-header {
         padding: 5px 9px;
@@ -337,6 +362,30 @@
       }
       .btn-install-header .app-label-short {
         display: inline;
+      }
+    }
+    .btn-toggle-adv-filters {
+      display: none;
+      width: 100%;
+      margin-top: 8px;
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: 1px dashed var(--border);
+      background: var(--bg);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      align-items: center;
+      justify-content: space-between;
+    }
+    @media (max-width: 768px) {
+      .btn-toggle-adv-filters {
+        display: flex;
+      }
+      #smartFilterSec:not(.filters-expanded) .adv-filter-field,
+      #smartFilterSec:not(.filters-expanded) .filter-status-bar {
+        display: none;
       }
     }
     .theme-toggle-btn {
@@ -1688,7 +1737,7 @@
         </div>
       </a>
       <div class="header-actions">
-        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:9999px;background:#0284c7;color:#fff;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 2px 6px rgba(2,132,199,0.25);">✈️ Telegram</a>
+        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" class="btn-tg-header" style="display:inline-flex;align-items:center;gap:4px;padding:6px 12px;border-radius:9999px;background:#0284c7;color:#fff;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 2px 6px rgba(2,132,199,0.25);">✈️ Telegram</a>
         <button id="btnInstallApp" class="btn-install-header" style="display:none;" onclick="triggerAppInstall()">
           <span>📲</span>
           <span class="app-label-full">Install App</span>
@@ -1768,10 +1817,14 @@
             <input type="text" id="searchInput" class="field-input" placeholder="e.g. SSC, Railway, BPSC, Police...">
             <button type="button" id="clearSearchBtn" class="clear-search-btn" onclick="clearSearch()" aria-label="Clear search">&times;</button>
           </div>
+          <button type="button" id="btnToggleAdvFilters" class="btn-toggle-adv-filters" onclick="toggleMobileFilters()">
+            <span>⚙️ State, District &amp; Qual Filters</span>
+            <span id="advFilterArrow">▾</span>
+          </button>
         </div>
 
         <!-- 1. State Selector -->
-        <div class="form-field">
+        <div class="form-field adv-filter-field">
           <label class="field-label">🏛️ 1. State (Rajya)</label>
           <select id="stateFilter" class="field-select">
             <option value="ALL">🌐 All India (All States)</option>
@@ -1820,7 +1873,7 @@
         </div>
 
         <!-- 2. Dynamic District Selector -->
-        <div class="form-field">
+        <div class="form-field adv-filter-field">
           <label class="field-label">📍 2. District (Zila)</label>
           <select id="districtFilter" class="field-select">
             <option value="ALL">📍 All Districts / State Level</option>
@@ -1828,7 +1881,7 @@
         </div>
 
         <!-- 3. Qualification Selector -->
-        <div class="form-field">
+        <div class="form-field adv-filter-field">
           <label class="field-label">🎓 3. Qualification (Yogyata)</label>
           <select id="qualFilter" class="field-select">
             <option value="ALL">🎓 All Qualifications</option>
@@ -1842,7 +1895,7 @@
         </div>
 
         <!-- 4. Category Selector -->
-        <div class="form-field">
+        <div class="form-field adv-filter-field">
           <label class="field-label">📋 Category & Status</label>
           <select id="catSelect" class="field-select">
             <option value="ALL">🟢 All Active Updates</option>
@@ -2942,6 +2995,14 @@
     function scrollToResults() {
       const sec = document.getElementById('tableSection');
       if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function toggleMobileFilters() {
+      const card = document.getElementById('smartFilterSec');
+      const arrow = document.getElementById('advFilterArrow');
+      if (!card) return;
+      const expanded = card.classList.toggle('filters-expanded');
+      if (arrow) arrow.innerText = expanded ? '▴' : '▾';
     }
 
     function clearSearch() {
