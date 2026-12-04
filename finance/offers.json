@@ -1,93 +1,151 @@
 {
   "updatedAt": "2026-12-04",
-  "ownerNote": "High-Conversion Lineup Only (3 High-Approval Products — Zero Rejection Fatigue). Paste your highest-paying shortlink from GroMo, BankSathi, ZET Partner, PickMyWork, or WeRize into each offer's applyUrl field.",
+  "ownerNote": "High-Approval Lineup Only (3 Zero-Balance Bank Accounts + 1 Guaranteed FD Card + 1 Free Demat — Zero Rejection Fatigue). Active partners: BankSathi + GroMo IndiaSales DMS87900.",
   "offers": [
     {
       "id": "zero-balance-digital-account",
-      "title": "Zero-Balance Digital Savings Account",
+      "title": "Kotak 811 Zero-Balance Savings Account",
       "subtitle": "₹0 Minimum Balance • Instant Virtual Debit Card for Exam Fees & UPI",
       "category": "account",
-      "partnerApp": "BankSathi / GroMo / ZET",
-      "payoutTier": "₹300 - ₹550 per approved account (High 90%+ Approval)",
+      "partnerApp": "BankSathi",
+      "payoutTier": "Kotak 811 Digital Savings (90%+ Approval for 18+ PAN+Aadhaar)",
       "needs": ["zero-balance", "all"],
       "badge": "90%+ High Approval",
       "highlightMetric": "₹0 Min Balance",
       "approvalSpeed": "5 Min Video KYC",
       "highlights": [
-        "No minimum balance fine ever — best for SSC, Railway & Govt exam form fees",
-        "Instant Virtual Debit Card + PhonePe/GPay UPI activation on Day 1",
-        "No CIBIL score or salary slip required — just PAN + Aadhaar"
+        "True ₹0 minimum balance savings account — zero penalty ever, ideal for exam fees",
+        "Instant Virtual Debit Card + PhonePe/GPay/Paytm UPI activation on Day 1",
+        "No salary slip or CIBIL score needed — 100% online PAN + Aadhaar Video KYC"
       ],
       "eligibility": [
-        "Age 18+ Indian Resident",
-        "Original PAN Card + Aadhaar linked with Mobile Number",
-        "Good light & quiet room for 2-min Video KYC"
+        "Age 18+ Indian Resident (New to Kotak Bank)",
+        "Original PAN Card + Aadhaar linked with active Mobile Number",
+        "Good light & quiet room for 2-minute Video KYC call"
       ],
       "kycSteps": [
-        "Keep original PAN Card and Aadhaar-linked mobile number ready.",
-        "Enter Aadhaar-linked mobile number and complete OTP verification.",
-        "Select the Zero-Balance Digital Savings variant (₹0 maintenance).",
-        "Finish the 2-minute Video KYC call immediately so account activates instantly."
+        "Keep original PAN Card and Aadhaar-linked mobile number in hand.",
+        "Enter mobile number, email & pincode, then verify Aadhaar + PAN OTP.",
+        "Select the Zero-Balance 811 Digital Savings Account variant.",
+        "Complete the 2-minute Video KYC immediately before closing the browser."
       ],
-      "applyUrl": ""
+      "applyUrl": "https://leads.banksathi.com/?h=OXVraFRuMDRPbFBlSVpIaEVaREdkUT09"
+    },
+    {
+      "id": "airtel-payments-bank-account",
+      "title": "Airtel Payments Bank Zero-Balance Account",
+      "subtitle": "3-Min Instant Account • Works Across Tier-2/3 & Rural India • Safe Digital Wallet/Bank",
+      "category": "account",
+      "partnerApp": "BankSathi",
+      "payoutTier": "Airtel Payments Bank (Very High Tier-2/3 & Student Approval)",
+      "needs": ["zero-balance", "all"],
+      "badge": "Fastest 3-Min Setup",
+      "highlightMetric": "₹0 Min Balance",
+      "approvalSpeed": "3 Min Digital KYC",
+      "highlights": [
+        "Open even if you already have Kotak — separate safe account for exam fees & UPI",
+        "High approval rate in villages, towns & Tier-2/3 cities with basic PAN + Aadhaar",
+        "Instant Airtel Thanks UPI, Virtual Debit Card & cashback on mobile/DTH recharges"
+      ],
+      "eligibility": [
+        "Age 18+ Indian Resident (Works on Airtel & non-Airtel numbers)",
+        "Aadhaar Card + PAN Card with mobile OTP",
+        "First-time Airtel Payments Bank user"
+      ],
+      "kycSteps": [
+        "Click Apply and enter your mobile number + OTP.",
+        "Install/open Airtel Thanks flow and verify Aadhaar + PAN details.",
+        "Complete quick digital Video KYC from your phone.",
+        "Activate UPI / add ₹100 to start using Virtual Debit Card immediately."
+      ],
+      "applyUrl": "https://leads.banksathi.com/?h=ZmI5bFZzUlpqRlpwMjFHcml0dEY2Zz09"
+    },
+    {
+      "id": "jio-payments-bank-account",
+      "title": "Jio Payments Bank Zero-Balance Account",
+      "subtitle": "₹0 Balance Digital Account • Instant JioPay UPI & Virtual RuPay Card",
+      "category": "account",
+      "partnerApp": "BankSathi",
+      "payoutTier": "Jio Payments Bank (High Approval, Easy Mobile Onboarding)",
+      "needs": ["zero-balance", "all"],
+      "badge": "Zero Hidden Charges",
+      "highlightMetric": "₹0 Min Balance",
+      "approvalSpeed": "5 Min Mobile KYC",
+      "highlights": [
+        "Zero minimum balance requirement with instant digital account number",
+        "Seamless UPI & Jio/online bill payments with Virtual RuPay Debit Card",
+        "No salary slip or CIBIL check — open 100% online from smartphone"
+      ],
+      "eligibility": [
+        "Age 18+ Indian Resident (First-time Jio Payments Bank user)",
+        "PAN Card + Aadhaar linked with active mobile number",
+        "Smartphone with working front camera for quick KYC"
+      ],
+      "kycSteps": [
+        "Verify your mobile number and proceed to Jio Payments Bank onboarding.",
+        "Enter Aadhaar + PAN details and complete OTP verification.",
+        "Finish quick Video KYC in a well-lit area.",
+        "Receive digital account & UPI ID immediately upon approval."
+      ],
+      "applyUrl": "https://leads.banksathi.com/?h=c2pBTEZSaEEzblc3WXZiMHFJTGdsdz09"
     },
     {
       "id": "fd-backed-no-cibil-card",
-      "title": "Guaranteed No-CIBIL FD Credit Card",
-      "subtitle": "Zero Rejection Card • No Income Proof Needed • Builds CIBIL Fast",
+      "title": "SBM Novio RuPay Credit Card (FD-Backed)",
+      "subtitle": "Lifetime Free RuPay UPI Card • Guaranteed Approval • Start FD from ₹2,000",
       "category": "card",
-      "partnerApp": "WeRize Partner",
-      "payoutTier": "High approval rate for Tier-2/3, students & thin CIBIL (95%+ Approval)",
+      "partnerApp": "GroMo / IndiaSales (DMS87900)",
+      "payoutTier": "Guaranteed Secured Credit Card (Zero Rejection Risk)",
       "needs": ["no-cibil", "all"],
-      "badge": "Zero Rejection Rate",
-      "highlightMetric": "No CIBIL Needed",
-      "approvalSpeed": "10 Min Digital Setup",
+      "badge": "Guaranteed Approval",
+      "highlightMetric": "FD from ₹2,000",
+      "approvalSpeed": "10 Min Digital KYC",
       "highlights": [
-        "Guaranteed approval against a small Fixed Deposit — zero credit rejection risk",
-        "Your FD keeps earning bank interest while you get an active Credit Card",
-        "Builds strong CIBIL score in 3-6 months for future premium cards & loans"
+        "Lifetime Free SBM Novio RuPay Credit Card — link to UPI & Scan-and-Pay everywhere",
+        "Guaranteed approval with just a ₹2,000+ FD (no income proof or CIBIL score needed)",
+        "Builds your official CIBIL score up to 750+ + BookMyShow Buy 1 Get 1 & Fuel perks"
       ],
       "eligibility": [
         "Age 18+ with PAN Card & Aadhaar",
-        "No salary slip, ITR, or existing CIBIL score needed",
-        "Active UPI / Netbanking account to fund your refundable FD"
+        "Zero prior CIBIL or rejected card history accepted",
+        "UPI / Netbanking to fund your interest-earning Fixed Deposit (₹2,000+)"
       ],
       "kycSteps": [
-        "Choose your preferred FD amount (earns regular bank FD interest).",
-        "Complete Aadhaar + PAN digital KYC in 3 minutes.",
-        "Pay FD amount securely via UPI or Netbanking.",
-        "Virtual Credit Card activates right away for shopping & CIBIL building."
+        "Enter mobile number & PAN details to start digital onboarding.",
+        "Choose your Fixed Deposit amount (starts at just ₹2,000 — earns FD interest).",
+        "Complete Aadhaar e-KYC and fund the FD securely via UPI.",
+        "Virtual RuPay Credit Card activates instantly — link to UPI to build CIBIL fast."
       ],
-      "applyUrl": ""
+      "applyUrl": "https://indiasales.club/DMS87900/DMS87900/OM"
     },
     {
       "id": "zero-amc-demat-account",
-      "title": "Free Demat & ₹100 SIP Account",
-      "subtitle": "₹0 Account Opening • Paperless DigiLocker KYC • Instant UPI",
+      "title": "Angel One Free Demat & ₹100 SIP Account",
+      "subtitle": "₹0 Account Opening • Free 1st Year AMC • 5-Min DigiLocker KYC",
       "category": "demat",
-      "partnerApp": "GroMo / BankSathi / PickMyWork",
-      "payoutTier": "₹250 - ₹600 per account + first trade (85%+ Approval)",
+      "partnerApp": "GroMo / IndiaSales (DMS87900)",
+      "payoutTier": "Angel One Demat (High Conversion + Free 1st Yr AMC)",
       "needs": ["demat", "all"],
       "badge": "₹0 Opening Fee",
-      "highlightMetric": "SIP from ₹100",
+      "highlightMetric": "Free 1st Yr AMC",
       "approvalSpeed": "5 Min DigiLocker KYC",
       "highlights": [
-        "Zero account opening fee — start investing in Mutual Funds or Stocks from ₹100",
-        "No CIBIL check or income proof required for basic equity delivery & SIPs",
-        "Fast 5-minute DigiLocker verification with instant UPI deposits"
+        "Open Demat account for ₹0 with Free Annual Maintenance (AMC) for the 1st year",
+        "₹0 brokerage across orders for the first month + Mutual Fund SIPs from ₹100",
+        "No CIBIL score or income proof needed for basic equity & SIP onboarding"
       ],
       "eligibility": [
         "Age 18+ with PAN Card & Aadhaar",
-        "Active bank account in your own name (with IFSC)",
-        "Aadhaar-linked phone number for DigiLocker OTP"
+        "Active bank account in your own name (Account No. + IFSC)",
+        "Aadhaar-linked phone number for DigiLocker OTP & e-Sign"
       ],
       "kycSteps": [
-        "Keep PAN, bank IFSC/account number & Aadhaar-linked phone ready.",
-        "Complete DigiLocker KYC and upload clear white-paper signature photo.",
-        "Finish 5-second selfie & Aadhaar e-Sign verification.",
-        "After activation (within 24 hrs), complete 1 small ₹100 SIP/trade."
+        "Keep PAN, bank IFSC/account number & Aadhaar-linked mobile ready.",
+        "Complete DigiLocker KYC and upload a clear white-paper signature photo.",
+        "Finish quick selfie & Aadhaar e-Sign verification.",
+        "Once activated within 24 hrs, log in and place 1 small ₹100 SIP/order to activate full benefits."
       ],
-      "applyUrl": ""
+      "applyUrl": "https://indiasales.club/DMS87900/DMS87900/AO"
     }
   ]
 }
