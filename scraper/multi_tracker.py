@@ -1233,7 +1233,10 @@ def build_static_job_page(j, related_jobs=None):
         <div style="display: flex; gap: 10px; flex-wrap: wrap;">
           <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Photo 20-50KB ↗</a>
           <a href="https://alltoolbox.in/tools/signature-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Signature 10-20KB ↗</a>
+          <a href="https://alltoolbox.in/tools/clean-signature-background" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Clean Signature BG ↗</a>
+          <a href="https://alltoolbox.in/tools/id-card-front-back-merger" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">ID Front+Back PDF ↗</a>
           <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Compress PDF ↗</a>
+          <a href="https://alltoolbox.in/tools/8th-pay-commission-salary-calculator" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">8th CPC Salary ↗</a>
         </div>
       </div>
 
@@ -1501,10 +1504,13 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     <h2 style="font-size:16px;font-weight:800;margin-bottom:12px;">__H1__ – Direct Official Links List</h2>
     <div class="grid">__CARDS__</div>
     <div class="cta-bar">
-      <span><strong>💡 Online Form Tools &amp; Finance:</strong> Resize Photo/PDF free on AllToolBox or find ₹0-Balance Student Bank Accounts.</span>
+      <span><strong>💡 Online Form Tools &amp; Finance:</strong> Clean Signature BG, ID Merger, Resize Photo/PDF free on AllToolBox or check 8th CPC Salary.</span>
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
         <a href="/finance/?profile=student" style="font-weight:800;color:#15803d;text-decoration:none;">🏦 0-Balance Account &amp; Cards →</a>
-        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">Open AllToolBox.in ↗</a>
+        <a href="https://alltoolbox.in/tools/clean-signature-background" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">Clean Signature ↗</a>
+        <a href="https://alltoolbox.in/tools/id-card-front-back-merger" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">ID Merger ↗</a>
+        <a href="https://alltoolbox.in/tools/8th-pay-commission-salary-calculator" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">8th CPC Salary ↗</a>
+        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">AllToolBox.in ↗</a>
       </div>
     </div>
   </main>
