@@ -1,5 +1,105 @@
 [
   {
+    "id": "mpesb-mp-police-si-vacancy-2026",
+    "title": "MP Police SI Answer Key 2026",
+    "org": "MP",
+    "category": "answer-key",
+    "jobType": "state-govt",
+    "state": "Madhya Pradesh",
+    "district": "All Districts",
+    "vacancies": "507 Posts",
+    "qualification": "12th Pass",
+    "qualificationDetail": "Minimum 12th Pass from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "09-09-2026",
+    "lastDate": "23-09-2026",
+    "fee": "Not Applicable / Check Portal",
+    "salary": "As per Government Pay Matrix Rules",
+    "brief": "MP Police SI Answer Key 2026 official response sheet and answer key PDF has been published by MP (Madhya Pradesh). Candidates can match responses and submit objections before 23-09-2026.",
+    "applyUrl": "https://subsiprt2026.cbtexam.in/Candidate04F/ObjectionExistingUser.aspx",
+    "notificationUrl": "https://esb.mp.gov.in/Rulebooks/RB_2026/SI_Rulebook_2026_01092026.pdf",
+    "officialUrl": "https://esb.mp.gov.in/e_default.html",
+    "isHot": true,
+    "postedAt": "2026-12-07",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
+    "id": "bsf-hc-ro-rm-vacancy-2025",
+    "title": "BSF HC RO RM Answer Key 2026",
+    "org": "BSF",
+    "category": "answer-key",
+    "jobType": "all-india",
+    "state": "All India",
+    "district": "All Districts",
+    "vacancies": "1121 Posts",
+    "qualification": "10th Pass",
+    "qualificationDetail": "Minimum 10th Pass from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "24-08-2025",
+    "lastDate": "23-09-2025",
+    "fee": "Not Applicable / Check Portal",
+    "salary": "As per Government Pay Matrix Rules",
+    "brief": "BSF HC RO RM Answer Key 2026 official response sheet and answer key PDF has been published by BSF (All India). Candidates can match responses and submit objections before 23-09-2025.",
+    "applyUrl": "https://cdn.digialm.com/EForms/configuredHtml/1258/102844/ClDuFlBFdDrdFtl9Zo/login.html",
+    "notificationUrl": "https://rectt.bsf.gov.in/static/bsf/pdf/55c6c141-5288-11f0-8331-0a1dcac2b80f.pdf",
+    "officialUrl": "https://rectt.bsf.gov.in/",
+    "isHot": true,
+    "postedAt": "2026-12-07",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
+    "id": "upsssc-preliminary-eligibility-test-pet-2026",
+    "title": "UPSSSC PET Answer Key 2026",
+    "org": "UPSSSC",
+    "category": "answer-key",
+    "jobType": "state-govt",
+    "state": "Uttar Pradesh",
+    "district": "All Districts",
+    "vacancies": "Various Posts",
+    "qualification": "12th Pass",
+    "qualificationDetail": "Minimum 12th Pass from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "03-08-2026",
+    "lastDate": "01-09-2026",
+    "fee": "Not Applicable / Check Portal",
+    "salary": "As per Government Pay Matrix Rules",
+    "brief": "UPSSSC PET Answer Key 2026 official response sheet and answer key PDF has been published by UPSSSC (Uttar Pradesh). Candidates can match responses and submit objections before 01-09-2026.",
+    "applyUrl": "https://upsssc.gov.in/ViewPdf.aspx?TkC8ZsZcTGug9kOyEK2hNa1dulW7i8MRKIUh0C2a+UY=",
+    "notificationUrl": "https://upsssc.gov.in/ViewPdf.aspx?mQakfo5LrW2Cdx4YG2/st+GVGmBBNX8aG1X69whn6lU=",
+    "officialUrl": "https://upsssc.gov.in/",
+    "isHot": true,
+    "postedAt": "2026-12-07",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
+    "id": "isro-sdsc-shar-admit-card-2026",
+    "title": "ISRO SDSC SHAR Answer Key 2026",
+    "org": "ISRO",
+    "category": "answer-key",
+    "jobType": "all-india",
+    "state": "All India",
+    "district": "All Districts",
+    "vacancies": "141 Posts",
+    "qualification": "ITI / Diploma",
+    "qualificationDetail": "Minimum ITI / Diploma from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "Check Notification",
+    "lastDate": "31-12-2026",
+    "fee": "Not Applicable / Check Portal",
+    "salary": "As per Government Pay Matrix Rules",
+    "brief": "ISRO SDSC SHAR Answer Key 2026 official response sheet and answer key PDF has been published by ISRO (All India). Candidates can match responses and submit objections before 31-12-2026.",
+    "applyUrl": "https://cdn.digialm.com//EForms/configuredHtml/1258/102022/login.html",
+    "notificationUrl": "https://apps.shar.gov.in/sdscshar/downloadpdf/01_2025/NoticeforExamdate.pdf",
+    "officialUrl": "https://www.shar.gov.in/",
+    "isHot": true,
+    "postedAt": "2026-12-07",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
     "id": "ssc-junior-engineer-je-recruitment-2026",
     "title": "SSC JE Answer Key 2026",
     "org": "SSC",
@@ -1869,10 +1969,10 @@
     "applyUrl": "https://vidhansabha.bihar.gov.in/",
     "notificationUrl": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20(Office%20Attendent).pdf",
     "officialUrl": "https://vidhansabha.bihar.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-06",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "bihar-vidhan-sabha-vacancy-2026-15-junior-sec",
@@ -1894,10 +1994,10 @@
     "applyUrl": "https://vidhansabha.bihar.gov.in/",
     "notificationUrl": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-01-2026%20(Junior%20Secretariat%20Assistant).pdf",
     "officialUrl": "https://vidhansabha.bihar.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-06",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iim-bodh-gaya-vacancy-2026-1-professor-associ",
@@ -3444,10 +3544,10 @@
     "applyUrl": "https://bausabour.ac.in/",
     "notificationUrl": "https://bausabour.ac.in/album/File127_11_202607_35_47PIMG1.pdf",
     "officialUrl": "https://bausabour.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nit-patna-vacancy-2026-1-project-associate-ju",
@@ -3644,10 +3744,10 @@
     "applyUrl": "https://rgnaunt.samarth.edu.in/",
     "notificationUrl": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Advt%20for%20Professional%20Trainee%20(Management,%20EE,%20CE%20&%20Pharmacy).pdf",
     "officialUrl": "https://rgnau.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "rgnau-vacancy-2026-1-designer-cum-content-dev",
@@ -3669,10 +3769,10 @@
     "applyUrl": "https://rgnaunt.samarth.edu.in/",
     "notificationUrl": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-Engagement%20of%20Designer-cum-Content%20Developer%20(on%20contract)-23.10.2026.pdf",
     "officialUrl": "https://www.rgnau.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "cusb-vacancy-2026-1-jrf-posts",
@@ -6644,10 +6744,10 @@
     "applyUrl": "https://tmc.gov.in/postmaster/Careers",
     "notificationUrl": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=c/tDjz4o0ummP1Moey1JJQ==",
     "officialUrl": "https://tmc.gov.in/postmaster/Careers",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "sheohar-district-court-vacancy-2026-3-clerk-s",
@@ -10219,10 +10319,10 @@
     "applyUrl": "https://upanganwadibharti.in",
     "notificationUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
     "officialUrl": "https://upanganwadibharti.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "drat-vacancy-2026-37-stenographer-udc-and-mor",
@@ -11119,10 +11219,10 @@
     "applyUrl": "https://utkaluniversity.ac.in/wp-content/uploads/2026/11/Walk-in-Interview-for-Engagement-of-Research-Assistants-02-Nos.-in-the-Centre-of-Excellence-in-Integrated-OMICs-and-Computational-Biology.pdf",
     "notificationUrl": "https://utkaluniversity.ac.in/wp-content/uploads/2026/11/Walk-in-Interview-for-Engagement-of-Research-Assistants-02-Nos.-in-the-Centre-of-Excellence-in-Integrated-OMICs-and-Computational-Biology.pdf",
     "officialUrl": "https://utkaluniversity.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "orissa-high-court-vacancy-2026-1-research-ass",
@@ -14394,10 +14494,10 @@
     "applyUrl": "https://www.dvc.gov.in/cms-web/recruitment_dvc",
     "notificationUrl": "https://www.dvc.gov.in/storage/app/notice_qr/notice_5819639c38e595d23131b6afea0d29f2295.pdf",
     "officialUrl": "https://www.dvc.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nlc-india-graduate-executive-trainee-143-post",
@@ -16719,10 +16819,10 @@
     "applyUrl": "https://blasrecruit.in/register",
     "notificationUrl": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-01-2026%20(Junior%20Secretariat%20Assistant).pdf",
     "officialUrl": "https://vidhansabha.bihar.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-03",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "bihar-vidhan-sabha-office-attendant-vacancy-2026",
@@ -16744,10 +16844,10 @@
     "applyUrl": "https://blasrecruit.in/register",
     "notificationUrl": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20(Office%20Attendent).pdf",
     "officialUrl": "https://vidhansabha.bihar.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-03",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "rites-expert-1-posts",
@@ -22144,10 +22244,10 @@
     "applyUrl": "https://upanganwadibharti.in",
     "notificationUrl": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1793956980.pdf",
     "officialUrl": "https://upanganwadibharti.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-02",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "drat-vacancy-2026---37-stenographer-udc-and-m",
@@ -25444,10 +25544,10 @@
     "applyUrl": "https://utkaluniversity.ac.in/",
     "notificationUrl": "https://utkaluniversity.ac.in/wp-content/uploads/2026/11/Walk-in-Interview-for-Engagement-of-Research-Assistants-02-Nos.-in-the-Centre-of-Excellence-in-Integrated-OMICs-and-Computational-Biology.pdf",
     "officialUrl": "https://utkaluniversity.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nit-rourkela-vacancy-2026---2-junior-research",
@@ -28919,10 +29019,10 @@
     "applyUrl": "https://nitrkl.ac.in",
     "notificationUrl": "https://nitrkl.ac.in/docs/Career/ProjectFelow/2026/27112026171946178.pdf",
     "officialUrl": "https://nitrkl.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "utkal-university-utkal-university-vacancy-202",
@@ -28944,10 +29044,10 @@
     "applyUrl": "https://utkaluniversity.ac.in/",
     "notificationUrl": "https://utkaluniversity.ac.in/wp-content/uploads/2026/11/Walk-in-Interview-for-Engagement-of-Research-Assistants-02-Nos.-in-the-Centre-of-Excellence-in-Integrated-OMICs-and-Computational-Biology.pdf",
     "officialUrl": "https://utkaluniversity.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nit-rourkela-nit-rourkela-vacancy-2026---2-ju",
@@ -31119,10 +31219,10 @@
     "applyUrl": "https://www.dvc.gov.in/cms-web/recruitment_dvc",
     "notificationUrl": "https://www.dvc.gov.in/storage/app/notice_qr/notice_5819639c38e595d23131b6afea0d29f2295.pdf",
     "officialUrl": "https://www.dvc.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iocl-technician-apprentice-trade-apprentice-a",
