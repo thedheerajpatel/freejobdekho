@@ -3405,33 +3405,26 @@
     function generateJobSchema(jobs) {
       const schemaScript = document.createElement('script');
       schemaScript.type = 'application/ld+json';
-      const schemas = jobs.filter(j => j.category === 'latest-jobs' && !isJobClosed(j)).slice(0, 30).map(j => {
-        const entry = {
-          "@context": "https://schema.org/",
-          "@type": "JobPosting",
-          "title": j.title,
-          "description": j.brief,
-          "datePosted": toIsoDate(j.postedAt) || "2026-11-30",
-          "employmentType": "FULL_TIME",
-          "hiringOrganization": {
-            "@type": "Organization",
-            "name": j.org
-          },
-          "jobLocation": {
-            "@type": "Place",
-            "address": {
-              "@type": "PostalAddress",
-              "addressCountry": "IN",
-              "addressRegion": j.state,
-              "addressLocality": j.district || j.state
-            }
-          }
-        };
-        const validIso = toIsoDate(j.lastDate);
-        if (validIso) entry.validThrough = validIso;
-        return entry;
+      const activeItems = jobs
+        .filter(j => j.category === 'latest-jobs' && !isJobClosed(j) && j.id)
+        .slice(0, 30)
+        .map((j, idx) => ({
+          "@type": "ListItem",
+          "position": idx + 1,
+          "name": j.title,
+          "url": `https://freejobdekho.in/job/${encodeURIComponent(j.id)}`
+        }));
+      schemaScript.text = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "FreeJobDekho.in - Latest All-India Government Jobs, Admit Cards & Results",
+        "url": "https://freejobdekho.in/",
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": activeItems.length,
+          "itemListElement": activeItems
+        }
       });
-      schemaScript.text = JSON.stringify(schemas);
       document.head.appendChild(schemaScript);
     }
 

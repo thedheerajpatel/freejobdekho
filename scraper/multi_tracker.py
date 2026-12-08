@@ -621,6 +621,55 @@ def _pick_related_jobs(target, all_jobs, limit=6):
     return [x[1] for x in scored[:limit]]
 
 
+_STATE_CAPITALS = {
+    'All India': 'New Delhi', 'Andhra Pradesh': 'Amaravati', 'Arunachal Pradesh': 'Itanagar',
+    'Assam': 'Guwahati', 'Bihar': 'Patna', 'Chandigarh': 'Chandigarh',
+    'Chhattisgarh': 'Raipur', 'Delhi': 'New Delhi', 'Goa': 'Panaji',
+    'Gujarat': 'Gandhinagar', 'Haryana': 'Chandigarh', 'Himachal Pradesh': 'Shimla',
+    'Jammu and Kashmir': 'Srinagar', 'Jharkhand': 'Ranchi', 'Karnataka': 'Bengaluru',
+    'Kerala': 'Thiruvananthapuram', 'Ladakh': 'Leh', 'Madhya Pradesh': 'Bhopal',
+    'Maharashtra': 'Mumbai', 'Manipur': 'Imphal', 'Meghalaya': 'Shillong',
+    'Mizoram': 'Aizawl', 'Nagaland': 'Kohima', 'Odisha': 'Bhubaneswar',
+    'Puducherry': 'Puducherry', 'Punjab': 'Chandigarh', 'Rajasthan': 'Jaipur',
+    'Sikkim': 'Gangtok', 'Tamil Nadu': 'Chennai', 'Telangana': 'Hyderabad',
+    'Tripura': 'Agartala', 'Uttar Pradesh': 'Lucknow', 'Uttarakhand': 'Dehradun',
+    'West Bengal': 'Kolkata',
+}
+
+
+def _map_credential_category(qual):
+    ql = str(qual or '').lower()
+    if any(k in ql for k in ('post graduate', 'postgraduate', 'master', 'm.tech', 'm.sc', 'm.a', 'mba', 'mca', 'phd', 'md ', 'ms ')):
+        return 'postgraduate degree'
+    if any(k in ql for k in ('graduate', 'b.tech', 'b.e', 'b.sc', 'b.a', 'b.com', 'b.ed', 'mbbs', 'llb', 'bachelor', 'degree')):
+        return 'bachelor degree'
+    if any(k in ql for k in ('iti', 'diploma', 'polytechnic')):
+        return 'associate degree'
+    if any(k in ql for k in ('10th', '12th', '8th', 'matric', 'intermediate', 'high school')):
+        return 'high school'
+    return None
+
+
+def _extract_base_salary(salary_raw):
+    m = re.search(r'(?:₹|rs\.?|inr)\s*([\d,]+)(?:\s*(?:to|-|–|—)\s*(?:₹|rs\.?|inr)?\s*([\d,]+))?', str(salary_raw or ''), re.IGNORECASE)
+    if not m:
+        return None
+    try:
+        v1 = int(m.group(1).replace(',', ''))
+        v2 = int(m.group(2).replace(',', '')) if m.group(2) else None
+    except ValueError:
+        return None
+    if v1 < 5000 or v1 > 500000:
+        return None
+    val_obj = {'@type': 'QuantitativeValue', 'unitText': 'MONTH'}
+    if v2 and v2 >= v1 and v2 <= 500000:
+        val_obj['minValue'] = v1
+        val_obj['maxValue'] = v2
+    else:
+        val_obj['value'] = v1
+    return {'@type': 'MonetaryAmount', 'currency': 'INR', 'value': val_obj}
+
+
 def build_static_job_page(j, related_jobs=None):
     slug = j.get('id', '')
     seo_override = _GSC_SEO_OVERRIDES.get(slug, {})
@@ -703,6 +752,22 @@ def build_static_job_page(j, related_jobs=None):
     posted_iso = _iso_date(j.get('postedAt')) or '2026-11-30'
     is_active_job_posting = (cat == 'latest-jobs' and not j.get('isExpired'))
     if is_active_job_posting:
+        raw_dist = str(j.get('district') or '').strip()
+        locality = (
+            raw_dist
+            if raw_dist and raw_dist.lower() not in ('all districts', 'all', 'n/a', 'na', 'multiple')
+            else _STATE_CAPITALS.get(raw_state_str, raw_state_str or 'New Delhi')
+        )
+        rich_job_desc = (
+            f"<p>{html.escape(brief_text)}</p>"
+            f"<ul>"
+            f"<li><strong>Organization:</strong> {org}</li>"
+            f"<li><strong>Vacancies:</strong> {vac}</li>"
+            f"<li><strong>Eligibility / Qualification:</strong> {qual}</li>"
+            f"<li><strong>Job Location:</strong> {state} ({district})</li>"
+            f"<li><strong>Last Date:</strong> {last_date}</li>"
+            f"</ul>"
+        )
         schema_obj = {
             '@context': 'https://schema.org/',
             '@type': 'JobPosting',
@@ -712,9 +777,11 @@ def build_static_job_page(j, related_jobs=None):
                 'value': slug
             },
             'title': raw_title_str,
-            'description': brief_text,
+            'description': rich_job_desc,
+            'url': canonical,
             'datePosted': posted_iso,
             'employmentType': 'FULL_TIME',
+            'directApply': True,
             'hiringOrganization': {
                 '@type': 'Organization',
                 'name': j.get('org'),
@@ -724,6 +791,7 @@ def build_static_job_page(j, related_jobs=None):
                 '@type': 'Place',
                 'address': {
                     '@type': 'PostalAddress',
+                    'addressLocality': locality,
                     'addressRegion': j.get('state'),
                     'addressCountry': 'IN'
                 }
@@ -732,11 +800,15 @@ def build_static_job_page(j, related_jobs=None):
         valid_through_iso = _iso_date(j.get('lastDate'))
         if valid_through_iso:
             schema_obj['validThrough'] = valid_through_iso
-        if j.get('qualification'):
+        cred_cat = _map_credential_category(j.get('qualification'))
+        if cred_cat:
             schema_obj['educationRequirements'] = {
                 '@type': 'EducationalOccupationalCredential',
-                'credentialCategory': j.get('qualification')
+                'credentialCategory': cred_cat
             }
+        salary_obj = _extract_base_salary(j.get('salary'))
+        if salary_obj:
+            schema_obj['baseSalary'] = salary_obj
     else:
         schema_obj = {
             '@context': 'https://schema.org',
