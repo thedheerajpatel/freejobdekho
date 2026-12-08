@@ -1,5 +1,105 @@
 [
   {
+    "id": "ayushman-card-download",
+    "title": "Ayushman Card Download करे",
+    "org": "Ayushman",
+    "category": "latest-jobs",
+    "jobType": "all-india",
+    "state": "All India",
+    "district": "All Districts",
+    "vacancies": "Various Posts",
+    "qualification": "Graduate",
+    "qualificationDetail": "Minimum Graduate from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "Check Notification",
+    "lastDate": "Check Notification",
+    "fee": "As per official notification",
+    "salary": "As per Government Pay Matrix Rules",
+    "brief": "Ayushman Card Download करे official notification has been announced by Ayushman (All India). Eligible candidates with Graduate qualification can verify age limit, fee, selection details, and apply online as per the official notification schedule.",
+    "applyUrl": "https://bis.pmjay.gov.in/BIS/selfprintCard",
+    "notificationUrl": "https://bis.pmjay.gov.in/BIS/selfprintCard",
+    "officialUrl": "https://bis.pmjay.gov.in/BIS/selfprintCard",
+    "isHot": true,
+    "postedAt": "2026-12-08",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
+    "id": "abha-card-download",
+    "title": "ABHA Card Download करे",
+    "org": "ABHA",
+    "category": "latest-jobs",
+    "jobType": "all-india",
+    "state": "All India",
+    "district": "All Districts",
+    "vacancies": "Various Posts",
+    "qualification": "Graduate",
+    "qualificationDetail": "Minimum Graduate from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "Check Notification",
+    "lastDate": "Check Notification",
+    "fee": "As per official notification",
+    "salary": "As per Government Pay Matrix Rules",
+    "brief": "ABHA Card Download करे official notification has been announced by ABHA (All India). Eligible candidates with Graduate qualification can verify age limit, fee, selection details, and apply online as per the official notification schedule.",
+    "applyUrl": "https://abha.abdm.gov.in/abha/v3/register",
+    "notificationUrl": "https://abha.abdm.gov.in/abha/v3/login",
+    "officialUrl": "https://abha.abdm.gov.in/abha/v3/login",
+    "isHot": true,
+    "postedAt": "2026-12-08",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
+    "id": "rrb-alp-exam-date",
+    "title": "RRB ALP Exam Date 2024 जारी हुआ",
+    "org": "RRB",
+    "category": "admit-card",
+    "jobType": "all-india",
+    "state": "All India",
+    "district": "All Districts",
+    "vacancies": "Various Posts",
+    "qualification": "Graduate",
+    "qualificationDetail": "Minimum Graduate from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "Check Notification",
+    "lastDate": "Check Notification",
+    "fee": "Not Applicable / Check Portal",
+    "salary": "As per Government Pay Matrix Rules",
+    "brief": "RRB ALP Exam Date 2024 जारी हुआ has been issued by RRB (All India). Eligible applicants can download the official hall ticket / call letter and check exam date and city slip details below.",
+    "applyUrl": "https://rrbbhopal.gov.in/",
+    "notificationUrl": "https://rrbbhopal.gov.in/2024/Detailed%20CEN%2001-2024%20Hindi.pdf",
+    "officialUrl": "https://rrbbhopal.gov.in/",
+    "isHot": true,
+    "postedAt": "2026-12-08",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
+    "id": "ssc-gd-syllabus-2024-in-hindi",
+    "title": "SSC GD Syllabus 2025 हिन्दी में",
+    "org": "SSC",
+    "category": "latest-jobs",
+    "jobType": "state-govt",
+    "state": "Assam",
+    "district": "All Districts",
+    "vacancies": "Various Posts",
+    "qualification": "Graduate",
+    "qualificationDetail": "Minimum Graduate from recognized board/university",
+    "ageLimit": "18 to 35 Years (Relaxation as per rules)",
+    "startDate": "Check Notification",
+    "lastDate": "Check Notification",
+    "fee": "As per official notification",
+    "salary": "Pay Level-3 (₹21,700 - 69,100)",
+    "brief": "SSC GD Syllabus 2025 हिन्दी में official notification has been announced by SSC (Assam). Eligible candidates with Graduate qualification can verify age limit, fee, selection details, and apply online as per the official notification schedule.",
+    "applyUrl": "https://ssc.nic.in/",
+    "notificationUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2024_09_05.pdf",
+    "officialUrl": "https://ssc.nic.in/",
+    "isHot": true,
+    "postedAt": "2026-12-08",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
     "id": "bcece",
     "title": "BCECE Apply Online, Notification",
     "org": "BCECE",
@@ -5394,10 +5494,10 @@
     "applyUrl": "https://www.cusb.ac.in",
     "notificationUrl": "https://www.cusb.ac.in/images/2026/recruit_26/advt_49_f.pdf",
     "officialUrl": "https://www.cusb.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-06",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "bhagalpur-civil-court-vacancy-2026-3-stenogra",
@@ -5419,10 +5519,10 @@
     "applyUrl": "https://districts.ecourts.gov.in/bhagalpur",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3ec043d324c2883882b15fa8fbe8f025a/uploads/2026/11/2026111832.pdf",
     "officialUrl": "https://districts.ecourts.gov.in/bhagalpur",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-06",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "igims-vacancy-2026-1-senior-resident-posts",
@@ -6694,10 +6794,10 @@
     "applyUrl": "https://tmc.gov.in",
     "notificationUrl": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=rcRoBuLoQYjeb5Hf2QzMDA==",
     "officialUrl": "https://tmc.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "saran-civil-court-vacancy-2026-3-stenographer",
@@ -7544,10 +7644,10 @@
     "applyUrl": "https://www.iiml.ac.in",
     "notificationUrl": "https://www.iiml.ac.in/sites/default/files/upload/jobs/145345576011C%202026%20Various%20Contractual%20Positions.pdf",
     "officialUrl": "https://www.iiml.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iim-lucknow-vacancy-2026-1-yoga-instructor-po",
@@ -7569,10 +7669,10 @@
     "applyUrl": "https://forms.gle/Yk1RzvgzBTJ3e6Lb9",
     "notificationUrl": "https://www.iiml.ac.in/sites/default/files/upload/jobs/1118104321Advertisement%20for%20the%20post%20of%20Yoga%20Instructor.pdf",
     "officialUrl": "https://www.iiml.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iim-lucknow-vacancy-2026-1-manager-security-p",
@@ -7594,10 +7694,10 @@
     "applyUrl": "https://forms.gle/ZstfWjxdmfWExstD6",
     "notificationUrl": "https://www.iiml.ac.in/sites/default/files/upload/jobs/155607969710C%202026%20Manager%20(Security)%20Advertisement.pdf",
     "officialUrl": "https://www.iiml.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nalanda-university-vacancy-2026-1-program-man",
@@ -7619,10 +7719,10 @@
     "applyUrl": "https://forms.gle/cWNa6KTKW5KXT2t78",
     "notificationUrl": "https://nalandauniv.edu.in/wp-content/uploads/2026/11/Prog-Manager-advt-notice_28.11.2026.pdf",
     "officialUrl": "https://nalandauniv.edu.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "upsssc-lekhpal-vacancy-2026",
@@ -7844,10 +7944,10 @@
     "applyUrl": "https://www.hal-india.co.in",
     "notificationUrl": "https://hal-india.co.in/backend//wp-content/uploads/career/Degree%20and%20Diploma%20Apprenticeship%20Notification%202026-27_1794905502.pdf",
     "officialUrl": "https://www.hal-india.co.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "jiit-vacancy-2026-1-junior-research-assistant",
@@ -8144,10 +8244,10 @@
     "applyUrl": "https://aiimsrbl.edu.in/recruitments%5Cdownload%5C133",
     "notificationUrl": "https://aiimsrbl.edu.in/recruitments%5Cdownload%5C133",
     "officialUrl": "https://aiimsrbl.edu.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "west-champaran-civil-court-vacancy-2026-3-cle",
@@ -9569,10 +9669,10 @@
     "applyUrl": "https://www.jaypeeu.ac.in",
     "notificationUrl": "https://jaypeeu.ac.in/Dainik%20Jagran_27.11.2026.pdf",
     "officialUrl": "https://www.jaypeeu.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iit-kanpur-vacancy-2026-1-senior-project-exec",
@@ -11644,10 +11744,10 @@
     "applyUrl": "http://www.igims.org",
     "notificationUrl": "https://www.igims.org/resources/uploads/TenderManagement/179602763134.pdf",
     "officialUrl": "https://www.igims.org",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "bpsc-71st-vacancy-2025",
@@ -13869,10 +13969,10 @@
     "applyUrl": "https://ouat.ac.in",
     "notificationUrl": "https://ouat.ac.in/wp-content/uploads/2026/11/Asst.-Prof.-equivalent.pdf",
     "officialUrl": "https://ouat.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "moefcc-vacancy-2026-3-assistant-udc-and-more",
@@ -17044,10 +17144,10 @@
     "applyUrl": "https://www.orissahighcourt.nic.in",
     "notificationUrl": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794456055.pdf",
     "officialUrl": "https://www.orissahighcourt.nic.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "edcil-vacancy-2026-40-pgt-teacher-computer-sc",
@@ -17369,10 +17469,10 @@
     "applyUrl": "https://www.orissahighcourt.nic.in",
     "notificationUrl": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794455893.pdf",
     "officialUrl": "https://www.orissahighcourt.nic.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "upprpb-vacancy-2026-1668-sub-inspector-posts",
@@ -18019,10 +18119,10 @@
     "applyUrl": "https://ednnet.bhel.in/FTARecruitment/home.jsp",
     "notificationUrl": "https://ednnet.bhel.in/FTARecruitment/FTA2027.pdf",
     "officialUrl": "https://edn.bhel.com",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "ncpul-principal-publication-officer-1-posts",
@@ -19719,10 +19819,10 @@
     "applyUrl": "https://dic.gov.in/",
     "notificationUrl": "https://dic.gov.in/jobs/head-ac-2/",
     "officialUrl": "https://dic.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-03",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dic-ux-designer-1-posts",
@@ -19744,10 +19844,10 @@
     "applyUrl": "https://dic.gov.in",
     "notificationUrl": "https://dic.gov.in/jobs/ux-designer-4/",
     "officialUrl": "https://dic.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-03",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "psb-manager-senior-manager-and-more-171-posts",
@@ -24994,10 +25094,10 @@
     "applyUrl": "http://www.igims.org",
     "notificationUrl": "https://www.igims.org/resources/uploads/TenderManagement/179602763134.pdf",
     "officialUrl": "https://www.igims.org",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-02",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "ssb-hc-ministerial-dv-admit-card-2026",
@@ -27519,10 +27619,10 @@
     "applyUrl": "https://ouat.ac.in",
     "notificationUrl": "https://ouat.ac.in/wp-content/uploads/2026/11/Asst.-Prof.-equivalent.pdf",
     "officialUrl": "https://ouat.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-02",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dpo-mirzapur-vacancy-2026---167-anganwadi-sah",
@@ -30219,10 +30319,10 @@
     "applyUrl": "https://www.orissahighcourt.nic.in",
     "notificationUrl": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794455893.pdf",
     "officialUrl": "https://www.orissahighcourt.nic.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "orissa-high-court-vacancy-2026---33-junior-st",
@@ -30244,10 +30344,10 @@
     "applyUrl": "https://www.orissahighcourt.nic.in",
     "notificationUrl": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794456055.pdf",
     "officialUrl": "https://www.orissahighcourt.nic.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "olm-vacancy-2026---1115-block-accountant-cum-",
@@ -30869,10 +30969,10 @@
     "applyUrl": "https://dic.gov.in/",
     "notificationUrl": "https://dic.gov.in/jobs/senior-developer-team-lead-2/",
     "officialUrl": "https://dic.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dic-head--1-posts",
@@ -30894,10 +30994,10 @@
     "applyUrl": "https://dic.gov.in/",
     "notificationUrl": "https://dic.gov.in/jobs/head-ac-2/",
     "officialUrl": "https://dic.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dic-ux-designer--1-posts",
@@ -30919,10 +31019,10 @@
     "applyUrl": "https://dic.gov.in",
     "notificationUrl": "https://dic.gov.in/jobs/ux-designer-4/",
     "officialUrl": "https://dic.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "gem-sr-asst-director--asst-director--1-posts",
@@ -31394,10 +31494,10 @@
     "applyUrl": "https://www.igims.org",
     "notificationUrl": "https://www.igims.org/resources/uploads/TenderManagement/179602763134.pdf",
     "officialUrl": "https://www.igims.org",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nta-rimcee-2027",
@@ -31694,10 +31794,10 @@
     "applyUrl": "https://ouat.ac.in",
     "notificationUrl": "https://ouat.ac.in/wp-content/uploads/2026/11/Asst.-Prof.-equivalent.pdf",
     "officialUrl": "https://ouat.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-01",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dpo-mirzapur-dpo-mirzapur-vacancy-2026---167-",
@@ -33069,10 +33169,10 @@
     "applyUrl": "https://www.orissahighcourt.nic.in",
     "notificationUrl": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794455893.pdf",
     "officialUrl": "https://www.orissahighcourt.nic.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "olm-olm-vacancy-2026---1115-block-accountant-",
@@ -34994,10 +35094,10 @@
     "applyUrl": "https://www.orissahighcourt.nic.in",
     "notificationUrl": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794455893.pdf",
     "officialUrl": "https://orissahighcourt.nic.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "rrb-je-apply-online",
@@ -36769,10 +36869,10 @@
     "applyUrl": "https://ednnet.bhel.in/FTARecruitment/home.jsp",
     "notificationUrl": "https://ednnet.bhel.in/FTARecruitment/FTA2027.pdf",
     "officialUrl": "https://careers.bhel.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "ncpul-principal-publication-officer--1-posts",
@@ -37144,10 +37244,10 @@
     "applyUrl": "https://bankofbaroda.bank.in/career/current-opportunities",
     "notificationUrl": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
     "officialUrl": "https://www.bankofbaroda.in/careers",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nhpc-trainee-engineer--205-posts",
