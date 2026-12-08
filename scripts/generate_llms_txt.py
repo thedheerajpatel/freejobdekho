@@ -21,7 +21,7 @@ def format_job_line(item: dict) -> str:
     """Format one active job entry as a markdown bullet for llms.txt."""
     job_id = item.get("id", "").strip()
     title = item.get("title", "").strip()
-    url = f"https://freejobdekho.in/job/{job_id}.html"
+    url = f"https://freejobdekho.in/job/{job_id}"
     details = []
     if item.get("org"):
         details.append(f"Org: {item['org']}")

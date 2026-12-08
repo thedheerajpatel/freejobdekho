@@ -196,6 +196,7 @@ def clean_competitor_branding(title):
     for p in patterns:
         cleaned = re.sub(p, '', cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r'(\d{2,4})OUT\b', r'\1 Out', cleaned)
+    cleaned = re.sub(r'\b1\s+Posts\b', '1 Post', cleaned)
     cleaned = re.sub(r'\bजारी\s*हुआ\b', 'Out', cleaned)
     cleaned = re.sub(r'\bहिन्दी\s*में\b', '(Hindi)', cleaned)
     cleaned = re.sub(r'\s*करें?\b', '', cleaned)
@@ -427,17 +428,17 @@ def _build_seo_title(raw_title, raw_vac, cat):
     low = base.lower()
     if cat == 'results':
         if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) <= 58:
-            base = f"{base} – Merit List & Cut Off"
+            base = f"{base} – Result PDF & Cut Off"
         elif 'download' not in low and 'link' not in low and len(base) <= 64:
             base = f"{base} Direct Link"
     elif cat == 'admit-card':
-        if not any(k in low for k in ('exam date', 'download', 'city slip')) and len(base) <= 55:
-            base = f"{base} – Exam Date & Download Link"
+        if not any(k in low for k in ('exam date', 'download', 'city slip', 'hall ticket')) and len(base) <= 55:
+            base = f"{base} – Hall Ticket & Exam Date"
         elif 'download' not in low and len(base) <= 64:
             base = f"{base} Download"
     elif cat == 'answer-key':
         if not any(k in low for k in ('pdf', 'objection', 'download')) and len(base) <= 58:
-            base = f"{base} – PDF & Objection Link"
+            base = f"{base} – Answer Key PDF & Link"
     else:
         if _has_meaningful_vac(raw_vac) and not _title_has_vac(base, raw_vac):
             base = f"{base} ({str(raw_vac).strip()})"
@@ -670,7 +671,84 @@ def _extract_base_salary(salary_raw):
     return {'@type': 'MonetaryAmount', 'currency': 'INR', 'value': val_obj}
 
 
-def build_static_job_page(j, related_jobs=None):
+_STATE_HUB_SLUGS = {
+    'All India': ('central-govt-jobs', 'Central Govt Jobs'),
+    'Uttar Pradesh': ('up-govt-jobs', 'UP Govt Jobs'),
+    'Bihar': ('bihar-govt-jobs', 'Bihar Govt Jobs'),
+    'Odisha': ('odisha-govt-jobs', 'Odisha Govt Jobs'),
+    'Rajasthan': ('rajasthan-govt-jobs', 'Rajasthan Govt Jobs'),
+    'Madhya Pradesh': ('mp-govt-jobs', 'MP Govt Jobs'),
+    'Delhi': ('delhi-govt-jobs', 'Delhi Govt Jobs'),
+    'Haryana': ('haryana-govt-jobs', 'Haryana Govt Jobs'),
+    'Maharashtra': ('maharashtra-govt-jobs', 'Maharashtra Govt Jobs'),
+    'Karnataka': ('karnataka-govt-jobs', 'Karnataka Govt Jobs'),
+    'Tamil Nadu': ('tamil-nadu-govt-jobs', 'Tamil Nadu Govt Jobs'),
+    'Telangana': ('telangana-govt-jobs', 'Telangana Govt Jobs'),
+    'Andhra Pradesh': ('andhra-pradesh-govt-jobs', 'Andhra Pradesh Govt Jobs'),
+    'Kerala': ('kerala-govt-jobs', 'Kerala Govt Jobs'),
+    'Gujarat': ('gujarat-govt-jobs', 'Gujarat Govt Jobs'),
+    'West Bengal': ('west-bengal-govt-jobs', 'West Bengal Govt Jobs'),
+    'Jharkhand': ('jharkhand-govt-jobs', 'Jharkhand Govt Jobs'),
+    'Punjab': ('punjab-govt-jobs', 'Punjab Govt Jobs'),
+    'Assam': ('assam-govt-jobs', 'Assam Govt Jobs'),
+    'Chhattisgarh': ('chhattisgarh-govt-jobs', 'Chhattisgarh Govt Jobs'),
+    'Uttarakhand': ('uttarakhand-govt-jobs', 'Uttarakhand Govt Jobs'),
+}
+
+
+def _build_guide_section_html(cat, title, org, raw_state_str, qual, last_date, official_url):
+    if cat == 'results':
+        return (
+            '<div style="margin-top:20px;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg);">'
+            f'<h2 style="font-size:15.5px;font-weight:800;color:var(--text);margin-bottom:8px;">📌 How to Check {title} &amp; Next Steps</h2>'
+            '<ol style="margin:0 0 10px 18px;font-size:13px;color:var(--text-muted);line-height:1.65;">'
+            f'<li>Open the <strong>Check Result / Scorecard Direct Link</strong> above or visit <strong>{official_url}</strong>.</li>'
+            '<li>Enter your Roll Number / Registration Number and Date of Birth (or search your Roll Number in the Merit List PDF).</li>'
+            '<li>Check category-wise cut-off marks and qualifying status, then save/print the PDF for Document Verification.</li>'
+            '</ol>'
+            '<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Next stage usually involves <strong>Document Verification (DV)</strong> or Skill/PET round. Keep your <a href="/guides/govt-exam-document-verification-checklist" style="color:var(--primary);font-weight:700;">DV &amp; OBC/EWS Certificate Checklist →</a> ready.</p>'
+            '</div>'
+        )
+    if cat == 'admit-card':
+        return (
+            '<div style="margin-top:20px;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg);">'
+            f'<h2 style="font-size:15.5px;font-weight:800;color:var(--text);margin-bottom:8px;">📌 How to Download {title} &amp; Exam Day Instructions</h2>'
+            '<ol style="margin:0 0 10px 18px;font-size:13px;color:var(--text-muted);line-height:1.65;">'
+            f'<li>Click <strong>Download Admit Card</strong> above to open the official <strong>{org}</strong> portal.</li>'
+            '<li>Log in using your Registration ID, Password, or Date of Birth and verify exam date, shift timing, and test centre address.</li>'
+            '<li>Print a clear copy of the e-Admit Card along with an original photo ID (Aadhaar / PAN / Voter ID) and 2 passport photos.</li>'
+            '</ol>'
+            '<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Read our <a href="/guides/ssc-upsc-photo-signature-size-rules" style="color:var(--primary);font-weight:700;">Photo, Signature &amp; Exam Day Guidelines →</a> before visiting the centre.</p>'
+            '</div>'
+        )
+    if cat == 'answer-key':
+        return (
+            '<div style="margin-top:20px;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg);">'
+            f'<h2 style="font-size:15.5px;font-weight:800;color:var(--text);margin-bottom:8px;">📌 How to Check {title} &amp; Raise Objections</h2>'
+            '<ol style="margin:0 0 10px 18px;font-size:13px;color:var(--text-muted);line-height:1.65;">'
+            f'<li>Click the <strong>Answer Key PDF</strong> link above or visit <strong>{official_url}</strong>.</li>'
+            '<li>Download your shift response sheet PDF and compare answers against official question IDs.</li>'
+            '<li>Submit online objections with valid textbook proof before the objection window closes.</li>'
+            '</ol>'
+            '<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Preparing for the next tier? Check our <a href="/guides/" style="color:var(--primary);font-weight:700;">All-India Govt Exam Guides →</a>.</p>'
+            '</div>'
+        )
+    return (
+        '<div style="margin-top:20px;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg);">'
+        f'<h2 style="font-size:15.5px;font-weight:800;color:var(--text);margin-bottom:8px;">📌 Selection Process &amp; How to Apply for {title}</h2>'
+        f'<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;line-height:1.6;">Candidates applying for <strong>{org}</strong> ({html.escape(raw_state_str)}) with <strong>{qual}</strong> eligibility are typically shortlisted through Written / CBT Examination, Skill or Physical Test (where applicable), and Document Verification.</p>'
+        '<ol style="margin:0 0 10px 18px;font-size:13px;color:var(--text-muted);line-height:1.65;">'
+        '<li>Read the <strong>Official Notification PDF</strong> carefully for post-wise eligibility, age relaxation, and syllabus.</li>'
+        f'<li>Prepare a 20–50KB photo and 10–20KB signature using <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700;">AllToolBox Photo Resizer</a> so your form isn\'t rejected.</li>'
+        f'<li>Click <strong>Apply Online</strong> above, complete registration, pay the applicable fee, and submit before <strong>{last_date}</strong>.</li>'
+        '<li>Download and save the final submitted application PDF for admit card download and Document Verification.</li>'
+        '</ol>'
+        '<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Need clarity on cut-off dates or OBC/EWS rules? Read <a href="/guides/ssc-cgl-chsl-age-limit-calculation-rules" style="color:var(--primary);font-weight:700;">Age &amp; Eligibility Rules →</a> and <a href="/guides/govt-exam-document-verification-checklist" style="color:var(--primary);font-weight:700;">DV Checklist →</a>.</p>'
+        '</div>'
+    )
+
+
+def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
     slug = j.get('id', '')
     seo_override = _GSC_SEO_OVERRIDES.get(slug, {})
     raw_h1_str = seo_override.get('h1') or j.get('title', 'Govt Job')
@@ -950,6 +1028,29 @@ def build_static_job_page(j, related_jobs=None):
             f'<div style="font-size:11.5px;color:var(--text-muted);">🏢 {r_org} • 📍 {r_state} • 📅 {r_last}</div>'
             f'</a>'
         )
+    guide_section_html = _build_guide_section_html(cat, title, org, raw_state_str, qual, last_date, official_url)
+    hub_pills = [
+        (hub_cat_slug, 'Latest Govt Jobs' if hub_cat_slug == 'latest-jobs' else ('Admit Cards' if hub_cat_slug == 'admit-card' else ('Exam Results' if hub_cat_slug == 'results' else 'Answer Keys'))),
+        ('central-govt-jobs', 'Central Govt Jobs'),
+    ]
+    st_hub = _STATE_HUB_SLUGS.get(raw_state_str)
+    if st_hub and st_hub[0] != 'central-govt-jobs':
+        hub_pills.append(st_hub)
+    if active_hub_slugs is not None:
+        hub_pills = [hp for hp in hub_pills if hp[0] in active_hub_slugs]
+    state_hub_links_html = ''
+    if hub_pills:
+        pills_markup = ''.join(
+            f'<a href="/hub/{urllib.parse.quote(hsl)}" style="font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--border);color:var(--primary);text-decoration:none;">{html.escape(hlbl)} →</a>'
+            for hsl, hlbl in hub_pills
+        )
+        state_hub_links_html = (
+            '<div class="card" style="margin-top:20px;padding:16px;">'
+            '<div style="font-size:13.5px;font-weight:800;color:var(--text);margin-bottom:10px;">🧭 Browse More All-India &amp; State Govt Portals</div>'
+            f'<div style="display:flex;flex-wrap:wrap;gap:8px;">{pills_markup}</div>'
+            '</div>'
+        )
+
     related_html = ''
     if related_cards:
         related_html = (
@@ -1366,6 +1467,9 @@ def build_static_job_page(j, related_jobs=None):
         </div>
       </div>
 
+      <!-- SEO Guide & Step-by-Step Section (High Depth & Candidate Utility) -->
+      {guide_section_html}
+
       <!-- Social Share Hub -->
       <div style="margin-top: 24px;">
         <strong style="font-size: 14px;">📢 Share This Job Alert With Friends:</strong>
@@ -1385,6 +1489,8 @@ def build_static_job_page(j, related_jobs=None):
         {faq_cards_html}
       </div>
     </div>
+
+    {state_hub_links_html}
 
     {related_html}
 
@@ -1460,6 +1566,10 @@ def _hub_definitions():
          lambda j: any(k in _job_blob(j) for k in ('iti', 'diploma', 'apprentice', 'polytechnic')), False),
         ('graduate-govt-jobs', 'Graduate Govt Jobs 2026', 'Degree Holder Officer, Assistant, PSC & Bank Vacancies',
          lambda j: 'graduate' in _job_blob(j), False),
+        ('medical-nursing-govt-jobs', 'Medical & Nursing Govt Jobs 2026', 'AIIMS, ESIC, NHM Staff Nurse, CHO, ANM, Pharmacist & Doctor Recruitment',
+         lambda j: any(k in _job_blob(j) for k in ('nurse', 'nursing', 'aiims', 'anm', 'gnm', 'pharmacist', 'medical', 'cho ', 'esic', 'health')), False),
+        ('engineering-je-govt-jobs', 'Engineering & JE Govt Jobs 2026', 'SSC JE, RRB JE, PSU GATE, B.Tech & Diploma Technical Recruitment',
+         lambda j: any(k in _job_blob(j) for k in ('junior engineer', 'je ', 'b.tech', 'engineer', 'gate', 'assistant engineer')), False),
         ('up-govt-jobs', 'UP Govt Jobs 2026 (Uttar Pradesh)', 'UPPSC, UPSSSC, UP Police, UPESSC & District Vacancy Updates',
          lambda j: j.get('state') == 'Uttar Pradesh', False),
         ('bihar-govt-jobs', 'Bihar Govt Jobs 2026 (BPSC / BSSC)', 'BPSC, BPSSC, BSSC, Bihar Police & District Court Vacancies',
@@ -1474,12 +1584,32 @@ def _hub_definitions():
          lambda j: j.get('state') == 'Delhi', False),
         ('haryana-govt-jobs', 'Haryana Govt Jobs 2026 (HSSC / HPSC)', 'HSSC CET, HPSC & Haryana District Vacancy Updates',
          lambda j: j.get('state') == 'Haryana', False),
-        ('maharashtra-govt-jobs', 'Maharashtra Govt Jobs 2026 (MPSC)', 'MPSC, Maharashtra Police & State Recruitment Updates',
+        ('maharashtra-govt-jobs', 'Maharashtra Govt Jobs 2026 (MPSC)', 'MPSC, Maharashtra Police, ZP & State Recruitment Updates',
          lambda j: j.get('state') == 'Maharashtra', False),
+        ('karnataka-govt-jobs', 'Karnataka Govt Jobs 2026 (KPSC / KEA)', 'KPSC, KEA, Karnataka Police & District Court Vacancies',
+         lambda j: j.get('state') == 'Karnataka', False),
+        ('tamil-nadu-govt-jobs', 'Tamil Nadu Govt Jobs 2026 (TNPSC / TRB)', 'TNPSC, TNUSRB, TRB, MRB & Tamil Nadu Govt Recruitment',
+         lambda j: j.get('state') == 'Tamil Nadu', False),
+        ('telangana-govt-jobs', 'Telangana Govt Jobs 2026 (TGPSC / TSLPRB)', 'TGPSC, TSLPRB Police, MHSRB & Telangana State Vacancies',
+         lambda j: j.get('state') == 'Telangana', False),
+        ('andhra-pradesh-govt-jobs', 'Andhra Pradesh Govt Jobs 2026 (APPSC / DSC)', 'APPSC, AP DSC, AP Police & State Recruitment Alerts',
+         lambda j: j.get('state') == 'Andhra Pradesh', False),
+        ('kerala-govt-jobs', 'Kerala Govt Jobs 2026 (Kerala PSC)', 'Kerala PSC, Devaswom Board, Health & State Recruitment Updates',
+         lambda j: j.get('state') == 'Kerala', False),
         ('gujarat-govt-jobs', 'Gujarat Govt Jobs 2026 (GPSC / OJAS)', 'GPSC, GSSSB, Gujarat Police & OJAS Recruitment Alerts',
          lambda j: j.get('state') == 'Gujarat', False),
-        ('west-bengal-govt-jobs', 'West Bengal Govt Jobs 2026 (WBPSC)', 'WBPSC, WB Police & West Bengal State Recruitment Updates',
+        ('west-bengal-govt-jobs', 'West Bengal Govt Jobs 2026 (WBPSC)', 'WBPSC, WB Police, WBHRB & West Bengal Recruitment Updates',
          lambda j: j.get('state') == 'West Bengal', False),
+        ('jharkhand-govt-jobs', 'Jharkhand Govt Jobs 2026 (JSSC / JPSC)', 'JSSC, JPSC, Jharkhand Police & District Vacancy Alerts',
+         lambda j: j.get('state') == 'Jharkhand', False),
+        ('punjab-govt-jobs', 'Punjab Govt Jobs 2026 (PSSSB / PPSC)', 'PSSSB, PPSC, Punjab Police & State Recruitment Alerts',
+         lambda j: j.get('state') == 'Punjab', False),
+        ('assam-govt-jobs', 'Assam Govt Jobs 2026 (SLPRB / APSC / ADRE)', 'APSC, SLPRB Assam Police, ADRE & State Recruitment Updates',
+         lambda j: j.get('state') == 'Assam', False),
+        ('chhattisgarh-govt-jobs', 'Chhattisgarh Govt Jobs 2026 (CGPSC / CG Vyapam)', 'CGPSC, CG Vyapam & Chhattisgarh State Recruitment',
+         lambda j: j.get('state') == 'Chhattisgarh', False),
+        ('uttarakhand-govt-jobs', 'Uttarakhand Govt Jobs 2026 (UKPSC / UKSSSC)', 'UKPSC, UKSSSC & Uttarakhand State Vacancy Alerts',
+         lambda j: j.get('state') == 'Uttarakhand', False),
     ]
 
 
@@ -1743,6 +1873,12 @@ def inject_home_ssr(jobs, hub_specs=None):
 
 def generate_all_static_job_pages(jobs):
     os.makedirs(STATIC_JOB_DIR, exist_ok=True)
+    hub_defs = _hub_definitions()
+    active_hub_slugs = set()
+    for _slug, _h, _s, _pred, _always in hub_defs:
+        _cnt = sum(1 for _j in jobs if _pred(_j))
+        if _always or _cnt >= 5:
+            active_hub_slugs.add(_slug)
     count = 0
     for j in jobs:
         slug = j.get('id', '')
@@ -1750,7 +1886,7 @@ def generate_all_static_job_pages(jobs):
             continue
         try:
             related = _pick_related_jobs(j, jobs, limit=6)
-            page_content = build_static_job_page(j, related_jobs=related)
+            page_content = build_static_job_page(j, related_jobs=related, active_hub_slugs=active_hub_slugs)
             file_path = os.path.join(STATIC_JOB_DIR, f"{slug}.html")
             with open(file_path, 'w', encoding='utf-8') as f:
                 f.write(page_content)
@@ -1883,6 +2019,26 @@ def detect_state_and_district(title, org, text_content):
         matched_state = "Uttarakhand"
     elif re.search(r'\b(punjab|psssb|ppsc)\b', combined):
         matched_state = "Punjab"
+    elif re.search(r'\b(maharashtra|mpsc|mahapariksha|mahapolice|zilha parishad)\b', combined):
+        matched_state = "Maharashtra"
+    elif re.search(r'\b(karnataka|kpsc|kea|ksrp|gramin dak|bengaluru)\b', combined):
+        matched_state = "Karnataka"
+    elif re.search(r'\b(tamil nadu|tnpsc|tnusrb|trb tn|mrb tn|chennai)\b', combined):
+        matched_state = "Tamil Nadu"
+    elif re.search(r'\b(telangana|tgpsc|tspsc|tslprb|mhsrb|hyderabad)\b', combined):
+        matched_state = "Telangana"
+    elif re.search(r'\b(andhra pradesh|appsc|apdsc|apslprb|amaravati|vijayawada)\b', combined):
+        matched_state = "Andhra Pradesh"
+    elif re.search(r'\b(kerala|kerala psc|devaswom|thiruvananthapuram|kochi)\b', combined):
+        matched_state = "Kerala"
+    elif re.search(r'\b(jharkhand|jssc|jpsc|ranchi)\b', combined):
+        matched_state = "Jharkhand"
+    elif re.search(r'\b(assam|slprb assam|apsc assam|adre|guwahati)\b', combined):
+        matched_state = "Assam"
+    elif re.search(r'\b(chhattisgarh|cgpsc|cgvyapam|raipur)\b', combined):
+        matched_state = "Chhattisgarh"
+    elif re.search(r'\b(himachal pradesh|hppsc|hprca|shimla)\b', combined):
+        matched_state = "Himachal Pradesh"
     elif matched_state == "All India":
         if re.search(r'\bup\b', f"{title} {org}".lower()):
             matched_state = "Uttar Pradesh"
@@ -2803,20 +2959,50 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
     return new_jobs
 
 # ================= SOURCE 3: FreeJobAlert =================
+_FJA_STATE_FEEDS = [
+    ("https://www.freejobalert.com/maharashtra-government-jobs/", "Maharashtra"),
+    ("https://www.freejobalert.com/karnataka-government-jobs/", "Karnataka"),
+    ("https://www.freejobalert.com/tn-government-jobs/", "Tamil Nadu"),
+    ("https://www.freejobalert.com/telangana-government-jobs/", "Telangana"),
+    ("https://www.freejobalert.com/ap-government-jobs/", "Andhra Pradesh"),
+    ("https://www.freejobalert.com/kerala-government-jobs/", "Kerala"),
+    ("https://www.freejobalert.com/wb-government-jobs/", "West Bengal"),
+    ("https://www.freejobalert.com/gujarat-government-jobs/", "Gujarat"),
+    ("https://www.freejobalert.com/odisha-government-jobs/", "Odisha"),
+    ("https://www.freejobalert.com/up-government-jobs/", "Uttar Pradesh"),
+    ("https://www.freejobalert.com/bihar-government-jobs/", "Bihar"),
+    ("https://www.freejobalert.com/rajasthan-government-jobs/", "Rajasthan"),
+    ("https://www.freejobalert.com/mp-government-jobs/", "Madhya Pradesh"),
+    ("https://www.freejobalert.com/haryana-government-jobs/", "Haryana"),
+    ("https://www.freejobalert.com/jharkhand-government-jobs/", "Jharkhand"),
+    ("https://www.freejobalert.com/punjab-government-jobs/", "Punjab"),
+    ("https://www.freejobalert.com/assam-government-jobs/", "Assam"),
+]
+
+
 def scrape_freejobalert(existing_ids, existing_by_id=None):
     from bs4 import BeautifulSoup
     new_jobs = []
-    urls = [
-        "https://www.freejobalert.com/government-jobs/",
-        "https://www.freejobalert.com/odisha-government-jobs/",
-        "https://www.freejobalert.com/up-government-jobs/",
-        "https://www.freejobalert.com/bihar-government-jobs/"
-    ]
+    seed_all = os.environ.get('ALL_STATES_SEED') == '1'
+    feeds = [("https://www.freejobalert.com/government-jobs/", None)]
+    if seed_all:
+        feeds.extend(_FJA_STATE_FEEDS)
+        per_feed_cap = 5
+        total_cap = 80
+    else:
+        slot = (datetime.now().hour * 2 + datetime.now().minute // 30) % len(_FJA_STATE_FEEDS)
+        rot = [_FJA_STATE_FEEDS[(slot + i) % len(_FJA_STATE_FEEDS)] for i in range(5)]
+        feeds.extend(rot)
+        per_feed_cap = 3
+        total_cap = 15
 
     heal_budget = 6
     healed_count = 0
 
-    for url in urls:
+    for url, feed_state in feeds:
+        if len(new_jobs) >= total_cap:
+            break
+        feed_added = 0
         print(f"[Source 3 - FreeJobAlert] Scanning {url}...")
         try:
             req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
@@ -2877,7 +3063,14 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                         if not vac_match:
                             vac_match = re.search(r'vacancy\s*20\d{2}\s*[-–]\s*(\d+[\d,]*)', title, re.IGNORECASE)
                         vac_num = (vac_match.group(1) if vac_match else None)
-                        vacancies = f"{vac_num} Posts" if vac_num else "Various Posts"
+                        if vac_num:
+                            try:
+                                _vn = int(vac_num.replace(',', ''))
+                                vacancies = f"{vac_num} {'Post' if _vn == 1 else 'Posts'}" if _vn > 0 else "Various Posts"
+                            except ValueError:
+                                vacancies = f"{vac_num} Posts"
+                        else:
+                            vacancies = "Various Posts"
 
                         slug = _clean_slug(title, 45)
                         if not slug:
@@ -2946,12 +3139,8 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                                     continue
 
                         st, dist = detect_state_and_district(title, org, qual_text)
-                        if 'odisha' in url:
-                            st = 'Odisha'
-                        elif 'up-' in url:
-                            st = 'Uttar Pradesh'
-                        elif 'bihar' in url:
-                            st = 'Bihar'
+                        if feed_state and st == "All India":
+                            st = feed_state
 
                         qual = detect_qualification(qual_text)
                         clean_q_det = re.sub(r'\s+', ' ', qual_text).strip()[:50].rstrip('(- ')
@@ -2984,7 +3173,8 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                         if existing_by_id is not None:
                             existing_by_id[slug] = job_item
                         print(f"[Source 3 Added] {title} ({st}) | Start: {post_date} | Last: {last_date}")
-                        if len(new_jobs) >= 6:
+                        feed_added += 1
+                        if feed_added >= per_feed_cap or len(new_jobs) >= total_cap:
                             break
         except Exception as e:
             print(f"[Source 3 Failed for {url}] {e}")
