@@ -10,7 +10,7 @@ OUT_FILE = ROOT / "llms.txt"
 JOB_DIR = ROOT / "job"
 
 SECTIONS = [
-    ("latest-jobs", "Latest Government Jobs (Sarkari Naukri)", 40),
+    ("latest-jobs", "Latest Government Jobs", 40),
     ("admit-card", "Admit Cards & Exam City Intimation", 25),
     ("results", "Exam Results & Merit Lists", 20),
     ("answer-key", "Official Answer Keys & Cut-Offs", 15),
@@ -55,7 +55,7 @@ def main() -> None:
     lines = [
         "# FreeJobDekho.in",
         "",
-        "> India's trusted Sarkari Naukri, Government Job Notifications, Admit Cards, Exam Results, and Official Answer Key portal. Tracks Central & State Government recruitments (SSC, UPSC, Railway RRB, IBPS/SBI Banking, Police, Defence, Teaching, PSU) with direct official apply links and eligibility summaries.",
+        "> India's trusted All-India Government Job Notifications (Sarkari Naukri), Admit Cards, Exam Results, and Official Answer Key portal. Tracks Central & State Government recruitments (SSC, UPSC, Railway RRB, IBPS/SBI Banking, Police, Defence, Teaching, PSU) with direct official apply links and eligibility summaries.",
         "",
         "## Portal Overview & Navigation",
         "- **Homepage**: https://freejobdekho.in/",

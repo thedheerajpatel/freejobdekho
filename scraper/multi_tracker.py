@@ -196,6 +196,9 @@ def clean_competitor_branding(title):
     for p in patterns:
         cleaned = re.sub(p, '', cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r'(\d{2,4})OUT\b', r'\1 Out', cleaned)
+    cleaned = re.sub(r'\bजारी\s*हुआ\b', 'Out', cleaned)
+    cleaned = re.sub(r'\bहिन्दी\s*में\b', '(Hindi)', cleaned)
+    cleaned = re.sub(r'\s*करें?\b', '', cleaned)
     cleaned = re.sub(r'\s+', ' ', cleaned).strip(' -:•|')
     return cleaned
 
@@ -286,7 +289,7 @@ def get_exam_prep_queries(title, org, qual=''):
         return 'SSC JE ITI Diploma Electrician Fitter Technical exam books Youth', 'Junior Engineer ITI Apprentice previous year solved papers'
     if any(k in blob for k in ('psc', 'uppsc', 'bpsc', 'mppsc', 'rpsc', 'ras', 'pcs', 'patwari', 'lekhpal', 'vdo', 'group c')):
         return f'{org} State PSC General Studies Lucent GK Hindi English book', f'{org} State PCS previous year solved papers'
-    return 'Lucent General Knowledge RS Aggarwal Quantitative Aptitude Reasoning Sarkari Exam', 'Sarkari Govt Exam General Competition previous year solved papers'
+    return 'Lucent General Knowledge RS Aggarwal Quantitative Aptitude Reasoning Govt Exam', 'Govt Exam General Competition previous year solved papers'
 
 
 def _iso_date(raw):
@@ -339,9 +342,9 @@ def _title_has_vac(raw_title, raw_vac):
 
 _GSC_SEO_OVERRIDES = {
     'bsf-hcm-result-2026': {
-        'title': 'BSF HCM Sarkari Result 2026 – Merit List PDF, Cut Off & Direct Link | FreeJobDekho.in',
-        'h1': 'BSF HCM Sarkari Result 2026 – Merit List & Direct Link',
-        'brief': 'BSF HCM Sarkari Result 2026 (1526 Posts) has been released by BSF. Check official BSF Head Constable Ministerial merit list PDF, scorecard & cut off direct link.',
+        'title': 'BSF HCM Result 2026 – Merit List PDF, Cut Off & Direct Link | FreeJobDekho.in',
+        'h1': 'BSF HCM Result 2026 – Merit List & Direct Link',
+        'brief': 'BSF HCM Result 2026 (1526 Posts) has been released by BSF. Check official BSF Head Constable Ministerial merit list PDF, scorecard & cut off direct link.',
     },
     'tripura-high-court-group-d-admit-card-2026': {
         'org': 'Tripura High Court',
@@ -420,7 +423,7 @@ def _dedupe_title_tokens(text):
 
 
 def _build_seo_title(raw_title, raw_vac, cat):
-    base = _dedupe_title_tokens(raw_title or 'Sarkari Job')
+    base = _dedupe_title_tokens(raw_title or 'Govt Job')
     low = base.lower()
     if cat == 'results':
         if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) <= 58:
@@ -452,7 +455,7 @@ def _resolve_seo_brief(j):
     )
     if is_old_boilerplate:
         return synthesize_original_brief(
-            j.get('title', 'Sarkari Job'),
+            j.get('title', 'Govt Job'),
             j.get('org', 'Govt of India'),
             j.get('state', 'All India'),
             j.get('qualification', 'Graduate'),
@@ -552,7 +555,7 @@ def _build_targeted_search_fallback(title="", org="", kind="apply"):
     if o and o.lower() not in t.lower():
         base = f"{o} {t}".strip()
     else:
-        base = t or o or "Sarkari Government Recruitment"
+        base = t or o or "Government Recruitment"
     suffix_map = {
         "apply": "official apply online portal",
         "pdf": "official notification pdf",
@@ -621,7 +624,7 @@ def _pick_related_jobs(target, all_jobs, limit=6):
 def build_static_job_page(j, related_jobs=None):
     slug = j.get('id', '')
     seo_override = _GSC_SEO_OVERRIDES.get(slug, {})
-    raw_h1_str = seo_override.get('h1') or j.get('title', 'Sarkari Job')
+    raw_h1_str = seo_override.get('h1') or j.get('title', 'Govt Job')
     raw_org_str = seo_override.get('org') or j.get('org', 'Govt of India')
     raw_state_str = seo_override.get('state') or j.get('state', 'All India')
     title = html.escape(raw_h1_str)
@@ -639,7 +642,7 @@ def build_static_job_page(j, related_jobs=None):
     salary = html.escape(j.get('salary', 'As per Government Rules'))
     brief_text = seo_override.get('brief') or _resolve_seo_brief({**j, 'org': raw_org_str, 'state': raw_state_str})
     brief = html.escape(brief_text)
-    raw_title_str = j.get('title', 'Sarkari Job')
+    raw_title_str = j.get('title', 'Govt Job')
     raw_vac_str = j.get('vacancies', 'Various Posts')
     seo_title = html.escape(seo_override.get('title') or _build_seo_title(raw_title_str, raw_vac_str, cat))
     raw_apply_url, raw_notif_url, raw_official_url = resolve_job_action_urls(j)
@@ -758,7 +761,7 @@ def build_static_job_page(j, related_jobs=None):
     if cat == 'admit-card':
         tg_cta_text = f'🔔 Get {org} Answer Key, Cut Off &amp; Result Alert on Telegram'
     elif cat in ('results', 'answer-key'):
-        tg_cta_text = f'🔔 Get Next {org} Vacancy, Merit List &amp; Sarkari Alerts on Telegram'
+        tg_cta_text = f'🔔 Get Next {org} Vacancy, Merit List &amp; Govt Job Alerts on Telegram'
     else:
         tg_cta_text = f'🔔 Get {org} Admit Card, Exam Date &amp; Result Alert on Telegram'
     breadcrumb_schema_json = json.dumps({
@@ -865,7 +868,7 @@ def build_static_job_page(j, related_jobs=None):
         r_slug = rj.get('id', '')
         if not r_slug:
             continue
-        r_title = html.escape(rj.get('title', 'Sarkari Job'))
+        r_title = html.escape(rj.get('title', 'Govt Job'))
         r_org = html.escape(rj.get('org', ''))
         r_state = html.escape(rj.get('state', 'All India'))
         r_last = html.escape(rj.get('lastDate', 'Check Notice'))
@@ -1257,7 +1260,7 @@ def build_static_job_page(j, related_jobs=None):
           <strong style="font-size: 14px; color: var(--primary);">📚 {title} – Recommended Preparation &amp; Solved Papers</strong>
           <span style="font-size: 10px; background: rgba(37, 99, 235, 0.12); color: var(--primary); padding: 2px 8px; border-radius: 9999px; font-weight: 800; text-transform: uppercase;">Top Rated</span>
         </div>
-        <p style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px;">Is vacancy ke syllabus ke anuroop Best Solved Papers aur Guide Books yahan se order karein:</p>
+        <p style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px;">Order recommended preparation books and previous year solved papers for this syllabus:</p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <a href="https://www.amazon.in/s?k={book_q_enc}&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 7px 14px; background: #ff9900; color: #111; font-weight: 700; font-size: 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">📦 Best Exam Books ↗</a>
           <a href="https://www.amazon.in/s?k={solved_q_enc}&amp;tag={AMAZON_AFFILIATE_TAG}" target="_blank" rel="noopener sponsored" style="padding: 7px 14px; background: #0284c7; color: #fff; font-weight: 700; font-size: 12px; border-radius: 6px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px;">📝 Solved Papers ↗</a>
@@ -1267,7 +1270,7 @@ def build_static_job_page(j, related_jobs=None):
 
       <!-- AllToolBox Deep-Linked Exam Helpers -->
       <div style="margin-top: 20px; padding: 12px 16px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
-        <span style="color: #1e40af; font-weight: 600;">💡 Form ke liye free tools:</span>
+        <span style="color: #1e40af; font-weight: 600;">💡 Free application form tools:</span>
         <div style="display: flex; gap: 10px; flex-wrap: wrap;">
           <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Photo 20-50KB ↗</a>
           <a href="https://alltoolbox.in/tools/signature-resizer" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Signature 10-20KB ↗</a>
@@ -1283,7 +1286,7 @@ def build_static_job_page(j, related_jobs=None):
       <div style="margin-top: 12px; padding: 14px 16px; background: linear-gradient(135deg, rgba(22, 163, 74, 0.08), rgba(30, 64, 175, 0.06)); border: 1.5px solid rgba(22, 163, 74, 0.25); border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
         <div>
           <strong style="color: #15803d; display: block; margin-bottom: 2px;">🏦 Exam Fee &amp; Student Finance Helper</strong>
-          <span style="font-size: 12px; color: var(--text-muted);">₹0 Minimum Balance Digital Bank Account, No-CIBIL FD Card ya RuPay UPI Cashback check karein:</span>
+          <span style="font-size: 12px; color: var(--text-muted);">Check ₹0 minimum-balance digital bank accounts, No-CIBIL FD cards &amp; RuPay UPI cashback options:</span>
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <a href="{FINANCE_FINDER_URL}?profile=student&amp;need=zero-balance" style="padding: 6px 12px; background: #16a34a; color: #fff; font-weight: 800; font-size: 12px; border-radius: 6px; text-decoration: none;">0-Balance Account →</a>
@@ -1293,7 +1296,7 @@ def build_static_job_page(j, related_jobs=None):
 
       <!-- Social Share Hub -->
       <div style="margin-top: 24px;">
-        <strong style="font-size: 14px;">📢 Share This Sarkari Job Alert With Friends:</strong>
+        <strong style="font-size: 14px;">📢 Share This Job Alert With Friends:</strong>
         <div class="share-grid">
           <a href="https://api.whatsapp.com/send?text={wa_msg}" target="_blank" class="share-btn share-wa">📲 WhatsApp</a>
           <a href="https://t.me/share/url?url={urllib.parse.quote(canonical)}&text={tg_msg}" target="_blank" class="share-btn share-tg">✈️ Telegram</a>
@@ -1315,7 +1318,7 @@ def build_static_job_page(j, related_jobs=None):
 
     <!-- Back to Portal CTA -->
     <div style="text-align: center; margin: 30px 0;">
-      <a href="/" style="display: inline-block; padding: 12px 28px; background: var(--primary); color: #fff; font-weight: 700; border-radius: var(--radius-pill); text-decoration: none;">🔍 Sabhi Latest Sarkari Jobs Dekhein (Home)</a>
+      <a href="/" style="display: inline-block; padding: 12px 28px; background: var(--primary); color: #fff; font-weight: 700; border-radius: var(--radius-pill); text-decoration: none;">🔍 View All Latest Govt Jobs (Home)</a>
     </div>
   </div>
 
@@ -1355,11 +1358,11 @@ def _job_blob(j):
 
 def _hub_definitions():
     return [
-        ('latest-jobs', 'Latest Sarkari Jobs 2026–2027', 'Latest Govt Jobs Online Form, Vacancies & Last Date',
+        ('latest-jobs', 'Latest Govt Jobs 2026–2027', 'Latest Govt Jobs Online Form, Vacancies & Last Date',
          lambda j: j.get('category') == 'latest-jobs' and not j.get('isExpired'), True),
-        ('admit-card', 'Sarkari Admit Card 2026', 'Official Hall Ticket, Exam Date & City Slip Direct Links',
+        ('admit-card', 'Admit Cards 2026', 'Official Hall Ticket, Exam Date & City Slip Direct Links',
          lambda j: j.get('category') == 'admit-card', True),
-        ('results', 'Sarkari Exam Results 2026', 'Official Merit List, Scorecard & Category-Wise Cut Off PDF',
+        ('results', 'Exam Results 2026', 'Official Merit List, Scorecard & Category-Wise Cut Off PDF',
          lambda j: j.get('category') == 'results', True),
         ('answer-key', 'Official Answer Key 2026', 'Provisional Answer Key PDF, Response Sheet & Objection Links',
          lambda j: j.get('category') == 'answer-key', True),
@@ -1377,9 +1380,9 @@ def _hub_definitions():
          lambda j: any(k in _job_blob(j) for k in ('police', 'constable', 'bsf', 'crpf', 'cisf', 'ssb', 'agniveer', 'army', 'navy', 'air force', 'nda', 'cds', 'afcat', 'assam rifles')), False),
         ('teaching-jobs', 'Teaching Govt Jobs 2026 (TET / TGT / PGT)', 'CTET, State TET, TGT, PGT, PRT, Professor & Lecturer Vacancies',
          lambda j: any(k in _job_blob(j) for k in ('tet', 'ctet', 'stet', 'tgt', 'pgt', 'prt', 'teacher', 'teaching', 'professor', 'lecturer', 'kvs', 'nvs')), False),
-        ('10th-pass-govt-jobs', '10th Pass Govt Jobs 2026', 'Matric Pass Sarkari Naukri, Constable, Tradesman & MTS Vacancies',
+        ('10th-pass-govt-jobs', '10th Pass Govt Jobs 2026', 'Matric Pass Govt Recruitment, Constable, Tradesman & MTS Vacancies',
          lambda j: '10th' in _job_blob(j), False),
-        ('12th-pass-govt-jobs', '12th Pass Govt Jobs 2026', 'Intermediate (10+2) Sarkari Recruitment, CHSL, Defence & Clerk Alerts',
+        ('12th-pass-govt-jobs', '12th Pass Govt Jobs 2026', 'Intermediate (10+2) Govt Recruitment, CHSL, Defence & Clerk Alerts',
          lambda j: '12th' in _job_blob(j), False),
         ('iti-diploma-govt-jobs', 'ITI & Diploma Govt Jobs 2026', 'Technician, Junior Engineer (JE), Apprentice & Trade Recruitment',
          lambda j: any(k in _job_blob(j) for k in ('iti', 'diploma', 'apprentice', 'polytechnic')), False),
@@ -1424,7 +1427,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
         jid = j.get('id', '')
         if not jid:
             continue
-        jt = html.escape(j.get('title', 'Sarkari Job'))
+        jt = html.escape(j.get('title', 'Govt Job'))
         jo = html.escape(j.get('org', 'Govt'))
         jv = html.escape(j.get('vacancies', 'Check Notice'))
         js = html.escape(j.get('state', 'All India'))
@@ -1607,7 +1610,7 @@ def generate_static_hub_pages(jobs):
 
 def _render_ssr_li(j):
     jid = urllib.parse.quote(j.get('id', ''))
-    title = html.escape(j.get('title', 'Sarkari Job'))
+    title = html.escape(j.get('title', 'Govt Job'))
     vac = html.escape(j.get('vacancies', 'Various Posts'))
     state = html.escape(j.get('state', 'All India'))
     qual = html.escape(j.get('qualification', 'Graduate'))
@@ -2473,7 +2476,7 @@ def call_gemini_enhancer(job):
 
     prompt = (
         f"You are the senior editor for FreeJobDekho.in. "
-        f"Synthesize an original, attractive 2-line summary in simple Hinglish for this exam: "
+        f"Synthesize an original, clear 2-line summary in natural All-India English for this exam: "
         f"Title: {job['title']}, Dept: {job['org']}, Vacancies: {job['vacancies']}, "
         f"State: {job['state']}, Last Date: {job['lastDate']}. "
         f"Return JSON with 'brief' and 'examTip'."
@@ -2506,7 +2509,7 @@ def send_telegram_alert(job):
         print("[Telegram Skip] TELEGRAM_BOT_TOKEN not provided.")
         return False
 
-    category_badge = "📢 NEW SARKARI JOB"
+    category_badge = "📢 NEW GOVT JOB"
     if job.get('category') == 'admit-card':
         category_badge = "🎫 ADMIT CARD RELEASED"
     elif job.get('category') == 'results':
@@ -2529,7 +2532,7 @@ def send_telegram_alert(job):
         f"{direct_job_url}\n\n"
         f"🛠️ *Photo/PDF Resizer Tool:* https://alltoolbox.in/ (Free)\n"
         f"🏦 *0-Balance Account / Student Card:* {FINANCE_FINDER_URL}?profile=student\n\n"
-        f"🔔 Join *{TELEGRAM_CHAT_ID}* for fastest 24x7 Sarkari Alerts!"
+        f"🔔 Join *{TELEGRAM_CHAT_ID}* for instant 24x7 All-India Govt Job Alerts!"
     )
 
     url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
