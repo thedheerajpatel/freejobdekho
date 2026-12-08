@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about.html | https://freejobdekho.in/contact.html | https://freejobdekho.in/disclaimer.html | https://freejobdekho.in/privacy-policy.html
-- **Live Tracking Summary**: 1424 active notifications (871 Latest Jobs, 238 Admit Cards, 242 Results, 73 Answer Keys).
+- **Live Tracking Summary**: 1436 active notifications (883 Latest Jobs, 238 Admit Cards, 242 Results, 73 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,7 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (871 Active)
+## Latest Government Jobs (883 Active)
 - [BOB Vacancy 2026 - 138 Deputy Manager, Assistant Vice President and More Posts](https://freejobdekho.in/job/bob-vacancy-2026-138-deputy-manager-assistant): Org: BOB | Region: Maharashtra | Vacancies: 138 Posts | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
 - [BOB Vacancy 2026 - 105 Manager AI Engineer, Company Secretariat Officer Posts](https://freejobdekho.in/job/bob-vacancy-2026-105-manager-ai-engineer-comp): Org: BOB | Region: Maharashtra | Vacancies: 105 Posts | Eligibility: ITI / Diploma | Last Date: 28-12-2026
 - [BEL Vacancy 2026 - 38 ITI, Graduate and More Posts](https://freejobdekho.in/job/bel-vacancy-2026-38-iti-graduate-and-more-pos): Org: BEL | Region: Maharashtra | Vacancies: 38 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
