@@ -141,8 +141,45 @@ ALL_STATES = [
 EXCLUDE_WORDS = [
     'terms and condition', 'sarkari result', 'privacy policy', 'disclaimer',
     'contact us', 'android app', 'ios app', 'follow instagram', 'about us',
-    'join telegram', 'join whatsapp', 'whatsapp channel', 'install app', 'copyright'
+    'join telegram', 'join whatsapp', 'whatsapp channel', 'install app', 'copyright',
+    'har ghar tiranga', 'upload selfie', 'ekalyan status', 'pm kisan check status',
+    'fasal sahayata yojana', 'pm internship scheme', 'play store', 'mobile app', 'download app'
 ]
+
+
+def _is_valid_scraped_item(title, href, allowed_host=None, cat=None):
+    t = str(title or '').strip()
+    h = str(href or '').strip()
+    tl = t.lower()
+    hl = h.lower()
+    if len(t) < 12 or not hl.startswith('http'):
+        return False
+    if allowed_host and allowed_host not in hl:
+        return False
+    if re.search(r'(https?://|www\.|\.com\b|\.in/|\bplay\.google\.com|searchers\.jobs)', tl):
+        return False
+    if any(bad in tl for bad in EXCLUDE_WORDS):
+        return False
+    if any(bad in hl for bad in ('play.google.com', 't.me/', 'whatsapp.com', 'youtube.com', 'facebook.com', 'instagram.com', 'twitter.com', 'x.com/')):
+        return False
+    if cat == 'latest-jobs' and re.search(r'\b202[0-4]\b', t) and not re.search(r'\b(202[5-7]|202[0-4]-\d{2})\b', t):
+        return False
+    return True
+
+
+def _extract_positive_vacancies(page_text, pattern=r'(?<![\d.])(\d[\d,]*)\s*(posts?|vacancies|vacancy|padas)\b'):
+    m = re.search(pattern, page_text or '', re.IGNORECASE)
+    if not m:
+        return "Various Posts"
+    num_raw = m.group(1).replace(',', '')
+    try:
+        num = int(num_raw)
+    except ValueError:
+        return "Various Posts"
+    if num <= 0:
+        return "Various Posts"
+    return f"{m.group(1)} {'Post' if num == 1 else 'Posts'}"
+
 
 def clean_competitor_branding(title):
     cleaned = title
@@ -158,6 +195,7 @@ def clean_competitor_branding(title):
     ]
     for p in patterns:
         cleaned = re.sub(p, '', cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r'(\d{2,4})OUT\b', r'\1 Out', cleaned)
     cleaned = re.sub(r'\s+', ' ', cleaned).strip(' -:•|')
     return cleaned
 
@@ -2550,13 +2588,10 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                 if not href or len(title) < 15:
                     continue
 
-                if any(bad in title.lower() for bad in EXCLUDE_WORDS):
-                    continue
-
                 cat = classify_job_category(title, href)
-                if cat and href.startswith('http'):
+                if cat and _is_valid_scraped_item(title, href, allowed_host='fastjobsearchers.com/', cat=cat):
                     slug = _clean_slug(href.rstrip('/').split('/')[-1])
-                    if slug and slug not in existing_ids:
+                    if slug and slug not in existing_ids and len(slug) > 4:
                         candidates.append((slug, title, href, cat))
 
             print(f"[Source 1] Found {len(candidates)} candidate items.")
@@ -2570,8 +2605,7 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                         d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
                         page_text = d_soup.get_text(" ", strip=True)
 
-                        vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|vacancy|padas)', page_text, re.IGNORECASE)
-                        vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
+                        vacancies = _extract_positive_vacancies(page_text)
 
                         start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
                         org_name = _infer_org_name(title)
@@ -2632,11 +2666,8 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                 if not href or len(title) < 15:
                     continue
 
-                if any(bad in title.lower() for bad in EXCLUDE_WORDS):
-                    continue
-
                 cat = classify_job_category(title, href)
-                if cat and href.startswith('http') and 'sarkariresult.com/' in href:
+                if cat and _is_valid_scraped_item(title, href, allowed_host='sarkariresult.com/', cat=cat):
                     slug_part = href.rstrip('/').split('/')[-1].replace('.php', '')
                     slug = _clean_slug(slug_part)
                     if slug and slug not in existing_ids and len(slug) > 4:
@@ -2653,8 +2684,7 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                         d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
                         page_text = d_soup.get_text(" ", strip=True)
 
-                        vac_match = re.search(r'(\d+[\d,]*)\s*(posts|vacancies|post|padas)', page_text, re.IGNORECASE)
-                        vacancies = f"{vac_match.group(1)} Posts" if vac_match else "Various Posts"
+                        vacancies = _extract_positive_vacancies(page_text, r'(?<![\d.])(\d[\d,]*)\s*(posts?|vacancies|post|padas)\b')
 
                         start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
                         org_name = _infer_org_name(title)
@@ -2903,14 +2933,14 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                             q_links.append((a.get_text(' ', strip=True), a['href'].strip()))
                 for t_raw, d_link in q_links[:12]:
                     title = clean_competitor_branding(t_raw)
-                    if not title or len(title) < 10:
+                    cat = classify_job_category(title, d_link)
+                    if cat == 'latest-jobs':
+                        cat = default_cat
+                    if not _is_valid_scraped_item(title, d_link, cat=cat):
                         continue
                     slug = _clean_slug(title, 45)
                     if not slug or slug in existing_ids:
                         continue
-                    cat = classify_job_category(title, d_link)
-                    if cat == 'latest-jobs':
-                        cat = default_cat
                     org_name = _infer_org_name(title)
                     apply_url = _build_targeted_search_fallback(title, org_name, "apply")
                     notif_url = _build_targeted_search_fallback(title, org_name, "pdf")
@@ -2984,11 +3014,8 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                 if not href or len(title) < 15:
                     continue
 
-                if any(bad in title.lower() for bad in EXCLUDE_WORDS):
-                    continue
-
                 cat = classify_job_category(title, href)
-                if cat and href.startswith('http') and 'rojgarresult.com/' in href:
+                if cat and _is_valid_scraped_item(title, href, allowed_host='rojgarresult.com/', cat=cat):
                     slug_part = href.rstrip('/').split('/')[-1]
                     slug = _clean_slug(slug_part)
                     if slug and slug not in existing_ids and len(slug) > 4:

@@ -314,20 +314,23 @@
     .btn-install-header .app-label-short {
       display: none;
     }
+    .btn-tg-header .tg-label-short {
+      display: none;
+    }
     @media (max-width: 640px) {
       .header-inner {
         padding: 8px 10px;
         gap: 6px;
       }
       .brand-link {
-        gap: 7px;
+        gap: 6px;
         min-width: 0;
       }
       .brand-text {
         min-width: 0;
       }
       .brand-text h1 {
-        font-size: 15.5px;
+        font-size: 14.5px;
         gap: 3px;
       }
       .verified-icon {
@@ -335,27 +338,35 @@
         height: 14px;
       }
       .brand-text p {
-        font-size: 9px;
+        font-size: 8.5px;
       }
       .brand-logo-img {
-        width: 32px;
-        height: 32px;
+        width: 30px;
+        height: 30px;
       }
       .header-actions {
-        gap: 5px;
+        gap: 4px;
       }
       .btn-tg-header {
         padding: 5px 8px !important;
         font-size: 11px !important;
       }
+      .btn-tg-header .tg-label-full {
+        display: none;
+      }
+      .btn-tg-header .tg-label-short {
+        display: inline;
+      }
       .theme-toggle-btn {
-        width: 34px;
-        height: 34px;
-        font-size: 15px;
+        width: 32px;
+        height: 32px;
+        font-size: 14px;
+        flex-shrink: 0;
       }
       .btn-install-header {
-        padding: 5px 9px;
-        font-size: 11.5px;
+        padding: 5px 7px;
+        font-size: 11px;
+        gap: 3px;
       }
       .btn-install-header .app-label-full {
         display: none;
@@ -1748,7 +1759,10 @@
         </div>
       </a>
       <div class="header-actions">
-        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" class="btn-tg-header" style="display:inline-flex;align-items:center;gap:4px;padding:6px 12px;border-radius:9999px;background:#0284c7;color:#fff;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 2px 6px rgba(2,132,199,0.25);">✈️ Telegram</a>
+        <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener" class="btn-tg-header" style="display:inline-flex;align-items:center;gap:4px;padding:6px 12px;border-radius:9999px;background:#0284c7;color:#fff;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap;box-shadow:0 2px 6px rgba(2,132,199,0.25);">
+          <span class="tg-label-full">✈️ Telegram</span>
+          <span class="tg-label-short">✈️ TG</span>
+        </a>
         <button id="btnInstallApp" class="btn-install-header" style="display:none;" onclick="triggerAppInstall()">
           <span>📲</span>
           <span class="app-label-full">Install App</span>
@@ -1786,9 +1800,9 @@
       <div class="ticker-track" id="tickerTrack">
         <!-- SSR:TICKER_START -->
           <a href="/job/bob-manager-ai-engineer-company-secretariat-o">🔥 BOB Manager AI Engineer, Company Secretariat Officer – 105 Posts</a>
-          <a href="/job/detailsidsearchersjobsfast">🔥 https://play.google.com/store/apps/details?id=searchers.jobs.fast</a>
           <a href="/job/gbpssi-vacancy-2026-1-financial-advisor-posts">🔥 GBPSSI Vacancy 2026 - 1 Financial Advisor Posts</a>
-          <a href="/job/har-ghar-tiranga">🔥 Har Ghar Tiranga Upload Selfie 2024</a>
+          <a href="/job/ayushman-card-download">🔥 Ayushman Card Download करे</a>
+          <a href="/job/abha-card-download">🔥 ABHA Card Download करे</a>
           <a href="/job/bhel-artisan-2026">🎫 BHEL Artisan Admit Card 2026 for 660 Post</a>
           <a href="/job/rrb-alp-exam-date">🎫 RRB ALP Exam Date 2024 जारी हुआ</a>
           <a href="/job/ignou-hall-ticket-june-2026">🎫 IGNOU Hall Ticket June 2026</a>
@@ -1797,9 +1811,9 @@
           <a href="/job/ncl-various-post-2026">🏆 NCL Various Post Score Card 2026 for 577 Post</a>
           <a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts</a>
           <a href="/job/bob-manager-ai-engineer-company-secretariat-o">🔥 BOB Manager AI Engineer, Company Secretariat Officer – 105 Posts</a>
-          <a href="/job/detailsidsearchersjobsfast">🔥 https://play.google.com/store/apps/details?id=searchers.jobs.fast</a>
           <a href="/job/gbpssi-vacancy-2026-1-financial-advisor-posts">🔥 GBPSSI Vacancy 2026 - 1 Financial Advisor Posts</a>
-          <a href="/job/har-ghar-tiranga">🔥 Har Ghar Tiranga Upload Selfie 2024</a>
+          <a href="/job/ayushman-card-download">🔥 Ayushman Card Download करे</a>
+          <a href="/job/abha-card-download">🔥 ABHA Card Download करे</a>
           <a href="/job/bhel-artisan-2026">🎫 BHEL Artisan Admit Card 2026 for 660 Post</a>
           <a href="/job/rrb-alp-exam-date">🎫 RRB ALP Exam Date 2024 जारी हुआ</a>
           <a href="/job/ignou-hall-ticket-june-2026">🎫 IGNOU Hall Ticket June 2026</a>
@@ -2037,7 +2051,7 @@
       <div style="font-size: 12.5px; font-weight: 800; color: var(--text); margin-bottom: 8px;">📌 Popular Sarkari Job Portals &amp; Categories:</div>
       <div style="display: flex; flex-wrap: wrap; gap: 6px;">
         <!-- SSR:HUBS_START -->
-          <a href="/hub/latest-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Latest Sarkari Jobs <span style="opacity:.7;">(772)</span></a> <a href="/hub/admit-card" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Sarkari Admit Card <span style="opacity:.7;">(232)</span></a> <a href="/hub/results" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Sarkari Exam Results <span style="opacity:.7;">(232)</span></a> <a href="/hub/answer-key" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Official Answer Key <span style="opacity:.7;">(72)</span></a> <a href="/hub/central-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Central Govt Jobs <span style="opacity:.7;">(505)</span></a> <a href="/hub/ssc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">SSC Jobs &amp; Exam Updates <span style="opacity:.7;">(166)</span></a> <a href="/hub/railway-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Railway RRB Jobs <span style="opacity:.7;">(67)</span></a> <a href="/hub/upsc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UPSC Recruitment &amp; Exams <span style="opacity:.7;">(24)</span></a> <a href="/hub/bank-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bank Jobs <span style="opacity:.7;">(66)</span></a> <a href="/hub/police-defence-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Police &amp; Defence Jobs <span style="opacity:.7;">(163)</span></a> <a href="/hub/teaching-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Teaching Govt Jobs <span style="opacity:.7;">(154)</span></a> <a href="/hub/10th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">10th Pass Govt Jobs <span style="opacity:.7;">(141)</span></a> <a href="/hub/12th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">12th Pass Govt Jobs <span style="opacity:.7;">(386)</span></a> <a href="/hub/iti-diploma-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">ITI &amp; Diploma Govt Jobs <span style="opacity:.7;">(186)</span></a> <a href="/hub/graduate-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Graduate Govt Jobs <span style="opacity:.7;">(823)</span></a> <a href="/hub/up-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UP Govt Jobs <span style="opacity:.7;">(362)</span></a> <a href="/hub/bihar-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bihar Govt Jobs <span style="opacity:.7;">(256)</span></a> <a href="/hub/odisha-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Odisha Govt Jobs <span style="opacity:.7;">(182)</span></a> <a href="/hub/rajasthan-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Rajasthan Govt Jobs <span style="opacity:.7;">(49)</span></a> <a href="/hub/mp-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">MP Govt Jobs <span style="opacity:.7;">(44)</span></a> <a href="/hub/delhi-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Delhi Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/haryana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Haryana Govt Jobs <span style="opacity:.7;">(14)</span></a>
+          <a href="/hub/latest-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Latest Sarkari Jobs <span style="opacity:.7;">(765)</span></a> <a href="/hub/admit-card" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Sarkari Admit Card <span style="opacity:.7;">(232)</span></a> <a href="/hub/results" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Sarkari Exam Results <span style="opacity:.7;">(232)</span></a> <a href="/hub/answer-key" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Official Answer Key <span style="opacity:.7;">(72)</span></a> <a href="/hub/central-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Central Govt Jobs <span style="opacity:.7;">(502)</span></a> <a href="/hub/ssc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">SSC Jobs &amp; Exam Updates <span style="opacity:.7;">(166)</span></a> <a href="/hub/railway-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Railway RRB Jobs <span style="opacity:.7;">(67)</span></a> <a href="/hub/upsc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UPSC Recruitment &amp; Exams <span style="opacity:.7;">(24)</span></a> <a href="/hub/bank-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bank Jobs <span style="opacity:.7;">(66)</span></a> <a href="/hub/police-defence-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Police &amp; Defence Jobs <span style="opacity:.7;">(163)</span></a> <a href="/hub/teaching-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Teaching Govt Jobs <span style="opacity:.7;">(154)</span></a> <a href="/hub/10th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">10th Pass Govt Jobs <span style="opacity:.7;">(140)</span></a> <a href="/hub/12th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">12th Pass Govt Jobs <span style="opacity:.7;">(384)</span></a> <a href="/hub/iti-diploma-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">ITI &amp; Diploma Govt Jobs <span style="opacity:.7;">(185)</span></a> <a href="/hub/graduate-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Graduate Govt Jobs <span style="opacity:.7;">(820)</span></a> <a href="/hub/up-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UP Govt Jobs <span style="opacity:.7;">(361)</span></a> <a href="/hub/bihar-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bihar Govt Jobs <span style="opacity:.7;">(254)</span></a> <a href="/hub/odisha-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Odisha Govt Jobs <span style="opacity:.7;">(182)</span></a> <a href="/hub/rajasthan-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Rajasthan Govt Jobs <span style="opacity:.7;">(49)</span></a> <a href="/hub/mp-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">MP Govt Jobs <span style="opacity:.7;">(44)</span></a> <a href="/hub/delhi-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Delhi Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/haryana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Haryana Govt Jobs <span style="opacity:.7;">(14)</span></a>
           <!-- SSR:HUBS_END -->
       </div>
     </nav>
@@ -2053,12 +2067,7 @@
         <ul class="column-scroll-list" id="latestJobsList">
           <!-- SSR:LATEST_START -->
           <li class="job-item-card"><a href="/job/bob-manager-ai-engineer-company-secretariat-o" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>BOB Manager AI Engineer, Company Secretariat Officer – 105 Posts</span></div><div class="job-item-details"><span class="pill-vacancies">105 Posts</span><span>📍 All India</span><span>🎓 ITI / Diploma</span></div></a></li>
-<li class="job-item-card"><a href="/job/detailsidsearchersjobsfast" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>https://play.google.com/store/apps/details?id=searchers.jobs.fast</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Bihar</span><span>🎓 ITI / Diploma</span></div></a></li>
-<li class="job-item-card"><a href="/job/gbpssi-vacancy-2026-1-financial-advisor-posts" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>GBPSSI Vacancy 2026 - 1 Financial Advisor Posts</span></div><div class="job-item-details"><span class="pill-vacancies">1 Posts</span><span>📍 Uttar Pradesh</span><span>🎓 Graduate</span></div></a></li>
-<li class="job-item-card"><a href="/job/har-ghar-tiranga" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Har Ghar Tiranga Upload Selfie 2024</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
-<li class="job-item-card"><a href="/job/ekalyan-status" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>eKalyan Status Jharkhand 2024</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Jharkhand</span><span>🎓 10th Pass</span></div></a></li>
-<li class="job-item-card"><a href="/job/pm-kisan" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>PM Kisan Check Status 2024</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
-<li class="job-item-card"><a href="/job/wwwfastjobsearcherscom" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>https://www..com</span></div><div class="job-item-details"><span class="pill-vacancies">0 Posts</span><span>📍 Uttar Pradesh</span><span>🎓 12th Pass</span></div></a></li>
+<li class="job-item-card"><a href="/job/gbpssi-vacancy-2026-1-financial-advisor-posts" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>GBPSSI Vacancy 2026 - 1 Financial Advisor Posts</span></div><div class="job-item-details"><span class="pill-vacancies">1 Post</span><span>📍 Uttar Pradesh</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/ayushman-card-download" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Ayushman Card Download करे</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/abha-card-download" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>ABHA Card Download करे</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/ssc-gd-syllabus-2024-in-hindi" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>SSC GD Syllabus 2025 हिन्दी में</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Assam</span><span>🎓 Graduate</span></div></a></li>
@@ -2066,17 +2075,22 @@
 <li class="job-item-card"><a href="/job/aadhar-card-download" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Aadhar Card Download Online</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/ayushman-card-online-apply" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Ayushman Card Online Apply</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/aadhar-card-status-check" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Aadhar Card Status Check</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
-<li class="job-item-card"><a href="/job/bihar-rajya-fasal-sahayata-yojana" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Bihar Rajya Fasal Sahayata Yojana 2024 आवेदन</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Bihar</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/seekho-kamao-yojana" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Seekho Kamao Yojana Online</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/voter-id-card-download" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Voter ID Card Download</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/e-shram-card-download" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>e Shram Card Download PDF</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/cm-pratigya-yojana-bihar-apply-online" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>CM Pratigya Yojana 2025 Apply Online</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Bihar</span><span>🎓 12th Pass</span></div></a></li>
 <li class="job-item-card"><a href="/job/bihar-student-credit-card" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Bihar Student Credit Card Apply Online, BSCC Login</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Bihar</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/mnssby" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>बिहार मुख्‍यमंत्री निश्‍चय स्‍वयं सहायता भत्ता योजना Apply</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Bihar</span><span>🎓 Graduate</span></div></a></li>
-<li class="job-item-card"><a href="/job/pm-internship-scheme" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>PM Internship Scheme 2024 Online</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 All India</span><span>🎓 12th Pass</span></div></a></li>
 <li class="job-item-card"><a href="/job/medhasoft-bihar-scholarship-2026" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Medhasoft Scholarship 2026</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Bihar</span><span>🎓 10th Pass</span></div></a></li>
 <li class="job-item-card"><a href="/job/delhi-laxmi-yojana-dly-apply-online" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Delhi Laxmi Yojana 2026 Apply Online</span></div><div class="job-item-details"><span class="pill-vacancies">Various Posts</span><span>📍 Delhi</span><span>🎓 Graduate</span></div></a></li>
-<li class="job-item-card"><a href="/job/iim-lucknow-vacancy-2026-1-research-associate" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>IIM Lucknow Vacancy 2026 - 1 Research Associate ‘B’ Posts</span></div><div class="job-item-details"><span class="pill-vacancies">1 Posts</span><span>📍 Uttar Pradesh</span><span>🎓 Graduate</span></div></a></li>
+<li class="job-item-card"><a href="/job/iim-lucknow-vacancy-2026-1-research-associate" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>IIM Lucknow Vacancy 2026 - 1 Research Associate ‘B’ Posts</span></div><div class="job-item-details"><span class="pill-vacancies">1 Post</span><span>📍 Uttar Pradesh</span><span>🎓 Graduate</span></div></a></li>
+<li class="job-item-card"><a href="/job/collectorate-east-champaran-vacancy-2026-8-of" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Collectorate East Champaran Vacancy 2026 - 8 Office Assistant, Cook and More Posts</span></div><div class="job-item-details"><span class="pill-vacancies">8 Posts</span><span>📍 Bihar</span><span>🎓 Graduate</span></div></a></li>
+<li class="job-item-card"><a href="/job/iih-vacancy-2026-2-assistant-conservator-post" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>IIH Vacancy 2026 - 2 Assistant Conservator Posts</span></div><div class="job-item-details"><span class="pill-vacancies">2 Posts</span><span>📍 Uttar Pradesh</span><span>🎓 Post Graduate</span></div></a></li>
+<li class="job-item-card"><a href="/job/rlbcau-vacancy-2026-7-young-professional-juni" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>RLBCAU Vacancy 2026 - 7 Young Professional, Junior Research Assistant and More Posts</span></div><div class="job-item-details"><span class="pill-vacancies">7 Posts</span><span>📍 Uttar Pradesh</span><span>🎓 Post Graduate</span></div></a></li>
+<li class="job-item-card"><a href="/job/bundelkhand-university-vacancy-2026-1-junior" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Bundelkhand University Vacancy 2026 - 1 Junior Research Assistant Posts</span></div><div class="job-item-details"><span class="pill-vacancies">1 Post</span><span>📍 Uttar Pradesh</span><span>🎓 B.Tech / Degree</span></div></a></li>
+<li class="job-item-card"><a href="/job/sgkm-vacancy-2026-2-assistant-professor-sansk" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>SGKM Vacancy 2026 - 2 Assistant Professor (Sanskrit), Assistant Professor (History) Posts</span></div><div class="job-item-details"><span class="pill-vacancies">2 Posts</span><span>📍 Uttar Pradesh</span><span>🎓 Graduate</span></div></a></li>
+<li class="job-item-card"><a href="/job/bpsc-vacancy-2026-2-exploration-and-excavatio" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>BPSC Vacancy 2026 - 2 Exploration and Excavation Officer / Assistant Director (Conservation) / Conservation Officer (Bihar Archaeology Service) Posts</span></div><div class="job-item-details"><span class="pill-vacancies">2 Posts</span><span>📍 Bihar</span><span>🎓 ITI / Diploma</span></div></a></li>
+<li class="job-item-card"><a href="/job/bpsc-vacancy-2026-4-district-art-culture-offi" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>BPSC Vacancy 2026 - 4 District Art, Culture Officer (Bihar Art and More Posts</span></div><div class="job-item-details"><span class="pill-vacancies">4 Posts</span><span>📍 Bihar</span><span>🎓 Graduate</span></div></a></li>
           <!-- SSR:LATEST_END -->
         </ul>
       </div>
@@ -2144,7 +2158,7 @@
 <li class="job-item-card"><a href="/job/chengalpattu-staff-nurse-final-list-2026" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Chengalpattu Staff Nurse Final List 2026</span></div><div class="job-item-details"><span class="pill-vacancies">Check Notification</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/jipmer-karaikal-written-test-date-2026" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>JIPMER Karaikal Written Test Date 2026</span></div><div class="job-item-details"><span class="pill-vacancies">Check Notification</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/supreme-court-of-india-jca-oct26" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>Supreme Court of India Junior Court Assistant Revised Answer Key 2026 for 250 Post</span></div><div class="job-item-details"><span class="pill-vacancies">Check Notification</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
-<li class="job-item-card"><a href="/job/bsf-tradesman-answer-key-2026" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>BSF Tradesman Answer Key 2026OUT</span></div><div class="job-item-details"><span class="pill-vacancies">3588 Posts</span><span>📍 All India</span><span>🎓 12th Pass</span></div></a></li>
+<li class="job-item-card"><a href="/job/bsf-tradesman-answer-key-2026" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>BSF Tradesman Answer Key 2026 Out</span></div><div class="job-item-details"><span class="pill-vacancies">3588 Posts</span><span>📍 All India</span><span>🎓 12th Pass</span></div></a></li>
 <li class="job-item-card"><a href="/job/gpsc-ict-officer-result-2026" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>GPSC ICT Officer Result 2026</span></div><div class="job-item-details"><span class="pill-vacancies">Check Notification</span><span>📍 Gujarat</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/ddugh-varanasi-staff-nurse-eligible-list-2026" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>DDUGH Varanasi Staff Nurse Eligible List 2026</span></div><div class="job-item-details"><span class="pill-vacancies">Check Notification</span><span>📍 All India</span><span>🎓 Graduate</span></div></a></li>
 <li class="job-item-card"><a href="/job/gpsc-veterinary-officer-interview-eligibility" style="display:block;text-decoration:none;color:inherit;"><div class="job-item-title"><span class="tag-new">NEW</span><span>GPSC Veterinary Officer Interview Eligibility List 2026</span></div><div class="job-item-details"><span class="pill-vacancies">Check Notification</span><span>📍 Gujarat</span><span>🎓 12th Pass</span></div></a></li>
