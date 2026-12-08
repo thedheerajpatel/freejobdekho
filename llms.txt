@@ -6,116 +6,124 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about.html | https://freejobdekho.in/contact.html | https://freejobdekho.in/disclaimer.html | https://freejobdekho.in/privacy-policy.html
-- **Live Tracking Summary**: 449 active notifications (260 Latest Jobs, 123 Admit Cards, 44 Results, 22 Answer Keys).
+- **Live Tracking Summary**: 1299 active notifications (769 Latest Jobs, 231 Admit Cards, 227 Results, 72 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
-- [AllToolBox.in](https://alltoolbox.in/): Free 100% client-side exam form utilities for candidates applying to jobs listed on FreeJobDekho.in — including SSC/UPSC Photo Resizer (20KB-50KB), Signature Resizer (10KB-20KB), Passport Photo Maker, PDF Compressor, and Merge PDF.
+- [AllToolBox.in](https://alltoolbox.in/): Free 100% client-side exam form utilities for candidates applying to jobs listed on FreeJobDekho.in — including SSC/UPSC Photo Resizer (20KB-50KB), Signature Resizer (10KB-20KB), Signature Background Cleaner, ID Front-Back Merger, PDF Compressor, and 8th CPC Salary Calculator.
 
-## Latest Government Jobs (Sarkari Naukri) (260 Active)
-- [UPSC Specialist – 8 Posts](https://freejobdekho.in/job/upsc-specialist--8-posts.html): Org: UPSC | Region: All India | Vacancies: 8 Posts | Eligibility: Post Graduate | Last Date: 18-12-2026
-- [PLL MTS, Manager and More](https://freejobdekho.in/job/pll-mts-manager-and-more.html): Org: PLL | Region: All India | Eligibility: B.Tech / Degree | Last Date: 17-12-2026
-- [RBI Grade A Officer – 40 Posts](https://freejobdekho.in/job/rbi-grade-a-officer--40-posts.html): Org: RBI | Region: All India | Vacancies: 40 Posts | Eligibility: Graduate | Last Date: 24-12-2026
-- [Vikram Dev University Vacancy 2026 - 3 Part-time Faculty Posts](https://freejobdekho.in/job/vikram-dev-university-vacancy-2026---3-part-t.html): Org: Vikram Dev University | Region: Odisha | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 17-12-2026
-- [NIT Rourkela Vacancy 2026 - 1 Professor Posts](https://freejobdekho.in/job/nit-rourkela-vacancy-2026---1-professor-posts.html): Org: NIT Rourkela | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 20-12-2026
-- [ICAR-CRRI Vacancy 2026 - 2 Young Professional-II Posts](https://freejobdekho.in/job/icar-crri-vacancy-2026---2-young-professional.html): Org: ICAR-CRRI | Region: Odisha | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 02-12-2026
-- [KGBV Maharajganj Vacancy 2026 - 96 Principal, PGT and More Posts](https://freejobdekho.in/job/kgbv-maharajganj-vacancy-2026---96-principal-.html): Org: KGBV Maharajganj | Region: Uttar Pradesh | Vacancies: 96 Posts | Eligibility: 12th Pass | Last Date: 10-12-2026
-- [NNM Vacancy 2026 - 1 Conservation Laboratory Assistant Posts](https://freejobdekho.in/job/nnm-vacancy-2026---1-conservation-laboratory-.html): Org: NNM | Region: Bihar | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 05-12-2026
-- [HSSC CET Group C Post Exam Notice 2026 Re Open](https://freejobdekho.in/job/hssc-cet-group-c-2026.html): Org: HSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [OHRC Vacancy 2026 - 1 Internship Programme Posts](https://freejobdekho.in/job/ohrc-vacancy-2026---1-internship-programme-po.html): Org: OHRC | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 11-12-2026
-- [ICAR-CRRI Vacancy 2026 - 1 Consultant Medical Officer Posts](https://freejobdekho.in/job/icar-crri-vacancy-2026---1-consultant-medical.html): Org: ICAR-CRRI | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 08-12-2026
-- [IISER Berhampur Vacancy 2026 - 1 PDRF Posts](https://freejobdekho.in/job/iiser-berhampur-vacancy-2026---1-pdrf-posts.html): Org: IISER Berhampur | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 02-12-2026
-- [ICAR CRRI Vacancy 2026 - 1 Senior Medical Officer Posts](https://freejobdekho.in/job/icar-crri-vacancy-2026---1-senior-medical-off.html): Org: ICAR CRRI | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 18-01-2027
-- [RNU DDK Bhubaneswar Vacancy 2026 - 7 Editorial Assistant, News Reader and More Posts](https://freejobdekho.in/job/rnu-ddk-bhubaneswar-vacancy-2026---7-editoria.html): Org: RNU DDK Bhubaneswar | Region: Odisha | Vacancies: 7 Posts | Eligibility: 12th Pass | Last Date: 09-12-2026
-- [DRDO PXE Vacancy 2026 - 6 Research Associate, Junior Research Fellow (JRF) Posts](https://freejobdekho.in/job/drdo-pxe-vacancy-2026---6-research-associate-.html): Org: DRDO PXE | Region: Odisha | Vacancies: 6 Posts | Eligibility: B.Tech / Degree | Last Date: 16-12-2026
-- [District Programme Officer, Pratapgarh Vacancy 2026 - 328 Anganwadi Sahayika Posts](https://freejobdekho.in/job/district-programme-officer-pratapgarh-vacancy.html): Org: District Programme Officer, Pratapgarh | Region: Uttar Pradesh | Vacancies: 328 Posts | Eligibility: 12th Pass | Last Date: 24-12-2026
-- [District Court, Khagaria Vacancy 2026 - 3 Clerk, Stenographer and More Posts](https://freejobdekho.in/job/district-court-khagaria-vacancy-2026---3-cler.html): Org: District Court, Khagaria | Region: Bihar | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 14-12-2026
-- [Ordnance Factory Badmal Vacancy 2026 - 4 Graduate/Diploma Project Engineer Posts](https://freejobdekho.in/job/ordnance-factory-badmal-vacancy-2026---4-grad.html): Org: Ordnance Factory Badmal | Region: Odisha | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 16-12-2026
-- [FMU Vacancy 2026 - 1 Project Associate Posts](https://freejobdekho.in/job/fmu-vacancy-2026---1-project-associate-posts.html): Org: FMU | Region: Odisha | Vacancies: 1 Posts | Eligibility: Post Graduate | Last Date: 03-12-2026
-- [ECHS Vacancy 2026 - 4 DEO/Clerk, Safaiwala and More Posts](https://freejobdekho.in/job/echs-vacancy-2026---4-deoclerk-safaiwala-and-.html): Org: ECHS | Region: Odisha | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 08-12-2026
-- [IIIT Bhubaneswar Vacancy 2026 - 7 Project Intern, Project Assistant and More Posts](https://freejobdekho.in/job/iiit-bhubaneswar-vacancy-2026---7-project-int.html): Org: IIIT Bhubaneswar | Region: Odisha | Vacancies: 7 Posts | Eligibility: B.Tech / Degree | Last Date: 03-12-2026
-- [AIIMS Bhubaneswar Vacancy 2026 - 2 Junior Consultant (Epidemiology), Research Officer Posts](https://freejobdekho.in/job/aiims-bhubaneswar-vacancy-2026---2-junior-con.html): Org: AIIMS Bhubaneswar | Region: Odisha | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 02-12-2026
-- [BRIC-ILS Vacancy 2026 - 1 Accountant Posts](https://freejobdekho.in/job/bric-ils-vacancy-2026---1-accountant-posts.html): Org: BRIC-ILS | Region: Odisha | Vacancies: 1 Posts | Eligibility: ITI / Diploma | Last Date: 16-12-2026
-- [District Programme Officer Amroha Vacancy 2026 - 155 Anganwadi Sahayika Posts](https://freejobdekho.in/job/district-programme-officer-amroha-vacancy-202.html): Org: District Programme Officer Amroha | Region: Uttar Pradesh | Vacancies: 155 Posts | Eligibility: 12th Pass | Last Date: 17-12-2026
-- [Sheikhpura Civil Court Vacancy 2026 - 3 Clerk / Stenographer / Peon Posts](https://freejobdekho.in/job/sheikhpura-civil-court-vacancy-2026---3-clerk.html): Org: Sheikhpura Civil Court | Region: Bihar | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 11-12-2026
-- [IISER Berhampur Vacancy 2026 - 1 Operator Posts](https://freejobdekho.in/job/iiser-berhampur-vacancy-2026---1-operator-pos.html): Org: IISER Berhampur | Region: Odisha | Vacancies: 1 Posts | Eligibility: B.Tech / Degree | Last Date: 10-12-2026
-- [Utkal University Vacancy 2026 - 2 Research Assistant Posts](https://freejobdekho.in/job/utkal-university-vacancy-2026---2-research-as.html): Org: Utkal University | Region: Odisha | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 06-12-2026
-- [NIT Rourkela Vacancy 2026 - 2 Junior Research Fellow Posts](https://freejobdekho.in/job/nit-rourkela-vacancy-2026---2-junior-research.html): Org: NIT Rourkela | Region: Odisha | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 04-12-2026
-- [Utkal University Vacancy 2026 - 1 Laboratory Assistant-cum-Storekeeper Posts](https://freejobdekho.in/job/utkal-university-vacancy-2026---1-laboratory-.html): Org: Utkal University | Region: Odisha | Vacancies: 1 Posts | Eligibility: Post Graduate | Last Date: 04-12-2026
-- [Utkal University Vacancy 2026 - 1 Assistant Professor Posts](https://freejobdekho.in/job/utkal-university-vacancy-2026---1-assistant-p.html): Org: Utkal University | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 04-12-2026
-- [Orissa High Court Vacancy 2026 - 1 Research Assistant Posts](https://freejobdekho.in/job/orissa-high-court-vacancy-2026---1-research-a.html): Org: Orissa High Court | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 15-12-2026
-- [District Programme Officer Raebareli Vacancy 2026 - 172 Anganwadi Sahayika Posts](https://freejobdekho.in/job/district-programme-officer-raebareli-vacancy-.html): Org: District Programme Officer Raebareli | Region: Uttar Pradesh | Vacancies: 172 Posts | Eligibility: 12th Pass | Last Date: 19-12-2026
-- [Civil Court Muzaffarpur Vacancy 2026 - 3 Stenographer, Clerk and More Posts](https://freejobdekho.in/job/civil-court-muzaffarpur-vacancy-2026---3-sten.html): Org: Civil Court Muzaffarpur | Region: Bihar | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 16-12-2026
-- [Balmer Lawrie Deputy Manager, Assistant Manager and More – 13 Posts](https://freejobdekho.in/job/balmer-lawrie-deputy-manager-assistant-manage.html): Org: Balmer Lawrie | Region: All India | Vacancies: 13 Posts | Eligibility: ITI / Diploma | Last Date: 25-12-2026
-- [BRIC-ILS Vacancy 2026 - 1 Project Technical Support-III Posts](https://freejobdekho.in/job/bric-ils-vacancy-2026---1-project-technical-s.html): Org: BRIC-ILS | Region: Odisha | Vacancies: 1 Posts | Eligibility: Post Graduate | Last Date: 15-12-2026
-- [BRIC-ILS Vacancy 2026 - 3 Research Associate, Project Associate and More Posts](https://freejobdekho.in/job/bric-ils-vacancy-2026---3-research-associate-.html): Org: BRIC-ILS | Region: Odisha | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 15-12-2026
-- [CoENSTdS Vacancy 2026 - 1 Winter Internship Program Posts](https://freejobdekho.in/job/coenstds-vacancy-2026---1-winter-internship-p.html): Org: CoENSTdS | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 15-12-2026
-- [District Court, Jharsuguda Vacancy 2026 - 1 Persons on Daily Wages Basis (Group-'D') Posts](https://freejobdekho.in/job/district-court-jharsuguda-vacancy-2026---1-pe.html): Org: District Court, Jharsuguda | Region: Odisha | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 08-12-2026
-- [IISER Berhampur Vacancy 2026 - 14 Assistant Professor, Associate Professor and More Posts](https://freejobdekho.in/job/iiser-berhampur-vacancy-2026---14-assistant-p.html): Org: IISER Berhampur | Region: Odisha | Vacancies: 14 Posts | Eligibility: Graduate | Last Date: 07-01-2027
-- [District Programme Officer, Jhansi Vacancy 2026 - 57 Anganwadi Sahayika Posts](https://freejobdekho.in/job/district-programme-officer-jhansi-vacancy-202.html): Org: District Programme Officer, Jhansi | Region: Uttar Pradesh | Vacancies: 57 Posts | Eligibility: 12th Pass | Last Date: 16-12-2026
+## Evergreen Exam & Eligibility Guides
+- [All Exam Guides](https://freejobdekho.in/guides/): Central & State govt exam handbooks.
+- [DV & OBC/EWS Validity Checklist](https://freejobdekho.in/guides/govt-exam-document-verification-checklist): SSC, RRB & Bank Document Verification and crucial date rules.
+- [Photo & Signature Size Rules](https://freejobdekho.in/guides/ssc-upsc-photo-signature-size-rules): SSC, UPSC, IBPS photo & signature rejection fixes.
+- [Age Limit & Relaxation Rules](https://freejobdekho.in/guides/ssc-cgl-chsl-age-limit-calculation-rules): 1 Jan / 1 Aug cut-off dates and OBC/SC/ST/PwBD relaxations.
+- [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
+- [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Admit Cards & Exam City Intimation (123 Active)
-- [RPSC APO Admit Card 2026](https://freejobdekho.in/job/rpsc-apo-admit-card-2026.html): Org: RPSC | Region: Rajasthan | Vacancies: 371 Posts | Eligibility: ITI / Diploma
-- [RPSC Statistical Officer Admit Card 2026](https://freejobdekho.in/job/rpsc-statistical-officer-vacancy-2025.html): Org: RPSC | Region: Rajasthan | Vacancies: 113 Posts | Eligibility: 12th Pass | Last Date: 26-11-2025
-- [Supreme Court of India Senior Personal Assistant Admit Card 2026](https://freejobdekho.in/job/sca-senior-personal-assistant-oct26.html): Org: Supreme | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-11-2026
-- [HSSC CET Stenographer Skill Test Exam Notice 2026](https://freejobdekho.in/job/hssc-cet-stenographer-2026.html): Org: HSSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate
-- [CISF ASI Paramedical Staff Admit Card 2026](https://freejobdekho.in/job/cisf-asi-paramedical-staff-admit-card-2026.html): Org: CISF | Region: All India | Vacancies: 24 Posts | Eligibility: Graduate
-- [MPPSC State Service Exam Mains Admit Card 2026](https://freejobdekho.in/job/mppsc-state-service-exam-sse-2026.html): Org: MPPSC | Region: Madhya Pradesh | Vacancies: 155 Posts | Eligibility: 10th Pass | Last Date: 09-02-2026
-- [Bihar Police Constable GD Close Cadre PST Admit Card 2026](https://freejobdekho.in/job/bihar-police-constable-gd-close-cadre-vacancy-2026.html): Org: Bihar | Region: Bihar | Vacancies: 83 Posts | Eligibility: 12th Pass | Last Date: 05-03-2026
-- [CGPSC State Service Exam Interview Call Letter 2026](https://freejobdekho.in/job/cgpsc-state-service-exam-sse-2025.html): Org: CGPSC | Region: Chhattisgarh | Vacancies: 238 Posts | Eligibility: 12th Pass | Last Date: 30-12-2025
-- [SSB Head Constable Ministerial 2020 Typing / Skill Test Result 2026](https://freejobdekho.in/job/ssb-hc-ministerial-jul21.html): Org: SSB | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: 22-08-2021
-- [MPESB ASI & HC Computer Practical Exam Admit Card 2026](https://freejobdekho.in/job/mpesb-asi--hc-computer-recruitment-2026.html): Org: MPESB | Region: Madhya Pradesh | Vacancies: 89 Posts | Eligibility: 12th Pass | Last Date: 19-02-2026
-- [AIIMS NORCET 11 Admit Card 2026](https://freejobdekho.in/job/aiims-norcet-11-admit-card-2026.html): Org: AIIMS | Region: Delhi | Eligibility: 12th Pass
-- [HPPSC HPAS Admit Card 2026](https://freejobdekho.in/job/hppsc-hpas-2026.html): Org: HPPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-09-2026
-- [BSSC Sports Trainer Exam Date 2026](https://freejobdekho.in/job/bssc-sports-trainer-recruitment-2025.html): Org: BSSC | Region: Bihar | Vacancies: 379 Posts | Eligibility: 12th Pass | Last Date: 11-12-2025
-- [BSSC Field Assistant Main Exam Date 2026](https://freejobdekho.in/job/bssc-field-assistant-vacancy-2025.html): Org: BSSC | Region: Bihar | Vacancies: 201 Posts | Eligibility: 12th Pass | Last Date: 31-10-2026
-- [RRB NTPC UG CBT-2 Admit Card 2026](https://freejobdekho.in/job/rrb-ntpc-undergraduate-ug-admit-card-2026.html): Org: RRB | Region: All India | Vacancies: 3058 Posts | Eligibility: Post Graduate
-- [RRB NTPC Graduate Exam Date 2026](https://freejobdekho.in/job/rrb-ntpc-graduate-level-admit-card-2026.html): Org: RRB | Region: All India | Eligibility: ITI / Diploma
-- [UTET Admit Card 2026](https://freejobdekho.in/job/utet-admit-card-2026.html): Org: UTET | Region: Uttarakhand | Eligibility: B.Ed / D.El.Ed
-- [SSC Selection Post Phase 14 Admit Card 2026](https://freejobdekho.in/job/ssc-selection-post-phase-14-admit-card-2026.html): Org: SSC | Region: All India | Vacancies: 3003 Posts | Eligibility: 10th Pass
-- [UPSSSC Exam Calendar 2026 : 01/01/2027 to 31/03/2027](https://freejobdekho.in/job/upsssc-admit-card.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [MPPSC State Forest Service Exam Mains Admit Card 2026](https://freejobdekho.in/job/mppsc-state-forest-service-exam-sfs-2026.html): Org: MPPSC | Region: Madhya Pradesh | Vacancies: 36 Posts | Eligibility: 10th Pass | Last Date: 09-02-2026
-- [Indian Navy Agniveer MR & SSR Stage-II Call Letter 2026](https://freejobdekho.in/job/indian-navy-agniveer-mr-ssr-result-2026.html): Org: Indian | Region: All India | Eligibility: Graduate
-- [RPSC Inspector of Factories & Boilers Admit Card 2026](https://freejobdekho.in/job/rpsc-inspector-of-factories--boilers-recruitment-2025.html): Org: RPSC | Region: Rajasthan | Vacancies: 13 Posts | Eligibility: 12th Pass | Last Date: 12-01-2026
-- [RCFL Management Trainee Admit Card 2026](https://freejobdekho.in/job/rcfl-management-trainee-2026.html): Org: RCFL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 24-08-2026
-- [SSC CGL Admit Card 2026](https://freejobdekho.in/job/ssc-cgl-admit-card-2026.html): Org: SSC | Region: Uttar Pradesh | Eligibility: ITI / Diploma
-- [RPSC School Lecturer Special Education Exam City 2026 for 121 Post](https://freejobdekho.in/job/rpsc-school-lecturer-special-education-2026.html): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate
+## Latest Government Jobs (Sarkari Naukri) (769 Active)
+- [Har Ghar Tiranga Upload Selfie 2024](https://freejobdekho.in/job/har-ghar-tiranga.html): Org: Har | Region: All India | Eligibility: Graduate
+- [eKalyan Status Jharkhand 2024](https://freejobdekho.in/job/ekalyan-status.html): Org: eKalyan | Region: Jharkhand | Eligibility: 10th Pass
+- [PM Kisan Check Status 2024](https://freejobdekho.in/job/pm-kisan.html): Org: PM | Region: All India | Eligibility: Graduate
+- [https://www..com](https://freejobdekho.in/job/wwwfastjobsearcherscom.html): Org: https://www..com | Region: Uttar Pradesh | Vacancies: 0 Posts | Eligibility: 12th Pass
+- [Ayushman Card Download करे](https://freejobdekho.in/job/ayushman-card-download.html): Org: Ayushman | Region: All India | Eligibility: Graduate
+- [ABHA Card Download करे](https://freejobdekho.in/job/abha-card-download.html): Org: ABHA | Region: All India | Eligibility: Graduate
+- [SSC GD Syllabus 2025 हिन्दी में](https://freejobdekho.in/job/ssc-gd-syllabus-2024-in-hindi.html): Org: SSC | Region: Assam | Eligibility: Graduate
+- [BCECE Apply Online, Notification](https://freejobdekho.in/job/bcece.html): Org: BCECE | Region: Bihar | Eligibility: 12th Pass | Last Date: 31-12-2026
+- [Aadhar Card Download Online](https://freejobdekho.in/job/aadhar-card-download.html): Org: Aadhar | Region: All India | Eligibility: Graduate
+- [Ayushman Card Online Apply](https://freejobdekho.in/job/ayushman-card-online-apply.html): Org: Ayushman | Region: All India | Eligibility: Graduate
+- [Aadhar Card Status Check](https://freejobdekho.in/job/aadhar-card-status-check.html): Org: Aadhar | Region: All India | Eligibility: Graduate
+- [Bihar Rajya Fasal Sahayata Yojana 2024 आवेदन](https://freejobdekho.in/job/bihar-rajya-fasal-sahayata-yojana.html): Org: Bihar | Region: Bihar | Eligibility: Graduate
+- [Seekho Kamao Yojana Online](https://freejobdekho.in/job/seekho-kamao-yojana.html): Org: Seekho | Region: All India | Eligibility: Graduate
+- [Voter ID Card Download](https://freejobdekho.in/job/voter-id-card-download.html): Org: Voter | Region: All India | Eligibility: Graduate
+- [e Shram Card Download PDF](https://freejobdekho.in/job/e-shram-card-download.html): Org: e | Region: All India | Eligibility: Graduate
+- [CM Pratigya Yojana 2025 Apply Online](https://freejobdekho.in/job/cm-pratigya-yojana-bihar-apply-online.html): Org: CM | Region: Bihar | Eligibility: 12th Pass
+- [Bihar Student Credit Card Apply Online, BSCC Login](https://freejobdekho.in/job/bihar-student-credit-card.html): Org: Bihar | Region: Bihar | Eligibility: Graduate
+- [बिहार मुख्‍यमंत्री निश्‍चय स्‍वयं सहायता भत्ता योजना Apply](https://freejobdekho.in/job/mnssby.html): Org: बिहार | Region: Bihar | Eligibility: Graduate
+- [PM Internship Scheme 2024 Online](https://freejobdekho.in/job/pm-internship-scheme.html): Org: PM | Region: All India | Eligibility: 12th Pass
+- [Medhasoft Scholarship 2026](https://freejobdekho.in/job/medhasoft-bihar-scholarship-2026.html): Org: Medhasoft | Region: Bihar | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [Delhi Laxmi Yojana 2026 Apply Online](https://freejobdekho.in/job/delhi-laxmi-yojana-dly-apply-online.html): Org: Delhi | Region: Delhi | Eligibility: Graduate
+- [IIM Lucknow Vacancy 2026 - 1 Research Associate ‘B’ Posts](https://freejobdekho.in/job/iim-lucknow-vacancy-2026-1-research-associate.html): Org: IIM Lucknow | Region: Uttar Pradesh | Vacancies: 1 Posts | Eligibility: Graduate | Last Date: 14-12-2026
+- [Collectorate East Champaran Vacancy 2026 - 8 Office Assistant, Cook and More Posts](https://freejobdekho.in/job/collectorate-east-champaran-vacancy-2026-8-of.html): Org: Collectorate East Champaran | Region: Bihar | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 12-01-2027
+- [IIH Vacancy 2026 - 2 Assistant Conservator Posts](https://freejobdekho.in/job/iih-vacancy-2026-2-assistant-conservator-post.html): Org: IIH | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 20-12-2026
+- [RLBCAU Vacancy 2026 - 7 Young Professional, Junior Research Assistant and More Posts](https://freejobdekho.in/job/rlbcau-vacancy-2026-7-young-professional-juni.html): Org: RLBCAU | Region: Uttar Pradesh | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 29-12-2026
+- [Bundelkhand University Vacancy 2026 - 1 Junior Research Assistant Posts](https://freejobdekho.in/job/bundelkhand-university-vacancy-2026-1-junior.html): Org: Bundelkhand University | Region: Uttar Pradesh | Vacancies: 1 Posts | Eligibility: B.Tech / Degree | Last Date: 05-01-2027
+- [SGKM Vacancy 2026 - 2 Assistant Professor (Sanskrit), Assistant Professor (History) Posts](https://freejobdekho.in/job/sgkm-vacancy-2026-2-assistant-professor-sansk.html): Org: SGKM | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 15-12-2026
+- [BPSC Vacancy 2026 - 2 Exploration and Excavation Officer / Assistant Director (Conservation) / Conservation Officer (Bihar Archaeology Service) Posts](https://freejobdekho.in/job/bpsc-vacancy-2026-2-exploration-and-excavatio.html): Org: BPSC | Region: Bihar | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 22-01-2027
+- [BPSC Vacancy 2026 - 4 District Art, Culture Officer (Bihar Art and More Posts](https://freejobdekho.in/job/bpsc-vacancy-2026-4-district-art-culture-offi.html): Org: BPSC | Region: Bihar | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 22-01-2027
+- [BPSC Exploration and Excavation Officer Assistant Director Online Form 2026](https://freejobdekho.in/job/bpsc-excavation-officer-assistant-director-2026.html): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-01-2027
+- [BPSC District Art and Culture Officer Online Form 2026](https://freejobdekho.in/job/bpsc-district-art-culture-officer-2026.html): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 21-01-2027
+- [Exam Prep Karo App Walkthrough](https://freejobdekho.in/job/exam-prep-karo-app.html): Org: Exam | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [NHM Malkangiri Vacancy 2026 - 10 Medical officer, NRC Counsellor and More Posts](https://freejobdekho.in/job/nhm-malkangiri-vacancy-2026-10-medical-office.html): Org: NHM Malkangiri | Region: Odisha | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 15-12-2026
+- [CAST Vacancy 2026 - 7 AHL Drivers, AHL Assistants and More Posts](https://freejobdekho.in/job/cast-vacancy-2026-7-ahl-drivers-ahl-assistant.html): Org: CAST | Region: Odisha | Vacancies: 7 Posts | Eligibility: 10th Pass | Last Date: 17-12-2026
+- [UoA Vacancy 2026 - 2 Field Investigator Posts](https://freejobdekho.in/job/uoa-vacancy-2026-2-field-investigator-posts.html): Org: UoA | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 08-12-2026
+- [JK Bank Apprentice Online Form 2026 For 614 Post](https://freejobdekho.in/job/jk-bank-apprentice-2026.html): Org: JK | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 26-12-2026
+- [CMP Degree College Assistant Professor Online Form 2026](https://freejobdekho.in/job/cmp-assistant-professor-2026.html): Org: CMP | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 08-12-2026
+- [CMAT 2027 Online Form](https://freejobdekho.in/job/cmat.html): Org: CMAT | Region: All India | Eligibility: 12th Pass | Last Date: 20-12-2026
+- [BARC Scientific Officer](https://freejobdekho.in/job/barc-scientific-officer.html): Org: BARC | Region: All India | Eligibility: B.Tech / Degree | Last Date: 12-01-2027
+- [HURL Executive, Non-Executive & FTC – 80 Posts](https://freejobdekho.in/job/hurl-executive-non-executive-ftc-80-posts.html): Org: HURL | Region: All India | Vacancies: 80 Posts | Eligibility: ITI / Diploma | Last Date: 18-12-2026
 
-## Exam Results & Merit Lists (44 Active)
-- [UPSSSC Female Health Worker ANM 2024 Final Result](https://freejobdekho.in/job/upsssc-fhw-11-exam-2024.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 5272 Posts | Eligibility: 12th Pass | Last Date: 27-11-2024
-- [UCO Bank Apprentice Result 2026 for 530 Post](https://freejobdekho.in/job/uco-bank-apprentice-2026.html): Org: UCO | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 29-10-2026
-- [UPSSSC Health Worker Female ANM 2024 Final Result 2026 | Advt No 11-Exam/2024](https://freejobdekho.in/job/upsssc-health-worker-female-2024.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 27-11-2024
-- [Indian Bank Specialist Officer Result 2026 | Score Card | Interview Details](https://freejobdekho.in/job/indian-bank-specialist-officer-2026.html): Org: Indian | Region: All India | Vacancies: Check Notification | Eligibility: 12th Pass | Last Date: 28-04-2026
-- [BPSC AES Assistant Environmental Scientist Result 2026 Adv No 88/2025](https://freejobdekho.in/job/bpsc-aes-2025.html): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate
-- [UPCISB UP Cooperative Bank Various Post Result 2026 for 2085 Post](https://freejobdekho.in/job/upcisb-up-cooperative-2026.html): Org: UPCISB | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [DSSSB Result 2026 for Various Post](https://freejobdekho.in/job/dsssb-result.html): Org: DSSSB | Region: Delhi | Vacancies: Check Notification | Eligibility: Graduate
-- [PFRDA Assistant Manager Result 2026](https://freejobdekho.in/job/pfrda-assistant-manager-2026.html): Org: PFRDA | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [RSSB Women Supervisor Result 2026 for 72 Post](https://freejobdekho.in/job/rssb-women-supervisor-2026.html): Org: RSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [UPSSSC BCG Technician Result 2026 for 255 Post](https://freejobdekho.in/job/upsssc-bcg-technician-2024.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [Bihar BPSC PCS Pre 71th Mains Result 2026](https://freejobdekho.in/job/bihar-bpsc-pcs-pre.html): Org: Bihar | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate
-- [SSC Combined Hindi Translator CHT Result 2026](https://freejobdekho.in/job/ssc-combined-hindi-translator.html): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [RRB Railway Group D Result 2026 | Score Card for 22195](https://freejobdekho.in/job/rrb-group-d-2026.html): Org: RRB | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [UP Police Constable Score Card 2026 | Marks](https://freejobdekho.in/job/up-police-constable-32679.html): Org: UP | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [UTET Result 2026 | Uttarakhand Teacher Eligibility Test](https://freejobdekho.in/job/utet-2026.html): Org: UTET | Region: Uttarakhand | Vacancies: Check Notification | Eligibility: B.Ed / D.El.Ed
-- [UPSSSC Auditor and Assistant Accountant Eligibility Result 2026 for 1957 Post](https://freejobdekho.in/job/upsssc-auditor-and-assistant-accountant-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [UPSSSC Vidhan Bhavan Rakshak Guard Eligibility Result 2026 for 170 Post](https://freejobdekho.in/job/upsssc-vidhan-bhavan-rakshak-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [UPPSC Assistant Teacher LT Grade Mains Result 2026 Music, Mathematics](https://freejobdekho.in/job/uppsc-assistant-teacher-july-2025.html): Org: UPPSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [UPSC NDA I Result Marks 2026 for 394 Post](https://freejobdekho.in/job/upsc-nda-i-exam-2026.html): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [BPSC Research Officer Result 2026](https://freejobdekho.in/job/bpsc-research-officer-2026.html): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate
+## Admit Cards & Exam City Intimation (231 Active)
+- [RRB ALP Exam Date 2024 जारी हुआ](https://freejobdekho.in/job/rrb-alp-exam-date.html): Org: RRB | Region: All India | Eligibility: Graduate
+- [IGNOU Hall Ticket June 2026](https://freejobdekho.in/job/ignou-hall-ticket-june-2026.html): Org: IGNOU | Region: All India | Eligibility: ITI / Diploma | Last Date: 31-12-2026
+- [VKSU UG Semester 4 Admit Card 2024-28](https://freejobdekho.in/job/vksu-admit-card-2024-28.html): Org: VKSU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [MLSU Admit Card 2026](https://freejobdekho.in/job/mlsu-admit-card.html): Org: MLSU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [VMOU Admit Card June 2026](https://freejobdekho.in/job/vmou-admit-card-2026.html): Org: VMOU | Region: All India | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [Uniraj Semester 2 Admit Card 2026](https://freejobdekho.in/job/uniraj-admit-card-2026-download.html): Org: Uniraj | Region: Rajasthan | Eligibility: Graduate | Last Date: 31-12-2026
+- [Supreme Court of India Senior Personal Assistant Admit Card 2026](https://freejobdekho.in/job/sci-senior-personal-assistant-oct26.html): Org: Supreme Court of India | Region: All India | Vacancies: 65 Posts | Eligibility: ITI / Diploma | Last Date: 10-11-2026
+- [Supreme Court of India Court Master Admit Card 2026](https://freejobdekho.in/job/sci-court-master-oct26.html): Org: Supreme Court of India | Region: All India | Vacancies: 20 Posts | Eligibility: ITI / Diploma | Last Date: 15-11-2026
+- [Haryana HSSC Stenographer Group C Skill Test Exam Notice 2026](https://freejobdekho.in/job/hssc-steno-03-2026.html): Org: Haryana | Region: Haryana | Vacancies: 1952 Posts | Eligibility: 12th Pass | Last Date: 20-02-2026
+- [HSSC Common Eligibility Test CET Group D Exam Date 2026](https://freejobdekho.in/job/hssc-group-d-05-2026.html): Org: HSSC | Region: Haryana | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: Extended: 05-07-2026
+- [HPPSC HPAS Various Post Admit Card 2026](https://freejobdekho.in/job/hppsc-hpas-aug26.html): Org: HPPSC | Region: Himachal Pradesh | Vacancies: 22 Posts | Eligibility: 12th Pass | Last Date: 22-09-2026
+- [UOK Admit Card 2026](https://freejobdekho.in/job/uok-admit-card-2026.html): Org: UOK | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [JNVU Admit Card 2026](https://freejobdekho.in/job/jnvu-admit-card-2026.html): Org: JNVU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [PDUSU Admit Card 2026](https://freejobdekho.in/job/pdusu-shekhawati-university-admit-card-2026.html): Org: PDUSU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [PPU Semester 3 Admit Card 2026: Soon](https://freejobdekho.in/job/ppu-admit-card-2026.html): Org: PPU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [MJPRU Admit Card 2026](https://freejobdekho.in/job/mjpru-admit-card-2026.html): Org: MJPRU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [MDSU Admit Card 2026](https://freejobdekho.in/job/mdsu-admit-card.html): Org: MDSU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [MGSU Admit Card 2026](https://freejobdekho.in/job/mgsu-admit-card.html): Org: MGSU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [NCL Assistant Foreman Admit Card 2026 Out](https://freejobdekho.in/job/ncl-assistant-foreman-admit-card-2026-out.html): Org: NCL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 05-03-2026
+- [UPSC EPFO APFC Admit Card 2026](https://freejobdekho.in/job/upsc-epfo-apfc-2026.html): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-09-2026
+- [RMPSU Assistant Professor Admit Card 2026](https://freejobdekho.in/job/rmpsu-assistant-professor-admit-card-2026.html): Org: RMPSU | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [Gauhati High Court AJS Grade-I Viva Call Letter 2026](https://freejobdekho.in/job/gauhati-high-court-ajs-grade-i-viva-call-lett.html): Org: High Court | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [SAIL Bokaro Steel Plant Young Professional Admit Card 2026](https://freejobdekho.in/job/sail-bokaro-steel-plant-young-professional-ad.html): Org: SAIL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [UPESSC UP PGT 2026 Exam City Details](https://freejobdekho.in/job/upessc-up-pgt-teacher-sept26.html): Org: UPESSC | Region: Uttar Pradesh | Vacancies: 2607 Posts | Eligibility: ITI / Diploma | Last Date: 17-10-2026
+- [Rajasthan RPSC RAS Pre Admit Card 2026](https://freejobdekho.in/job/rpsc-ras-2026.html): Org: Rajasthan | Region: Rajasthan | Vacancies: 607 Posts | Eligibility: ITI / Diploma | Last Date: 03-07-2026
 
-## Official Answer Keys & Cut-Offs (22 Active)
-- [RRB Railway Section Controller Answer Key 2026](https://freejobdekho.in/job/rrb-railway-section-controller-2026.html): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-08-2026
-- [Railway RRB Technician Answer Key 2026 for 6557 Post](https://freejobdekho.in/job/railway-rrb-technician-cen-02-2026.html): Org: Railway | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 29-07-2026
-- [SSC Selection Post 14th Answer Key 2026 for 3003 Post](https://freejobdekho.in/job/ssc-selection-post-2026.html): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 04-05-2026
-- [RRB JE Junior Engineer Answer Key 2026 for 3993 Post](https://freejobdekho.in/job/rrb-junior-engineer-2026.html): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 13-09-2026
-- [MP Police SI Sub Inspector Subedar Answer Key 2026 for 507 Post](https://freejobdekho.in/job/mp-police-si-subedar-2026.html): Org: MP | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 23-09-2026
-- [BSF Head Constable Radio RO / RM Answer Key 2026 for 1121 Post](https://freejobdekho.in/job/bsf-hc-ro-rm-august25.html): Org: BSF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 23-09-2025
-- [Allahabad High Court Private Secretary Answer Key 2026](https://freejobdekho.in/job/allahabad-high-court-private-secretary-2026.html): Org: Allahabad | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 01-04-2026
-- [SSC JE Junior Engineer Answer Key 2026 for 1748 Post](https://freejobdekho.in/job/ssc-je-junior-engineer-2026.html): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-09-2026
-- [UPSSSC Lower PCS Mains 2026 Revised Answer Key](https://freejobdekho.in/job/upsssc-lower-pcs-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 25-06-2026
-- [UPESSC UP Assistant Professor Answer Key 2026 for 1936 Post](https://freejobdekho.in/job/upessc-up-assistant-professor-2026.html): Org: UPESSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-10-2026
-- [UPSSSC Platoon Commander, Block Organizer Answer Key 2026 for 295 Post](https://freejobdekho.in/job/upsssc-platoon-commander-block-organizer-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 06-07-2026
-- [MPESB MP Police ASI Subedar Answer Key 2026 for 655 Post](https://freejobdekho.in/job/mpesb-mp-police-asi-subedar-2026.html): Org: MPESB | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 08-10-2026
-- [UKPSC Upper PCS Pre Answer Key 2026](https://freejobdekho.in/job/ukpsc-upper-pcs-2026.html): Org: UKPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [UPSSSC Havaldar Instructor Answer Key 2026 for 209 Post](https://freejobdekho.in/job/upsssc-havaldar-instructor-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [MP High Court Assistant Grade III Answer Key 2026 for 1174 Post](https://freejobdekho.in/job/mp-high-court-assistant-grade-iii-2026.html): Org: MP | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate
+## Exam Results & Merit Lists (227 Active)
+- [IGNOU Result December 2025](https://freejobdekho.in/job/ignou-result-december-2025.html): Org: IGNOU | Region: All India | Eligibility: ITI / Diploma | Last Date: 31-12-2026
+- [Munger University UG Semester 4 Result 2023-27](https://freejobdekho.in/job/munger-university-result-2026.html): Org: Munger | Region: All India | Eligibility: 12th Pass | Last Date: 31-12-2026
+- [VKSU Semester 6 Result 2026](https://freejobdekho.in/job/vksu-result-2026-download.html): Org: VKSU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [BRABU UG Semester 1 Result 2025 29](https://freejobdekho.in/job/brabu-result-2025-29.html): Org: BRABU | Region: Bihar | Eligibility: 12th Pass | Last Date: 31-12-2026
+- [PPU Semester 2 Result 2025-29](https://freejobdekho.in/job/ppu-result-2026.html): Org: PPU | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
+- [Kerala PSC Confidential Assistant Gr II Result 2026](https://freejobdekho.in/job/kerala-psc-confidential-assistant-gr-ii-resul.html): Org: Kerala | Region: Kerala | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 20-12-2026
+- [Suryapet District Court Office Subordinate Interview Date 2026](https://freejobdekho.in/job/suryapet-district-court-office-subordinate-in.html): Org: District Court | Region: All India | Vacancies: Check Notification | Eligibility: 12th Pass | Last Date: 21-12-2026
+- [Jagtial AYUSH Provisional Merit List 2026](https://freejobdekho.in/job/jagtial-ayush-provisional-merit-list-2026.html): Org: Jagtial | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 08-12-2026
+- [Kerala PSC HST Social Science Result 2026](https://freejobdekho.in/job/kerala-psc-hst-social-science-result-2026.html): Org: Kerala | Region: Kerala | Vacancies: Check Notification | Eligibility: Graduate
+- [Rajanna Sircilla AYUSH Provisional Merit List 2026](https://freejobdekho.in/job/rajanna-sircilla-ayush-provisional-merit-list.html): Org: Rajanna | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [Chengalpattu Staff Nurse Final List 2026](https://freejobdekho.in/job/chengalpattu-staff-nurse-final-list-2026.html): Org: Chengalpattu | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [JIPMER Karaikal Written Test Date 2026](https://freejobdekho.in/job/jipmer-karaikal-written-test-date-2026.html): Org: JIPMER | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-12-2026
+- [GPSC ICT Officer Result 2026](https://freejobdekho.in/job/gpsc-ict-officer-result-2026.html): Org: GPSC | Region: Gujarat | Vacancies: Check Notification | Eligibility: Graduate
+- [DDUGH Varanasi Staff Nurse Eligible List 2026](https://freejobdekho.in/job/ddugh-varanasi-staff-nurse-eligible-list-2026.html): Org: DDUGH | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [GPSC Veterinary Officer Interview Eligibility List 2026](https://freejobdekho.in/job/gpsc-veterinary-officer-interview-eligibility.html): Org: GPSC | Region: Gujarat | Vacancies: Check Notification | Eligibility: 12th Pass
+- [NHM Mahabubnagar Provisional Merit List 2026](https://freejobdekho.in/job/nhm-mahabubnagar-provisional-merit-list-2026.html): Org: NHM | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [Kerala PSC Result 2026](https://freejobdekho.in/job/kerala-psc-result-2026.html): Org: Kerala | Region: Kerala | Vacancies: Check Notification | Eligibility: Graduate
+- [Medchal -Malkajgiri AYUSH Provisional Merit List 2026](https://freejobdekho.in/job/medchal-malkajgiri-ayush-provisional-merit-li.html): Org: Medchal | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [APSSB NMTE Provisional Result 2026](https://freejobdekho.in/job/apssb-nmte-provisional-result-2026.html): Org: APSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [HPPSC Assistant Professor Result 2026](https://freejobdekho.in/job/hppsc-assistant-professor-result-2026.html): Org: HPPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+
+## Official Answer Keys & Cut-Offs (72 Active)
+- [Supreme Court of India Junior Court Assistant Revised Answer Key 2026 for 250 Post](https://freejobdekho.in/job/supreme-court-of-india-jca-oct26.html): Org: Supreme Court of India | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 28-10-2026
+- [BSF Tradesman Answer Key 2026OUT](https://freejobdekho.in/job/bsf-tradesman-answer-key-2026.html): Org: BSF | Region: All India | Vacancies: 3588 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
+- [UPTET Answer Key 2026](https://freejobdekho.in/job/uptet-answer-key-2026.html): Org: UPTET | Region: Uttar Pradesh | Eligibility: B.Ed / D.El.Ed | Last Date: 31-12-2026
+- [UPSSSC UPPCB Mains Answer Key 2026](https://freejobdekho.in/job/upsssc-uppcb-recruitment-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 115 Posts | Eligibility: 12th Pass | Last Date: 22-04-2026
+- [UPSSSC BCG Technician Answer Key 2026](https://freejobdekho.in/job/upsssc-bcg-technician.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 255 Posts | Eligibility: 12th Pass | Last Date: 07-08-2024
+- [UPSSSC Pharmacist Answer Key 2026](https://freejobdekho.in/job/upsssc-pharmacist-recruitment-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 560 Posts | Eligibility: 12th Pass | Last Date: 29-03-2026
+- [RPSC 2nd Grade Answer Key 2026](https://freejobdekho.in/job/rpsc-2nd-grade-answer-key-2026.html): Org: RPSC | Region: Rajasthan | Vacancies: 6500 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
+- [OTET Answer Key 2026](https://freejobdekho.in/job/bse-odisha-otet-2026.html): Org: OTET | Region: Odisha | Eligibility: 12th Pass | Last Date: 09-04-2026
+- [RRB NTPC CBT-II Graduate Level Answer Key 2026](https://freejobdekho.in/job/rrb-ntpc-graduate-level-answer-key-2026.html): Org: RRB | Region: All India | Vacancies: 5810 Posts | Eligibility: 12th Pass | Last Date: 12-04-2026
+- [MP PNST Answer Key 2026](https://freejobdekho.in/job/mp-pnst-answer-key-2026.html): Org: MP | Region: Madhya Pradesh | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [SSS Haryana High Court Clerk Answer Key 2026](https://freejobdekho.in/job/sssc-haryana-high-court-clerk-answer-key-2026.html): Org: High Court | Region: Haryana | Vacancies: 1265 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [JSSC Field Worker Answer Key 2026](https://freejobdekho.in/job/jssc-field-worker-answer-key-2026.html): Org: JSSC | Region: Jharkhand | Vacancies: 510 Posts | Eligibility: ITI / Diploma | Last Date: 31-12-2026
+- [Patna High Court Computer Operator-cum- Typist Answer Key](https://freejobdekho.in/job/patna-high-court-computer-operator-cum-typist-vacancy-2026.html): Org: High Court | Region: Bihar | Vacancies: 48 Posts | Eligibility: 12th Pass | Last Date: 16-05-2026
+- [UPSSSC Assistant Statistical Officer Answer Key 2026](https://freejobdekho.in/job/upsssc-assistant-statistical-officer-recruitment-2026.html): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 929 Posts | Eligibility: 12th Pass | Last Date: 11-05-2026
+- [Patna High Court Ex-Cadre Assistant Answer Key 2026](https://freejobdekho.in/job/patna-high-court-ex-cadre-assistant-vacancy-2026.html): Org: High Court | Region: Bihar | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 27-08-2026

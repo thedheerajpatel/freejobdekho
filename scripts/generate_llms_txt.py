@@ -65,7 +65,15 @@ def main() -> None:
         "- **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.",
         "",
         "## Related Student Utility Portal (AllToolBox.in)",
-        "- [AllToolBox.in](https://alltoolbox.in/): Free 100% client-side exam form utilities for candidates applying to jobs listed on FreeJobDekho.in — including SSC/UPSC Photo Resizer (20KB-50KB), Signature Resizer (10KB-20KB), Passport Photo Maker, PDF Compressor, and Merge PDF.",
+        "- [AllToolBox.in](https://alltoolbox.in/): Free 100% client-side exam form utilities for candidates applying to jobs listed on FreeJobDekho.in — including SSC/UPSC Photo Resizer (20KB-50KB), Signature Resizer (10KB-20KB), Signature Background Cleaner, ID Front-Back Merger, PDF Compressor, and 8th CPC Salary Calculator.",
+        "",
+        "## Evergreen Exam & Eligibility Guides",
+        "- [All Exam Guides](https://freejobdekho.in/guides/): Central & State govt exam handbooks.",
+        "- [DV & OBC/EWS Validity Checklist](https://freejobdekho.in/guides/govt-exam-document-verification-checklist): SSC, RRB & Bank Document Verification and crucial date rules.",
+        "- [Photo & Signature Size Rules](https://freejobdekho.in/guides/ssc-upsc-photo-signature-size-rules): SSC, UPSC, IBPS photo & signature rejection fixes.",
+        "- [Age Limit & Relaxation Rules](https://freejobdekho.in/guides/ssc-cgl-chsl-age-limit-calculation-rules): 1 Jan / 1 Aug cut-off dates and OBC/SC/ST/PwBD relaxations.",
+        "- [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.",
+        "- [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.",
         "",
     ]
 

@@ -1237,6 +1237,7 @@ def build_static_job_page(j, related_jobs=None):
           <a href="https://alltoolbox.in/tools/id-card-front-back-merger" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">ID Front+Back PDF ↗</a>
           <a href="https://alltoolbox.in/tools/compress-pdf" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Compress PDF ↗</a>
           <a href="https://alltoolbox.in/tools/8th-pay-commission-salary-calculator" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">8th CPC Salary ↗</a>
+          <a href="/guides/" style="color: #0f766e; font-weight: 800; text-decoration: none;">DV &amp; Exam Guides →</a>
         </div>
       </div>
 
@@ -1515,7 +1516,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     </div>
   </main>
   <footer>
-    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
+    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/guides/">Exam Guides</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
   </footer>
 </body>
 </html>'''
@@ -1685,8 +1686,28 @@ def generate_sitemap(jobs, hub_slugs=None):
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>weekly</changefreq>',
         '    <priority>0.9</priority>',
+        '  </url>',
+        '  <url>',
+        '    <loc>https://freejobdekho.in/guides/</loc>',
+        f'    <lastmod>{today_str}</lastmod>',
+        '    <changefreq>weekly</changefreq>',
+        '    <priority>0.9</priority>',
         '  </url>'
     ]
+
+    guides_dir = os.path.join(BASE_DIR, 'guides')
+    if os.path.isdir(guides_dir):
+        for gfile in sorted(os.listdir(guides_dir)):
+            if gfile.endswith('.html') and gfile != 'index.html':
+                gslug = gfile[:-5]
+                xml_lines.extend([
+                    '  <url>',
+                    f'    <loc>https://freejobdekho.in/guides/{urllib.parse.quote(gslug)}</loc>',
+                    f'    <lastmod>{today_str}</lastmod>',
+                    '    <changefreq>weekly</changefreq>',
+                    '    <priority>0.85</priority>',
+                    '  </url>'
+                ])
 
     for h_slug in (hub_slugs or []):
         xml_lines.extend([
