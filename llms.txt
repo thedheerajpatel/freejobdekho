@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 1356 active notifications (794 Latest Jobs, 235 Admit Cards, 251 Results, 76 Answer Keys).
+- **Live Tracking Summary**: 1371 active notifications (809 Latest Jobs, 235 Admit Cards, 251 Results, 76 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,22 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (794 Active)
+## Latest Government Jobs (809 Active)
+- [Deputy Transport Commissioner, Hanumakonda Vacancy 2026 - 1 District Road Safety Coordinator Post](https://freejobdekho.in/job/deputy-transport-commissioner-hanumakonda-vac): Org: Deputy Transport Commissioner, Hanumakonda | Region: Telangana | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 14-12-2026
+- [ESIC Sanathnagar Vacancy 2026 - 5 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/esic-sanathnagar-vacancy-2026-5-professor-ass): Org: ESIC Sanathnagar | Region: Telangana | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 16-12-2026
+- [UoH Vacancy 2026 - 1 ANRF-Junior Research Fellow Post](https://freejobdekho.in/job/uoh-vacancy-2026-1-anrf-junior-research-fello): Org: UoH | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 22-12-2026
+- [Andhra University Incubation Council Vacancy 2026 - 4 CEO, Innovation Manager and More Posts](https://freejobdekho.in/job/andhra-university-incubation-council-vacancy): Org: Andhra University Incubation Council | Region: Andhra Pradesh | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 23-12-2026
+- [Srikakulam District Court Vacancy 2026 - 3 Special Judicial Magistrate of II Class Posts](https://freejobdekho.in/job/srikakulam-district-court-vacancy-2026-3-spec): Org: Srikakulam District Court | Region: Andhra Pradesh | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 23-12-2026
+- [APCRDA Vacancy 2026 - 10 Full Stack Engineer, Data Engineer and More Posts](https://freejobdekho.in/job/apcrda-vacancy-2026-10-full-stack-engineer-da): Org: APCRDA | Region: Andhra Pradesh | Vacancies: 10 Posts | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
+- [Kudumbashree Vacancy 2026 - 1 Public Relations Intern Post](https://freejobdekho.in/job/kudumbashree-vacancy-2026-1-public-relations): Org: Kudumbashree | Region: Kerala | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 28-12-2026
+- [RGCB Vacancy 2026 - 1 Research Associate - I Post](https://freejobdekho.in/job/rgcb-vacancy-2026-1-research-associate-i-post): Org: RGCB | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
+- [IAV Vacancy 2026 - 2 Office Assistant, Office Attendant Posts](https://freejobdekho.in/job/iav-vacancy-2026-2-office-assistant-office-at): Org: IAV | Region: Kerala | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 22-12-2026
+- [SMPK Vacancy 2026 - 1 Chief Medical Officer Post](https://freejobdekho.in/job/smpk-vacancy-2026-1-chief-medical-officer-pos): Org: SMPK | Region: West Bengal | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 11-01-2027
+- [IIT Kharagpur Vacancy 2026 - 1 Senior Project Associate Post](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-1-senior-project-a): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 23-12-2026
+- [IIT Kharagpur Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-1-project-associat): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 23-12-2026
+- [Collector Office Ahmedabad Vacancy 2026 - 20 Additional Public Prosecutor Posts](https://freejobdekho.in/job/collector-office-ahmedabad-vacancy-2026-20-ad): Org: Collector Office Ahmedabad | Region: Gujarat | Vacancies: 20 Posts | Eligibility: Graduate | Last Date: 24-12-2026
+- [IIT Gandhinagar Vacancy 2026 - 2 Project Associate- I Posts](https://freejobdekho.in/job/iit-gandhinagar-vacancy-2026-2-project-associ): Org: IIT Gandhinagar | Region: Gujarat | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 16-12-2026
+- [IIT Gandhinagar Vacancy 2026 - 1 Research Associate-I Post](https://freejobdekho.in/job/iit-gandhinagar-vacancy-2026-1-research-assoc): Org: IIT Gandhinagar | Region: Gujarat | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 16-12-2026
 - [KEA Vacancy 2026 - 52 Assistant Public Prosecutor-cum-Assistant Government Pleader Posts](https://freejobdekho.in/job/kea-vacancy-2026-52-assistant-public-prosecut): Org: KEA | Region: Karnataka | Vacancies: 52 Posts | Eligibility: Graduate | Last Date: 15-12-2026
 - [KEA Vacancy 2026 - 38 Sericulture Inspector, Marketing Overseer Posts](https://freejobdekho.in/job/kea-vacancy-2026-38-sericulture-inspector-mar): Org: KEA | Region: Karnataka | Vacancies: 38 Posts | Eligibility: ITI / Diploma | Last Date: 15-12-2026
 - [KEA Vacancy 2026 - 35 Industrial Expansion Officer Posts](https://freejobdekho.in/job/kea-vacancy-2026-35-industrial-expansion-offi): Org: KEA | Region: Karnataka | Vacancies: 35 Posts | Eligibility: B.Tech / Degree | Last Date: 15-12-2026
@@ -46,21 +61,6 @@
 - [ARDE Vacancy 2026 - 67 Computer Operator & Programming Assistant, ITI Apprentice and More Posts](https://freejobdekho.in/job/arde-vacancy-2026-67-computer-operator-progra): Org: ARDE | Region: Maharashtra | Vacancies: 67 Posts | Eligibility: ITI / Diploma | Last Date: 01-01-2027
 - [TMC Vacancy 2026 - 30 Multiskilled (Ward Boy), Multiskilled (Ayah) Posts](https://freejobdekho.in/job/tmc-vacancy-2026-30-multiskilled-ward-boy-mul): Org: TMC | Region: Maharashtra | Vacancies: 30 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [ARDE Vacancy 2026 - 38 Graduate Apprentice, Diploma Apprentice Posts](https://freejobdekho.in/job/arde-vacancy-2026-38-graduate-apprentice-dipl): Org: ARDE | Region: Maharashtra | Vacancies: 38 Posts | Eligibility: ITI / Diploma | Last Date: 01-01-2027
-- [Karnataka Forest Department Vacancy 2026 - 355 Beat Forester / Forest Guard Posts](https://freejobdekho.in/job/karnataka-forest-department-vacancy-2026-355): Org: Karnataka Forest Department | Region: Karnataka | Vacancies: 355 Posts | Eligibility: 12th Pass | Last Date: 22-12-2026
-- [Karnataka Forest Department Vacancy 2026 - 95 Forest Guard Posts](https://freejobdekho.in/job/karnataka-forest-department-vacancy-2026-95-f): Org: Karnataka Forest Department | Region: Karnataka | Vacancies: 95 Posts | Eligibility: 12th Pass | Last Date: 22-12-2026
-- [KEA Vacancy 2026 - 268 Assistant Public Prosecutor-cum-Assistant Government Pleader Posts](https://freejobdekho.in/job/kea-vacancy-2026-268-assistant-public-prosecu): Org: KEA | Region: Karnataka | Vacancies: 268 Posts | Eligibility: Graduate | Last Date: 15-12-2026
-- [TNRD Kallakurichi Vacancy 2026 - 49 Panchayat Secretary Posts](https://freejobdekho.in/job/tnrd-kallakurichi-vacancy-2026-49-panchayat-s): Org: TNRD Kallakurichi | Region: Tamil Nadu | Vacancies: 49 Posts | Eligibility: 10th Pass | Last Date: 18-12-2026
-- [TNRD Cuddalore Vacancy 2026 - 72 Panchayat Secretary Posts](https://freejobdekho.in/job/tnrd-cuddalore-vacancy-2026-72-panchayat-secr): Org: TNRD Cuddalore | Region: Tamil Nadu | Vacancies: 72 Posts | Eligibility: 10th Pass | Last Date: 18-12-2026
-- [SBI SCO Specialist Cadre Officer Online Form 2026](https://freejobdekho.in/job/sbi-sco-2026-2): Org: SBI | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-12-2026
-- [MLSU Vacancy 2026 - 1 Research Associate-I Post](https://freejobdekho.in/job/mlsu-vacancy-2026-1-research-associate-i-post): Org: MLSU | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 15-12-2026
-- [CURAJ Vacancy 2026 - 1 Project Research Scientist-II Post](https://freejobdekho.in/job/curaj-vacancy-2026-1-project-research-scienti): Org: CURAJ | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 15-12-2026
-- [CSIR CEERI Vacancy 2026 - 17 Project Assistant, JRF and More Posts](https://freejobdekho.in/job/csir-ceeri-vacancy-2026-17-project-assistant): Org: CSIR CEERI | Region: Rajasthan | Vacancies: 17 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
-- [MPRDC Vacancy 2026 - 36 Assistant General Manager, Computer Technician and More Posts](https://freejobdekho.in/job/mprdc-vacancy-2026-36-assistant-general-manag): Org: MPRDC | Region: Madhya Pradesh | Vacancies: 36 Posts | Eligibility: B.Tech / Degree | Last Date: 03-01-2027
-- [DMI Vacancy 2026 - 2 Assistant Director (IDMU), Assistant Director (NDMU) Posts](https://freejobdekho.in/job/dmi-vacancy-2026-2-assistant-director-idmu-as): Org: DMI | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 15-01-2027
-- [DAVV Vacancy 2026 - 2 Visiting Faculty Posts](https://freejobdekho.in/job/davv-vacancy-2026-2-visiting-faculty-posts): Org: DAVV | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 15-12-2026
-- [NBRC Vacancy 2026 - 1 Project Associate-I (Project) Post](https://freejobdekho.in/job/nbrc-vacancy-2026-1-project-associate-i-proje): Org: NBRC | Region: Haryana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 17-12-2026
-- [IPFT Vacancy 2026 - 1 Young Professional-I Post](https://freejobdekho.in/job/ipft-vacancy-2026-1-young-professional-i-post): Org: IPFT | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 18-12-2026
-- [J.C. Bose UST Vacancy 2026 - 1 Guest Faculty (Constitution of India) Post](https://freejobdekho.in/job/jc-bose-ust-vacancy-2026-1-guest-faculty-cons): Org: J.C. Bose UST | Region: Haryana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 15-12-2026
 
 ## Admit Cards & Exam City Intimation (235 Active)
 - [TNPSC CTS Hall Ticket 2026](https://freejobdekho.in/job/tnpsc-cts-hall-ticket-2026): Org: TNPSC | Region: Tamil Nadu | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 06-10-2026
