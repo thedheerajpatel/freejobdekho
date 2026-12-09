@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about.html | https://freejobdekho.in/contact.html | https://freejobdekho.in/disclaimer.html | https://freejobdekho.in/privacy-policy.html
-- **Live Tracking Summary**: 1441 active notifications (888 Latest Jobs, 238 Admit Cards, 242 Results, 73 Answer Keys).
+- **Live Tracking Summary**: 1450 active notifications (897 Latest Jobs, 238 Admit Cards, 242 Results, 73 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (888 Active)
+## Latest Government Jobs (897 Active)
+- [SHA Kerala Vacancy 2026 - 3 Manager, Medical Auditor and More Posts](https://freejobdekho.in/job/sha-kerala-vacancy-2026-3-manager-medical-aud): Org: SHA Kerala | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 22-12-2026
+- [FACT Vacancy 2026 - 1 Barge Master Posts](https://freejobdekho.in/job/fact-vacancy-2026-1-barge-master-posts): Org: FACT | Region: Kerala | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 16-12-2026
+- [HOCL Vacancy 2026 - 1 Executive Director & Unit-In-Charge Posts](https://freejobdekho.in/job/hocl-vacancy-2026-1-executive-director-unit-i): Org: HOCL | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 29-12-2026
+- [WBPSC Vacancy 2026 - 270 Livestock Development Assistant Posts](https://freejobdekho.in/job/wbpsc-vacancy-2026-270-livestock-development): Org: WBPSC | Region: West Bengal | Vacancies: 270 Posts | Eligibility: 10th Pass | Last Date: 27-12-2026
+- [GRSE Vacancy 2026 - 211 Apprentice, HR Trainee Posts](https://freejobdekho.in/job/grse-vacancy-2026-211-apprentice-hr-trainee-p): Org: GRSE | Region: West Bengal | Vacancies: 211 Posts | Eligibility: 10th Pass | Last Date: 26-12-2026
+- [WBSETCL Vacancy 2026 - 202 Junior Engineer, Linesman and More Posts](https://freejobdekho.in/job/wbsetcl-vacancy-2026-202-junior-engineer-line): Org: WBSETCL | Region: West Bengal | Vacancies: 202 Posts | Eligibility: 10th Pass | Last Date: 15-12-2026
+- [SVNIT Vacancy 2026 - 5 Professor Posts](https://freejobdekho.in/job/svnit-vacancy-2026-5-professor-posts): Org: SVNIT | Region: Gujarat | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 28-12-2026
+- [SVNIT Vacancy 2026 - 17 Assistant Professor Grade-I Posts](https://freejobdekho.in/job/svnit-vacancy-2026-17-assistant-professor-gra): Org: SVNIT | Region: Gujarat | Vacancies: 17 Posts | Eligibility: Graduate | Last Date: 28-12-2026
+- [ITRA Vacancy 2026 - 1 Domain Expert (Professor) Posts](https://freejobdekho.in/job/itra-vacancy-2026-1-domain-expert-professor-p): Org: ITRA | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 23-12-2026
 - [TNRD Tirupattur Vacancy 2026 - 34 Village Panchayat Secretary Posts](https://freejobdekho.in/job/tnrd-tirupattur-vacancy-2026-34-village-panch): Org: TNRD Tirupattur | Region: Tamil Nadu | Vacancies: 34 Posts | Eligibility: 10th Pass | Last Date: 18-12-2026
 - [TNRD Tiruchirappalli Vacancy 2026 - 90 Panchayat Secretary Posts](https://freejobdekho.in/job/tnrd-tiruchirappalli-vacancy-2026-90-panchaya): Org: TNRD Tiruchirappalli | Region: Tamil Nadu | Vacancies: 90 Posts | Eligibility: 10th Pass | Last Date: 18-12-2026
 - [TNRD Salem Vacancy 2026 - 71 Village Panchayat Secretary Posts](https://freejobdekho.in/job/tnrd-salem-vacancy-2026-71-village-panchayat): Org: TNRD Salem | Region: Tamil Nadu | Vacancies: 71 Posts | Eligibility: 10th Pass | Last Date: 18-12-2026
@@ -52,15 +61,6 @@
 - [TNRD Tiruppur Vacancy 2026 - 32 Village Panchayat Secretary Posts](https://freejobdekho.in/job/tnrd-tiruppur-vacancy-2026-32-village-panchay): Org: TNRD Tiruppur | Region: Tamil Nadu | Vacancies: 32 Posts | Eligibility: 10th Pass | Last Date: 18-12-2026
 - [AIIMS Bibinagar Vacancy 2026 - 63 Senior Resident, Senior Demonstrator Posts](https://freejobdekho.in/job/aiims-bibinagar-vacancy-2026-63-senior-reside): Org: AIIMS Bibinagar | Region: Telangana | Vacancies: 63 Posts | Eligibility: Post Graduate | Last Date: 23-12-2026
 - [DMHO Vikarabad Vacancy 2026 - 61 Staff Nurse, Lab Technician and More Posts](https://freejobdekho.in/job/dmho-vikarabad-vacancy-2026-61-staff-nurse-la): Org: DMHO Vikarabad | Region: Telangana | Vacancies: 61 Posts | Eligibility: 10th Pass | Last Date: 10-12-2026
-- [Bhadradri Kothagudem District Vacancy 2026 - 41 Cook, Watchman and More Posts](https://freejobdekho.in/job/bhadradri-kothagudem-district-vacancy-2026-41): Org: Bhadradri Kothagudem District | Region: Telangana | Vacancies: 41 Posts | Eligibility: 10th Pass | Last Date: 18-12-2026
-- [GMC Mahabubabad Vacancy 2026 - 126 Nursing Officer, FNO, Lab Attendant & More Posts](https://freejobdekho.in/job/gmc-mahabubabad-vacancy-2026-126-nursing-offi): Org: GMC Mahabubabad | Region: Telangana | Vacancies: 126 Posts | Eligibility: 10th Pass | Last Date: 10-12-2026
-- [ECIL Vacancy 2026 - 242 Graduate Engineer Apprentice, Technician (Diploma) Apprentice Posts](https://freejobdekho.in/job/ecil-vacancy-2026-242-graduate-engineer-appre): Org: ECIL | Region: Telangana | Vacancies: 242 Posts | Eligibility: ITI / Diploma | Last Date: 13-12-2026
-- [APSRTC Vacancy 2026 - 252 Electrician, Fitter and More Posts](https://freejobdekho.in/job/apsrtc-vacancy-2026-252-electrician-fitter-an): Org: APSRTC | Region: Andhra Pradesh | Vacancies: 252 Posts | Eligibility: ITI / Diploma | Last Date: 19-12-2026
-- [APPSC Vacancy 2026 - 160 Senior Lecturer, Lecturer Posts](https://freejobdekho.in/job/appsc-vacancy-2026-160-senior-lecturer-lectur): Org: APPSC | Region: Andhra Pradesh | Vacancies: 160 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 31-12-2026
-- [APSRTC Vacancy 2026 - 301 Electrician, Fitter and More Posts](https://freejobdekho.in/job/apsrtc-vacancy-2026-301-electrician-fitter-an): Org: APSRTC | Region: Andhra Pradesh | Vacancies: 301 Posts | Eligibility: ITI / Diploma | Last Date: 28-12-2026
-- [DRDO NSTL Vacancy 2026 - 42 Technician, Graduate Apprentice Posts](https://freejobdekho.in/job/drdo-nstl-vacancy-2026-42-technician-graduate): Org: DRDO NSTL | Region: Andhra Pradesh | Vacancies: 42 Posts | Eligibility: ITI / Diploma | Last Date: 18-12-2026
-- [SLPRB AP Police Vacancy 2026 - 2197 Constable, SI, Driver and More Posts](https://freejobdekho.in/job/slprb-ap-police-vacancy-2026-2197-constable-s): Org: SLPRB AP Police | Region: Andhra Pradesh | Vacancies: 2197 Posts | Eligibility: 12th Pass | Last Date: 16-12-2026
-- [STDD Vacancy 2026 - 1182 ST Promoter / Health Promoter Posts](https://freejobdekho.in/job/stdd-vacancy-2026-1182-st-promoter-health-pro): Org: STDD | Region: Kerala | Vacancies: 1182 Posts | Eligibility: 10th Pass | Last Date: 15-12-2026
 
 ## Admit Cards & Exam City Intimation (238 Active)
 - [Railway RRB NTPC 10+2 Under Graduate Exam Date 2026](https://freejobdekho.in/job/railway-rrb-ntpc-ug-level-07-2026): Org: Railway | Region: All India | Vacancies: 1688 Posts | Eligibility: 12th Pass | Last Date: 15-11-2026
