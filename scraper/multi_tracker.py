@@ -197,6 +197,7 @@ def clean_competitor_branding(title):
         cleaned = re.sub(p, '', cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r'(\d{2,4})OUT\b', r'\1 Out', cleaned)
     cleaned = re.sub(r'\b1\s+Posts\b', '1 Post', cleaned)
+    cleaned = re.sub(r'(?<=\b1)\s+((?:(?!\b(?:and|or)\b|[,\d])\S+\s+){0,6})Posts\b', r' \1Post', cleaned)
     cleaned = re.sub(r'\bजारी\s*हुआ\b', 'Out', cleaned)
     cleaned = re.sub(r'\bहिन्दी\s*में\b', '(Hindi)', cleaned)
     cleaned = re.sub(r'\s*करें?\b', '', cleaned)
@@ -1036,6 +1037,21 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
     st_hub = _STATE_HUB_SLUGS.get(raw_state_str)
     if st_hub and st_hub[0] != 'central-govt-jobs':
         hub_pills.append(st_hub)
+    blob_low = _job_blob(j)
+    if cat == 'latest-jobs' and _days_left is not None and 0 <= _days_left <= 7:
+        hub_pills.append(('closing-soon-jobs', 'Closing This Week'))
+    if 'apprentice' in blob_low:
+        hub_pills.append(('apprentice-govt-jobs', 'Apprentice Jobs'))
+    if any(k in blob_low for k in ('court', 'judge', 'judicial', 'legal')):
+        hub_pills.append(('court-legal-jobs', 'Court & Judicial Jobs'))
+    if any(k in blob_low for k in ('bhel', 'bel ', 'ongc', 'iocl', 'nhpc', 'rites', 'ecil', 'grse', 'rcf', 'oil india', 'nmdc')):
+        hub_pills.append(('psu-govt-jobs', 'PSU Govt Jobs'))
+    if any(k in blob_low for k in ('nurse', 'nursing', 'aiims', 'anm', 'gnm', 'pharmacist', 'medical', 'cho ', 'esic')):
+        hub_pills.append(('medical-nursing-govt-jobs', 'Medical & Nursing Jobs'))
+    if any(k in blob_low for k in ('junior engineer', 'je ', 'b.tech', 'engineer', 'gate')):
+        hub_pills.append(('engineering-je-govt-jobs', 'Engineering & JE Jobs'))
+    if any(k in blob_low for k in ('iit', 'nit', 'university', 'research', 'professor', 'faculty', 'iiser')):
+        hub_pills.append(('research-faculty-jobs', 'University & Research Jobs'))
     if active_hub_slugs is not None:
         hub_pills = [hp for hp in hub_pills if hp[0] in active_hub_slugs]
     state_hub_links_html = ''
@@ -1570,6 +1586,18 @@ def _hub_definitions():
          lambda j: any(k in _job_blob(j) for k in ('nurse', 'nursing', 'aiims', 'anm', 'gnm', 'pharmacist', 'medical', 'cho ', 'esic', 'health')), False),
         ('engineering-je-govt-jobs', 'Engineering & JE Govt Jobs 2026', 'SSC JE, RRB JE, PSU GATE, B.Tech & Diploma Technical Recruitment',
          lambda j: any(k in _job_blob(j) for k in ('junior engineer', 'je ', 'b.tech', 'engineer', 'gate', 'assistant engineer')), False),
+        ('apprentice-govt-jobs', 'Apprentice Govt Jobs 2026 (ITI / Diploma / Graduate)', 'Railway, DRDO, HAL, IOCL, CCL & PSU Apprentice Recruitment Updates',
+         lambda j: 'apprentice' in _job_blob(j), False),
+        ('psu-govt-jobs', 'PSU & Maharatna Govt Jobs 2026 (BHEL / BEL / IOCL / NHPC)', 'Central Public Sector Enterprise Engineering, Officer & Trainee Vacancies',
+         lambda j: any(k in _job_blob(j) for k in ('bhel', 'bel ', 'ongc', 'iocl', 'nhpc', 'rites', 'ecil', 'grse', 'rcf', 'oil india', 'nmdc', 'ntpc', 'sail')), False),
+        ('state-psc-jobs', 'State PSC & Civil Services 2026 (UPPSC / BPSC / MPSC / WBPSC)', 'All-India State Public Service Commission Officer & PCS Recruitment',
+         lambda j: any(k in _job_blob(j) for k in ('psc', 'uppsc', 'bpsc', 'mpsc', 'kpsc', 'wbpsc', 'appsc', 'rpsc', 'mppsc', 'jpsc', 'opscc', 'civil judge')), False),
+        ('court-legal-jobs', 'High Court & District Court Govt Jobs 2026', 'Clerk, Stenographer, Peon, Civil Judge & Legal Recruitment Alerts',
+         lambda j: any(k in _job_blob(j) for k in ('high court', 'district court', 'civil court', 'civil judge', 'judicial', 'court ')), False),
+        ('research-faculty-jobs', 'IIT, NIT & University Faculty Jobs 2026', 'Assistant Professor, Research Associate, JRF, SRF & Non-Teaching Vacancies',
+         lambda j: any(k in _job_blob(j) for k in ('iit ', 'nit ', 'university', 'research', 'professor', 'faculty', 'iiser', 'iim ')), False),
+        ('closing-soon-jobs', 'Closing This Week Govt Jobs 2026 (Last Date Alerts)', 'Urgent Active Govt Job Applications Closing Within the Next 7 Days',
+         lambda j: j.get('category') == 'latest-jobs' and not j.get('isExpired') and (lambda d: d is not None and 0 <= (d - date.today()).days <= 7)(parse_date_to_comparable(j.get('lastDate', ''))), False),
         ('up-govt-jobs', 'UP Govt Jobs 2026 (Uttar Pradesh)', 'UPPSC, UPSSSC, UP Police, UPESSC & District Vacancy Updates',
          lambda j: j.get('state') == 'Uttar Pradesh', False),
         ('bihar-govt-jobs', 'Bihar Govt Jobs 2026 (BPSC / BSSC)', 'BPSC, BPSSC, BSSC, Bihar Police & District Court Vacancies',
@@ -2565,6 +2593,7 @@ def clean_fja_title_and_org(org_raw, title_raw):
             title = f"{org} {stripped}".strip()
     else:
         title = post_name
+    title = re.sub(r'(?<=\b1)\s+((?:(?!\b(?:and|or)\b|[,\d])\S+\s+){0,6})Posts\b', r' \1Post', title)
     return org, re.sub(r'\s+', ' ', title).strip()
 
 def apply_job_updates(existing_job, new_start=None, new_last=None, new_vacancies=None, new_fee=None, new_age=None, new_salary=None):
@@ -2716,19 +2745,24 @@ def call_gemini_enhancer(job):
         "generationConfig": {"responseMimeType": "application/json"}
     }).encode('utf-8')
 
-    try:
-        req = urllib.request.Request(url, data=payload, headers={'Content-Type': 'application/json'})
-        with urllib.request.urlopen(req, timeout=10) as resp:
-            data = json.loads(resp.read().decode('utf-8'))
-            text = data['candidates'][0]['content']['parts'][0]['text']
-            parsed = json.loads(text)
-            if 'brief' in parsed and parsed['brief']:
-                job['brief'] = parsed['brief']
-            if 'examTip' in parsed and parsed['examTip']:
-                job['examTip'] = parsed['examTip']
-            print(f"[Gemini AI] Enhanced job: {job['title']}")
-    except Exception as e:
-        print(f"[Gemini AI Fallback] {e}")
+    for attempt in range(2):
+        try:
+            time.sleep(1.5 if attempt == 0 else 3.5)
+            req = urllib.request.Request(url, data=payload, headers={'Content-Type': 'application/json'})
+            with urllib.request.urlopen(req, timeout=16) as resp:
+                data = json.loads(resp.read().decode('utf-8'))
+                text = data['candidates'][0]['content']['parts'][0]['text']
+                parsed = json.loads(text)
+                if 'brief' in parsed and parsed['brief']:
+                    job['brief'] = str(parsed['brief']).strip()
+                if 'examTip' in parsed and parsed['examTip']:
+                    job['examTip'] = str(parsed['examTip']).strip()
+                print(f"[Gemini AI] Enhanced job: {job['title']}")
+                break
+        except Exception as e:
+            if attempt == 0 and any(code in str(e) for code in ('429', '503', 'timed out')):
+                continue
+            print(f"[Gemini AI Fallback] {e}")
 
     return job
 
