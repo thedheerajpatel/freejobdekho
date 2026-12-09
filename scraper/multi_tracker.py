@@ -291,6 +291,13 @@ def _clean_slug(raw, max_len=65):
     return s[:max_len].strip('-')
 
 
+def _normalize_title_key(title):
+    """Canonical lowercase title key used to deduplicate identical jobs across sources."""
+    t = re.sub(r'[^a-z0-9]+', ' ', str(title or '').lower()).strip()
+    t = re.sub(r'\bposts\b', 'post', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
 def _infer_org_name(title, fallback='Govt Board'):
     t = str(title or '').strip()
     if not t:
@@ -1960,6 +1967,15 @@ def inject_home_ssr(jobs, hub_specs=None):
 
 def generate_all_static_job_pages(jobs):
     os.makedirs(STATIC_JOB_DIR, exist_ok=True)
+    active_slugs = {j.get('id', '') for j in jobs if j.get('id')}
+    removed = 0
+    for fname in os.listdir(STATIC_JOB_DIR):
+        if fname.endswith('.html') and fname[:-5] not in active_slugs:
+            try:
+                os.remove(os.path.join(STATIC_JOB_DIR, fname))
+                removed += 1
+            except OSError:
+                pass
     hub_defs = _hub_definitions()
     active_hub_slugs = set()
     for _slug, _h, _s, _pred, _always in hub_defs:
@@ -1980,7 +1996,7 @@ def generate_all_static_job_pages(jobs):
             count += 1
         except Exception as e:
             print(f"[Page Gen Error] {slug}: {e}")
-    print(f"[SEO Generator] Successfully built {count} static HTML job pages in {STATIC_JOB_DIR}")
+    print(f"[SEO Generator] Successfully built {count} static HTML job pages in {STATIC_JOB_DIR} (pruned {removed} stale)")
 
 def generate_sitemap(jobs, hub_slugs=None):
     today_str = datetime.now().strftime("%Y-%m-%d")
@@ -2897,9 +2913,10 @@ def send_telegram_error_alert(error_message):
         pass
 
 # ================= SOURCE 1: FastJobSearchers =================
-def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
+def scrape_fastjobsearchers(existing_ids, existing_by_id=None, existing_titles=None):
     from bs4 import BeautifulSoup
     new_jobs = []
+    seen_titles = existing_titles if existing_titles is not None else set()
     url = "https://www.fastjobsearchers.com/"
     print(f"[Source 1 - FastJobSearchers] Scanning {url}...")
 
@@ -2917,12 +2934,14 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                 cat = classify_job_category(title, href)
                 if cat and _is_valid_scraped_item(title, href, allowed_host='fastjobsearchers.com/', cat=cat):
                     slug = _clean_slug(href.rstrip('/').split('/')[-1])
-                    if slug and slug not in existing_ids and len(slug) > 4:
+                    tkey = _normalize_title_key(title)
+                    if slug and slug not in existing_ids and tkey not in seen_titles and len(slug) > 4:
                         candidates.append((slug, title, href, cat))
 
             print(f"[Source 1] Found {len(candidates)} candidate items.")
             for slug, title, link, cat in candidates[:5]:
-                if slug in existing_ids:
+                tkey = _normalize_title_key(title)
+                if slug in existing_ids or tkey in seen_titles:
                     continue
                 try:
                     time.sleep(1)
@@ -2966,6 +2985,7 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
                         }
                         new_jobs.append(call_gemini_enhancer(job_item))
                         existing_ids.add(slug)
+                        seen_titles.add(_normalize_title_key(title))
                         print(f"[Source 1 Added] {title} ({st})")
                 except Exception as ex:
                     print(f"[Source 1 Error] {link}: {ex}")
@@ -2975,9 +2995,10 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None):
     return new_jobs
 
 # ================= SOURCE 2: SarkariResult =================
-def scrape_sarkariresult(existing_ids, existing_by_id=None):
+def scrape_sarkariresult(existing_ids, existing_by_id=None, existing_titles=None):
     from bs4 import BeautifulSoup
     new_jobs = []
+    seen_titles = existing_titles if existing_titles is not None else set()
     url = "https://www.sarkariresult.com/"
     print(f"[Source 2 - SarkariResult] Scanning {url}...")
 
@@ -2996,12 +3017,14 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                 if cat and _is_valid_scraped_item(title, href, allowed_host='sarkariresult.com/', cat=cat):
                     slug_part = href.rstrip('/').split('/')[-1].replace('.php', '')
                     slug = _clean_slug(slug_part)
-                    if slug and slug not in existing_ids and len(slug) > 4:
+                    tkey = _normalize_title_key(title)
+                    if slug and slug not in existing_ids and tkey not in seen_titles and len(slug) > 4:
                         candidates.append((slug, title, href, cat))
 
             print(f"[Source 2] Found {len(candidates)} candidate items.")
             for slug, title, link, cat in candidates[:5]:
-                if slug in existing_ids:
+                tkey = _normalize_title_key(title)
+                if slug in existing_ids or tkey in seen_titles:
                     continue
                 try:
                     time.sleep(1)
@@ -3045,6 +3068,7 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None):
                         }
                         new_jobs.append(call_gemini_enhancer(job_item))
                         existing_ids.add(slug)
+                        seen_titles.add(_normalize_title_key(title))
                         print(f"[Source 2 Added] {title} ({st})")
                 except Exception as ex:
                     print(f"[Source 2 Error] {link}: {ex}")
@@ -3075,9 +3099,10 @@ _FJA_STATE_FEEDS = [
 ]
 
 
-def scrape_freejobalert(existing_ids, existing_by_id=None):
+def scrape_freejobalert(existing_ids, existing_by_id=None, existing_titles=None):
     from bs4 import BeautifulSoup
     new_jobs = []
+    seen_titles = existing_titles if existing_titles is not None else set()
     seed_all = os.environ.get('ALL_STATES_SEED') == '1'
     feeds = [("https://www.freejobalert.com/government-jobs/", None)]
     if seed_all:
@@ -3206,6 +3231,9 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                                     except Exception:
                                         pass
                             continue
+                        tkey = _normalize_title_key(title)
+                        if tkey in seen_titles:
+                            continue
 
                         apply_url, notif_url, official_url = (
                             _build_targeted_search_fallback(title, org, "apply"),
@@ -3265,6 +3293,7 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                         }
                         new_jobs.append(call_gemini_enhancer(job_item))
                         existing_ids.add(slug)
+                        seen_titles.add(_normalize_title_key(title))
                         if existing_by_id is not None:
                             existing_by_id[slug] = job_item
                         print(f"[Source 3 Added] {title} ({st}) | Start: {post_date} | Last: {last_date}")
@@ -3299,7 +3328,8 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                     if not _is_valid_scraped_item(title, d_link, cat=cat):
                         continue
                     slug = _clean_slug(title, 45)
-                    if not slug or slug in existing_ids:
+                    tkey = _normalize_title_key(title)
+                    if not slug or slug in existing_ids or tkey in seen_titles:
                         continue
                     org_name = _infer_org_name(title)
                     apply_url = _build_targeted_search_fallback(title, org_name, "apply")
@@ -3345,6 +3375,7 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
                     }
                     new_jobs.append(call_gemini_enhancer(item))
                     existing_ids.add(slug)
+                    seen_titles.add(_normalize_title_key(title))
                     if existing_by_id is not None:
                         existing_by_id[slug] = item
                     added_sec += 1
@@ -3357,9 +3388,10 @@ def scrape_freejobalert(existing_ids, existing_by_id=None):
     return new_jobs
 
 # ================= SOURCE 4: RojgarResult =================
-def scrape_rojgarresult(existing_ids, existing_by_id=None):
+def scrape_rojgarresult(existing_ids, existing_by_id=None, existing_titles=None):
     from bs4 import BeautifulSoup
     new_jobs = []
+    seen_titles = existing_titles if existing_titles is not None else set()
     url = "https://www.rojgarresult.com/"
     print(f"[Source 4 - RojgarResult] Scanning {url}...")
 
@@ -3378,12 +3410,14 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                 if cat and _is_valid_scraped_item(title, href, allowed_host='rojgarresult.com/', cat=cat):
                     slug_part = href.rstrip('/').split('/')[-1]
                     slug = _clean_slug(slug_part)
-                    if slug and slug not in existing_ids and len(slug) > 4:
+                    tkey = _normalize_title_key(title)
+                    if slug and slug not in existing_ids and tkey not in seen_titles and len(slug) > 4:
                         candidates.append((slug, title, href, cat))
 
             print(f"[Source 4] Found {len(candidates)} candidate items.")
             for slug, title, link, cat in candidates[:5]:
-                if slug in existing_ids:
+                tkey = _normalize_title_key(title)
+                if slug in existing_ids or tkey in seen_titles:
                     continue
                 try:
                     time.sleep(1)
@@ -3436,6 +3470,7 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None):
                     }
                     new_jobs.append(call_gemini_enhancer(job_item))
                     existing_ids.add(slug)
+                    seen_titles.add(_normalize_title_key(title))
                     print(f"[Source 4 Added] {title} ({st})")
                 except Exception as ex:
                     print(f"[Source 4 Error] {link}: {ex}")
@@ -3454,16 +3489,21 @@ def run_autonomous_autopilot():
     print(f"=======================================================")
 
     existing = load_existing_jobs()
+    previously_active_latest = {
+        j['id'] for j in existing
+        if j.get('id') and j.get('category') == 'latest-jobs' and not j.get('isExpired')
+    }
     existing = check_and_mark_expired(existing)
-    existing_ids = {j['id'] for j in existing}
-    existing_by_id = {j['id']: j for j in existing}
+    existing_ids = {j['id'] for j in existing if j.get('id')}
+    existing_by_id = {j['id']: j for j in existing if j.get('id')}
+    existing_titles = {_normalize_title_key(j.get('title')) for j in existing if j.get('title')}
     print(f"[Database] Loaded {len(existing)} existing records.")
 
     all_new_jobs = []
 
     # Run Source 1: FastJobSearchers
     try:
-        s1_jobs = scrape_fastjobsearchers(existing_ids, existing_by_id)
+        s1_jobs = scrape_fastjobsearchers(existing_ids, existing_by_id, existing_titles)
         all_new_jobs.extend(s1_jobs)
     except Exception as e:
         print(f"[Source 1 Exception] {e}")
@@ -3471,7 +3511,7 @@ def run_autonomous_autopilot():
 
     # Run Source 2: SarkariResult
     try:
-        s2_jobs = scrape_sarkariresult(existing_ids, existing_by_id)
+        s2_jobs = scrape_sarkariresult(existing_ids, existing_by_id, existing_titles)
         all_new_jobs.extend(s2_jobs)
     except Exception as e:
         print(f"[Source 2 Exception] {e}")
@@ -3479,7 +3519,7 @@ def run_autonomous_autopilot():
 
     # Run Source 3: FreeJobAlert
     try:
-        s3_jobs = scrape_freejobalert(existing_ids, existing_by_id)
+        s3_jobs = scrape_freejobalert(existing_ids, existing_by_id, existing_titles)
         all_new_jobs.extend(s3_jobs)
     except Exception as e:
         print(f"[Source 3 Exception] {e}")
@@ -3487,7 +3527,7 @@ def run_autonomous_autopilot():
 
     # Run Source 4: RojgarResult
     try:
-        s4_jobs = scrape_rojgarresult(existing_ids, existing_by_id)
+        s4_jobs = scrape_rojgarresult(existing_ids, existing_by_id, existing_titles)
         all_new_jobs.extend(s4_jobs)
     except Exception as e:
         print(f"[Source 4 Exception] {e}")
@@ -3496,14 +3536,15 @@ def run_autonomous_autopilot():
     # Process and Broadcast
     indexnow_pinged = 0
     google_indexing_pinged = 0
+    google_indexing_deleted = 0
     if all_new_jobs:
         print(f"\n[Processing] Found {len(all_new_jobs)} brand new verified vacancies!")
         for job in all_new_jobs:
             send_telegram_alert(job)
             time.sleep(1)
 
-        updated_database = check_and_mark_expired(all_new_jobs + existing)
-        save_jobs(updated_database)
+        final_db = check_and_mark_expired(all_new_jobs + existing)
+        save_jobs(final_db)
         new_page_urls = [
             "https://freejobdekho.in/",
             "https://freejobdekho.in/hub/latest-jobs",
@@ -3522,9 +3563,17 @@ def run_autonomous_autopilot():
         ]
         google_indexing_pinged = ping_google_indexing(google_job_urls)
     else:
-        existing = check_and_mark_expired(existing)
-        save_jobs(existing)
+        final_db = check_and_mark_expired(existing)
+        save_jobs(final_db)
         print("[Status] No new jobs detected. Dates/expired vacancies synchronized.")
+
+    newly_expired_urls = [
+        f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}"
+        for j in final_db
+        if j.get('id') in previously_active_latest and j.get('isExpired')
+    ]
+    if newly_expired_urls:
+        google_indexing_deleted = ping_google_indexing(newly_expired_urls, notification_type='URL_DELETED')
 
     # Generate Health Report (replaces admin dashboard)
     elapsed = round(time.time() - start_time, 2)
@@ -3538,6 +3587,7 @@ def run_autonomous_autopilot():
         "telegramBroadcasts": len(all_new_jobs),
         "indexNowPinged": indexnow_pinged,
         "googleIndexingPinged": google_indexing_pinged,
+        "googleIndexingDeleted": google_indexing_deleted,
         "geminiAIEnabled": bool(GEMINI_API_KEY)
     }
     with open(HEALTH_FILE, 'w', encoding='utf-8') as f:

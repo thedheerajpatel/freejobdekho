@@ -60,7 +60,7 @@ def main() -> None:
         "## Portal Overview & Navigation",
         "- **Homepage**: https://freejobdekho.in/",
         "- **Sitemap**: https://freejobdekho.in/sitemap.xml",
-        "- **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about.html | https://freejobdekho.in/contact.html | https://freejobdekho.in/disclaimer.html | https://freejobdekho.in/privacy-policy.html",
+        "- **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy",
         f"- **Live Tracking Summary**: {len(active)} active notifications ({counts.get('latest-jobs', 0)} Latest Jobs, {counts.get('admit-card', 0)} Admit Cards, {counts.get('results', 0)} Results, {counts.get('answer-key', 0)} Answer Keys).",
         "- **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.",
         "",

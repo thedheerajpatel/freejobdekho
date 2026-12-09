@@ -6,3 +6,5 @@ __pycache__/
 *.pyc
 node_modules/
 *.backup*
+reels/output/
+reels/.voice_id

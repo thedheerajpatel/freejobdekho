@@ -5,8 +5,8 @@
 ## Portal Overview & Navigation
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
-- **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about.html | https://freejobdekho.in/contact.html | https://freejobdekho.in/disclaimer.html | https://freejobdekho.in/privacy-policy.html
-- **Live Tracking Summary**: 1578 active notifications (1007 Latest Jobs, 245 Admit Cards, 252 Results, 74 Answer Keys).
+- **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
+- **Live Tracking Summary**: 1339 active notifications (779 Latest Jobs, 235 Admit Cards, 251 Results, 74 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,7 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1007 Active)
+## Latest Government Jobs (779 Active)
 - [ICDS Sankoo Anganwadi Helper – 1 Post](https://freejobdekho.in/job/icds-sankoo-anganwadi-helper-1-post): Org: ICDS Sankoo | Region: All India | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 18-12-2026
 - [PSLSA Vacancy 2026 - 5 Chairperson Posts](https://freejobdekho.in/job/pslsa-vacancy-2026-5-chairperson-posts): Org: PSLSA | Region: Punjab | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 18-01-2027
 - [PAU Vacancy 2026 - 1 Sr. Research Fellow Post](https://freejobdekho.in/job/pau-vacancy-2026-1-sr-research-fellow-post): Org: PAU | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 17-12-2026
@@ -62,7 +62,7 @@
 - [ADUPHO Vacancy 2026 - 1 ASHA Post](https://freejobdekho.in/job/adupho-vacancy-2026-1-asha-post): Org: ADUPHO | Region: Odisha | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 16-12-2026
 - [GSVM Vacancy 2026 - 133 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/gsvm-vacancy-2026-133-professor-associate-pro): Org: GSVM | Region: Uttar Pradesh | Vacancies: 133 Posts | Eligibility: Post Graduate | Last Date: 11-12-2026
 
-## Admit Cards & Exam City Intimation (245 Active)
+## Admit Cards & Exam City Intimation (235 Active)
 - [TNPSC CTS Hall Ticket 2026](https://freejobdekho.in/job/tnpsc-cts-hall-ticket-2026): Org: TNPSC | Region: Tamil Nadu | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 06-10-2026
 - [HTET Admit Card 2026 -Soon](https://freejobdekho.in/job/htet-admit-card-2026-download): Org: HTET | Region: Haryana | Vacancies: 3 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 31-12-2026
 - [RRC Jaipur Sports Quota E-Call Letter 2026](https://freejobdekho.in/job/rrc-jaipur-sports-quota-e-call-letter-2026): Org: RRC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
@@ -89,7 +89,7 @@
 - [HSSC Common Eligibility Test CET Group D Exam Date 2026](https://freejobdekho.in/job/hssc-group-d-05-2026): Org: HSSC | Region: Haryana | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: Extended: 05-07-2026
 - [HPPSC HPAS Various Post Admit Card 2026](https://freejobdekho.in/job/hppsc-hpas-aug26): Org: HPPSC | Region: Himachal Pradesh | Vacancies: 22 Posts | Eligibility: 12th Pass | Last Date: 22-09-2026
 
-## Exam Results & Merit Lists (252 Active)
+## Exam Results & Merit Lists (251 Active)
 - [WBPSC Clerkship Result 2026 Out](https://freejobdekho.in/job/wbpsc-clerkship-result-2026-out): Org: WBPSC | Region: West Bengal | Vacancies: Check Notification | Eligibility: Graduate
 - [UPSC IES ISS Final Result 2026](https://freejobdekho.in/job/upsc-ies-iss-final-result-2026): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 03-03-2026
 - [Rajasthan RSSB REET Upper Primary Teacher Level 2 Final Result 2026](https://freejobdekho.in/job/rajasthan-rssb-reet-2025): Org: Rajasthan | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 06-12-2025
