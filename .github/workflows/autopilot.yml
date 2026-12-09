@@ -37,5 +37,5 @@ jobs:
         run: |
           git config user.name "FreeJobDekho Autopilot Bot"
           git config user.email "bot@freejobdekho.in"
-          git add jobs-data.json jobs-index.json index.html sitemap.xml llms.txt health-report.json job/ hub/
+          git add jobs-data.json jobs-index.json index.html sitemap.xml llms.txt feed.xml health-report.json job/ hub/
           git diff --cached --quiet || (git commit -m "🤖 [Autopilot] Auto-update latest jobs, notifications & sitemap" && git push)

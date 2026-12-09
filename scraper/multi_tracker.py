@@ -213,6 +213,61 @@ def load_existing_jobs():
             print(f"[Error] Failed to load {JOBS_DATA_FILE}: {e}")
     return []
 
+def generate_rss_feed(jobs):
+    """Write RSS 2.0 feed.xml for Google Discover, RSS readers, and syndication."""
+    from email.utils import format_datetime
+    from datetime import timezone
+    rss_file = os.path.join(BASE_DIR, 'feed.xml')
+    active = [j for j in jobs if not j.get('isExpired') and j.get('id')]
+    active.sort(key=lambda j: (1 if j.get('isHot') else 0, str(j.get('postedAt', ''))), reverse=True)
+    now_rfc = format_datetime(datetime.now(timezone.utc))
+    items_xml = []
+    for j in active[:50]:
+        link = f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}"
+        title = html.escape(str(j.get('title', 'Govt Job')))
+        desc = html.escape(str(j.get('brief') or synthesize_original_brief(
+            j.get('title', ''), j.get('org', ''), j.get('state', 'All India'),
+            j.get('qualification', 'Graduate'), j.get('lastDate', 'Check Notification'),
+            cat=j.get('category', 'latest-jobs'), vac=j.get('vacancies', '')
+        )))
+        cat = html.escape(str(j.get('category', 'latest-jobs')))
+        pub_iso = _iso_date(j.get('postedAt'))
+        if pub_iso:
+            try:
+                y, m, d = map(int, pub_iso.split('-'))
+                pub_rfc = format_datetime(datetime(y, m, d, 6, 0, tzinfo=timezone.utc))
+            except Exception:
+                pub_rfc = now_rfc
+        else:
+            pub_rfc = now_rfc
+        items_xml.append(
+            f"  <item>\n"
+            f"    <title>{title}</title>\n"
+            f"    <link>{link}</link>\n"
+            f"    <guid isPermaLink=\"true\">{link}</guid>\n"
+            f"    <pubDate>{pub_rfc}</pubDate>\n"
+            f"    <category>{cat}</category>\n"
+            f"    <description>{desc}</description>\n"
+            f"  </item>"
+        )
+    rss_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        '<channel>\n'
+        '  <title>FreeJobDekho.in - All-India Government Jobs, Admit Cards &amp; Results</title>\n'
+        '  <link>https://freejobdekho.in/</link>\n'
+        '  <atom:link href="https://freejobdekho.in/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        '  <description>Latest verified Central and State Government job notifications, admit cards, answer keys, and exam results across India.</description>\n'
+        '  <language>en-in</language>\n'
+        f'  <lastBuildDate>{now_rfc}</lastBuildDate>\n'
+        + '\n'.join(items_xml) +
+        '\n</channel>\n</rss>\n'
+    )
+    with open(rss_file, 'w', encoding='utf-8') as f:
+        f.write(rss_xml)
+    print(f"[RSS] Updated {rss_file} with {len(items_xml)} active items")
+
+
 def save_jobs(jobs):
     with open(JOBS_DATA_FILE, 'w', encoding='utf-8') as f:
         json.dump(jobs, f, indent=2, ensure_ascii=False)
@@ -222,6 +277,7 @@ def save_jobs(jobs):
     hub_specs = generate_static_hub_pages(jobs)
     inject_home_ssr(jobs, hub_specs)
     generate_sitemap(jobs, [h['slug'] for h in hub_specs])
+    generate_rss_feed(jobs)
 
 
 def _clean_slug(raw, max_len=65):
@@ -1086,6 +1142,7 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="google" content="notranslate">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <title>{seo_title}</title>
   <meta name="description" content="{meta_desc}">
   <link rel="canonical" href="{canonical}">
@@ -1710,6 +1767,8 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <meta name="google" content="notranslate">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="alternate" type="application/rss+xml" title="FreeJobDekho.in Govt Jobs RSS Feed" href="https://freejobdekho.in/feed.xml">
   <title>__SEO_TITLE__</title>
   <meta name="description" content="__META_DESC__">
   <link rel="canonical" href="__CANONICAL__">
@@ -2739,17 +2798,17 @@ def call_gemini_enhancer(job):
         f"Return JSON with 'brief' and 'examTip'."
     )
 
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={GEMINI_API_KEY}"
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"}
     }).encode('utf-8')
 
-    for attempt in range(2):
+    for model_id in ('gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-3.8-flash'):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_id}:generateContent?key={GEMINI_API_KEY}"
         try:
-            time.sleep(1.5 if attempt == 0 else 3.5)
+            time.sleep(1.0)
             req = urllib.request.Request(url, data=payload, headers={'Content-Type': 'application/json'})
-            with urllib.request.urlopen(req, timeout=16) as resp:
+            with urllib.request.urlopen(req, timeout=14) as resp:
                 data = json.loads(resp.read().decode('utf-8'))
                 text = data['candidates'][0]['content']['parts'][0]['text']
                 parsed = json.loads(text)
@@ -2757,12 +2816,14 @@ def call_gemini_enhancer(job):
                     job['brief'] = str(parsed['brief']).strip()
                 if 'examTip' in parsed and parsed['examTip']:
                     job['examTip'] = str(parsed['examTip']).strip()
-                print(f"[Gemini AI] Enhanced job: {job['title']}")
+                print(f"[Gemini AI ({model_id})] Enhanced job: {job['title']}")
                 break
         except Exception as e:
-            if attempt == 0 and any(code in str(e) for code in ('429', '503', 'timed out')):
+            if any(code in str(e) for code in ('429', '503', 'timed out', '404')):
+                print(f"[Gemini Retry] {model_id}: {e}")
                 continue
             print(f"[Gemini AI Fallback] {e}")
+            break
 
     return job
 
