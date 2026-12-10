@@ -1608,13 +1608,23 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
 </html>'''
 
 def generate_jobs_index(jobs):
-    """Write lightweight jobs-index.json for fast mobile homepage loading."""
+    """Write ultra-lightweight jobs-index.json for fast mobile homepage loading."""
     index_fields = (
         'id', 'title', 'org', 'category', 'jobType', 'state', 'district',
-        'vacancies', 'qualification', 'qualificationDetail', 'ageLimit',
-        'startDate', 'lastDate', 'postedAt', 'isHot', 'isExpired', 'status'
+        'vacancies', 'qualification', 'lastDate', 'postedAt', 'isHot', 'isExpired'
     )
-    compact = [{k: j.get(k) for k in index_fields if k in j} for j in jobs]
+    compact = []
+    for j in jobs:
+        row = {k: j.get(k) for k in index_fields if k in j}
+        qd = str(j.get('qualificationDetail') or '').strip()
+        q = str(j.get('qualification') or '').strip()
+        if qd and not qd.lower().startswith(f'minimum {q.lower()}') and qd.lower() != q.lower():
+            row['qualificationDetail'] = qd
+        age_raw = str(j.get('ageLimit') or '').strip()
+        age_clean = re.sub(r'\s*\((?:as per rules|relaxation as per rules)\)\s*$', '', age_raw, flags=re.IGNORECASE).strip()
+        if age_clean:
+            row['ageLimit'] = age_clean
+        compact.append(row)
     with open(JOBS_INDEX_FILE, 'w', encoding='utf-8') as f:
         json.dump(compact, f, ensure_ascii=False, separators=(',', ':'))
     print(f"[Speed] Built compact {JOBS_INDEX_FILE} ({len(compact)} records, {os.path.getsize(JOBS_INDEX_FILE) // 1024} KB)")
@@ -1939,9 +1949,9 @@ def inject_home_ssr(jobs, hub_specs=None):
     with open(INDEX_HTML_FILE, 'r', encoding='utf-8') as f:
         doc = f.read()
 
-    latest = [j for j in jobs if j.get('category') == 'latest-jobs' and not j.get('isExpired')][:25]
-    admit = [j for j in jobs if j.get('category') == 'admit-card'][:25]
-    result = [j for j in jobs if j.get('category') in ('results', 'answer-key')][:25]
+    latest = [j for j in jobs if j.get('category') == 'latest-jobs' and not j.get('isExpired')][:20]
+    admit = [j for j in jobs if j.get('category') == 'admit-card'][:20]
+    result = [j for j in jobs if j.get('category') in ('results', 'answer-key')][:20]
 
     ticker_picks = latest[:4] + admit[:3] + result[:3]
     ticker_items = []
