@@ -1791,6 +1791,7 @@
       <a class="nav-strip-item" onclick="filterByJobType('all-india')">🇮🇳 Central Govt Jobs</a>
       <a class="nav-strip-item" onclick="scrollToStateHub()">🏛️ State Govt Jobs</a>
       <a class="nav-strip-item" onclick="filterBySaved()"><span style="color: #ffd54f;">⭐</span> Saved Jobs <span class="badge-saved-count" id="navSavedBadge">0</span></a>
+      <a class="nav-strip-item" onclick="filterByApplied()"><span style="color: #4ade80;">☑️</span> My Applied <span class="badge-saved-count" id="navAppliedBadge">0</span></a>
       <a class="nav-strip-item" onclick="filterByJobType('railway')">🚆 Railway Jobs (RRB)</a>
       <a class="nav-strip-item" onclick="filterByJobType('bank')">🏦 Bank Jobs (IBPS/SBI)</a>
       <a class="nav-strip-item" onclick="filterByJobType('police')">👮 Police & Defence</a>
@@ -1983,6 +1984,44 @@
         <button class="qual-btn" onclick="setQuickQual('Graduate')">Graduate</button>
         <button class="qual-btn" onclick="setQuickQual('B.Ed / D.El.Ed')">Teaching (B.Ed)</button>
         <button class="qual-btn" onclick="setQuickQual('ALL')">All Qualifications</button>
+      </div>
+
+      <!-- PURPLE COW: 1-CLICK PERSONAL ELIGIBILITY MATCHER (DOB + CATEGORY + QUAL) -->
+      <div id="fjdHomeEligBar" style="margin-top: 12px; padding: 12px 14px; border-radius: var(--radius-md); background: linear-gradient(135deg, rgba(30,64,175,0.06), rgba(124,58,237,0.07)); border: 1.5px solid rgba(30,64,175,0.22);">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px;">
+          <span style="font-size: 13px; font-weight: 800; color: var(--text);">🎯 1-Click My Eligibility Matcher <span style="font-size: 11px; font-weight: 700; color: #7c3aed;">(India's First)</span></span>
+          <span id="homeEligStatus" style="font-size: 11.5px; font-weight: 700; color: var(--text-muted);">Enter DOB &amp; Category once to match 1,600+ Govt Jobs</span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 8px; align-items: end;">
+          <div>
+            <label for="homeDobInput" style="display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">Date of Birth</label>
+            <input type="date" id="homeDobInput" class="field-input" style="padding: 7px 10px; font-size: 12.5px;">
+          </div>
+          <div>
+            <label for="homeCatSelect" style="display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">Category (Relaxation)</label>
+            <select id="homeCatSelect" class="field-select" style="padding: 7px 10px; font-size: 12.5px;">
+              <option value="GEN">General / EWS (+0y)</option>
+              <option value="OBC">OBC-NCL (+3 yrs)</option>
+              <option value="SC">SC (+5 yrs)</option>
+              <option value="ST">ST (+5 yrs)</option>
+              <option value="PWBD">PwBD (+10 yrs)</option>
+            </select>
+          </div>
+          <div>
+            <label for="homeEligQual" style="display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">My Qualification</label>
+            <select id="homeEligQual" class="field-select" style="padding: 7px 10px; font-size: 12.5px;">
+              <option value="10th Pass">10th Pass</option>
+              <option value="12th Pass">12th Pass</option>
+              <option value="ITI / Diploma">ITI / Diploma</option>
+              <option value="Graduate" selected>Graduate</option>
+              <option value="B.Ed / D.El.Ed">B.Ed / D.El.Ed</option>
+              <option value="Post Graduate">Post Graduate</option>
+            </select>
+          </div>
+          <button type="button" id="btnEligibleOnly" onclick="toggleEligibilityMatch()" style="padding: 8px 12px; border: none; border-radius: 8px; background: var(--primary); color: #fff; font-size: 12.5px; font-weight: 800; cursor: pointer;">
+            ✨ Show My Eligible Jobs
+          </button>
+        </div>
       </div>
 
       <!-- Active Filter Status -->
@@ -2506,6 +2545,7 @@
     let activeQual = 'ALL';
     let currentCategory = 'ALL';
     let currentJobType = 'all';
+    let eligibleOnlyMode = false;
 
     function parseJobDate(raw) {
       if (!raw || typeof raw !== 'string') return null;
@@ -2730,6 +2770,86 @@
       const count = getSavedJobIds().length;
       const b = document.getElementById('navSavedBadge');
       if (b) b.innerText = count;
+      const aCount = (window.FJDEligibility ? window.FJDEligibility.getAppliedIds() : []).length;
+      const ab = document.getElementById('navAppliedBadge');
+      if (ab) ab.innerText = aCount;
+    }
+
+    function toggleApplyJob(id) {
+      if (!window.FJDEligibility) return;
+      const applied = window.FJDEligibility.toggleApplied(id);
+      showToast(applied ? '☑️ Marked as Applied! Tracked in My Applied.' : 'Removed from Applied list', applied ? '☑️' : '🗑️');
+      updateSavedBadges();
+      applyFilters();
+    }
+
+    function filterByApplied() {
+      const appliedIds = window.FJDEligibility ? window.FJDEligibility.getAppliedIds() : [];
+      document.querySelectorAll('.nav-strip-item').forEach(l => l.classList.remove('active'));
+      const nav = Array.from(document.querySelectorAll('.nav-strip-item')).find(l => l.innerText.includes('Applied'));
+      if (nav) nav.classList.add('active');
+      if (appliedIds.length === 0) {
+        showToast('No applied jobs yet! Tap ☑️ on any job card after submitting your form.', '💡');
+      }
+      const filtered = allJobs.filter(j => appliedIds.includes(j.id));
+      visibleLimit = 30;
+      renderTable(filtered);
+      scrollToResults();
+    }
+
+    function initHomeEligibilityBar() {
+      if (!window.FJDEligibility) return;
+      const p = window.FJDEligibility.getProfile();
+      const dobEl = document.getElementById('homeDobInput');
+      const catEl = document.getElementById('homeCatSelect');
+      const qEl = document.getElementById('homeEligQual');
+      if (p) {
+        if (dobEl && p.dob) dobEl.value = p.dob;
+        if (catEl && p.category) catEl.value = p.category;
+        if (qEl && p.qual) qEl.value = p.qual;
+      }
+      updateEligibilityUiStatus();
+    }
+
+    function updateEligibilityUiStatus() {
+      const btn = document.getElementById('btnEligibleOnly');
+      const status = document.getElementById('homeEligStatus');
+      const p = window.FJDEligibility ? window.FJDEligibility.getProfile() : null;
+      if (btn) {
+        btn.style.background = eligibleOnlyMode ? '#16a34a' : 'var(--primary)';
+        btn.innerText = eligibleOnlyMode ? '✅ Showing Eligible Only (Reset)' : '✨ Show My Eligible Jobs';
+      }
+      if (status) {
+        status.innerText = (p && p.dob)
+          ? `Active Profile: ${p.category || 'GEN'} • ${p.qual || 'Graduate'} (DOB ${p.dob})`
+          : 'Enter DOB & Category once to match 1,600+ Govt Jobs';
+      }
+    }
+
+    function toggleEligibilityMatch() {
+      if (!window.FJDEligibility) return;
+      if (eligibleOnlyMode) {
+        eligibleOnlyMode = false;
+        updateEligibilityUiStatus();
+        applyFilters();
+        return;
+      }
+      const dobEl = document.getElementById('homeDobInput');
+      const dob = (dobEl?.value || '').trim();
+      if (!dob) {
+        if (dobEl) { dobEl.style.borderColor = '#dc2626'; dobEl.focus(); }
+        showToast('Please select your Date of Birth first!', '📅');
+        return;
+      }
+      if (dobEl) dobEl.style.borderColor = '';
+      const category = document.getElementById('homeCatSelect')?.value || 'GEN';
+      const qual = document.getElementById('homeEligQual')?.value || 'Graduate';
+      window.FJDEligibility.saveProfile({ dob, category, qual });
+      eligibleOnlyMode = true;
+      updateEligibilityUiStatus();
+      applyFilters();
+      scrollToResults();
+      showToast('🎯 Filtered vacancies matching your exact DOB & Category!', '✨');
     }
 
     function filterBySaved() {
@@ -2764,6 +2884,14 @@
 
     function renderCardItem(j) {
       const isSaved = isJobSaved(j.id);
+      const isApplied = window.FJDEligibility ? window.FJDEligibility.getAppliedIds().includes(j.id) : false;
+      const prof = window.FJDEligibility ? window.FJDEligibility.getProfile() : null;
+      const eligRes = (prof && prof.dob && window.FJDEligibility && j.category === 'latest-jobs' && !isJobClosed(j))
+        ? window.FJDEligibility.evaluateJob(j, prof)
+        : null;
+      const eligPill = eligRes && eligRes.checked
+        ? `<span class="status-badge-pill" style="background:${eligRes.eligible ? '#dcfce7' : '#fef3c7'};color:${eligRes.eligible ? '#166534' : '#92400e'};margin-left:4px;">${eligRes.eligible ? '✅ Eligible' : '⚠️ Check Age/Qual'}</span>`
+        : '';
       const isClosed = isJobClosed(j);
       const stInfo = getJobLifecycleStatus(j);
       const daysLeft = !isClosed && j.category === 'latest-jobs' ? getDaysRemaining(j.lastDate) : null;
@@ -2777,7 +2905,7 @@
         <div class="job-modern-card ${isClosed ? 'is-closed' : ''}">
           <div class="card-top-meta">
             <span class="card-org-tag">${escapeHtml(j.org)}</span>
-            <span class="status-badge-pill ${stInfo.cls}">${stInfo.label}</span>
+            <div><span class="status-badge-pill ${stInfo.cls}">${stInfo.label}</span>${eligPill}</div>
           </div>
           <div>
             <h3 class="card-job-title">
@@ -2800,6 +2928,9 @@
             </a>
             <button type="button" class="btn-card-icon btn-card-bookmark ${isSaved ? 'saved' : ''}" onclick="toggleSaveJob('${j.id}')" title="${isSaved ? 'Remove from Saved' : 'Save Job'}">
               ${isSaved ? '⭐' : '☆'}
+            </button>
+            <button type="button" class="btn-card-icon ${isApplied ? 'saved' : ''}" onclick="toggleApplyJob('${j.id}')" title="${isApplied ? 'Marked Applied' : 'Mark as Applied'}" style="${isApplied ? 'background:#dcfce7;border-color:#16a34a;color:#166534;' : ''}">
+              ${isApplied ? '✅' : '☑️'}
             </button>
           </div>
         </div>
@@ -3055,9 +3186,15 @@
 
       renderSearchLifecycleBar(baseMatches, rawQuery, cat);
 
-      // Step 2: Filter by active lifecycle/category
+      // Step 2: Filter by active lifecycle/category + optional Personal Eligibility Match
+      const activeProfile = (eligibleOnlyMode && window.FJDEligibility) ? window.FJDEligibility.getProfile() : null;
       let filtered = baseMatches.filter(j => {
         const closed = isJobClosed(j);
+        if (eligibleOnlyMode && activeProfile && activeProfile.dob) {
+          if (closed || j.category !== 'latest-jobs') return false;
+          const ev = window.FJDEligibility.evaluateJob(j, activeProfile);
+          if (!ev.eligible) return false;
+        }
         if (cat === 'closed') return closed;
         if (cat === 'closing-soon') {
           const dLeft = getDaysRemaining(j.lastDate);
@@ -3136,6 +3273,8 @@
       activeDistrict = 'ALL';
       activeQual = 'ALL';
       currentJobType = 'all';
+      eligibleOnlyMode = false;
+      updateEligibilityUiStatus();
       document.querySelectorAll('.nav-strip-item').forEach(l => l.classList.remove('active'));
       document.querySelector('.nav-strip-item').classList.add('active');
       document.querySelectorAll('.qual-btn').forEach(b => b.classList.remove('active'));
@@ -3464,6 +3603,15 @@
       });
     }
 
+    function loadJobsInitHelpers() {
+      initHomeEligibilityBar();
+      updateSavedBadges();
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', loadJobsInitHelpers);
+    } else {
+      setTimeout(loadJobsInitHelpers, 50);
+    }
     if (new URLSearchParams(window.location.search).has('job')) {
       loadJobs();
     } else if ('requestIdleCallback' in window) {
@@ -3481,5 +3629,6 @@
     <span id="toastIcon">⭐</span>
     <span id="toastMsg">Notification message</span>
   </div>
+  <script defer src="/assets/eligibility.js?v=1"></script>
 </body>
 </html>

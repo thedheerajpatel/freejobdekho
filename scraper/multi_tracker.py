@@ -491,23 +491,25 @@ def _build_seo_title(raw_title, raw_vac, cat):
     base = _dedupe_title_tokens(raw_title or 'Govt Job')
     low = base.lower()
     if cat == 'results':
-        if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) <= 58:
+        if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) <= 68:
             base = f"{base} – Result PDF & Cut Off"
-        elif 'download' not in low and 'link' not in low and len(base) <= 64:
+        elif 'download' not in low and 'link' not in low and len(base) <= 72:
             base = f"{base} Direct Link"
     elif cat == 'admit-card':
-        if not any(k in low for k in ('exam date', 'download', 'city slip', 'hall ticket')) and len(base) <= 55:
+        if not any(k in low for k in ('exam date', 'download', 'city slip', 'hall ticket')) and len(base) <= 66:
             base = f"{base} – Hall Ticket & Exam Date"
-        elif 'download' not in low and len(base) <= 64:
+        elif 'download' not in low and len(base) <= 72:
             base = f"{base} Download"
     elif cat == 'answer-key':
-        if not any(k in low for k in ('pdf', 'objection', 'download')) and len(base) <= 58:
+        if not any(k in low for k in ('pdf', 'objection', 'download')) and len(base) <= 68:
             base = f"{base} – Answer Key PDF & Link"
     else:
         if _has_meaningful_vac(raw_vac) and not _title_has_vac(base, raw_vac):
             base = f"{base} ({str(raw_vac).strip()})"
-        if not any(k in low for k in ('online form', 'apply online', 'recruitment', 'vacancy', 'bharti')) and len(base) <= 58:
-            base = f"{base} – Apply Online"
+        if not any(k in low for k in ('online form', 'apply online', 'recruitment', 'vacancy', 'bharti')) and len(base) <= 66:
+            base = f"{base} – Apply Online & Eligibility"
+        elif 'eligibility' not in low and len(base) <= 62:
+            base = f"{base} – Eligibility & Last Date"
     return f"{base} | FreeJobDekho.in"
 
 
@@ -1052,6 +1054,10 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
                 f"Minimum qualification required is {j.get('qualification', 'as per notification')}, age limit is {j.get('ageLimit', 'as per government norms')}, and application fee is {j.get('fee', 'as per rules')}."
             ),
             (
+                f"How to check my exact age limit and eligibility for {raw_title_str}?",
+                f"Enter your Date of Birth, reservation category (General, OBC +3 yrs, SC/ST +5 yrs, PwBD +10 yrs), and qualification in FreeJobDekho's 1-Click Eligibility Checker above for instant verification."
+            ),
+            (
                 "How to resize photo, signature, and compress PDF for online application?",
                 "Use AllToolBox.in free in-browser tools to resize passport photos (20-50KB), signatures (10-20KB), and compress PDFs with zero server uploads."
             ),
@@ -1468,6 +1474,9 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
         <span class="pill">🎓 {qual}</span>
       </div>
 
+      <!-- Purple Cow: 1-Click Personal Eligibility Checker, Live Countdown & Tracker -->
+      <div id="fjdEligibilityWidget" data-fjd-eligibility-widget data-job-id="{html.escape(slug)}" data-job-title="{title}" data-job-age="{age}" data-job-qual="{qual}" data-job-lastdate="{last_date}" data-job-cat="{html.escape(cat)}" data-job-expired="{'1' if j.get('isExpired') else '0'}"></div>
+
       <!-- High-CTR Native Solved Papers Alert -->
       <div style="margin: 16px 0; padding: 10px 14px; background: var(--surface); border: 1.5px dashed var(--border); border-radius: 8px; min-height: 50px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;">
         <div style="display: flex; align-items: center; gap: 8px;">
@@ -1594,6 +1603,7 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
     </p>
   </footer>
+  <script defer src="/assets/eligibility.js?v=1"></script>
 </body>
 </html>'''
 
@@ -1601,7 +1611,7 @@ def generate_jobs_index(jobs):
     """Write lightweight jobs-index.json for fast mobile homepage loading."""
     index_fields = (
         'id', 'title', 'org', 'category', 'jobType', 'state', 'district',
-        'vacancies', 'qualification', 'qualificationDetail',
+        'vacancies', 'qualification', 'qualificationDetail', 'ageLimit',
         'startDate', 'lastDate', 'postedAt', 'isHot', 'isExpired', 'status'
     )
     compact = [{k: j.get(k) for k in index_fields if k in j} for j in jobs]
@@ -1856,6 +1866,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
   <footer>
     <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/guides/">Exam Guides</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
   </footer>
+  <script defer src="/assets/eligibility.js?v=1"></script>
 </body>
 </html>'''
     return (
