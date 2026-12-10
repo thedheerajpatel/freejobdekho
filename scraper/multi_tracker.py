@@ -2754,6 +2754,8 @@ def classify_job_category(title, href):
 
     if any(w in tl for w in ['answer key', 'answer sheet', 'ans key', 'objection']):
         return 'answer-key'
+    if any(w in tl for w in ['result', 'score card', 'scorecard', 'merit list', 'selection list', 'cutoff', 'cut-off', 'cut off']) and not any(w in tl for w in ['call letter', 'admit card', 'hall ticket']):
+        return 'results'
     if any(w in tl for w in ['admit card', 'hall ticket', 'call letter', 'exam city', 'city details', 'city slip', 'exam date', 'exam schedule', 'exam cancelled', 'exam postponed', 'city intimation', 'physical test', 'pet/pst', 'pet exam', 'skill test', 'interview letter']) or any(w in path for w in ['admit-card', 'admitcard', 'hall-ticket']):
         return 'admit-card'
     if any(w in tl for w in ['result', 'score card', 'scorecard', 'merit list', 'selection list', 'cutoff', 'cut-off', 'cut off']):
