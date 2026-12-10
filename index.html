@@ -424,7 +424,8 @@
         display: flex;
       }
       #smartFilterSec:not(.filters-expanded) .adv-filter-field,
-      #smartFilterSec:not(.filters-expanded) .filter-status-bar {
+      #smartFilterSec:not(.filters-expanded) .filter-status-bar,
+      #smartFilterSec:not(.filters-expanded) .quick-qual-extra {
         display: none;
       }
     }
@@ -436,8 +437,7 @@
       white-space: nowrap;
       scrollbar-width: none;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-      position: sticky;
-      top: 59px;
+      position: relative;
       z-index: 990;
     }
     .nav-strip::-webkit-scrollbar { display: none; }
@@ -567,17 +567,40 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
-      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: nowrap;
+      gap: 8px;
     }
     .filter-title {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
       color: var(--primary);
       display: flex;
       align-items: center;
       gap: 8px;
+      min-width: 0;
+    }
+    .elig-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+      gap: 8px;
+      align-items: end;
+    }
+    @media (max-width: 640px) {
+      .elig-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+      }
+      #homeEligStatus {
+        display: none;
+      }
+      .filter-card-header {
+        margin-bottom: 8px;
+      }
+      #filterCountBadge {
+        font-size: 10px !important;
+        padding: 2px 7px !important;
+      }
     }
     .filter-row {
       display: grid;
@@ -1838,19 +1861,6 @@
     </div>
   </div>
 
-  <!-- TOP LEADERBOARD PROMO SLOT (CLS-SAFE) -->
-  <div class="ad-slot-leaderboard-wrap">
-    <div class="ad-slot-leaderboard" id="adSlotTop">
-      <span class="ad-label">Recommended Study Material</span>
-      <div class="ad-content-box">
-        <a href="https://www.amazon.in/s?k=govt+exam+books+solved+papers&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;">
-          <span style="font-size: 18px;">📚</span>
-          <span class="ad-placeholder-text">All-India Govt Exams: Best Solved Papers &amp; Previous Year Practice Books ↗</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
   <main class="main-wrap">
 
     <!-- SMART 3-TIER HIERARCHICAL FILTER -->
@@ -1976,7 +1986,7 @@
       </div>
 
       <!-- Quick 1-Tap Qualification Buttons -->
-      <div class="quick-qual-strip">
+      <div class="quick-qual-strip quick-qual-extra">
         <span style="font-size: 11.5px; font-weight: 800; color: var(--text-muted);">Quick Qualification:</span>
         <button class="qual-btn" onclick="setQuickQual('10th Pass')">10th Pass</button>
         <button class="qual-btn" onclick="setQuickQual('12th Pass')">12th Pass</button>
@@ -1987,19 +1997,19 @@
       </div>
 
       <!-- PURPLE COW: 1-CLICK PERSONAL ELIGIBILITY MATCHER (DOB + CATEGORY + QUAL) -->
-      <div id="fjdHomeEligBar" style="margin-top: 12px; padding: 12px 14px; border-radius: var(--radius-md); background: linear-gradient(135deg, rgba(30,64,175,0.06), rgba(124,58,237,0.07)); border: 1.5px solid rgba(30,64,175,0.22);">
-        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 8px;">
-          <span style="font-size: 13px; font-weight: 800; color: var(--text);">🎯 1-Click My Eligibility Matcher <span style="font-size: 11px; font-weight: 700; color: #7c3aed;">(India's First)</span></span>
-          <span id="homeEligStatus" style="font-size: 11.5px; font-weight: 700; color: var(--text-muted);">Enter DOB &amp; Category once to match 1,600+ Govt Jobs</span>
+      <div id="fjdHomeEligBar" style="margin-top: 10px; padding: 10px 12px; border-radius: var(--radius-md); background: linear-gradient(135deg, rgba(30,64,175,0.06), rgba(124,58,237,0.07)); border: 1.5px solid rgba(30,64,175,0.22);">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 6px;">
+          <span style="font-size: 12.5px; font-weight: 800; color: var(--text);">🎯 1-Click My Eligibility Matcher <span style="font-size: 10.5px; font-weight: 700; color: #7c3aed;">(India's First)</span></span>
+          <span id="homeEligStatus" style="font-size: 11.5px; font-weight: 700; color: var(--text-muted);">Enter DOB &amp; Category once to match 1,800+ Govt Jobs</span>
         </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(135px, 1fr)); gap: 8px; align-items: end;">
+        <div class="elig-grid">
           <div>
-            <label for="homeDobInput" style="display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">Date of Birth</label>
-            <input type="date" id="homeDobInput" class="field-input" style="padding: 7px 10px; font-size: 12.5px;">
+            <label for="homeDobInput" style="display: block; font-size: 10.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">Date of Birth</label>
+            <input type="date" id="homeDobInput" class="field-input" style="padding: 6px 8px; font-size: 12px;">
           </div>
           <div>
-            <label for="homeCatSelect" style="display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">Category (Relaxation)</label>
-            <select id="homeCatSelect" class="field-select" style="padding: 7px 10px; font-size: 12.5px;">
+            <label for="homeCatSelect" style="display: block; font-size: 10.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">Category (Relaxation)</label>
+            <select id="homeCatSelect" class="field-select" style="padding: 6px 8px; font-size: 12px;">
               <option value="GEN">General / EWS (+0y)</option>
               <option value="OBC">OBC-NCL (+3 yrs)</option>
               <option value="SC">SC (+5 yrs)</option>
@@ -2008,8 +2018,8 @@
             </select>
           </div>
           <div>
-            <label for="homeEligQual" style="display: block; font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">My Qualification</label>
-            <select id="homeEligQual" class="field-select" style="padding: 7px 10px; font-size: 12.5px;">
+            <label for="homeEligQual" style="display: block; font-size: 10.5px; font-weight: 700; color: var(--text-muted); margin-bottom: 2px;">My Qualification</label>
+            <select id="homeEligQual" class="field-select" style="padding: 6px 8px; font-size: 12px;">
               <option value="10th Pass">10th Pass</option>
               <option value="12th Pass">12th Pass</option>
               <option value="ITI / Diploma">ITI / Diploma</option>
@@ -2018,7 +2028,7 @@
               <option value="Post Graduate">Post Graduate</option>
             </select>
           </div>
-          <button type="button" id="btnEligibleOnly" onclick="toggleEligibilityMatch()" style="padding: 8px 12px; border: none; border-radius: 8px; background: var(--primary); color: #fff; font-size: 12.5px; font-weight: 800; cursor: pointer;">
+          <button type="button" id="btnEligibleOnly" onclick="toggleEligibilityMatch()" style="padding: 7px 10px; border: none; border-radius: 8px; background: var(--primary); color: #fff; font-size: 12px; font-weight: 800; cursor: pointer;">
             ✨ Show My Eligible Jobs
           </button>
         </div>
@@ -2033,79 +2043,12 @@
       </div>
 
       <!-- Jump to Filtered Results Button on Mobile -->
-      <div style="margin-top: 14px; text-align: center;">
-        <button class="btn-table-apply" id="btnScrollToTable" onclick="scrollToResults()" style="width: 100%; max-width: 420px; padding: 12px 20px; font-size: 14px; font-weight: 800; border-radius: var(--radius-md); box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25); cursor: pointer;">
-          👇 View Results Below (<span id="resultsCountBtn">All Jobs</span>)
+      <div class="quick-qual-extra" style="margin-top: 12px; text-align: center;">
+        <button class="btn-table-apply" id="btnScrollToTable" onclick="scrollToResults()" style="width: 100%; max-width: 420px; padding: 10px 18px; font-size: 13.5px; font-weight: 800; border-radius: var(--radius-md); box-shadow: 0 4px 14px rgba(220, 38, 38, 0.25); cursor: pointer;">
+          👇 View Matching Cards (<span id="resultsCountBtn">All Jobs</span>)
         </button>
       </div>
     </section>
-
-    <!-- STATE GOVT JOBS HUB (All 36 States & UTs) -->
-    <section class="state-hub" id="stateHubSection">
-      <div class="state-hub-head">
-        <h2>🏛️ State Govt Jobs (Click any State for District & State Jobs)</h2>
-        <button class="qual-btn" onclick="resetStateFilter()">Show All States</button>
-      </div>
-      <div class="state-buttons-grid" id="stateButtonsGrid">
-        <!-- Populated via JS -->
-      </div>
-    </section>
-
-    <!-- ALLTOOLBOX COMPACT HELPER STRIP -->
-    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
-      <div style="display: flex; align-items: center; gap: 8px; font-size: 13px;">
-        <span>🛠️</span>
-        <span style="font-weight: 600;">Form Helpers:</span>
-      </div>
-      <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 12.5px;">
-        <a href="https://alltoolbox.in/tools/sarkari-form-kit" target="_blank" rel="noopener" style="font-weight: 800; color: #4338ca; text-decoration: none;">★ 1-Click Form Kit ↗</a>
-        <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">Photo 20-50KB ↗</a>
-        <a href="https://alltoolbox.in/tools/clean-signature-background" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">Clean Signature ↗</a>
-        <a href="https://alltoolbox.in/tools/id-card-front-back-merger" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">ID Front+Back PDF ↗</a>
-        <a href="https://alltoolbox.in/tools/8th-pay-commission-salary-calculator" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">8th CPC Salary ↗</a>
-        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight: 800; color: var(--primary); text-decoration: none;">All 155+ Tools ↗</a>
-      </div>
-    </div>
-
-    <!-- EVERGREEN GOVT EXAM GUIDES STRIP -->
-    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
-      <div style="display: flex; align-items: center; gap: 8px; font-size: 13px;">
-        <span>📚</span>
-        <span style="font-weight: 700;">Exam Guides:</span>
-      </div>
-      <div style="display: flex; align-items: center; gap: 11px; flex-wrap: wrap; font-size: 12.5px;">
-        <a href="/guides/govt-exam-document-verification-checklist" style="font-weight: 700; color: var(--primary); text-decoration: none;">DV &amp; OBC/EWS Rules →</a>
-        <a href="/guides/ssc-upsc-photo-signature-size-rules" style="font-weight: 700; color: var(--primary); text-decoration: none;">Photo/Sign Size Rules →</a>
-        <a href="/guides/ssc-cgl-chsl-age-limit-calculation-rules" style="font-weight: 700; color: var(--primary); text-decoration: none;">Age Relaxation →</a>
-        <a href="/guides/army-agniveer-physical-test-height-chest-running" style="font-weight: 700; color: var(--primary); text-decoration: none;">Agniveer PFT →</a>
-        <a href="/guides/8th-pay-commission-salary-level-1-to-12-guide" style="font-weight: 700; color: var(--primary); text-decoration: none;">8th CPC Salary →</a>
-        <a href="/guides/" style="font-weight: 800; color: var(--primary); text-decoration: none;">All Guides →</a>
-      </div>
-    </div>
-
-    <!-- STUDENT & ASPIRANT FINANCE HELPER STRIP -->
-    <div style="background: linear-gradient(135deg, rgba(22, 163, 74, 0.08), rgba(30, 64, 175, 0.08)); border: 1px solid rgba(22, 163, 74, 0.28); border-radius: var(--radius-md); padding: 11px 16px; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
-      <div style="display: flex; align-items: center; gap: 8px; font-size: 13px;">
-        <span>🏦</span>
-        <span style="font-weight: 700;">Exam Fee &amp; Aspirant Finance:</span>
-        <span style="color: var(--text-muted);">₹0-Balance Digital Account, No-CIBIL FD Card &amp; RuPay UPI Cashback</span>
-      </div>
-      <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-        <a href="/finance/?profile=student&amp;need=zero-balance" style="font-size: 12px; font-weight: 800; color: #fff; background: #16a34a; padding: 6px 11px; border-radius: 9999px; text-decoration: none;">0-Balance Account</a>
-        <a href="/finance/?profile=no-cibil&amp;need=no-cibil" style="font-size: 12px; font-weight: 800; color: var(--primary); background: var(--surface); border: 1px solid var(--border); padding: 5px 11px; border-radius: 9999px; text-decoration: none;">No-CIBIL Card</a>
-        <a href="/finance/" style="font-size: 12.5px; font-weight: 800; color: var(--primary); text-decoration: none;">Open Finder →</a>
-      </div>
-    </div>
-
-    <!-- POPULAR GOVT JOB HUBS (Crawlable Static Category / State Portals) -->
-    <nav aria-label="Popular Govt Job Categories and States" style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px 14px; margin-bottom: 18px;">
-      <div style="font-size: 12.5px; font-weight: 800; color: var(--text); margin-bottom: 8px;">📌 Popular Govt Job Categories &amp; Portals:</div>
-      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
-        <!-- SSR:HUBS_START -->
-          <a href="/hub/latest-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Latest Govt Jobs <span style="opacity:.7;">(959)</span></a> <a href="/hub/admit-card" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Admit Cards <span style="opacity:.7;">(245)</span></a> <a href="/hub/results" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Exam Results <span style="opacity:.7;">(258)</span></a> <a href="/hub/answer-key" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Official Answer Key <span style="opacity:.7;">(78)</span></a> <a href="/hub/central-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Central Govt Jobs <span style="opacity:.7;">(471)</span></a> <a href="/hub/ssc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">SSC Jobs &amp; Exam Updates <span style="opacity:.7;">(162)</span></a> <a href="/hub/railway-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Railway RRB Jobs <span style="opacity:.7;">(70)</span></a> <a href="/hub/upsc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UPSC Recruitment &amp; Exams <span style="opacity:.7;">(28)</span></a> <a href="/hub/bank-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bank Jobs <span style="opacity:.7;">(66)</span></a> <a href="/hub/police-defence-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Police &amp; Defence Jobs <span style="opacity:.7;">(183)</span></a> <a href="/hub/teaching-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Teaching Govt Jobs <span style="opacity:.7;">(173)</span></a> <a href="/hub/10th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">10th Pass Govt Jobs <span style="opacity:.7;">(207)</span></a> <a href="/hub/12th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">12th Pass Govt Jobs <span style="opacity:.7;">(408)</span></a> <a href="/hub/iti-diploma-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">ITI &amp; Diploma Govt Jobs <span style="opacity:.7;">(236)</span></a> <a href="/hub/graduate-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Graduate Govt Jobs <span style="opacity:.7;">(900)</span></a> <a href="/hub/medical-nursing-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Medical &amp; Nursing Govt Jobs <span style="opacity:.7;">(131)</span></a> <a href="/hub/engineering-je-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Engineering &amp; JE Govt Jobs <span style="opacity:.7;">(186)</span></a> <a href="/hub/apprentice-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Apprentice Govt Jobs <span style="opacity:.7;">(46)</span></a> <a href="/hub/psu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">PSU &amp; Maharatna Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/state-psc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">State PSC &amp; Civil Services <span style="opacity:.7;">(150)</span></a> <a href="/hub/court-legal-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">High Court &amp; District Court Govt Jobs <span style="opacity:.7;">(93)</span></a> <a href="/hub/research-faculty-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">IIT, NIT &amp; University Faculty Jobs <span style="opacity:.7;">(272)</span></a> <a href="/hub/closing-soon-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Closing This Week Govt Jobs <span style="opacity:.7;">(347)</span></a> <a href="/hub/up-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UP Govt Jobs <span style="opacity:.7;">(354)</span></a> <a href="/hub/bihar-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bihar Govt Jobs <span style="opacity:.7;">(230)</span></a> <a href="/hub/odisha-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Odisha Govt Jobs <span style="opacity:.7;">(94)</span></a> <a href="/hub/rajasthan-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Rajasthan Govt Jobs <span style="opacity:.7;">(85)</span></a> <a href="/hub/mp-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">MP Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/delhi-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Delhi Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/haryana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Haryana Govt Jobs <span style="opacity:.7;">(54)</span></a> <a href="/hub/maharashtra-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Maharashtra Govt Jobs <span style="opacity:.7;">(21)</span></a> <a href="/hub/karnataka-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Karnataka Govt Jobs <span style="opacity:.7;">(25)</span></a> <a href="/hub/tamil-nadu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Tamil Nadu Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/telangana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Telangana Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/andhra-pradesh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Andhra Pradesh Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/kerala-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Kerala Govt Jobs <span style="opacity:.7;">(35)</span></a> <a href="/hub/gujarat-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Gujarat Govt Jobs <span style="opacity:.7;">(34)</span></a> <a href="/hub/west-bengal-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">West Bengal Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/jharkhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Jharkhand Govt Jobs <span style="opacity:.7;">(43)</span></a> <a href="/hub/punjab-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Punjab Govt Jobs <span style="opacity:.7;">(29)</span></a> <a href="/hub/assam-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Assam Govt Jobs <span style="opacity:.7;">(30)</span></a> <a href="/hub/chhattisgarh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Chhattisgarh Govt Jobs <span style="opacity:.7;">(10)</span></a> <a href="/hub/uttarakhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Uttarakhand Govt Jobs <span style="opacity:.7;">(9)</span></a>
-          <!-- SSR:HUBS_END -->
-      </div>
-    </nav>
 
     <!-- 3-COLUMN ULTRA-CLEAN BOARD -->
     <div class="three-col-board">
@@ -2270,6 +2213,86 @@
       </div>
     </section>
 
+    <!-- TOP LEADERBOARD PROMO SLOT (CLS-SAFE) -->
+  <div class="ad-slot-leaderboard-wrap">
+    <div class="ad-slot-leaderboard" id="adSlotTop">
+      <span class="ad-label">Recommended Study Material</span>
+      <div class="ad-content-box">
+        <a href="https://www.amazon.in/s?k=govt+exam+books+solved+papers&amp;tag=dheeraj141105-21" target="_blank" rel="noopener sponsored" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;">
+          <span style="font-size: 18px;">📚</span>
+          <span class="ad-placeholder-text">All-India Govt Exams: Best Solved Papers &amp; Previous Year Practice Books ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+    <!-- STATE GOVT JOBS HUB (All 36 States & UTs) -->
+    <section class="state-hub" id="stateHubSection">
+      <div class="state-hub-head">
+        <h2>🏛️ State Govt Jobs (Click any State for District & State Jobs)</h2>
+        <button class="qual-btn" onclick="resetStateFilter()">Show All States</button>
+      </div>
+      <div class="state-buttons-grid" id="stateButtonsGrid">
+        <!-- Populated via JS -->
+      </div>
+    </section>
+
+    <!-- ALLTOOLBOX COMPACT HELPER STRIP -->
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 13px;">
+        <span>🛠️</span>
+        <span style="font-weight: 600;">Form Helpers:</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 12.5px;">
+        <a href="https://alltoolbox.in/tools/sarkari-form-kit" target="_blank" rel="noopener" style="font-weight: 800; color: #4338ca; text-decoration: none;">★ 1-Click Form Kit ↗</a>
+        <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">Photo 20-50KB ↗</a>
+        <a href="https://alltoolbox.in/tools/clean-signature-background" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">Clean Signature ↗</a>
+        <a href="https://alltoolbox.in/tools/id-card-front-back-merger" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">ID Front+Back PDF ↗</a>
+        <a href="https://alltoolbox.in/tools/8th-pay-commission-salary-calculator" target="_blank" rel="noopener" style="font-weight: 700; color: var(--primary); text-decoration: none;">8th CPC Salary ↗</a>
+        <a href="https://alltoolbox.in/" target="_blank" rel="noopener" style="font-weight: 800; color: var(--primary); text-decoration: none;">All 155+ Tools ↗</a>
+      </div>
+    </div>
+
+    <!-- EVERGREEN GOVT EXAM GUIDES STRIP -->
+    <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 10px 16px; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 13px;">
+        <span>📚</span>
+        <span style="font-weight: 700;">Exam Guides:</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 11px; flex-wrap: wrap; font-size: 12.5px;">
+        <a href="/guides/govt-exam-document-verification-checklist" style="font-weight: 700; color: var(--primary); text-decoration: none;">DV &amp; OBC/EWS Rules →</a>
+        <a href="/guides/ssc-upsc-photo-signature-size-rules" style="font-weight: 700; color: var(--primary); text-decoration: none;">Photo/Sign Size Rules →</a>
+        <a href="/guides/ssc-cgl-chsl-age-limit-calculation-rules" style="font-weight: 700; color: var(--primary); text-decoration: none;">Age Relaxation →</a>
+        <a href="/guides/army-agniveer-physical-test-height-chest-running" style="font-weight: 700; color: var(--primary); text-decoration: none;">Agniveer PFT →</a>
+        <a href="/guides/8th-pay-commission-salary-level-1-to-12-guide" style="font-weight: 700; color: var(--primary); text-decoration: none;">8th CPC Salary →</a>
+        <a href="/guides/" style="font-weight: 800; color: var(--primary); text-decoration: none;">All Guides →</a>
+      </div>
+    </div>
+
+    <!-- STUDENT & ASPIRANT FINANCE HELPER STRIP -->
+    <div style="background: linear-gradient(135deg, rgba(22, 163, 74, 0.08), rgba(30, 64, 175, 0.08)); border: 1px solid rgba(22, 163, 74, 0.28); border-radius: var(--radius-md); padding: 11px 16px; margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;">
+      <div style="display: flex; align-items: center; gap: 8px; font-size: 13px;">
+        <span>🏦</span>
+        <span style="font-weight: 700;">Exam Fee &amp; Aspirant Finance:</span>
+        <span style="color: var(--text-muted);">₹0-Balance Digital Account, No-CIBIL FD Card &amp; RuPay UPI Cashback</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
+        <a href="/finance/?profile=student&amp;need=zero-balance" style="font-size: 12px; font-weight: 800; color: #fff; background: #16a34a; padding: 6px 11px; border-radius: 9999px; text-decoration: none;">0-Balance Account</a>
+        <a href="/finance/?profile=no-cibil&amp;need=no-cibil" style="font-size: 12px; font-weight: 800; color: var(--primary); background: var(--surface); border: 1px solid var(--border); padding: 5px 11px; border-radius: 9999px; text-decoration: none;">No-CIBIL Card</a>
+        <a href="/finance/" style="font-size: 12.5px; font-weight: 800; color: var(--primary); text-decoration: none;">Open Finder →</a>
+      </div>
+    </div>
+
+    <!-- POPULAR GOVT JOB HUBS (Crawlable Static Category / State Portals) -->
+    <nav aria-label="Popular Govt Job Categories and States" style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 12px 14px; margin-bottom: 18px;">
+      <div style="font-size: 12.5px; font-weight: 800; color: var(--text); margin-bottom: 8px;">📌 Popular Govt Job Categories &amp; Portals:</div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+        <!-- SSR:HUBS_START -->
+          <a href="/hub/latest-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Latest Govt Jobs <span style="opacity:.7;">(959)</span></a> <a href="/hub/admit-card" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Admit Cards <span style="opacity:.7;">(245)</span></a> <a href="/hub/results" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Exam Results <span style="opacity:.7;">(258)</span></a> <a href="/hub/answer-key" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Official Answer Key <span style="opacity:.7;">(78)</span></a> <a href="/hub/central-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Central Govt Jobs <span style="opacity:.7;">(471)</span></a> <a href="/hub/ssc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">SSC Jobs &amp; Exam Updates <span style="opacity:.7;">(162)</span></a> <a href="/hub/railway-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Railway RRB Jobs <span style="opacity:.7;">(70)</span></a> <a href="/hub/upsc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UPSC Recruitment &amp; Exams <span style="opacity:.7;">(28)</span></a> <a href="/hub/bank-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bank Jobs <span style="opacity:.7;">(66)</span></a> <a href="/hub/police-defence-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Police &amp; Defence Jobs <span style="opacity:.7;">(183)</span></a> <a href="/hub/teaching-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Teaching Govt Jobs <span style="opacity:.7;">(173)</span></a> <a href="/hub/10th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">10th Pass Govt Jobs <span style="opacity:.7;">(207)</span></a> <a href="/hub/12th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">12th Pass Govt Jobs <span style="opacity:.7;">(408)</span></a> <a href="/hub/iti-diploma-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">ITI &amp; Diploma Govt Jobs <span style="opacity:.7;">(236)</span></a> <a href="/hub/graduate-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Graduate Govt Jobs <span style="opacity:.7;">(900)</span></a> <a href="/hub/medical-nursing-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Medical &amp; Nursing Govt Jobs <span style="opacity:.7;">(131)</span></a> <a href="/hub/engineering-je-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Engineering &amp; JE Govt Jobs <span style="opacity:.7;">(186)</span></a> <a href="/hub/apprentice-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Apprentice Govt Jobs <span style="opacity:.7;">(46)</span></a> <a href="/hub/psu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">PSU &amp; Maharatna Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/state-psc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">State PSC &amp; Civil Services <span style="opacity:.7;">(150)</span></a> <a href="/hub/court-legal-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">High Court &amp; District Court Govt Jobs <span style="opacity:.7;">(93)</span></a> <a href="/hub/research-faculty-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">IIT, NIT &amp; University Faculty Jobs <span style="opacity:.7;">(272)</span></a> <a href="/hub/closing-soon-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Closing This Week Govt Jobs <span style="opacity:.7;">(347)</span></a> <a href="/hub/up-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UP Govt Jobs <span style="opacity:.7;">(354)</span></a> <a href="/hub/bihar-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bihar Govt Jobs <span style="opacity:.7;">(230)</span></a> <a href="/hub/odisha-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Odisha Govt Jobs <span style="opacity:.7;">(94)</span></a> <a href="/hub/rajasthan-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Rajasthan Govt Jobs <span style="opacity:.7;">(85)</span></a> <a href="/hub/mp-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">MP Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/delhi-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Delhi Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/haryana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Haryana Govt Jobs <span style="opacity:.7;">(54)</span></a> <a href="/hub/maharashtra-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Maharashtra Govt Jobs <span style="opacity:.7;">(21)</span></a> <a href="/hub/karnataka-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Karnataka Govt Jobs <span style="opacity:.7;">(25)</span></a> <a href="/hub/tamil-nadu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Tamil Nadu Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/telangana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Telangana Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/andhra-pradesh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Andhra Pradesh Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/kerala-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Kerala Govt Jobs <span style="opacity:.7;">(35)</span></a> <a href="/hub/gujarat-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Gujarat Govt Jobs <span style="opacity:.7;">(34)</span></a> <a href="/hub/west-bengal-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">West Bengal Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/jharkhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Jharkhand Govt Jobs <span style="opacity:.7;">(43)</span></a> <a href="/hub/punjab-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Punjab Govt Jobs <span style="opacity:.7;">(29)</span></a> <a href="/hub/assam-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Assam Govt Jobs <span style="opacity:.7;">(30)</span></a> <a href="/hub/chhattisgarh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Chhattisgarh Govt Jobs <span style="opacity:.7;">(10)</span></a> <a href="/hub/uttarakhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Uttarakhand Govt Jobs <span style="opacity:.7;">(9)</span></a>
+          <!-- SSR:HUBS_END -->
+      </div>
+    </nav>
+
     <!-- TELEGRAM PROMO BANNER -->
     <div class="tg-banner">
       <div class="tg-banner-text">
@@ -2289,17 +2312,13 @@
       <span>🏠</span>
       <span>Home</span>
     </a>
-    <a class="mobile-nav-item" onclick="scrollToStateHub()">
-      <span>🏛️</span>
-      <span>States</span>
+    <a class="mobile-nav-item" onclick="document.getElementById('fjdHomeEligBar')?.scrollIntoView({behavior:'smooth', block:'center'})">
+      <span>🎯</span>
+      <span>Eligible</span>
     </a>
     <a class="mobile-nav-item" onclick="filterByCat('latest-jobs')">
       <span>📢</span>
       <span>Jobs</span>
-    </a>
-    <a class="mobile-nav-item" onclick="filterBySaved()">
-      <span>⭐</span>
-      <span>Saved</span>
     </a>
     <a class="mobile-nav-item" onclick="filterByCat('admit-card')">
       <span>🎫</span>
@@ -2308,10 +2327,6 @@
     <a class="mobile-nav-item" onclick="filterByCat('results')">
       <span>🏆</span>
       <span>Result</span>
-    </a>
-    <a class="mobile-nav-item" href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">
-      <span>✈️</span>
-      <span>Telegram</span>
     </a>
   </nav>
 
@@ -2538,7 +2553,7 @@
 
     let allJobs = [];
     let fullJobsCache = null;
-    let visibleLimit = 30;
+    let visibleLimit = 18;
     let lastFilteredJobs = [];
     let activeState = 'ALL';
     let activeDistrict = 'ALL';
@@ -2681,9 +2696,13 @@
       const admit = jobs.filter(j => j.category === 'admit-card');
       const result = jobs.filter(j => j.category === 'results' || j.category === 'answer-key');
 
-      latestList.innerHTML = latest.map(j => renderColItem(j)).join('');
-      admitList.innerHTML = admit.map(j => renderColItem(j)).join('');
-      resultList.innerHTML = result.map(j => renderColItem(j)).join('');
+      const renderColMore = (total, hub, label) => total > 30
+        ? `<li class="job-item-card" style="text-align:center;background:rgba(30,64,175,0.05);"><a href="/hub/${hub}" style="display:block;font-weight:800;font-size:12.5px;color:var(--primary);text-decoration:none;">View All ${total} ${label} →</a></li>`
+        : '';
+
+      latestList.innerHTML = latest.slice(0, 30).map(renderColItem).join('') + renderColMore(latest.length, 'latest-jobs', 'Latest Jobs');
+      admitList.innerHTML = admit.slice(0, 30).map(renderColItem).join('') + renderColMore(admit.length, 'admit-card', 'Admit Cards');
+      resultList.innerHTML = result.slice(0, 30).map(renderColItem).join('') + renderColMore(result.length, 'results', 'Results & Keys');
     }
 
     function renderColItem(j) {
@@ -2730,6 +2749,9 @@
       if (btnTable) btnTable.classList.toggle('active', mode === 'table');
       if (cardsCont) cardsCont.style.display = mode === 'cards' ? 'grid' : 'none';
       if (tableCont) tableCont.style.display = mode === 'table' ? 'block' : 'none';
+      if (Array.isArray(lastFilteredJobs) && lastFilteredJobs.length > 0) {
+        renderTable(lastFilteredJobs);
+      }
     }
 
     /* BOOKMARKS / SAVED JOBS SYSTEM */
@@ -3000,8 +3022,8 @@
         }
       }
 
-      // Render Cards View with Native In-Feed Sponsored Placement
-      if (cardsCont) {
+      // Render Cards View ONLY when active (cuts DOM nodes ~50%)
+      if (cardsCont && currentViewMode === 'cards') {
         let cardsHtml = '';
         visibleJobs.forEach((j, idx) => {
           cardsHtml += renderCardItem(j);
@@ -3035,8 +3057,8 @@
         cardsCont.innerHTML = cardsHtml;
       }
 
-      // Render Table View
-      if (tbody) {
+      // Render Table View ONLY when active
+      if (tbody && currentViewMode === 'table') {
         tbody.innerHTML = visibleJobs.map(j => {
           const stInfo = getJobLifecycleStatus(j);
           const jobHref = `/job/${encodeURIComponent(j.id)}`;

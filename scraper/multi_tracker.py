@@ -1507,7 +1507,7 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <table class="details-table">
         <tr><th>Recruitment Board</th><td><strong>{org}</strong></td></tr>
         <tr><th>Total Vacancies</th><td><strong style="color: var(--primary);">{vac}</strong></td></tr>
-        <tr><th>Qualification Required</th><td>{qual} {f'({qual_detail})' if qual_detail else ''}</td></tr>
+        <tr><th>Qualification Required</th><td>{qual}{f' ({qual_detail})' if qual_detail and not qual_detail.lower().startswith(f'minimum {qual.lower()}') and qual_detail.lower() != qual.lower() else ''}</td></tr>
         <tr><th>Age Limit</th><td>{age}</td></tr>
         <tr><th>Application Start Date</th><td>{start_date}</td></tr>
         <tr><th>Application Last Date</th><td><strong style="color: var(--accent);">{last_date}</strong></td></tr>
