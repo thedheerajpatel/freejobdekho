@@ -2029,9 +2029,14 @@
               <option value="Post Graduate">Post Graduate</option>
             </select>
           </div>
-          <button type="button" id="btnEligibleOnly" onclick="toggleEligibilityMatch()" style="padding: 7px 10px; border: none; border-radius: 8px; background: var(--primary); color: #fff; font-size: 12px; font-weight: 800; cursor: pointer;">
-            ✨ Show My Eligible Jobs
-          </button>
+          <div style="display: flex; gap: 6px; align-items: stretch;">
+            <button type="button" id="btnEligibleOnly" onclick="applyEligibilityMatch()" style="flex: 1; padding: 7px 10px; border: none; border-radius: 8px; background: var(--primary); color: #fff; font-size: 12px; font-weight: 800; cursor: pointer;">
+              ✨ Match Eligible
+            </button>
+            <button type="button" id="btnClearElig" onclick="clearEligibilityMatch()" title="Clear Eligibility Filter &amp; Saved Profile" style="padding: 7px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); color: var(--text-muted); font-size: 12px; font-weight: 700; cursor: pointer;">
+              Clear
+            </button>
+          </div>
         </div>
       </div>
 
@@ -2155,7 +2160,7 @@
       <div class="table-section-head">
         <div>
           <h2 id="tableHeadingText">🟢 Current Opening Government Jobs</h2>
-          <span style="font-size: 12.5px; font-weight: 700; color: var(--text-muted);" id="jobCountText">Loading jobs...</span>
+          <span style="font-size: 12.5px; font-weight: 700; color: var(--text-muted);" id="jobCountText">Showing latest government job openings...</span>
         </div>
         <div class="view-toggle-wrap">
           <button class="view-toggle-btn active" id="btnViewCards" onclick="setViewMode('cards')">
@@ -2274,7 +2279,7 @@
       <div style="font-size: 12.5px; font-weight: 800; color: var(--text); margin-bottom: 8px;">📌 Popular Govt Job Categories &amp; Portals:</div>
       <div style="display: flex; flex-wrap: wrap; gap: 6px;">
         <!-- SSR:HUBS_START -->
-          <a href="/hub/latest-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Latest Govt Jobs <span style="opacity:.7;">(959)</span></a> <a href="/hub/admit-card" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Admit Cards <span style="opacity:.7;">(241)</span></a> <a href="/hub/results" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Exam Results <span style="opacity:.7;">(262)</span></a> <a href="/hub/answer-key" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Official Answer Key <span style="opacity:.7;">(78)</span></a> <a href="/hub/central-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Central Govt Jobs <span style="opacity:.7;">(471)</span></a> <a href="/hub/ssc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">SSC Jobs &amp; Exam Updates <span style="opacity:.7;">(162)</span></a> <a href="/hub/railway-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Railway RRB Jobs <span style="opacity:.7;">(70)</span></a> <a href="/hub/upsc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UPSC Recruitment &amp; Exams <span style="opacity:.7;">(28)</span></a> <a href="/hub/bank-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bank Jobs <span style="opacity:.7;">(66)</span></a> <a href="/hub/police-defence-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Police &amp; Defence Jobs <span style="opacity:.7;">(183)</span></a> <a href="/hub/teaching-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Teaching Govt Jobs <span style="opacity:.7;">(173)</span></a> <a href="/hub/10th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">10th Pass Govt Jobs <span style="opacity:.7;">(207)</span></a> <a href="/hub/12th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">12th Pass Govt Jobs <span style="opacity:.7;">(408)</span></a> <a href="/hub/iti-diploma-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">ITI &amp; Diploma Govt Jobs <span style="opacity:.7;">(236)</span></a> <a href="/hub/graduate-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Graduate Govt Jobs <span style="opacity:.7;">(900)</span></a> <a href="/hub/medical-nursing-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Medical &amp; Nursing Govt Jobs <span style="opacity:.7;">(131)</span></a> <a href="/hub/engineering-je-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Engineering &amp; JE Govt Jobs <span style="opacity:.7;">(186)</span></a> <a href="/hub/apprentice-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Apprentice Govt Jobs <span style="opacity:.7;">(46)</span></a> <a href="/hub/psu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">PSU &amp; Maharatna Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/state-psc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">State PSC &amp; Civil Services <span style="opacity:.7;">(150)</span></a> <a href="/hub/court-legal-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">High Court &amp; District Court Govt Jobs <span style="opacity:.7;">(93)</span></a> <a href="/hub/research-faculty-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">IIT, NIT &amp; University Faculty Jobs <span style="opacity:.7;">(272)</span></a> <a href="/hub/closing-soon-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Closing This Week Govt Jobs <span style="opacity:.7;">(347)</span></a> <a href="/hub/up-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UP Govt Jobs <span style="opacity:.7;">(354)</span></a> <a href="/hub/bihar-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bihar Govt Jobs <span style="opacity:.7;">(230)</span></a> <a href="/hub/odisha-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Odisha Govt Jobs <span style="opacity:.7;">(94)</span></a> <a href="/hub/rajasthan-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Rajasthan Govt Jobs <span style="opacity:.7;">(85)</span></a> <a href="/hub/mp-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">MP Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/delhi-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Delhi Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/haryana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Haryana Govt Jobs <span style="opacity:.7;">(54)</span></a> <a href="/hub/maharashtra-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Maharashtra Govt Jobs <span style="opacity:.7;">(21)</span></a> <a href="/hub/karnataka-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Karnataka Govt Jobs <span style="opacity:.7;">(25)</span></a> <a href="/hub/tamil-nadu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Tamil Nadu Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/telangana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Telangana Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/andhra-pradesh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Andhra Pradesh Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/kerala-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Kerala Govt Jobs <span style="opacity:.7;">(35)</span></a> <a href="/hub/gujarat-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Gujarat Govt Jobs <span style="opacity:.7;">(34)</span></a> <a href="/hub/west-bengal-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">West Bengal Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/jharkhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Jharkhand Govt Jobs <span style="opacity:.7;">(43)</span></a> <a href="/hub/punjab-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Punjab Govt Jobs <span style="opacity:.7;">(29)</span></a> <a href="/hub/assam-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Assam Govt Jobs <span style="opacity:.7;">(30)</span></a> <a href="/hub/chhattisgarh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Chhattisgarh Govt Jobs <span style="opacity:.7;">(10)</span></a> <a href="/hub/uttarakhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Uttarakhand Govt Jobs <span style="opacity:.7;">(9)</span></a>
+          <a href="/hub/latest-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Latest Govt Jobs <span style="opacity:.7;">(959)</span></a> <a href="/hub/admit-card" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Admit Cards <span style="opacity:.7;">(241)</span></a> <a href="/hub/results" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Exam Results <span style="opacity:.7;">(262)</span></a> <a href="/hub/answer-key" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Official Answer Key <span style="opacity:.7;">(78)</span></a> <a href="/hub/central-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Central Govt Jobs <span style="opacity:.7;">(471)</span></a> <a href="/hub/ssc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">SSC Jobs &amp; Exam Updates <span style="opacity:.7;">(162)</span></a> <a href="/hub/railway-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Railway RRB Jobs <span style="opacity:.7;">(70)</span></a> <a href="/hub/upsc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UPSC Recruitment &amp; Exams <span style="opacity:.7;">(28)</span></a> <a href="/hub/bank-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bank Jobs <span style="opacity:.7;">(66)</span></a> <a href="/hub/police-defence-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Police &amp; Defence Jobs <span style="opacity:.7;">(183)</span></a> <a href="/hub/teaching-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Teaching Govt Jobs <span style="opacity:.7;">(173)</span></a> <a href="/hub/10th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">10th Pass Govt Jobs <span style="opacity:.7;">(207)</span></a> <a href="/hub/12th-pass-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">12th Pass Govt Jobs <span style="opacity:.7;">(408)</span></a> <a href="/hub/iti-diploma-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">ITI &amp; Diploma Govt Jobs <span style="opacity:.7;">(236)</span></a> <a href="/hub/graduate-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Graduate Govt Jobs <span style="opacity:.7;">(900)</span></a> <a href="/hub/medical-nursing-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Medical &amp; Nursing Govt Jobs <span style="opacity:.7;">(131)</span></a> <a href="/hub/engineering-je-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Engineering &amp; JE Govt Jobs <span style="opacity:.7;">(186)</span></a> <a href="/hub/apprentice-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Apprentice Govt Jobs <span style="opacity:.7;">(46)</span></a> <a href="/hub/psu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">PSU &amp; Maharatna Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/state-psc-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">State PSC &amp; Civil Services <span style="opacity:.7;">(150)</span></a> <a href="/hub/court-legal-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">High Court &amp; District Court Govt Jobs <span style="opacity:.7;">(93)</span></a> <a href="/hub/research-faculty-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">IIT, NIT &amp; University Faculty Jobs <span style="opacity:.7;">(272)</span></a> <a href="/hub/closing-soon-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Closing This Week Govt Jobs <span style="opacity:.7;">(378)</span></a> <a href="/hub/up-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">UP Govt Jobs <span style="opacity:.7;">(354)</span></a> <a href="/hub/bihar-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Bihar Govt Jobs <span style="opacity:.7;">(230)</span></a> <a href="/hub/odisha-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Odisha Govt Jobs <span style="opacity:.7;">(94)</span></a> <a href="/hub/rajasthan-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Rajasthan Govt Jobs <span style="opacity:.7;">(85)</span></a> <a href="/hub/mp-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">MP Govt Jobs <span style="opacity:.7;">(73)</span></a> <a href="/hub/delhi-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Delhi Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/haryana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Haryana Govt Jobs <span style="opacity:.7;">(54)</span></a> <a href="/hub/maharashtra-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Maharashtra Govt Jobs <span style="opacity:.7;">(21)</span></a> <a href="/hub/karnataka-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Karnataka Govt Jobs <span style="opacity:.7;">(25)</span></a> <a href="/hub/tamil-nadu-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Tamil Nadu Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/telangana-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Telangana Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/andhra-pradesh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Andhra Pradesh Govt Jobs <span style="opacity:.7;">(26)</span></a> <a href="/hub/kerala-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Kerala Govt Jobs <span style="opacity:.7;">(35)</span></a> <a href="/hub/gujarat-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Gujarat Govt Jobs <span style="opacity:.7;">(34)</span></a> <a href="/hub/west-bengal-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">West Bengal Govt Jobs <span style="opacity:.7;">(28)</span></a> <a href="/hub/jharkhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Jharkhand Govt Jobs <span style="opacity:.7;">(43)</span></a> <a href="/hub/punjab-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Punjab Govt Jobs <span style="opacity:.7;">(29)</span></a> <a href="/hub/assam-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Assam Govt Jobs <span style="opacity:.7;">(30)</span></a> <a href="/hub/chhattisgarh-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Chhattisgarh Govt Jobs <span style="opacity:.7;">(10)</span></a> <a href="/hub/uttarakhand-govt-jobs" class="qual-btn" style="text-decoration:none;display:inline-flex;align-items:center;gap:4px;">Uttarakhand Govt Jobs <span style="opacity:.7;">(9)</span></a>
           <!-- SSR:HUBS_END -->
       </div>
     </nav>
@@ -2501,6 +2506,9 @@
     </div>
   </footer>
 
+  <!-- INLINE BOOTSTRAP DATASET (Instant 0ms Render & Eligibility Matcher Before Full JSON Download) -->
+  <script id="fjdBootJson" type="application/json"><!-- SSR:BOOT_START -->[{"id":"nihe-scientist-c-scientist-b-and-more-8-posts","title":"NIHE Scientist-C, Scientist-B and More – 8 Posts","org":"NIHE","category":"latest-jobs","jobType":"all-india","state":"All India","district":"All Districts","vacancies":"8 Posts","qualification":"10th Pass","lastDate":"31-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18-27 years"},{"id":"mbpa-vacancy-2026-48-graduate-apprentice-post","title":"MbPA Vacancy 2026 - 48 Graduate Apprentice Posts","org":"MbPA","category":"latest-jobs","jobType":"state-govt","state":"Maharashtra","district":"All Districts","vacancies":"48 Posts","qualification":"Graduate","lastDate":"18-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"Max 25 Years"},{"id":"mumbai-port-authority-vacancy-2026-96-compute","title":"Mumbai Port Authority Vacancy 2026 - 96 Computer Operator and Programming Assistant Posts","org":"Mumbai Port Authority","category":"latest-jobs","jobType":"state-govt","state":"Maharashtra","district":"Mumbai","vacancies":"96 Posts","qualification":"10th Pass","lastDate":"18-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"Max 25 Years"},{"id":"barc-vacancy-2026-scientific-officer-posts","title":"BARC Vacancy 2026 - Scientific Officer Posts","org":"BARC","category":"latest-jobs","jobType":"state-govt","state":"Maharashtra","district":"All Districts","vacancies":"Various Posts","qualification":"B.Tech / Degree","lastDate":"12-01-2027","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 26 Years"},{"id":"nitk-vacancy-2026-5-library-trainee-posts","title":"NITK Vacancy 2026 - 5 Library Trainee Posts","org":"NITK","category":"latest-jobs","jobType":"state-govt","state":"Karnataka","district":"All Districts","vacancies":"5 Posts","qualification":"Post Graduate","lastDate":"18-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"raichur-district-court-vacancy-2026-7-peon-ty","title":"Raichur District Court Vacancy 2026 - 7 Peon, Typist and More Posts","org":"Raichur District Court","category":"latest-jobs","jobType":"state-govt","state":"Karnataka","district":"All Districts","vacancies":"7 Posts","qualification":"10th Pass","lastDate":"08-01-2027","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"raichur-district-court-vacancy-2026-23-peon-t","title":"Raichur District Court Vacancy 2026 - 23 Peon, Typist and More Posts","org":"Raichur District Court","category":"latest-jobs","jobType":"state-govt","state":"Karnataka","district":"All Districts","vacancies":"23 Posts","qualification":"10th Pass","lastDate":"08-01-2027","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"department-of-employment-and-training-vacancy","title":"Department of Employment and Training Vacancy 2026 - 2255 Sports Person, Village Panchayat Secretary and More Posts","org":"Department of Employment and Training","category":"latest-jobs","jobType":"state-govt","state":"Tamil Nadu","district":"All Districts","vacancies":"2255 Posts","qualification":"10th Pass","lastDate":"30-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"dhs-coimbatore-vacancy-2026-99-multi-purpose","title":"DHS Coimbatore Vacancy 2026 - 99 Multi purpose Worker, Consultant and More Posts","org":"DHS Coimbatore","category":"latest-jobs","jobType":"state-govt","state":"Tamil Nadu","district":"All Districts","vacancies":"99 Posts","qualification":"ITI / Diploma","lastDate":"27-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"tnrd-karur-vacancy-2026-36-village-panchayat","title":"TNRD Karur Vacancy 2026 - 36 Village Panchayat Secretary Posts","org":"TNRD Karur","category":"latest-jobs","jobType":"state-govt","state":"Tamil Nadu","district":"All Districts","vacancies":"36 Posts","qualification":"10th Pass","lastDate":"18-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"aiims-bibinagar-vacancy-2026-51-professor-ass","title":"AIIMS Bibinagar Vacancy 2026 - 51 Professor, Associate Professor and More Posts","org":"AIIMS Bibinagar","category":"latest-jobs","jobType":"state-govt","state":"Telangana","district":"All Districts","vacancies":"51 Posts","qualification":"Graduate","lastDate":"08-01-2027","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"drdo-chess-vacancy-2026-25-graduate-apprentic","title":"DRDO CHESS Vacancy 2026 - 25 Graduate Apprentice, Technician Apprentice Posts","org":"DRDO CHESS","category":"latest-jobs","jobType":"state-govt","state":"Telangana","district":"All Districts","vacancies":"25 Posts","qualification":"ITI / Diploma","lastDate":"31-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"chess-vacancy-2026-25-graduate-degree-apprent","title":"CHESS Vacancy 2026 - 25 Graduate (Degree) Apprentice, Technician (Diploma) Apprentice Posts","org":"CHESS","category":"latest-jobs","jobType":"state-govt","state":"Telangana","district":"All Districts","vacancies":"25 Posts","qualification":"ITI / Diploma","lastDate":"22-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"nit-andhra-pradesh-vacancy-2026-1-assistant-p","title":"NIT Andhra Pradesh Vacancy 2026 - 1 Assistant Professor Grade-II Post","org":"NIT Andhra Pradesh","category":"latest-jobs","jobType":"state-govt","state":"Andhra Pradesh","district":"All Districts","vacancies":"1 Post","qualification":"Graduate","lastDate":"28-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"angrau-vacancy-2026-1-young-professional-i-po","title":"ANGRAU Vacancy 2026 - 1 Young Professional-I Post","org":"ANGRAU","category":"latest-jobs","jobType":"state-govt","state":"Andhra Pradesh","district":"All Districts","vacancies":"1 Post","qualification":"Graduate","lastDate":"16-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"21 to 45 years"},{"id":"bric-thsti-vacancy-2026-3-junior-resident-con","title":"BRIC-THSTI Vacancy 2026 - 3 Junior Resident, Consultant and More Posts","org":"BRIC-THSTI","category":"latest-jobs","jobType":"state-govt","state":"Haryana","district":"All Districts","vacancies":"3 Posts","qualification":"Graduate","lastDate":"21-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"haryana-human-rights-commission-vacancy-2026","title":"Haryana Human Rights Commission Vacancy 2026 - 2 Assistant Posts","org":"Haryana Human Rights Commission","category":"latest-jobs","jobType":"state-govt","state":"Haryana","district":"All Districts","vacancies":"2 Posts","qualification":"10th Pass","lastDate":"22-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"mdu-rohtak-vacancy-2026-3-senior-research-ass","title":"MDU Rohtak Vacancy 2026 - 3 Senior Research Assistant, Junior Research Assistant Posts","org":"MDU Rohtak","category":"latest-jobs","jobType":"state-govt","state":"Haryana","district":"All Districts","vacancies":"3 Posts","qualification":"Post Graduate","lastDate":"12-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"mgm-medical-college-hospital-vacancy-2026-8-s","title":"MGM Medical College Hospital Vacancy 2026 - 8 Super Specialist Doctor Posts","org":"MGM Medical College Hospital","category":"latest-jobs","jobType":"state-govt","state":"Jharkhand","district":"All Districts","vacancies":"8 Posts","qualification":"Graduate","lastDate":"16-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"deputy-commissioner-office-east-singhbhum-vac","title":"Deputy Commissioner Office, East Singhbhum Vacancy 2026 - 2 Accountant-cum-Computer Operator Posts","org":"Deputy Commissioner Office, East Singhbhum","category":"latest-jobs","jobType":"state-govt","state":"Jharkhand","district":"All Districts","vacancies":"2 Posts","qualification":"12th Pass","lastDate":"31-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 30 years"},{"id":"jharkhand-finance-department-vacancy-2026-2-p","title":"Jharkhand Finance Department Vacancy 2026 - 2 Program Director, Additional Program Director Posts","org":"Jharkhand Finance Department","category":"latest-jobs","jobType":"state-govt","state":"Jharkhand","district":"All Districts","vacancies":"2 Posts","qualification":"B.Tech / Degree","lastDate":"25-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"cupb-vacancy-2026-11-ldc-udc-and-more-posts","title":"CUPB Vacancy 2026 - 11 LDC, UDC and More Posts","org":"CUPB","category":"latest-jobs","jobType":"state-govt","state":"Punjab","district":"All Districts","vacancies":"11 Posts","qualification":"10th Pass","lastDate":"09-01-2027","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"cupb-vacancy-2026-1-junior-research-fellow-po","title":"CUPB Vacancy 2026 - 1 Junior Research Fellow Post","org":"CUPB","category":"latest-jobs","jobType":"state-govt","state":"Punjab","district":"All Districts","vacancies":"1 Post","qualification":"Post Graduate","lastDate":"16-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"iit-ropar-vacancy-2026-7-field-assistant-offi","title":"IIT Ropar Vacancy 2026 - 7 Field Assistant, Office Attendant and More Posts","org":"IIT Ropar","category":"latest-jobs","jobType":"state-govt","state":"Punjab","district":"All Districts","vacancies":"7 Posts","qualification":"10th Pass","lastDate":"28-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"samagra-shiksha-biswanath-vacancy-2026-3-peon","title":"Samagra Shiksha Biswanath Vacancy 2026 - 3 Peon cum Matron, Assistant Cook and More Posts","org":"Samagra Shiksha Biswanath","category":"latest-jobs","jobType":"state-govt","state":"Assam","district":"Agra","vacancies":"3 Posts","qualification":"10th Pass","lastDate":"19-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"pm-shri-kv-khanapara-vacancy-2026-5-tgt-pgt-a","title":"PM SHRI KV Khanapara Vacancy 2026 - 5 TGT, PGT and More Posts","org":"PM SHRI KV Khanapara","category":"latest-jobs","jobType":"state-govt","state":"Assam","district":"All Districts","vacancies":"5 Posts","qualification":"Graduate","lastDate":"16-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"iit-guwahati-vacancy-2026-1-jrf-gate-post","title":"IIT Guwahati Vacancy 2026 - 1 JRF (GATE) Post","org":"IIT Guwahati","category":"latest-jobs","jobType":"state-govt","state":"Assam","district":"All Districts","vacancies":"1 Post","qualification":"Post Graduate","lastDate":"18-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"akola-nagar-parishad-vacancy-2026-103-peon-dr","title":"Akola Nagar Parishad Vacancy 2026 - 103 Peon, Driver and More Posts","org":"Akola Nagar Parishad","category":"latest-jobs","jobType":"state-govt","state":"Maharashtra","district":"All Districts","vacancies":"103 Posts","qualification":"10th Pass","lastDate":"17-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"vvcmc-vacancy-2026-156-junior-engineer-clerk","title":"VVCMC Vacancy 2026 - 156 Junior Engineer, Clerk Typist and Other Posts","org":"VVCMC","category":"latest-jobs","jobType":"state-govt","state":"Maharashtra","district":"All Districts","vacancies":"156 Posts","qualification":"10th Pass","lastDate":"17-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 38 Years"},{"id":"gmc-akola-vacancy-2026-101-peon-watchman-and","title":"GMC Akola Vacancy 2026 - 101 Peon, Watchman and More Posts","org":"GMC Akola","category":"latest-jobs","jobType":"state-govt","state":"Maharashtra","district":"All Districts","vacancies":"101 Posts","qualification":"10th Pass","lastDate":"18-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18–38 Years"},{"id":"dfccil-vacancy-2026-2-tower-wagon-driver-post","title":"DFCCIL Vacancy 2026 - 2 Tower Wagon Driver Posts","org":"DFCCIL","category":"latest-jobs","jobType":"state-govt","state":"Uttar Pradesh","district":"All Districts","vacancies":"2 Posts","qualification":"ITI / Diploma","lastDate":"23-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"district-hospital-ballia-vacancy-2026-2-medic","title":"District Hospital Ballia Vacancy 2026 - 2 Medical Officer (ART), Medical Officer (OST) Posts","org":"District Hospital Ballia","category":"latest-jobs","jobType":"state-govt","state":"Uttar Pradesh","district":"All Districts","vacancies":"2 Posts","qualification":"Graduate","lastDate":"14-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"25 to 62 years"},{"id":"iit-kanpur-vacancy-2026-1-project-multi-skill","title":"IIT Kanpur Vacancy 2026 - 1 Project Multi Skilled Worker Post","org":"IIT Kanpur","category":"latest-jobs","jobType":"state-govt","state":"Uttar Pradesh","district":"Kanpur","vacancies":"1 Post","qualification":"10th Pass","lastDate":"15-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"civil-surgeon-purnia-vacancy-2026-2-data-mana","title":"Civil Surgeon Purnia Vacancy 2026 - 2 Data Manager-ART, Staff Nurse-ART Posts","org":"Civil Surgeon Purnia","category":"latest-jobs","jobType":"state-govt","state":"Bihar","district":"All Districts","vacancies":"2 Posts","qualification":"ITI / Diploma","lastDate":"17-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"aiims-jodhpur-vacancy-2026-1-project-coordina","title":"AIIMS Jodhpur Vacancy 2026 - 1 Project Coordinator Post","org":"AIIMS Jodhpur","category":"latest-jobs","jobType":"state-govt","state":"Rajasthan","district":"Jodhpur","vacancies":"1 Post","qualification":"Graduate","lastDate":"14-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"curaj-vacancy-2026-9-sports-coach-posts","title":"CURAJ Vacancy 2026 - 9 Sports Coach Posts","org":"CURAJ","category":"latest-jobs","jobType":"state-govt","state":"Rajasthan","district":"All Districts","vacancies":"9 Posts","qualification":"ITI / Diploma","lastDate":"31-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"rssb-ldc-jr-asst-04-2026","title":"Rajasthan RSSB LDC / Junior Assistant Typing Test Exam Schedule 2026","org":"Rajasthan","category":"admit-card","jobType":"state-govt","state":"Rajasthan","district":"Agra","vacancies":"10644 Posts","qualification":"12th Pass","lastDate":"13-02-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"bhel-artisan-various-trade-oct26","title":"BHEL Artisan Various Trade Post Admit Card 2026","org":"BHEL","category":"admit-card","jobType":"all-india","state":"All India","district":"Agra","vacancies":"660 Posts","qualification":"10th Pass","lastDate":"18-11-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"rrb-ntpc-graduate-cen-06-2026","title":"Railway RRB NTPC Graduate Level Exam Date 2026","org":"Railway","category":"admit-card","jobType":"all-india","state":"All India","district":"Agra","vacancies":"3548 Posts","qualification":"ITI / Diploma","lastDate":"08-11-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"punjab-haryana-hc-chowkidar-interview-admit-c","title":"Punjab Haryana HC Chowkidar Interview Admit Card 2026","org":"Punjab","category":"admit-card","jobType":"state-govt","state":"Haryana","district":"All Districts","vacancies":"Check Notification","qualification":"12th Pass","lastDate":"23-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official Punjab notification","ageLimit":"As per official notification"},{"id":"rssb-ldc-typing-test-admit-card-2026","title":"RSSB LDC Typing Test Admit Card 2026","org":"RSSB","category":"admit-card","jobType":"state-govt","state":"Rajasthan","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"Check Notification","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official RSSB notification","ageLimit":"As per official notification"},{"id":"ctet-admit-card-2026","title":"CTET Admit Card 2026","org":"CTET","category":"admit-card","jobType":"all-india","state":"All India","district":"All Districts","vacancies":"Check Notification","qualification":"B.Ed / D.El.Ed","lastDate":"Check Notification","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official CTET notification","ageLimit":"As per official notification"},{"id":"upsc-epfo-apfc-august26","title":"UPSC EPFO Assistant Provident Fund Commissioner APFC Exam Schedule 2026","org":"UPSC","category":"admit-card","jobType":"all-india","state":"All India","district":"Agra","vacancies":"80 Posts","qualification":"ITI / Diploma","lastDate":"14-09-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"uppsc-direct-d6-dec2025","title":"UPPSC Medical Officer and Other Post Exam City 2026","org":"UPPSC","category":"admit-card","jobType":"state-govt","state":"Uttar Pradesh","district":"Agra","vacancies":"2158 Posts","qualification":"ITI / Diploma","lastDate":"22-01-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"uppsc-various-oct24","title":"UPPSC Various Post 2024 Exam City 2026","org":"UPPSC","category":"admit-card","jobType":"state-govt","state":"Uttar Pradesh","district":"Agra","vacancies":"2026 Posts","qualification":"ITI / Diploma","lastDate":"18-11-2024","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"nta-rms-cet-2027-admissions27","title":"NTA RMS CET Admit Card 2026","org":"NTA","category":"admit-card","jobType":"all-india","state":"All India","district":"Agra","vacancies":"Various Posts","qualification":"ITI / Diploma","lastDate":"20-10-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"tnpsc-cts-hall-ticket-2026","title":"TNPSC CTS Hall Ticket 2026","org":"TNPSC","category":"admit-card","jobType":"state-govt","state":"Tamil Nadu","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"06-10-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"qualificationDetail":"As per official TNPSC notification","ageLimit":"As per official notification"},{"id":"htet-admit-card-2026-download","title":"HTET Admit Card 2026 -Soon","org":"HTET","category":"admit-card","jobType":"state-govt","state":"Haryana","district":"All Districts","vacancies":"3 Posts","qualification":"B.Ed / D.El.Ed","lastDate":"31-12-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"rajasthan-aae-03-2025","title":"RPSC AAE Assistant Agriculture Engineer Marks / Merit List 2026","org":"RPSC","category":"results","jobType":"state-govt","state":"Rajasthan","district":"Agra","vacancies":"281 Posts","qualification":"ITI / Diploma","lastDate":"26-08-2025","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"rpsc-assistant-agriculture-engineer-aae-2025","title":"RPSC Assistant Agriculture Engineer Final Answer Key and Result Marks 2026","org":"RPSC","category":"answer-key","jobType":"state-govt","state":"Rajasthan","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"26-08-2025","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"jssc-teacher-revised-result-2026","title":"JSSC Teacher Revised Result 2026","org":"JSSC","category":"results","jobType":"state-govt","state":"Jharkhand","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"Check Notification","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official JSSC notification","ageLimit":"As per official notification"},{"id":"balrampur-district-court-result-2026","title":"Balrampur District Court Result 2026","org":"District Court","category":"results","jobType":"all-india","state":"All India","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"11-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official District Court notification","ageLimit":"As per official notification"},{"id":"rssb-forester-and-jamadar-grade-ii-dv-shortli","title":"RSSB Forester and Jamadar Grade II DV Shortlist 2026","org":"RSSB","category":"results","jobType":"state-govt","state":"Rajasthan","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"14-12-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official RSSB notification","ageLimit":"As per official notification"},{"id":"jssc-social-science-teacher-revised-result-20","title":"JSSC Social Science Teacher Revised Result 2026","org":"JSSC","category":"results","jobType":"state-govt","state":"Jharkhand","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"Check Notification","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official JSSC notification","ageLimit":"As per official notification"},{"id":"rssb-reet-upper-teacher-final-result-2026","title":"RSSB REET Upper Teacher Final Result 2026","org":"RSSB","category":"results","jobType":"state-govt","state":"Rajasthan","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"06-12-2025","postedAt":"2026-12-10","isHot":true,"isExpired":false,"qualificationDetail":"As per official RSSB notification","ageLimit":"As per official notification"},{"id":"clat-2026","title":"CLAT Admission 2027 Answer Key","org":"CLAT","category":"answer-key","jobType":"all-india","state":"All India","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"31-10-2026","postedAt":"2026-12-10","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"nicl-ao-oct2026","title":"National Insurance NICL Administrative Officers AO Pre Result 2026","org":"National","category":"results","jobType":"all-india","state":"All India","district":"Agra","vacancies":"321 Posts","qualification":"ITI / Diploma","lastDate":"28-10-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"supreme-court-of-india-court-master-2026","title":"Supreme Court of India Court Master Answer Key 2026","org":"Supreme Court of India","category":"answer-key","jobType":"all-india","state":"All India","district":"All Districts","vacancies":"Check Notification","qualification":"Post Graduate","lastDate":"15-11-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"sca-senior-personal-assistant-oct26","title":"Supreme Court of India Senior Personal Assistant SPA Answer Key 2026","org":"Supreme Court of India","category":"answer-key","jobType":"all-india","state":"All India","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"10-11-2026","postedAt":"2026-12-09","isHot":true,"isExpired":false,"ageLimit":"18 to 35 Years"},{"id":"wbpsc-clerkship-result-2026-out","title":"WBPSC Clerkship Result 2026 Out","org":"WBPSC","category":"results","jobType":"state-govt","state":"West Bengal","district":"All Districts","vacancies":"Check Notification","qualification":"Graduate","lastDate":"Check Notification","postedAt":"2026-12-09","isHot":true,"isExpired":false,"qualificationDetail":"As per official WBPSC notification","ageLimit":"As per official notification"}]<!-- SSR:BOOT_END --></script>
+
   <!-- SCRIPT -->
   <script>
     const STATE_DISTRICTS_MAP = {
@@ -2539,6 +2547,8 @@
 
     let allJobs = [];
     let fullJobsCache = null;
+    let bootJobsLoadedOnly = false;
+    let fullIndexSynced = false;
     let visibleLimit = 18;
     let lastFilteredJobs = [];
     let activeState = 'ALL';
@@ -2626,27 +2636,82 @@
       distSelect.value = 'ALL';
     }
 
-    async function loadJobs() {
+    async function fetchJsonWithTimeout(url, timeoutMs = 12000) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs);
       try {
-        let res = await fetch('jobs-index.json');
-        if (!res.ok) res = await fetch('jobs-data.json');
-        if (res.ok) {
-          allJobs = await res.json();
-        }
-      } catch (e) {
-        try {
-          const fallbackRes = await fetch('jobs-data.json');
-          if (fallbackRes.ok) allJobs = await fallbackRes.json();
-        } catch (err) {
-          console.warn('Dataset load fallback');
-        }
+        return await fetch(url, { signal: controller.signal });
+      } finally {
+        clearTimeout(timer);
       }
+    }
+
+    function hydrateBootJobs() {
+      if (allJobs.length > 0) return true;
+      const bootEl = document.getElementById('fjdBootJson');
+      if (!bootEl) return false;
+      try {
+        const parsed = JSON.parse(bootEl.textContent || '[]');
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          allJobs = parsed;
+          bootJobsLoadedOnly = true;
+          renderStateHub(allJobs);
+          renderTicker(allJobs);
+          renderColumns(allJobs);
+          applyFilters();
+          return true;
+        }
+      } catch (e) { /* invalid boot json */ }
+      return false;
+    }
+
+    function applyFullJobsDataset(data) {
+      if (!Array.isArray(data) || data.length === 0) return;
+      allJobs = data;
+      bootJobsLoadedOnly = false;
+      fullIndexSynced = true;
       renderStateHub(allJobs);
       renderTicker(allJobs);
       renderColumns(allJobs);
       applyFilters();
       generateJobSchema(allJobs);
       updateSavedBadges();
+    }
+
+    async function loadJobs() {
+      const hadBoot = hydrateBootJobs();
+      let loaded = null;
+      const urls = ['jobs-index.json', 'jobs-index.json?retry=1', 'jobs-data.json'];
+      for (let i = 0; i < urls.length; i++) {
+        try {
+          const timeoutMs = urls[i].startsWith('jobs-data') ? 18000 : 12000;
+          const res = await fetchJsonWithTimeout(urls[i], timeoutMs);
+          if (res && res.ok) {
+            const parsed = await res.json();
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              loaded = parsed;
+              break;
+            }
+          }
+          if (res && res.status !== 404 && i === 0) {
+            await new Promise(r => setTimeout(r, 700));
+          }
+        } catch (err) {
+          if (i === 0) await new Promise(r => setTimeout(r, 700));
+        }
+      }
+      if (loaded) {
+        applyFullJobsDataset(loaded);
+      } else if (!hadBoot) {
+        const countEl = document.getElementById('jobCountText');
+        const cardsCont = document.getElementById('jobCardsContainer');
+        if (countEl) countEl.innerText = 'Network slow — tap Retry to load jobs';
+        if (cardsCont) {
+          cardsCont.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:32px 16px;background:var(--bg);border:1.5px dashed var(--border);border-radius:var(--radius-lg);"><p style="font-size:15px;font-weight:700;color:var(--text-muted);margin-bottom:10px;">Slow connection interrupted job sync.</p><button type="button" class="qual-btn" onclick="loadJobs()" style="background:var(--primary);color:#fff;padding:8px 18px;">Retry Loading Jobs</button></div>`;
+        }
+      } else {
+        applyFilters();
+      }
 
       // Deep link support (?job=job-id)
       const urlParams = new URLSearchParams(window.location.search);
@@ -2674,6 +2739,7 @@
     }
 
     function renderColumns(jobs) {
+      if (!Array.isArray(jobs) || jobs.length === 0) return;
       const latestList = document.getElementById('latestJobsList');
       const admitList = document.getElementById('admitCardList');
       const resultList = document.getElementById('resultList');
@@ -2805,6 +2871,33 @@
       scrollToResults();
     }
 
+    function ensureEligibilityLoaded(callback) {
+      if (window.FJDEligibility) {
+        if (callback) callback();
+        return;
+      }
+      if (window.__loadingEligScript) {
+        if (callback) window.__pendingEligCallbacks.push(callback);
+        return;
+      }
+      window.__loadingEligScript = true;
+      window.__pendingEligCallbacks = callback ? [callback] : [];
+      const s = document.createElement('script');
+      s.src = '/assets/eligibility.js?v=3';
+      s.onload = () => {
+        window.__loadingEligScript = false;
+        initHomeEligibilityBar();
+        const cbs = window.__pendingEligCallbacks || [];
+        window.__pendingEligCallbacks = [];
+        cbs.forEach(fn => { try { fn(); } catch (e) {} });
+      };
+      s.onerror = () => {
+        window.__loadingEligScript = false;
+        showToast('Network error loading Eligibility Matcher. Please retry.', '⚠️');
+      };
+      document.body.appendChild(s);
+    }
+
     function initHomeEligibilityBar() {
       if (!window.FJDEligibility) return;
       const p = window.FJDEligibility.getProfile();
@@ -2816,37 +2909,52 @@
         if (catEl && p.category) catEl.value = p.category;
         if (qEl && p.qual) qEl.value = p.qual;
       }
+      [dobEl, catEl, qEl].forEach(el => {
+        if (!el || el.dataset.eligBound) return;
+        el.dataset.eligBound = '1';
+        el.addEventListener('change', () => {
+          if (dobEl && (dobEl.value || '').trim()) {
+            applyEligibilityMatch(true);
+          }
+        });
+      });
       updateEligibilityUiStatus();
     }
 
     function updateEligibilityUiStatus() {
       const btn = document.getElementById('btnEligibleOnly');
+      const clearBtn = document.getElementById('btnClearElig');
       const status = document.getElementById('homeEligStatus');
       const p = window.FJDEligibility ? window.FJDEligibility.getProfile() : null;
+      const hasProfile = !!(p && p.dob);
       if (btn) {
         btn.style.background = eligibleOnlyMode ? '#16a34a' : 'var(--primary)';
-        btn.innerText = eligibleOnlyMode ? '✅ Showing Eligible Only (Reset)' : '✨ Show My Eligible Jobs';
+        btn.innerText = eligibleOnlyMode ? '✅ Eligible Active (Re-Match)' : '✨ Match Eligible';
+      }
+      if (clearBtn) {
+        clearBtn.style.opacity = (eligibleOnlyMode || hasProfile) ? '1' : '0.72';
+        clearBtn.style.color = (eligibleOnlyMode || hasProfile) ? '#dc2626' : 'var(--text-muted)';
+        clearBtn.style.borderColor = (eligibleOnlyMode || hasProfile) ? '#fca5a5' : 'var(--border)';
       }
       if (status) {
-        status.innerText = (p && p.dob)
+        status.innerText = hasProfile
           ? `Active Profile: ${p.category || 'GEN'} • ${p.qual || 'Graduate'} (DOB ${p.dob})`
-          : 'Enter DOB & Category once to match 1,600+ Govt Jobs';
+          : 'Enter DOB & Category once to match 1,800+ Govt Jobs';
       }
     }
 
-    function toggleEligibilityMatch() {
-      if (!window.FJDEligibility) return;
-      if (eligibleOnlyMode) {
-        eligibleOnlyMode = false;
-        updateEligibilityUiStatus();
-        applyFilters();
+    function applyEligibilityMatch(fromAutoChange = false) {
+      if (!window.FJDEligibility) {
+        ensureEligibilityLoaded(() => applyEligibilityMatch(fromAutoChange));
         return;
       }
       const dobEl = document.getElementById('homeDobInput');
       const dob = (dobEl?.value || '').trim();
       if (!dob) {
-        if (dobEl) { dobEl.style.borderColor = '#dc2626'; dobEl.focus(); }
-        showToast('Please select your Date of Birth first!', '📅');
+        if (!fromAutoChange) {
+          if (dobEl) { dobEl.style.borderColor = '#dc2626'; dobEl.focus(); }
+          showToast('Please select your Date of Birth first!', '📅');
+        }
         return;
       }
       if (dobEl) dobEl.style.borderColor = '';
@@ -2856,8 +2964,36 @@
       eligibleOnlyMode = true;
       updateEligibilityUiStatus();
       applyFilters();
-      scrollToResults();
-      showToast('🎯 Filtered vacancies matching your exact DOB & Category!', '✨');
+      if (!fromAutoChange) {
+        scrollToResults();
+        showToast('🎯 Filtered vacancies matching your exact DOB & Category!', '✨');
+      }
+    }
+
+    function toggleEligibilityMatch() {
+      if (eligibleOnlyMode) {
+        clearEligibilityMatch();
+      } else {
+        applyEligibilityMatch(false);
+      }
+    }
+
+    function clearEligibilityMatch() {
+      if (!window.FJDEligibility) {
+        ensureEligibilityLoaded(() => clearEligibilityMatch());
+        return;
+      }
+      eligibleOnlyMode = false;
+      window.FJDEligibility.clearProfile();
+      const dobEl = document.getElementById('homeDobInput');
+      const catEl = document.getElementById('homeCatSelect');
+      const qEl = document.getElementById('homeEligQual');
+      if (dobEl) { dobEl.value = ''; dobEl.style.borderColor = ''; }
+      if (catEl) catEl.value = 'GEN';
+      if (qEl) qEl.value = 'Graduate';
+      updateEligibilityUiStatus();
+      applyFilters();
+      showToast('Eligibility filter & saved profile cleared', '🧹');
     }
 
     function filterBySaved() {
@@ -2982,7 +3118,8 @@
       if (activeDistrict !== 'ALL') heading += ` (${activeDistrict})`;
       if (activeQual !== 'ALL') heading += ` for ${activeQual}`;
       headingEl.innerText = heading;
-      countEl.innerText = activeCat === 'closed' ? `Showing ${jobs.length} Closed Jobs` : `Showing ${jobs.length} Matching Alerts`;
+      const syncNote = (bootJobsLoadedOnly && !fullIndexSynced) ? ' (syncing full archive...)' : '';
+      countEl.innerText = (activeCat === 'closed' ? `Showing ${jobs.length} Closed Jobs` : `Showing ${jobs.length} Matching Alerts`) + syncNote;
 
       document.getElementById('chipState').innerText = `State: ${activeState === 'ALL' ? 'All India' : activeState}`;
       document.getElementById('chipDistrict').innerText = `District: ${activeDistrict === 'ALL' ? 'All' : activeDistrict}`;
@@ -3630,19 +3767,17 @@
     function loadJobsInitHelpers() {
       initHomeEligibilityBar();
       updateSavedBadges();
+      if (allJobs.length > 0 && window.FJDEligibility && window.FJDEligibility.getProfile()?.dob) {
+        applyFilters();
+      }
     }
+    hydrateBootJobs();
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', loadJobsInitHelpers);
     } else {
       setTimeout(loadJobsInitHelpers, 50);
     }
-    if (new URLSearchParams(window.location.search).has('job')) {
-      loadJobs();
-    } else if ('requestIdleCallback' in window) {
-      requestIdleCallback(() => loadJobs(), { timeout: 250 });
-    } else {
-      setTimeout(loadJobs, 60);
-    }
+    setTimeout(loadJobs, 0);
   </script>
 
   <!-- FLOATING BACK-TO-TOP BUTTON -->
@@ -3653,6 +3788,6 @@
     <span id="toastIcon">⭐</span>
     <span id="toastMsg">Notification message</span>
   </div>
-  <script defer src="/assets/eligibility.js?v=2"></script>
+  <script defer src="/assets/eligibility.js?v=3"></script>
 </body>
 </html>

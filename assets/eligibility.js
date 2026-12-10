@@ -102,7 +102,13 @@
 
   function calcExactAgeYears(dobStr) {
     if (!dobStr) return null;
-    var dob = new Date(dobStr + 'T00:00:00');
+    var s = String(dobStr).trim();
+    var iso = s;
+    var dmy = s.match(/^(\d{1,2})[-/](\d{1,2})[-/](\d{4})$/);
+    if (dmy) {
+      iso = dmy[3] + '-' + ('0' + dmy[2]).slice(-2) + '-' + ('0' + dmy[1]).slice(-2);
+    }
+    var dob = new Date(iso + 'T00:00:00');
     if (isNaN(dob.getTime())) return null;
     var now = new Date();
     var years = (now - dob) / (365.2425 * 86400000);
@@ -207,6 +213,7 @@
       title: el.getAttribute('data-job-title') || 'Govt Job',
       ageLimit: el.getAttribute('data-job-age') || '18 to 35 Years',
       qualification: el.getAttribute('data-job-qual') || 'Graduate',
+      qualificationDetail: el.getAttribute('data-job-qualdetail') || '',
       lastDate: el.getAttribute('data-job-lastdate') || '',
       category: el.getAttribute('data-job-cat') || 'latest-jobs',
       isExpired: el.getAttribute('data-job-expired') === '1'
@@ -268,7 +275,10 @@
                 return '<option value="' + q + '"' + ((profile.qual || 'Graduate') === q ? ' selected' : '') + '>' + q + '</option>';
               }).join('') +
             '</select></div>' +
-            '<button type="button" id="fjdStaticCheckBtn" style="padding:8px 12px;border:none;border-radius:7px;background:#1e40af;color:#fff;font-size:12.5px;font-weight:800;cursor:pointer;">Check Eligibility</button>' +
+            '<div style="display:flex;gap:6px;align-items:stretch;">' +
+              '<button type="button" id="fjdStaticCheckBtn" style="flex:1;padding:8px 10px;border:none;border-radius:7px;background:#1e40af;color:#fff;font-size:12.5px;font-weight:800;cursor:pointer;">Check Eligibility</button>' +
+              '<button type="button" id="fjdStaticClearBtn" title="Clear Eligibility Filter" style="padding:8px 10px;border:1px solid var(--border);border-radius:7px;background:var(--surface);color:var(--text-muted);font-size:12px;font-weight:700;cursor:pointer;">Clear</button>' +
+            '</div>' +
           '</div>' +
           resultBanner +
           '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center;">' +
@@ -278,23 +288,39 @@
           '</div>' +
         '</div>';
 
+      function saveAndRenderStatic(requireDob) {
+        var dobEl = document.getElementById('fjdStaticDob');
+        var dob = ((dobEl || {}).value || '').trim();
+        if (!dob) {
+          if (requireDob && dobEl) {
+            dobEl.style.borderColor = '#dc2626';
+            dobEl.focus();
+          }
+          return;
+        }
+        if (dobEl) dobEl.style.borderColor = '';
+        saveProfile({
+          dob: dob,
+          category: (document.getElementById('fjdStaticCat') || {}).value || 'GEN',
+          qual: (document.getElementById('fjdStaticQual') || {}).value || 'Graduate'
+        });
+        render();
+      }
+
       var checkBtn = document.getElementById('fjdStaticCheckBtn');
       if (checkBtn) {
-        checkBtn.onclick = function () {
-          var dobEl = document.getElementById('fjdStaticDob');
-          var dob = (dobEl || {}).value || '';
-          if (!dob) {
-            if (dobEl) {
-              dobEl.style.borderColor = '#dc2626';
-              dobEl.focus();
-            }
-            return;
-          }
-          saveProfile({
-            dob: dob,
-            category: (document.getElementById('fjdStaticCat') || {}).value || 'GEN',
-            qual: (document.getElementById('fjdStaticQual') || {}).value || 'Graduate'
-          });
+        checkBtn.onclick = function () { saveAndRenderStatic(true); };
+      }
+      var dobInput = document.getElementById('fjdStaticDob');
+      var catSel = document.getElementById('fjdStaticCat');
+      var qualSel = document.getElementById('fjdStaticQual');
+      [dobInput, catSel, qualSel].forEach(function (inp) {
+        if (inp) inp.onchange = function () { saveAndRenderStatic(false); };
+      });
+      var clearBtn = document.getElementById('fjdStaticClearBtn');
+      if (clearBtn) {
+        clearBtn.onclick = function () {
+          clearProfile();
           render();
         };
       }

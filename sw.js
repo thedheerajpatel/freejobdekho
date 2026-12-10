@@ -1,12 +1,12 @@
 // FreeJobDekho PWA Service Worker - Fast & Offline Resilient
-const CACHE_NAME = 'fjd-cache-v5';
+const CACHE_NAME = 'fjd-cache-v6';
 const PRECACHE_ASSETS = [
   '/',
   '/manifest.json',
   '/favicon.ico',
   '/favicon-192.png',
   '/assets/logo-badge-opt.png',
-  '/assets/eligibility.js?v=2'
+  '/assets/eligibility.js?v=3'
 ];
 
 self.addEventListener('install', (event) => {

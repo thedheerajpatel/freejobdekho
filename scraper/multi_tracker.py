@@ -1603,28 +1603,33 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
     </p>
   </footer>
-  <script defer src="/assets/eligibility.js?v=2"></script>
+  <script defer src="/assets/eligibility.js?v=3"></script>
 </body>
 </html>'''
 
+_COMPACT_INDEX_FIELDS = (
+    'id', 'title', 'org', 'category', 'jobType', 'state', 'district',
+    'vacancies', 'qualification', 'lastDate', 'postedAt', 'isHot', 'isExpired'
+)
+
+
+def _compact_job_record(j):
+    """Build ultra-lightweight dict for jobs-index.json and inline index.html boot JSON."""
+    row = {k: j.get(k) for k in _COMPACT_INDEX_FIELDS if k in j}
+    qd = str(j.get('qualificationDetail') or '').strip()
+    q = str(j.get('qualification') or '').strip()
+    if qd and not qd.lower().startswith(f'minimum {q.lower()}') and qd.lower() != q.lower():
+        row['qualificationDetail'] = qd
+    age_raw = str(j.get('ageLimit') or '').strip()
+    age_clean = re.sub(r'\s*\((?:as per rules|relaxation as per rules)\)\s*$', '', age_raw, flags=re.IGNORECASE).strip()
+    if age_clean:
+        row['ageLimit'] = age_clean
+    return row
+
+
 def generate_jobs_index(jobs):
     """Write ultra-lightweight jobs-index.json for fast mobile homepage loading."""
-    index_fields = (
-        'id', 'title', 'org', 'category', 'jobType', 'state', 'district',
-        'vacancies', 'qualification', 'lastDate', 'postedAt', 'isHot', 'isExpired'
-    )
-    compact = []
-    for j in jobs:
-        row = {k: j.get(k) for k in index_fields if k in j}
-        qd = str(j.get('qualificationDetail') or '').strip()
-        q = str(j.get('qualification') or '').strip()
-        if qd and not qd.lower().startswith(f'minimum {q.lower()}') and qd.lower() != q.lower():
-            row['qualificationDetail'] = qd
-        age_raw = str(j.get('ageLimit') or '').strip()
-        age_clean = re.sub(r'\s*\((?:as per rules|relaxation as per rules)\)\s*$', '', age_raw, flags=re.IGNORECASE).strip()
-        if age_clean:
-            row['ageLimit'] = age_clean
-        compact.append(row)
+    compact = [_compact_job_record(j) for j in jobs]
     with open(JOBS_INDEX_FILE, 'w', encoding='utf-8') as f:
         json.dump(compact, f, ensure_ascii=False, separators=(',', ':'))
     print(f"[Speed] Built compact {JOBS_INDEX_FILE} ({len(compact)} records, {os.path.getsize(JOBS_INDEX_FILE) // 1024} KB)")
@@ -1879,7 +1884,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
   <footer>
     <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/guides/">Exam Guides</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
   </footer>
-  <script defer src="/assets/eligibility.js?v=2"></script>
+  <script defer src="/assets/eligibility.js?v=3"></script>
 </body>
 </html>'''
     return (
@@ -1952,9 +1957,15 @@ def inject_home_ssr(jobs, hub_specs=None):
     with open(INDEX_HTML_FILE, 'r', encoding='utf-8') as f:
         doc = f.read()
 
-    latest = [j for j in jobs if j.get('category') == 'latest-jobs' and not j.get('isExpired')][:20]
-    admit = [j for j in jobs if j.get('category') == 'admit-card'][:20]
-    result = [j for j in jobs if j.get('category') in ('results', 'answer-key')][:20]
+    all_latest = [j for j in jobs if j.get('category') == 'latest-jobs' and not j.get('isExpired')]
+    all_admit = [j for j in jobs if j.get('category') == 'admit-card']
+    all_result = [j for j in jobs if j.get('category') in ('results', 'answer-key')]
+    latest = all_latest[:20]
+    admit = all_admit[:20]
+    result = all_result[:20]
+
+    boot_picks = [_compact_job_record(j) for j in (all_latest[:36] + all_admit[:12] + all_result[:12])]
+    boot_json = json.dumps(boot_picks, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
     ticker_picks = latest[:4] + admit[:3] + result[:3]
     ticker_items = []
@@ -1971,6 +1982,7 @@ def inject_home_ssr(jobs, hub_specs=None):
         'LATEST': '\n'.join(_render_ssr_li(j) for j in latest),
         'ADMIT': '\n'.join(_render_ssr_li(j) for j in admit),
         'RESULT': '\n'.join(_render_ssr_li(j) for j in result),
+        'BOOT': boot_json,
     }
     if hub_specs is not None:
         hub_links = ' '.join(
@@ -1982,7 +1994,8 @@ def inject_home_ssr(jobs, hub_specs=None):
     updated = doc
     for key, body in replacements.items():
         pattern = re.compile(rf'(<!-- SSR:{key}_START -->).*?(<!-- SSR:{key}_END -->)', re.DOTALL)
-        updated = pattern.sub(rf'\1\n          {body}\n          \2', updated, count=1)
+        pad = '' if key == 'BOOT' else '\n          '
+        updated = pattern.sub(lambda m, b=body, p=pad: f"{m.group(1)}{p}{b}{p}{m.group(2)}", updated, count=1)
 
     if updated != doc:
         with open(INDEX_HTML_FILE, 'w', encoding='utf-8') as f:
