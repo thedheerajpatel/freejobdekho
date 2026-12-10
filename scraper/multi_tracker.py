@@ -1845,6 +1845,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
       <span><strong>💡 Online Form Tools &amp; Finance:</strong> Clean Signature BG, ID Merger, Resize Photo/PDF free on AllToolBox or check 8th CPC Salary.</span>
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
         <a href="/finance/?profile=student" style="font-weight:800;color:#15803d;text-decoration:none;">🏦 0-Balance Account &amp; Cards →</a>
+        <a href="https://alltoolbox.in/tools/sarkari-form-kit" target="_blank" rel="noopener" style="font-weight:800;color:#4338ca;text-decoration:none;">★ 1-Click Form Kit ↗</a>
         <a href="https://alltoolbox.in/tools/clean-signature-background" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">Clean Signature ↗</a>
         <a href="https://alltoolbox.in/tools/id-card-front-back-merger" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">ID Merger ↗</a>
         <a href="https://alltoolbox.in/tools/8th-pay-commission-salary-calculator" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">8th CPC Salary ↗</a>
