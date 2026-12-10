@@ -317,11 +317,31 @@
     render();
   }
 
+  function mountHubCards(profile) {
+    if (!profile || !profile.dob) return;
+    var cards = document.querySelectorAll('.hub-card[data-hub-age]');
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (c.getAttribute('data-hub-expired') === '1' || c.getAttribute('data-hub-cat') !== 'latest-jobs') continue;
+      var res = evaluateJob({
+        ageLimit: c.getAttribute('data-hub-age') || '18 to 35 Years',
+        qualification: c.getAttribute('data-hub-qual') || 'Graduate'
+      }, profile);
+      var statusEl = c.querySelector('.hub-status');
+      if (statusEl && res.checked) {
+        statusEl.textContent = res.eligible ? '✅ Eligible' : '⚠️ Check Criteria';
+        statusEl.style.background = res.eligible ? '#dcfce7' : '#fef3c7';
+        statusEl.style.color = res.eligible ? '#166534' : '#92400e';
+      }
+    }
+  }
+
   function autoMount() {
     var widgets = document.querySelectorAll('[data-fjd-eligibility-widget]');
     for (var i = 0; i < widgets.length; i++) {
       mountStaticJobWidget(widgets[i]);
     }
+    mountHubCards(getProfile());
   }
 
   global.FJDEligibility = {

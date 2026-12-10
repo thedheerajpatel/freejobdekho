@@ -1603,7 +1603,7 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
     </p>
   </footer>
-  <script defer src="/assets/eligibility.js?v=1"></script>
+  <script defer src="/assets/eligibility.js?v=2"></script>
 </body>
 </html>'''
 
@@ -1737,7 +1737,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     sub_esc = html.escape(subheading)
 
     items_html = []
-    for j in matched_jobs[:120]:
+    for j in matched_jobs[:80]:
         jid = j.get('id', '')
         if not jid:
             continue
@@ -1747,9 +1747,12 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
         js = html.escape(j.get('state', 'All India'))
         jq = html.escape(j.get('qualification', 'Check Notice'))
         jl = html.escape(j.get('lastDate', 'Check Notice'))
+        j_age = html.escape(j.get('ageLimit', '18 to 35 Years'))
+        j_cat = html.escape(j.get('category', 'latest-jobs'))
+        j_exp = '1' if j.get('isExpired') else '0'
         badge = 'Closed' if j.get('isExpired') else ('Admit Card' if j.get('category') == 'admit-card' else ('Result' if j.get('category') == 'results' else ('Answer Key' if j.get('category') == 'answer-key' else 'Active')))
         items_html.append(
-            f'<a class="hub-card" href="/job/{urllib.parse.quote(jid)}">'
+            f'<a class="hub-card" href="/job/{urllib.parse.quote(jid)}" data-hub-age="{j_age}" data-hub-qual="{jq}" data-hub-cat="{j_cat}" data-hub-expired="{j_exp}">'
             f'<div class="hub-card-top"><span class="hub-org">{jo}</span><span class="hub-status">{badge}</span></div>'
             f'<h3>{jt}</h3>'
             f'<div class="hub-meta"><span>👥 {jv}</span><span>📍 {js}</span><span>🎓 {jq}</span><span>📅 {jl}</span></div>'
@@ -1876,7 +1879,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
   <footer>
     <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/guides/">Exam Guides</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
   </footer>
-  <script defer src="/assets/eligibility.js?v=1"></script>
+  <script defer src="/assets/eligibility.js?v=2"></script>
 </body>
 </html>'''
     return (

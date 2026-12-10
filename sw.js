@@ -1,11 +1,12 @@
 // FreeJobDekho PWA Service Worker - Fast & Offline Resilient
-const CACHE_NAME = 'fjd-cache-v4';
+const CACHE_NAME = 'fjd-cache-v5';
 const PRECACHE_ASSETS = [
   '/',
   '/manifest.json',
   '/favicon.ico',
   '/favicon-192.png',
-  '/assets/logo-badge-opt.png'
+  '/assets/logo-badge-opt.png',
+  '/assets/eligibility.js?v=2'
 ];
 
 self.addEventListener('install', (event) => {
@@ -40,7 +41,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Jobs data or dynamic pages: Network first, fallback to cache
-  if (url.pathname.endsWith('jobs-data.json') || url.pathname.endsWith('jobs-index.json') || url.pathname.endsWith('.html') || url.pathname === '/' || url.pathname.startsWith('/job/') || url.pathname.startsWith('/hub/') || url.pathname.startsWith('/finance/') || !url.pathname.includes('.')) {
+  if (url.pathname.endsWith('jobs-data.json') || url.pathname.endsWith('jobs-index.json') || url.pathname.endsWith('.html') || url.pathname === '/' || url.pathname.startsWith('/job/') || url.pathname.startsWith('/hub/') || url.pathname.startsWith('/finance/') || url.pathname.startsWith('/guides/') || !url.pathname.includes('.')) {
     event.respondWith(
       fetch(event.request)
         .then((response) => {
