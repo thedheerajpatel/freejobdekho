@@ -1950,6 +1950,30 @@ def _render_ssr_li(j):
     )
 
 
+def _render_ssr_card(j):
+    """Render static HTML card for instant streaming render inside #jobCardsContainer before JS runs."""
+    jid = urllib.parse.quote(j.get('id', ''))
+    title = html.escape(j.get('title', 'Govt Job'))
+    org = html.escape(j.get('org', 'Govt Dept'))
+    vac = html.escape(j.get('vacancies', 'Various Posts'))
+    state = html.escape(j.get('state', 'All India'))
+    qual = html.escape(j.get('qualification', 'Graduate'))
+    last_d = html.escape(j.get('lastDate', 'Check Notification') or 'Check Notification')
+    hot = '<span class="tag-new">NEW</span>' if (j.get('isHot') and not j.get('isExpired')) else ''
+    return (
+        f'<div class="job-modern-card">'
+        f'<div class="card-top-meta"><span class="card-org-tag">{org}</span>'
+        f'<span class="status-badge-pill status-active">🟢 Active</span></div>'
+        f'<h3 class="card-job-title">{hot}<a href="/job/{jid}" style="color:inherit;text-decoration:none;">{title}</a></h3>'
+        f'<div class="card-pills-row"><span class="card-pill-vac">👥 {vac}</span>'
+        f'<span class="card-location-badge">📍 {state}</span>'
+        f'<span class="card-pill-qual">🎓 {qual}</span>'
+        f'<span class="card-pill-deadline">⏳ Last: {last_d}</span></div>'
+        f'<div class="card-bottom-actions"><a href="/job/{jid}" class="btn-card-apply" style="text-decoration:none;">🚀 View &amp; Apply →</a></div>'
+        f'</div>'
+    )
+
+
 def inject_home_ssr(jobs, hub_specs=None):
     """Inject static crawlable job links and hub links into index.html between SSR markers."""
     if not os.path.exists(INDEX_HTML_FILE):
@@ -1964,7 +1988,7 @@ def inject_home_ssr(jobs, hub_specs=None):
     admit = all_admit[:20]
     result = all_result[:20]
 
-    boot_picks = [_compact_job_record(j) for j in (all_latest[:36] + all_admit[:12] + all_result[:12])]
+    boot_picks = [_compact_job_record(j) for j in (all_latest[:24] + all_admit[:6] + all_result[:6])]
     boot_json = json.dumps(boot_picks, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
     ticker_picks = latest[:4] + admit[:3] + result[:3]
@@ -1982,6 +2006,7 @@ def inject_home_ssr(jobs, hub_specs=None):
         'LATEST': '\n'.join(_render_ssr_li(j) for j in latest),
         'ADMIT': '\n'.join(_render_ssr_li(j) for j in admit),
         'RESULT': '\n'.join(_render_ssr_li(j) for j in result),
+        'CARDS': '\n        '.join(_render_ssr_card(j) for j in all_latest[:12]),
         'BOOT': boot_json,
     }
     if hub_specs is not None:
