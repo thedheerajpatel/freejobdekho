@@ -34,10 +34,16 @@ on:
         description: 'Render only without publishing'
         type: boolean
         default: false
+      rss_only:
+        description: 'Only publish MP4 to reels-media release + reels-feed.xml (skip FB/IG)'
+        type: boolean
+        default: false
 
 jobs:
   generate-and-publish:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 25
     steps:
       - name: Checkout Repository
@@ -79,6 +85,7 @@ jobs:
             echo "tts=${{ inputs.tts }}" >> "$GITHUB_OUTPUT"
             echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
             echo "dry_run=${{ inputs.dry_run }}" >> "$GITHUB_OUTPUT"
+            echo "rss_only=${{ inputs.rss_only }}" >> "$GITHUB_OUTPUT"
           else
             case "${{ github.event.schedule }}" in
               "30 5 * * *")  SLOT="morning_jobs" ;;
@@ -90,10 +97,12 @@ jobs:
             echo "tts=gemini" >> "$GITHUB_OUTPUT"
             echo "date=" >> "$GITHUB_OUTPUT"
             echo "dry_run=false" >> "$GITHUB_OUTPUT"
+            echo "rss_only=false" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Generate & Publish Daily Reel(s)
         env:
+          GH_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
@@ -103,6 +112,7 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           YOUTUBE_PRIVACY: 'public'
+          YOUTUBE_MODE: 'rss_only'
         run: |
           ARGS=(--slot "${{ steps.slot.outputs.name }}" --tts "${{ steps.slot.outputs.tts }}")
           if [ -n "${{ steps.slot.outputs.date }}" ]; then
@@ -111,7 +121,26 @@ jobs:
           if [ "${{ steps.slot.outputs.dry_run }}" = "true" ]; then
             ARGS+=(--dry-run)
           fi
+          if [ "${{ steps.slot.outputs.rss_only }}" = "true" ]; then
+            ARGS+=(--rss-only)
+          fi
           python scripts/video_studio/cloud_daily_post.py "${ARGS[@]}"
+
+      - name: Publish Updated reels-feed.xml for Zapier RSS
+        if: steps.slot.outputs.dry_run != 'true'
+        run: |
+          if [ -f reels-feed.xml ]; then
+            git config user.name "FreeJobDekho Reels Bot"
+            git config user.email "bot@freejobdekho.in"
+            git add reels-feed.xml
+            if ! git diff --cached --quiet; then
+              git commit -m "🎬 [Reels RSS] Update reels-feed.xml (${{ steps.slot.outputs.name }})"
+              for i in 1 2 3; do
+                git pull --rebase origin main && git push origin main && break
+                sleep 3
+              done
+            fi
+          fi
 
       - name: Upload Rendered Reels Artifact
         if: always()

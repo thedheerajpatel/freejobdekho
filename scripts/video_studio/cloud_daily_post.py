@@ -9,12 +9,14 @@ and publishes directly via official APIs to:
 """
 import argparse
 import asyncio
+import email.utils
 import json
 import os
 import re
 import subprocess
 import sys
 import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -588,6 +590,101 @@ def verify_all_auth() -> dict:
     return out
 
 
+def publish_rss_feed_entry(
+    mp4_path: Path,
+    slot_name: str,
+    target_date: str,
+    title: str,
+    description: str,
+    tags: list,
+) -> dict:
+    """Upload MP4 to rolling GitHub Release 'reels-media' and prepend item to reels-feed.xml for Zapier RSS."""
+    repo = os.getenv("GITHUB_REPOSITORY", "thedheerajpatel/freejobdekho").strip() or "thedheerajpatel/freejobdekho"
+    tag = "reels-media"
+
+    chk = subprocess.run(["gh", "release", "view", tag, "--repo", repo], capture_output=True, text=True)
+    if chk.returncode != 0:
+        subprocess.run(
+            [
+                "gh", "release", "create", tag,
+                "--repo", repo,
+                "--title", "FreeJobDekho Daily Reels Media",
+                "--notes", "Rolling 7-day 9:16 MP4 media assets for Zapier RSS YouTube Shorts publishing.",
+            ],
+            check=True,
+        )
+
+    subprocess.run(["gh", "release", "upload", tag, str(mp4_path), "--repo", repo, "--clobber"], check=True)
+
+    # Best-effort pruning of assets older than 7 days (keep rolling storage small)
+    try:
+        meta_r = subprocess.run(
+            ["gh", "release", "view", tag, "--repo", repo, "--json", "assets"],
+            capture_output=True, text=True, check=True,
+        )
+        assets = json.loads(meta_r.stdout).get("assets", [])
+        cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+        for asset in assets:
+            created = asset.get("createdAt", "")
+            name = asset.get("name", "")
+            if created and name and name != mp4_path.name:
+                dt = datetime.fromisoformat(created.replace("Z", "+00:00"))
+                if dt < cutoff:
+                    subprocess.run(["gh", "release", "delete-asset", tag, name, "--repo", repo, "--yes"], check=False)
+    except Exception:
+        pass
+
+    mp4_url = f"https://github.com/{repo}/releases/download/{tag}/{mp4_path.name}"
+    mp4_size = str(mp4_path.stat().st_size)
+    guid_val = f"{target_date}_{slot_name}"
+    feed_path = REPO_ROOT / "reels-feed.xml"
+
+    existing_items = []
+    if feed_path.exists():
+        try:
+            old_root = ET.fromstring(feed_path.read_text(encoding="utf-8"))
+            old_ch = old_root.find("channel")
+            if old_ch is not None:
+                for it in old_ch.findall("item"):
+                    g = it.findtext("guid", "").strip()
+                    if g != guid_val:
+                        existing_items.append(it)
+        except Exception:
+            existing_items = []
+
+    rss_root = ET.Element("rss", {"version": "2.0", "xmlns:atom": "http://www.w3.org/2005/Atom"})
+    channel = ET.SubElement(rss_root, "channel")
+    ET.SubElement(channel, "title").text = "FreeJobDekho Daily Reels & Shorts Feed"
+    ET.SubElement(channel, "link").text = "https://freejobdekho.in/"
+    ET.SubElement(channel, "description").text = "Daily 9:16 Government Jobs, Admit Card, and Result video bulletins from FreeJobDekho.in"
+    ET.SubElement(channel, "language").text = "en-in"
+    ET.SubElement(
+        channel,
+        "atom:link",
+        {"href": "https://freejobdekho.in/reels-feed.xml", "rel": "self", "type": "application/rss+xml"},
+    )
+
+    new_item = ET.Element("item")
+    ET.SubElement(new_item, "title").text = title[:95]
+    ET.SubElement(new_item, "link").text = "https://freejobdekho.in/"
+    g_el = ET.SubElement(new_item, "guid", {"isPermaLink": "false"})
+    g_el.text = guid_val
+    ET.SubElement(new_item, "pubDate").text = email.utils.format_datetime(datetime.now(timezone.utc))
+    ET.SubElement(new_item, "description").text = description
+    ET.SubElement(new_item, "category").text = ", ".join(tags[:12])
+    ET.SubElement(new_item, "enclosure", {"url": mp4_url, "length": mp4_size, "type": "video/mp4"})
+
+    channel.append(new_item)
+    for old_it in existing_items[:29]:
+        channel.append(old_it)
+
+    ET.indent(rss_root, space="  ")
+    xml_bytes = ET.tostring(rss_root, encoding="utf-8", xml_declaration=True)
+    feed_path.write_bytes(xml_bytes + b"\n")
+
+    return {"ok": True, "guid": guid_val, "mp4_url": mp4_url, "feed_file": str(feed_path)}
+
+
 def publish_youtube_short(mp4_path: Path, thumb_path: Path, title: str, description: str, tags: list) -> dict:
     cid = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
     csec = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
@@ -670,7 +767,15 @@ def publish_youtube_short(mp4_path: Path, thumb_path: Path, title: str, descript
     return {"ok": True, "video_id": video_id, "privacy": used_privacy, "thumbnail_set": thumb_ok}
 
 
-def run_slot(slot_name: str, slot_cfg: dict, target_date: str, out_base: Path, prefer_tts: str, dry_run: bool) -> dict:
+def run_slot(
+    slot_name: str,
+    slot_cfg: dict,
+    target_date: str,
+    out_base: Path,
+    prefer_tts: str,
+    dry_run: bool,
+    rss_only: bool = False,
+) -> dict:
     slot_dir = out_base / f"daily_{target_date}" / slot_name
     slot_dir.mkdir(parents=True, exist_ok=True)
     mp4_path = slot_dir / f"{target_date}_{slot_name}.mp4"
@@ -692,12 +797,14 @@ def run_slot(slot_name: str, slot_cfg: dict, target_date: str, out_base: Path, p
     print(f"  Rendered {mp4_path.name} ({manifest['total_dur']:.2f}s, {mp4_path.stat().st_size} bytes)")
 
     yt_desc = build_yt_description(slot_cfg)
+    yt_mode = os.getenv("YOUTUBE_MODE", "rss_only").strip().lower()
     result = {
         "slot": slot_name,
         "duration_s": round(manifest["total_dur"], 2),
         "mp4": str(mp4_path),
         "facebook": None,
         "instagram": None,
+        "rss": None,
         "youtube": None,
     }
 
@@ -707,13 +814,19 @@ def run_slot(slot_name: str, slot_cfg: dict, target_date: str, out_base: Path, p
         print("  [AUTH CHECK]", json.dumps(auth_status))
         for k in ("facebook", "instagram", "youtube"):
             result[k] = {"ok": bool(auth_status.get(k, {}).get("ok")), "dry_run": True, **auth_status.get(k, {})}
+        result["rss"] = {"ok": True, "dry_run": True}
         return result
 
-    for name, fn in [
-        ("facebook", lambda: publish_facebook_reel(mp4_path, slot_cfg["meta_title"], slot_cfg["meta_caption"])),
-        ("instagram", lambda: publish_instagram_reel(mp4_path, slot_cfg["meta_caption"])),
-        ("youtube", lambda: publish_youtube_short(mp4_path, thumb_path, slot_cfg["yt_title"], yt_desc, slot_cfg["tags"])),
-    ]:
+    tasks = []
+    if not rss_only:
+        tasks.append(("facebook", lambda: publish_facebook_reel(mp4_path, slot_cfg["meta_title"], slot_cfg["meta_caption"])))
+        tasks.append(("instagram", lambda: publish_instagram_reel(mp4_path, slot_cfg["meta_caption"])))
+    if rss_only or yt_mode in ("rss_only", "both"):
+        tasks.append(("rss", lambda: publish_rss_feed_entry(mp4_path, slot_name, target_date, slot_cfg["yt_title"], yt_desc, slot_cfg["tags"])))
+    if (not rss_only) and yt_mode in ("direct_api", "both"):
+        tasks.append(("youtube", lambda: publish_youtube_short(mp4_path, thumb_path, slot_cfg["yt_title"], yt_desc, slot_cfg["tags"])))
+
+    for name, fn in tasks:
         try:
             r = fn()
             result[name] = r
@@ -726,6 +839,9 @@ def run_slot(slot_name: str, slot_cfg: dict, target_date: str, out_base: Path, p
             result[name] = {"ok": False, "error": str(e)}
             print(f"  [{name.upper()} ERROR] {e}")
 
+    if result["rss"] is not None and result["youtube"] is None:
+        result["youtube"] = {"ok": bool(result["rss"].get("ok")), "via": "rss_zapier", "mp4_url": result["rss"].get("mp4_url")}
+
     return result
 
 
@@ -736,6 +852,7 @@ def main():
     p.add_argument("--tts", default="gemini", choices=["gemini", "edge"])
     p.add_argument("--out-dir", default="", help="Output directory (defaults to REPO_ROOT/reels/output)")
     p.add_argument("--dry-run", action="store_true", help="Render & verify auth only, do not upload")
+    p.add_argument("--rss-only", action="store_true", help="Only publish MP4 to GitHub Release + reels-feed.xml (skip FB/IG/Direct YT)")
     p.add_argument("--check-auth", action="store_true", help="Only verify FB/IG/YouTube API credentials and exit")
     args = p.parse_args()
 
@@ -754,7 +871,7 @@ def main():
     run_names = ["morning_jobs", "afternoon_admit", "evening_results"] if args.slot == "all" else [args.slot]
     summary = []
     for sname in run_names:
-        summary.append(run_slot(sname, slots[sname], target_date, out_base, args.tts, args.dry_run))
+        summary.append(run_slot(sname, slots[sname], target_date, out_base, args.tts, args.dry_run, rss_only=args.rss_only))
 
     summary_path = os.getenv("GITHUB_STEP_SUMMARY")
     if summary_path:
@@ -762,7 +879,7 @@ def main():
             f.write(f"## FreeJobDekho Daily Social Reels ({target_date})\n\n")
             for item in summary:
                 f.write(f"### Slot: `{item['slot']}` ({item['duration_s']}s)\n")
-                for plat in ("facebook", "instagram", "youtube"):
+                for plat in ("facebook", "instagram", "rss", "youtube"):
                     f.write(f"- **{plat.title()}**: `{json.dumps(item[plat])}`\n")
                 f.write("\n")
 
