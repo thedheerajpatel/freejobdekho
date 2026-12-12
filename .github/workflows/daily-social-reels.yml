@@ -1,0 +1,120 @@
+name: FreeJobDekho Daily Social Reels (FB + IG + YouTube)
+
+on:
+  schedule:
+    # 11:00 AM IST = 05:30 UTC
+    - cron: '30 5 * * *'
+    # 02:00 PM IST = 08:30 UTC
+    - cron: '30 8 * * *'
+    # 07:30 PM IST = 14:00 UTC
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Bulletin slot to generate & publish'
+        type: choice
+        default: 'morning_jobs'
+        options:
+          - morning_jobs
+          - afternoon_admit
+          - evening_results
+          - all
+      date:
+        description: 'Target date YYYY-MM-DD (blank = today IST)'
+        type: string
+        default: ''
+      tts:
+        description: 'Voice engine'
+        type: choice
+        default: 'gemini'
+        options:
+          - gemini
+          - edge
+      dry_run:
+        description: 'Render only without publishing'
+        type: boolean
+        default: false
+
+jobs:
+  generate-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Install Node Dependencies
+        working-directory: reels
+        run: pnpm install --frozen-lockfile
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install System & Python Dependencies
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          python -m pip install --upgrade pip
+          pip install numpy pillow requests edge-tts gTTS
+
+      - name: Determine Slot
+        id: slot
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "name=${{ inputs.slot }}" >> "$GITHUB_OUTPUT"
+            echo "tts=${{ inputs.tts }}" >> "$GITHUB_OUTPUT"
+            echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
+            echo "dry_run=${{ inputs.dry_run }}" >> "$GITHUB_OUTPUT"
+          else
+            case "${{ github.event.schedule }}" in
+              "30 5 * * *")  SLOT="morning_jobs" ;;
+              "30 8 * * *")  SLOT="afternoon_admit" ;;
+              "0 14 * * *")  SLOT="evening_results" ;;
+              *)             SLOT="morning_jobs" ;;
+            esac
+            echo "name=$SLOT" >> "$GITHUB_OUTPUT"
+            echo "tts=gemini" >> "$GITHUB_OUTPUT"
+            echo "date=" >> "$GITHUB_OUTPUT"
+            echo "dry_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Generate & Publish Daily Reel(s)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+          META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PRIVACY: 'public'
+        run: |
+          ARGS=(--slot "${{ steps.slot.outputs.name }}" --tts "${{ steps.slot.outputs.tts }}")
+          if [ -n "${{ steps.slot.outputs.date }}" ]; then
+            ARGS+=(--date "${{ steps.slot.outputs.date }}")
+          fi
+          if [ "${{ steps.slot.outputs.dry_run }}" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+          python scripts/video_studio/cloud_daily_post.py "${ARGS[@]}"
+
+      - name: Upload Rendered Reels Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-reels-${{ steps.slot.outputs.name }}-${{ github.run_id }}
+          path: reels/output/
+          retention-days: 3
