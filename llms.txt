@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 1702 active notifications (1107 Latest Jobs, 249 Admit Cards, 268 Results, 78 Answer Keys).
+- **Live Tracking Summary**: 1709 active notifications (1114 Latest Jobs, 249 Admit Cards, 268 Results, 78 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,14 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1107 Active)
+## Latest Government Jobs (1114 Active)
+- [IIM Ahmedabad Vacancy 2026 - 2 Vice President/Advisor (Research) Posts](https://freejobdekho.in/job/iim-ahmedabad-vacancy-2026-2-vice-presidentad): Org: IIM Ahmedabad | Region: Gujarat | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 22-12-2026
+- [IIM Ahmedabad Vacancy 2026 - 1 Manager Post](https://freejobdekho.in/job/iim-ahmedabad-vacancy-2026-1-manager-post): Org: IIM Ahmedabad | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
+- [GNLU Vacancy 2026 - 1 Deputy Registrar Post](https://freejobdekho.in/job/gnlu-vacancy-2026-1-deputy-registrar-post): Org: GNLU | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
+- [TMC HBCH Varanasi Vacancy 2026 - 5 Specialist Senior Resident / Senior Resident / Medical Officer Posts](https://freejobdekho.in/job/tmc-hbch-varanasi-vacancy-2026-5-specialist-s): Org: TMC HBCH Varanasi | Region: Uttar Pradesh | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 15-12-2026
+- [UPMSCL Vacancy 2026 - 1 General Manager (AHL) Post](https://freejobdekho.in/job/upmscl-vacancy-2026-1-general-manager-ahl-pos): Org: UPMSCL | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-12-2026
+- [TMC HBCH Varanasi Vacancy 2026 - 2 Senior Resident / Junior Resident Posts](https://freejobdekho.in/job/tmc-hbch-varanasi-vacancy-2026-2-senior-resid): Org: TMC HBCH Varanasi | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 27-12-2026
+- [SXCJ Vacancy 2026 - 1 Student administrative work under Earn While You Learn Scheme Posts](https://freejobdekho.in/job/sxcj-vacancy-2026-1-student-administrative-wo): Org: SXCJ | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-12-2026
 - [Andhra University Vacancy 2026 - 2 Project Assistant (Mechanical CAD Design / Assembly / FEM 3D Simulation) Posts](https://freejobdekho.in/job/andhra-university-vacancy-2026-2-project-assi): Org: Andhra University | Region: Andhra Pradesh | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 12-12-2026
 - [AU Vacancy 2026 - 1 Project Assistant (Electrical / Electronics / Embedded Systems) Posts](https://freejobdekho.in/job/au-vacancy-2026-1-project-assistant-electrica): Org: AU | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 12-12-2026
 - [AU Vacancy 2026 - 1 Project Assistant (Electromagnetic Design & Power Electronics) Posts](https://freejobdekho.in/job/au-vacancy-2026-1-project-assistant-electroma): Org: AU | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 12-12-2026
@@ -54,13 +61,6 @@
 - [IISER Bhopal Vacancy 2026 - 1 Senior Project Associate Post](https://freejobdekho.in/job/iiser-bhopal-vacancy-2026-1-senior-project-as): Org: IISER Bhopal | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 18-12-2026
 - [IISER Bhopal Vacancy 2026 - 1 Project Technical Support-II (Non-Medical) Post](https://freejobdekho.in/job/iiser-bhopal-vacancy-2026-1-project-technical): Org: IISER Bhopal | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 16-12-2026
 - [District Health and Family Welfare Society Rohtak Vacancy 2026 - 6 Senior Medical Officer, Medical Officer and More Posts](https://freejobdekho.in/job/district-health-and-family-welfare-society-ro): Org: District Health and Family Welfare Society Rohtak | Region: Haryana | Vacancies: 6 Posts | Eligibility: 12th Pass | Last Date: 28-12-2026
-- [SJHIFM Vacancy 2026 - 1 Assistant Post](https://freejobdekho.in/job/sjhifm-vacancy-2026-1-assistant-post): Org: SJHIFM | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 25-12-2026
-- [THSTI Vacancy 2026 - 4 DEO, Clinical Research Associate and More Posts](https://freejobdekho.in/job/thsti-vacancy-2026-4-deo-clinical-research-as): Org: THSTI | Region: Haryana | Vacancies: 4 Posts | Eligibility: 12th Pass | Last Date: 16-12-2026
-- [DGMS Vacancy 2026 - 1 Young Professional (IT) Post](https://freejobdekho.in/job/dgms-vacancy-2026-1-young-professional-it-pos): Org: DGMS | Region: Jharkhand | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 26-12-2026
-- [IIT (ISM) Dhanbad Vacancy 2026 - 1 Project Associate- I Post](https://freejobdekho.in/job/iit-ism-dhanbad-vacancy-2026-1-project-associ): Org: IIT (ISM) Dhanbad | Region: Jharkhand | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 15-12-2026
-- [JHALSA Vacancy 2026 - Chairman, Permanent Lok Adalat Posts](https://freejobdekho.in/job/jhalsa-vacancy-2026-chairman-permanent-lok-ad): Org: JHALSA | Region: Jharkhand | Eligibility: Graduate | Last Date: 04-01-2027
-- [HBCHRC Vacancy 2026 - 1 One Year Fellow Post](https://freejobdekho.in/job/hbchrc-vacancy-2026-1-one-year-fellow-post): Org: HBCHRC | Region: Punjab | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 18-12-2026
-- [Saint Sahara College of Education Vacancy 2026 - 2 Assistant Professor Posts](https://freejobdekho.in/job/saint-sahara-college-of-education-vacancy-202): Org: Saint Sahara College of Education | Region: Punjab | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 25-12-2026
 
 ## Admit Cards & Exam City Intimation (249 Active)
 - [Indian Navy Agniveer MR SSR Stage III Call Letter 2026](https://freejobdekho.in/job/indian-navy-agniveer-mr-ssr-recruitment-2026): Org: Indian Navy | Region: All India | Eligibility: 10th Pass | Last Date: 06-04-2026
