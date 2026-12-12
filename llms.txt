@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 1801 active notifications (1202 Latest Jobs, 253 Admit Cards, 268 Results, 78 Answer Keys).
+- **Live Tracking Summary**: 1811 active notifications (1212 Latest Jobs, 253 Admit Cards, 268 Results, 78 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1202 Active)
+## Latest Government Jobs (1212 Active)
+- [FREMAA Vacancy 2026 - 1 Deputy Finance Officer Post](https://freejobdekho.in/job/fremaa-vacancy-2026-1-deputy-finance-officer): Org: FREMAA | Region: Assam | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 15-12-2026
+- [IOCL Vacancy 2026 - 20 Trade Apprentice, Technician Apprentice Posts](https://freejobdekho.in/job/iocl-vacancy-2026-20-trade-apprentice-technic): Org: IOCL | Region: Assam | Vacancies: 20 Posts | Eligibility: ITI / Diploma | Last Date: 31-12-2026
+- [DC Dhubri Vacancy 2026 - 1 Revenue Sheristadar Post](https://freejobdekho.in/job/dc-dhubri-vacancy-2026-1-revenue-sheristadar): Org: DC Dhubri | Region: Assam | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
+- [KBCNMU Vacancy 2026 - 1 IPR Chair Post](https://freejobdekho.in/job/kbcnmu-vacancy-2026-1-ipr-chair-post): Org: KBCNMU | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-12-2026
+- [RRAP CARI Vacancy 2026 - 1 Consultant (Store) Post](https://freejobdekho.in/job/rrap-cari-vacancy-2026-1-consultant-store-pos): Org: RRAP CARI | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 19-12-2026
+- [SBI Vacancy 2026 - 1 DGM (Incident Response) Post](https://freejobdekho.in/job/sbi-vacancy-2026-1-dgm-incident-response-post): Org: SBI | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
+- [IISc Vacancy 2026 - 7 System Engineer - I, System Engineer - II Posts](https://freejobdekho.in/job/iisc-vacancy-2026-7-system-engineer-i-system): Org: IISc | Region: Karnataka | Vacancies: 7 Posts | Eligibility: B.Tech / Degree | Last Date: 25-12-2026
+- [RRI Vacancy 2026 - 1 Science Communicator - Social Media Post](https://freejobdekho.in/job/rri-vacancy-2026-1-science-communicator-socia): Org: RRI | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 05-01-2027
+- [RCUB Vacancy 2026 - 2 Research Assistant, Assistant Typist/Clerk and More Posts](https://freejobdekho.in/job/rcub-vacancy-2026-2-research-assistant-assist): Org: RCUB | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 12-12-2026
 - [IIIT Bhopal Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/iiit-bhopal-vacancy-2026-1-junior-research-fe): Org: IIIT Bhopal | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 20-01-2027
 - [DRDO DRDE Vacancy 2026 - 5 Junior Research Fellow Posts](https://freejobdekho.in/job/drdo-drde-vacancy-2026-5-junior-research-fell): Org: DRDO DRDE | Region: Madhya Pradesh | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 06-01-2027
 - [IIT Indore Vacancy 2026 - 2 Junior Research Fellow Posts](https://freejobdekho.in/job/iit-indore-vacancy-2026-2-junior-research-fel): Org: IIT Indore | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 14-12-2026
@@ -52,15 +61,6 @@
 - [Ordnance Factory Khamaria Tenure Based DBW Recruitment 2026](https://freejobdekho.in/job/ordnance-factory-khamaria-tenure-based-dbw-2026): Org: Ordnance | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 01-01-2027
 - [Assam Rifle Rally Online Form 2026 for 354 Post](https://freejobdekho.in/job/assam-rifle-rally-2026): Org: Assam | Region: Assam | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-12-2026
 - [Invest UP General Manager Online Form 2026](https://freejobdekho.in/job/invest-up-general-manager-nov-2026): Org: Invest | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-12-2026
-- [UP CM Kamal Yojana Online Form 2026](https://freejobdekho.in/job/up-cm-kamal-yojana-2026): Org: UP | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-12-2026
-- [Exim Bank Management Trainee, Manager Online Form 2026](https://freejobdekho.in/job/exim-bank-mt-manager-nov26): Org: Exim | Region: All India | Vacancies: 120 Posts | Eligibility: 12th Pass | Last Date: Extended: 20-12-2026
-- [IFFCO Management Trainee Online Form 2026](https://freejobdekho.in/job/iffco-management-trainee-dec26): Org: IFFCO | Region: All India | Eligibility: 12th Pass | Last Date: 25-12-2026
-- [Bihar BIADA Various Post Online Form 2026](https://freejobdekho.in/job/biada-various-post-dec2026): Org: Bihar | Region: Bihar | Vacancies: 92 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
-- [Indian Airforce AFCAT 01/2027 Online Form](https://freejobdekho.in/job/airforce-afcat-01-2027): Org: Indian Airforce | Region: All India | Eligibility: 12th Pass | Last Date: Extended: 18-12-2026
-- [MDNL Various Post Offline Form 2026](https://freejobdekho.in/job/mdnl-various-post-dec2026): Org: MDNL | Region: All India | Vacancies: 17 Posts | Eligibility: 12th Pass | Last Date: 08-01-2027
-- [NIPER Hyderabad Vacancy 2026 - 7 Assistant, Registrar and More Posts](https://freejobdekho.in/job/niper-hyderabad-vacancy-2026-7-assistant-regi): Org: NIPER Hyderabad | Region: Telangana | Vacancies: 7 Posts | Eligibility: 12th Pass | Last Date: 10-01-2027
-- [Suryapet Collector Office Vacancy 2026 - 17 Junior Assistant, Office Subordinate and More Posts](https://freejobdekho.in/job/suryapet-collector-office-vacancy-2026-17-jun): Org: Suryapet Collector Office | Region: Telangana | Vacancies: 17 Posts | Eligibility: 10th Pass | Last Date: 17-12-2026
-- [NITW Vacancy 2026 - 1 Visiting Consultant (Architect) Post](https://freejobdekho.in/job/nitw-vacancy-2026-1-visiting-consultant-archi): Org: NITW | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 16-12-2026
 
 ## Admit Cards & Exam City Intimation (253 Active)
 - [MPESB MP Police Constable Driver Admit Card 2027 for 1000 Post](https://freejobdekho.in/job/mpesb-mp-police-constable-driver-2026): Org: MPESB | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 29-10-2026
