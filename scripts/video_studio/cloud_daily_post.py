@@ -284,15 +284,28 @@ def synthesize_audio_resilient(plan: dict, slot_dir: Path, prefer_tts: str = "ge
     raw_full = audio_dir / "full_gemini25_raw.wav"
     if use_gemini_1call:
         prompt = (
-            "Read the following 6 short lines in a friendly, energetic 24-year-old Indian YouTube creator voice "
+            "Read EVERY SINGLE WORD of all 6 parts below completely from Part 1 to Part 6 (do NOT skip, shorten, or stop early). "
+            "Use a friendly, energetic 24-year-old Indian YouTube creator voice "
             "(natural conversational Hinglish, crisp pronunciation of English words like FreeJobDekho dot in, Admit Card, "
-            "Official Link, Telegram). IMPORTANT: Leave a clear 1.5-second silent pause between each line, "
+            "Official Link, Telegram). Leave a clear 1.2-second silent pause between each part, "
             "and do NOT speak the labels [PART 1], [PART 2], etc.\n\n"
             + "\n\n".join(f"[PART {i+1}]\n{s}" for i, s in enumerate(segs))
         )
-        res = subprocess.run(["node", str(TTS25_MJS), str(raw_full), prompt, "Puck"], capture_output=True, text=True)
-        if res.returncode != 0 or not raw_full.exists():
-            print(f"  [TTS Fallback] Gemini 2.5 TTS unavailable ({(res.stderr or res.stdout).strip()[:140]}), using edge-tts.")
+        ok_len = False
+        for attempt in range(2):
+            if raw_full.exists():
+                raw_full.unlink()
+            res = subprocess.run(["node", str(TTS25_MJS), str(raw_full), prompt, "Puck"], capture_output=True, text=True)
+            if res.returncode == 0 and raw_full.exists():
+                dur_chk = probe_duration(raw_full)
+                print(f"  [Gemini 2.5 TTS attempt {attempt+1}] raw_dur={dur_chk:.2f}s")
+                if dur_chk >= 24.0:
+                    ok_len = True
+                    break
+            else:
+                print(f"  [TTS Warn attempt {attempt+1}] {(res.stderr or res.stdout).strip()[:140]}")
+        if not ok_len:
+            print("  [TTS Fallback] Gemini 2.5 TTS short/unavailable; switching to edge-tts/gTTS fallback.")
             use_gemini_1call = False
 
     beats = []
@@ -320,6 +333,13 @@ def synthesize_audio_resilient(plan: dict, slot_dir: Path, prefer_tts: str = "ge
             clean_wav = audio_dir / f"{key}.wav"
             trim_to_wav(raw_full, clean_wav, bounds[i], bounds[i + 1])
             dur = probe_duration(clean_wav)
+            if dur < 1.5:
+                print(f"  [Beat Guard] {key} too short ({dur:.2f}s), re-synthesizing beat with fallback.")
+                fb_mp3 = audio_dir / f"{key}_fb.mp3"
+                from gtts import gTTS
+                gTTS(text=segs[i], lang="hi", tld="co.in", slow=False).save(str(fb_mp3))
+                trim_to_wav(fb_mp3, clean_wav)
+                dur = probe_duration(clean_wav)
             scene_dur = round(dur + gap, 3)
             raw_caps = plan[key].get("captions") or [plan[key]["tts"]]
             n_caps = len(raw_caps)
