@@ -514,12 +514,13 @@ def publish_instagram_reel(mp4_path: Path, caption: str) -> dict:
     return {"ok": True, "creation_id": creation_id, "media_id": pub_r.json().get("id")}
 
 
-def publish_youtube_short(mp4_path: Path, thumb_path: Path, title: str, description: str, tags: list) -> dict:
+def _refresh_youtube_access_token() -> str:
+    """Exchange YOUTUBE_REFRESH_TOKEN for a short-lived Google OAuth access token."""
     cid = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
     csec = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
     rtok = os.getenv("YOUTUBE_REFRESH_TOKEN", "").strip()
     if not cid or not csec or not rtok:
-        return {"ok": False, "skipped": True, "reason": "YouTube OAuth secrets (YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN) not configured yet"}
+        raise RuntimeError("YouTube OAuth secrets (YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN) not configured yet")
 
     tok_r = requests.post(
         "https://oauth2.googleapis.com/token",
@@ -532,7 +533,69 @@ def publish_youtube_short(mp4_path: Path, thumb_path: Path, title: str, descript
         timeout=20,
     )
     tok_r.raise_for_status()
-    access_token = tok_r.json()["access_token"]
+    return tok_r.json()["access_token"]
+
+
+def verify_all_auth() -> dict:
+    """Verify read-only API connectivity and target accounts for FB, IG, and YouTube."""
+    out = {}
+
+    page_id = os.getenv("META_PAGE_ID", "").strip()
+    page_token = os.getenv("META_PAGE_TOKEN", "").strip()
+    if page_id and page_token:
+        try:
+            r = requests.get(f"{GRAPH_BASE}/{page_id}", params={"fields": "id,name", "access_token": page_token}, timeout=20)
+            r.raise_for_status()
+            out["facebook"] = {"ok": True, **r.json()}
+        except Exception as e:
+            out["facebook"] = {"ok": False, "error": str(e)[:200]}
+    else:
+        out["facebook"] = {"ok": False, "skipped": True}
+
+    ig_id = os.getenv("META_IG_USER_ID", "").strip()
+    ig_token = (os.getenv("META_USER_TOKEN") or os.getenv("META_PAGE_TOKEN") or "").strip()
+    if ig_id and ig_token:
+        try:
+            r = requests.get(f"{GRAPH_BASE}/{ig_id}", params={"fields": "id,username", "access_token": ig_token}, timeout=20)
+            r.raise_for_status()
+            out["instagram"] = {"ok": True, **r.json()}
+        except Exception as e:
+            out["instagram"] = {"ok": False, "error": str(e)[:200]}
+    else:
+        out["instagram"] = {"ok": False, "skipped": True}
+
+    try:
+        yt_tok = _refresh_youtube_access_token()
+        r = requests.get(
+            "https://www.googleapis.com/youtube/v3/channels",
+            params={"part": "snippet", "mine": "true"},
+            headers={"Authorization": f"Bearer {yt_tok}"},
+            timeout=20,
+        )
+        r.raise_for_status()
+        items = r.json().get("items") or []
+        ch = items[0] if items else {}
+        sn = ch.get("snippet", {})
+        out["youtube"] = {
+            "ok": bool(items),
+            "channel_id": ch.get("id"),
+            "title": sn.get("title"),
+            "customUrl": sn.get("customUrl"),
+        }
+    except Exception as e:
+        out["youtube"] = {"ok": False, "error": str(e)[:200]}
+
+    return out
+
+
+def publish_youtube_short(mp4_path: Path, thumb_path: Path, title: str, description: str, tags: list) -> dict:
+    cid = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
+    csec = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
+    rtok = os.getenv("YOUTUBE_REFRESH_TOKEN", "").strip()
+    if not cid or not csec or not rtok:
+        return {"ok": False, "skipped": True, "reason": "YouTube OAuth secrets (YOUTUBE_CLIENT_ID/SECRET/REFRESH_TOKEN) not configured yet"}
+
+    access_token = _refresh_youtube_access_token()
 
     desired_privacy = os.getenv("YOUTUBE_PRIVACY", "public").strip().lower()
     if desired_privacy not in ("public", "unlisted", "private"):
@@ -639,10 +702,11 @@ def run_slot(slot_name: str, slot_cfg: dict, target_date: str, out_base: Path, p
     }
 
     if dry_run:
-        print("  [Dry Run] Skipping social uploads.")
-        result["facebook"] = {"ok": True, "dry_run": True}
-        result["instagram"] = {"ok": True, "dry_run": True}
-        result["youtube"] = {"ok": True, "dry_run": True}
+        print("  [Dry Run] Verifying auth only (skipping uploads).")
+        auth_status = verify_all_auth()
+        print("  [AUTH CHECK]", json.dumps(auth_status))
+        for k in ("facebook", "instagram", "youtube"):
+            result[k] = {"ok": bool(auth_status.get(k, {}).get("ok")), "dry_run": True, **auth_status.get(k, {})}
         return result
 
     for name, fn in [
@@ -671,8 +735,16 @@ def main():
     p.add_argument("--date", default="", help="Target YYYY-MM-DD (defaults to today IST)")
     p.add_argument("--tts", default="gemini", choices=["gemini", "edge"])
     p.add_argument("--out-dir", default="", help="Output directory (defaults to REPO_ROOT/reels/output)")
-    p.add_argument("--dry-run", action="store_true", help="Render only, do not upload")
+    p.add_argument("--dry-run", action="store_true", help="Render & verify auth only, do not upload")
+    p.add_argument("--check-auth", action="store_true", help="Only verify FB/IG/YouTube API credentials and exit")
     args = p.parse_args()
+
+    if args.check_auth:
+        status = verify_all_auth()
+        print(json.dumps(status, indent=2))
+        if not all(status.get(k, {}).get("ok") for k in ("facebook", "instagram", "youtube")):
+            sys.exit(1)
+        return
 
     target_date = args.date.strip() or ist_today_str()
     out_base = Path(args.out_dir) if args.out_dir else (REPO_ROOT / "reels" / "output")
