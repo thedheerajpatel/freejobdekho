@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 1863 active notifications (1264 Latest Jobs, 253 Admit Cards, 268 Results, 78 Answer Keys).
+- **Live Tracking Summary**: 1872 active notifications (1273 Latest Jobs, 253 Admit Cards, 268 Results, 78 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1264 Active)
+## Latest Government Jobs (1273 Active)
+- [AIIMS Gorakhpur Vacancy 2026 - 1 Senior Resident Post](https://freejobdekho.in/job/aiims-gorakhpur-vacancy-2026-1-senior-residen): Org: AIIMS Gorakhpur | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 23-12-2026
+- [IIT BHU Vacancy 2026 - 1 Project Technical Assistant-I Post](https://freejobdekho.in/job/iit-bhu-vacancy-2026-1-project-technical-assi): Org: IIT BHU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 20-12-2026
+- [ISDC Vacancy 2026 - 1 Principal and Professor Posts](https://freejobdekho.in/job/isdc-vacancy-2026-1-principal-and-professor-p): Org: ISDC | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 11-01-2027
+- [IHM Bhopal Vacancy 2026 - 1 Principal Post](https://freejobdekho.in/job/ihm-bhopal-vacancy-2026-1-principal-post): Org: IHM Bhopal | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 20-12-2026
+- [IMS DAVV Vacancy 2026 - 1 Visiting Faculty Post](https://freejobdekho.in/job/ims-davv-vacancy-2026-1-visiting-faculty-post): Org: IMS DAVV | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-12-2026
+- [IIIT Bhopal Vacancy 2026 - 3 PhD Position Posts](https://freejobdekho.in/job/iiit-bhopal-vacancy-2026-3-phd-position-posts): Org: IIIT Bhopal | Region: Madhya Pradesh | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 25-12-2026
+- [RITES Vacancy 2026 - 8 Technical Assistant & Technician-I Posts](https://freejobdekho.in/job/rites-vacancy-2026-8-technical-assistant-tech): Org: RITES | Region: Haryana | Vacancies: 8 Posts | Eligibility: ITI / Diploma | Last Date: 15-12-2026
+- [BRIC-THSTI Vacancy 2026 - 10 Scientist-H, Scientist-G and More Posts](https://freejobdekho.in/job/bric-thsti-vacancy-2026-10-scientist-h-scient): Org: BRIC-THSTI | Region: Haryana | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 17-01-2027
+- [JERC Vacancy 2026 - 1 Principal Private Secretary Post](https://freejobdekho.in/job/jerc-vacancy-2026-1-principal-private-secreta): Org: JERC | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
 - [GSSSB Vacancy 2026 - 1 Overseer, Class-3 Post](https://freejobdekho.in/job/gsssb-vacancy-2026-1-overseer-class-3-post): Org: GSSSB | Region: Gujarat | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 15-12-2026
 - [KU Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/ku-vacancy-2026-1-senior-research-fellow-post): Org: KU | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 14-12-2026
 - [PRL Vacancy 2026 - 2 Post-Doctoral Fellow Posts](https://freejobdekho.in/job/prl-vacancy-2026-2-post-doctoral-fellow-posts): Org: PRL | Region: Gujarat | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 20-12-2026
@@ -52,15 +61,6 @@
 - [Prakasam District Court Vacancy 2026 - 11 Special Judicial Magistrate of II-Class Posts](https://freejobdekho.in/job/prakasam-district-court-vacancy-2026-11-speci): Org: Prakasam District Court | Region: Andhra Pradesh | Vacancies: 11 Posts | Eligibility: Graduate | Last Date: 19-12-2026
 - [District Judiciary Prakasam Vacancy 2026 - 11 Special Judicial Magistrate of II-Class Posts](https://freejobdekho.in/job/district-judiciary-prakasam-vacancy-2026-11-s): Org: District Judiciary Prakasam | Region: Andhra Pradesh | Vacancies: 11 Posts | Eligibility: Graduate | Last Date: 19-12-2026
 - [District Court, Ernakulam Vacancy 2026 - 4 Office Attendant/Peon, Confidential Assistant and More Posts](https://freejobdekho.in/job/district-court-ernakulam-vacancy-2026-4-offic): Org: District Court, Ernakulam | Region: Kerala | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 21-12-2026
-- [SI-MET Vacancy 2026 - 1 Associate Professor Post](https://freejobdekho.in/job/si-met-vacancy-2026-1-associate-professor-pos): Org: SI-MET | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 26-12-2026
-- [SI-MET Vacancy 2026 - 2 Associate Professor Posts](https://freejobdekho.in/job/si-met-vacancy-2026-2-associate-professor-pos): Org: SI-MET | Region: Kerala | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 26-12-2026
-- [IIEST Shibpur Vacancy 2026 - 5 Superintendent, Personal Assistant Posts](https://freejobdekho.in/job/iiest-shibpur-vacancy-2026-5-superintendent-p): Org: IIEST Shibpur | Region: West Bengal | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 08-01-2027
-- [Calcutta High Court Vacancy 2026 - 20 District Judge (Entry Level) Posts](https://freejobdekho.in/job/calcutta-high-court-vacancy-2026-20-district): Org: Calcutta High Court | Region: West Bengal | Vacancies: 20 Posts | Eligibility: Graduate | Last Date: 14-01-2027
-- [ZSI Vacancy 2026 - 4 Programme Assistant, Programme Lead and More Posts](https://freejobdekho.in/job/zsi-vacancy-2026-4-programme-assistant-progra): Org: ZSI | Region: West Bengal | Vacancies: 4 Posts | Eligibility: 12th Pass | Last Date: 21-12-2026
-- [MHRB Vacancy 2026 - 13 Lecturer Posts](https://freejobdekho.in/job/mhrb-vacancy-2026-13-lecturer-posts): Org: MHRB | Region: Assam | Vacancies: 13 Posts | Eligibility: Graduate | Last Date: 16-12-2026
-- [OIL Vacancy 2026 - 10 Assistant Fitter, Assistant Diesel Mechanic and More Posts](https://freejobdekho.in/job/oil-vacancy-2026-10-assistant-fitter-assistan): Org: OIL | Region: Assam | Vacancies: 10 Posts | Eligibility: 10th Pass | Last Date: 14-12-2026
-- [WAMUL Vacancy 2026 - 3 Sr. Assistant/Supervisor (Silage Unit), Assistant-I (Cattle Feed Plant) Posts](https://freejobdekho.in/job/wamul-vacancy-2026-3-sr-assistantsupervisor-s): Org: WAMUL | Region: Assam | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 15-12-2026
-- [IIIT Pune Vacancy 2026 - 3 NPDF, Senior Research Fellow (SRF) Posts](https://freejobdekho.in/job/iiit-pune-vacancy-2026-3-npdf-senior-research): Org: IIIT Pune | Region: Maharashtra | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
 
 ## Admit Cards & Exam City Intimation (253 Active)
 - [MPESB MP Police Constable Driver Admit Card 2027 for 1000 Post](https://freejobdekho.in/job/mpesb-mp-police-constable-driver-2026): Org: MPESB | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 29-10-2026
