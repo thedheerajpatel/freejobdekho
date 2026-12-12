@@ -236,7 +236,10 @@ def probe_duration(path: Path) -> float:
         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "default=noprint_wrappers=1:nokey=1", str(path)],
         text=True,
     ).strip()
-    return float(out)
+    try:
+        return float(out)
+    except ValueError:
+        return 0.0
 
 
 def detect_silences(wav: Path, noise_db: str = "-36dB", min_dur: float = 0.45) -> list:
@@ -318,8 +321,22 @@ def synthesize_audio_resilient(plan: dict, slot_dir: Path, prefer_tts: str = "ge
         if len(silences) < 5:
             silences = [s for s in detect_silences(raw_full, "-32dB", 0.28) if 0.8 < s[3] < total_raw_dur - 0.8]
         if len(silences) >= 5:
-            top5 = sorted(silences, key=lambda x: x[2], reverse=True)[:5]
-            split_pts = sorted(x[3] for x in top5)
+            # Greedily pick up to 5 longest silences spaced >=2.5s apart so no slice is pure silence
+            chosen = []
+            for s in sorted(silences, key=lambda x: x[2], reverse=True):
+                if all(abs(s[3] - c) >= 2.5 for c in chosen):
+                    chosen.append(s[3])
+                    if len(chosen) == 5:
+                        break
+            if len(chosen) == 5:
+                split_pts = sorted(chosen)
+            else:
+                wc = [max(1, len(s.split())) for s in segs]
+                tot_w = sum(wc)
+                split_pts, acc = [], 0
+                for w in wc[:-1]:
+                    acc += w
+                    split_pts.append(total_raw_dur * (acc / tot_w))
         else:
             wc = [max(1, len(s.split())) for s in segs]
             tot_w = sum(wc)
