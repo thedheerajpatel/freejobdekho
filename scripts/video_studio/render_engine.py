@@ -473,7 +473,8 @@ def render_video_from_plan(plan: dict, manifest: dict, out_mp4: Path, music_key:
     ff_cmd = [
         "ffmpeg", "-y", "-f", "rawvideo", "-vcodec", "rawvideo", "-s", f"{W}x{H}",
         "-pix_fmt", "rgb24", "-r", str(FPS), "-i", "-",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(video_raw),
+        "-c:v", "libx264", "-profile:v", "high", "-level", "4.1",
+        "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(video_raw),
     ]
     proc = subprocess.Popen(ff_cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
 
@@ -549,7 +550,12 @@ def render_video_from_plan(plan: dict, manifest: dict, out_mp4: Path, music_key:
     fc.append("[vo_mix][bgm_ducked][sfx_bus]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=11[aout]")
 
     subprocess.run(
-        ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc), "-map", "0:v", "-map", "[aout]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total_dur:.3f}", str(out_mp4)],
+        [
+            "ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc),
+            "-map", "0:v", "-map", "[aout]",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
+            "-movflags", "+faststart", "-t", f"{total_dur:.3f}", str(out_mp4),
+        ],
         check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE
     )
     if video_raw.exists():

@@ -221,6 +221,8 @@ def build_yt_description(slot_cfg: dict) -> str:
         f"Aaj Ke Top Updates:\n{bullets}\n\n"
         f"Direct Official Links & Daily Alerts:\n"
         f"Website (Every 30 Min Sync): https://freejobdekho.in\n"
+        f"Free Photo/PDF Tools (20-50KB): https://alltoolbox.in/tools/govt-exam-photo-resizer\n"
+        f"Zero-Balance Student Accounts & Cards: https://freejobdekho.in/finance/\n"
         f"Telegram Alerts: https://t.me/freejobdekhoin\n"
         f"WhatsApp Channel: https://whatsapp.com/channel/0029Vb9JzmA1nozAq428Or0D\n"
         f"Instagram: https://www.instagram.com/freejobdekho.in\n"
