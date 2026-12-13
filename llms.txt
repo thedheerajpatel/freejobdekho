@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 1913 active notifications (1313 Latest Jobs, 254 Admit Cards, 268 Results, 78 Answer Keys).
+- **Live Tracking Summary**: 1926 active notifications (1326 Latest Jobs, 254 Admit Cards, 268 Results, 78 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,20 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1313 Active)
+## Latest Government Jobs (1326 Active)
+- [Bihar Board Class 12th Model Paper 2027 Out](https://freejobdekho.in/job/bihar-board-class-10th-12th-model-paper-2027): Org: Bihar | Region: Bihar | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [IIT Hyderabad Vacancy 2026 - 1 Project Associate – I Post](https://freejobdekho.in/job/iit-hyderabad-vacancy-2026-1-project-associat): Org: IIT Hyderabad | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 27-12-2026
+- [BITS Pilani Hyderabad Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/bits-pilani-hyderabad-vacancy-2026-1-research): Org: BITS Pilani Hyderabad | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 15-12-2026
+- [BITS Pilani Hyderabad Campus Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/bits-pilani-hyderabad-campus-vacancy-2026-1-r): Org: BITS Pilani Hyderabad Campus | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 15-12-2026
+- [KUFOS Vacancy 2026 - 1 Research Fellow Post](https://freejobdekho.in/job/kufos-vacancy-2026-1-research-fellow-post): Org: KUFOS | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 17-12-2026
+- [RGCB Vacancy 2026 - 3 Project Assistant Posts](https://freejobdekho.in/job/rgcb-vacancy-2026-3-project-assistant-posts): Org: RGCB | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 18-12-2026
+- [RGCB Vacancy 2026 - 4 Project Associate –I Posts](https://freejobdekho.in/job/rgcb-vacancy-2026-4-project-associate-i-posts): Org: RGCB | Region: Kerala | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 18-12-2026
+- [NIT Durgapur Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/nit-durgapur-vacancy-2026-1-senior-research-f): Org: NIT Durgapur | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 18-12-2026
+- [IPGME&R Vacancy 2026 - 1 Non-Medical Research Scientist-II Post](https://freejobdekho.in/job/ipgmer-vacancy-2026-1-non-medical-research-sc): Org: IPGME&R | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
+- [IPGME&R Vacancy 2026 - 2 Laboratory Technician Posts](https://freejobdekho.in/job/ipgmer-vacancy-2026-2-laboratory-technician-p): Org: IPGME&R | Region: West Bengal | Vacancies: 2 Posts | Eligibility: 12th Pass | Last Date: 21-12-2026
+- [IIT Gandhinagar Vacancy 2026 - 3 Program Associate - I, Assistant Administrative Officer Posts](https://freejobdekho.in/job/iit-gandhinagar-vacancy-2026-3-program-associ): Org: IIT Gandhinagar | Region: Gujarat | Vacancies: 3 Posts | Eligibility: 10th Pass | Last Date: 23-12-2026
+- [RARI Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/rari-vacancy-2026-1-senior-research-fellow-po): Org: RARI | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 14-12-2026
+- [IIM Ahmedabad Vacancy 2026 - 1 Research Associate/Senior Research Associate Post](https://freejobdekho.in/job/iim-ahmedabad-vacancy-2026-1-research-associa): Org: IIM Ahmedabad | Region: Gujarat | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 15-12-2026
 - [ESIC Insurance Medical Officer Grade-II Application Form 2026](https://freejobdekho.in/job/esic-imo-grade-2-dec26): Org: ESIC | Region: All India | Vacancies: 871 Posts | Eligibility: 12th Pass | Last Date: 01-02-2027
 - [RBI Officers Grade A Online Form 2026](https://freejobdekho.in/job/rbi-officers-grade-a-dec26): Org: RBI | Region: All India | Vacancies: 40 Posts | Eligibility: 12th Pass | Last Date: 24-12-2026
 - [Jammu and Kashmir Bank Apprentices Online Form 2026](https://freejobdekho.in/job/jk-bank-apprentices-2026): Org: Jammu | Region: Jammu and Kashmir | Vacancies: 614 Posts | Eligibility: 12th Pass | Last Date: 26-12-2026
@@ -48,19 +61,6 @@
 - [Chengalpattu DHS Vacancy 2026 - 113 DEO, Lab Technician and More Posts](https://freejobdekho.in/job/chengalpattu-dhs-vacancy-2026-113-deo-lab-tec): Org: Chengalpattu DHS | Region: Tamil Nadu | Vacancies: 113 Posts | Eligibility: 10th Pass | Last Date: 19-12-2026
 - [TAFCOFED Vacancy 2026 - 5 Social Mobilization (Domain Expert) Posts](https://freejobdekho.in/job/tafcofed-vacancy-2026-5-social-mobilization-d): Org: TAFCOFED | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: ITI / Diploma | Last Date: 15-12-2026
 - [District TB Centre Erode Vacancy 2026 - 3 Radiographer Posts](https://freejobdekho.in/job/district-tb-centre-erode-vacancy-2026-3-radio): Org: District TB Centre Erode | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 16-12-2026
-- [ARIAS Vacancy 2026 - 18 Junior Engineer, CPIU and More Posts](https://freejobdekho.in/job/arias-vacancy-2026-18-junior-engineer-cpiu-an): Org: ARIAS | Region: Assam | Vacancies: 18 Posts | Eligibility: Graduate | Last Date: 15-12-2026
-- [ARIAS Society Vacancy 2026 - 18 Junior Engineer, Accountant and More Posts](https://freejobdekho.in/job/arias-society-vacancy-2026-18-junior-engineer): Org: ARIAS Society | Region: Assam | Vacancies: 18 Posts | Eligibility: ITI / Diploma | Last Date: 15-12-2026
-- [IRCON Vacancy 2026 - 1 Chief General Manager Post](https://freejobdekho.in/job/ircon-vacancy-2026-1-chief-general-manager-po): Org: IRCON | Region: Assam | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 16-12-2026
-- [BEL Vacancy 2026 - 2 Medical Officer (E-II) Posts](https://freejobdekho.in/job/bel-vacancy-2026-2-medical-officer-e-ii-posts): Org: BEL | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 15-12-2026
-- [ESIC Hospital Kolhapur Vacancy 2026 - 22 Specialist, Senior Resident Posts](https://freejobdekho.in/job/esic-hospital-kolhapur-vacancy-2026-22-specia): Org: ESIC Hospital Kolhapur | Region: Maharashtra | Vacancies: 22 Posts | Eligibility: ITI / Diploma | Last Date: 16-12-2026
-- [MPKV Vacancy 2026 - 1 Assistant Professor for Entomology Post](https://freejobdekho.in/job/mpkv-vacancy-2026-1-assistant-professor-for-e): Org: MPKV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 18-12-2026
-- [MPERC Vacancy 2026 - 2 Director Posts](https://freejobdekho.in/job/mperc-vacancy-2026-2-director-posts): Org: MPERC | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [ABV-IIITM Vacancy 2026 - 2 EFPDF and IPDF Posts](https://freejobdekho.in/job/abv-iiitm-vacancy-2026-2-efpdf-and-ipdf-posts): Org: ABV-IIITM | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 14-12-2026
-- [ABVTCDS Vacancy 2026 - 1 Accountant Post](https://freejobdekho.in/job/abvtcds-vacancy-2026-1-accountant-post): Org: ABVTCDS | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
-- [IAV Vacancy 2026 - 1 Laboratory Manager Post](https://freejobdekho.in/job/iav-vacancy-2026-1-laboratory-manager-post): Org: IAV | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-12-2026
-- [CSL Vacancy 2026 - 8 Intern Warehouse Assistant, Marine Fitter and More Posts](https://freejobdekho.in/job/csl-vacancy-2026-8-intern-warehouse-assistant): Org: CSL | Region: Kerala | Vacancies: 8 Posts | Eligibility: 12th Pass | Last Date: 22-12-2026
-- [IIM Kozhikode Vacancy 2026 - 1 Admin. Associate Post](https://freejobdekho.in/job/iim-kozhikode-vacancy-2026-1-admin-associate): Org: IIM Kozhikode | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-12-2026
-- [IIFT Vacancy 2026 - 1 Corporate Relations & Placement Coordinator Post](https://freejobdekho.in/job/iift-vacancy-2026-1-corporate-relations-place): Org: IIFT | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
 
 ## Admit Cards & Exam City Intimation (254 Active)
 - [IBPS SO 16th Interview Letter 2026](https://freejobdekho.in/job/ibps-so-16th-june26): Org: IBPS | Region: All India | Vacancies: 1035 Posts | Eligibility: 12th Pass | Last Date: 26-07-2026
