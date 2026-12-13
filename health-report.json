@@ -1,18 +1,18 @@
 {
   "status": "HEALTHY",
-  "lastRun": "2026-12-13 18:20:44",
-  "durationSeconds": 82.36,
-  "totalJobs": 2385,
-  "newJobsFound": 9,
+  "lastRun": "2026-12-13 19:44:53",
+  "durationSeconds": 113.82,
+  "totalJobs": 2400,
+  "newJobsFound": 15,
   "sources": [
     "FastJobSearchers",
     "SarkariResult",
     "FreeJobAlert",
     "RojgarResult"
   ],
-  "telegramBroadcasts": 9,
-  "indexNowPinged": 14,
-  "googleIndexingPinged": 9,
+  "telegramBroadcasts": 15,
+  "indexNowPinged": 20,
+  "googleIndexingPinged": 15,
   "googleIndexingDeleted": 0,
   "geminiAIEnabled": true
 }
