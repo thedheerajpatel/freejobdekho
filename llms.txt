@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 1877 active notifications (1277 Latest Jobs, 254 Admit Cards, 268 Results, 78 Answer Keys).
+- **Live Tracking Summary**: 1880 active notifications (1280 Latest Jobs, 254 Admit Cards, 268 Results, 78 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1277 Active)
+## Latest Government Jobs (1280 Active)
+- [MPERC Vacancy 2026 - 2 Director Posts](https://freejobdekho.in/job/mperc-vacancy-2026-2-director-posts): Org: MPERC | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
+- [ABV-IIITM Vacancy 2026 - 2 EFPDF and IPDF Posts](https://freejobdekho.in/job/abv-iiitm-vacancy-2026-2-efpdf-and-ipdf-posts): Org: ABV-IIITM | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 14-12-2026
+- [ABVTCDS Vacancy 2026 - 1 Accountant Post](https://freejobdekho.in/job/abvtcds-vacancy-2026-1-accountant-post): Org: ABVTCDS | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
 - [IAV Vacancy 2026 - 1 Laboratory Manager Post](https://freejobdekho.in/job/iav-vacancy-2026-1-laboratory-manager-post): Org: IAV | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-12-2026
 - [CSL Vacancy 2026 - 8 Intern Warehouse Assistant, Marine Fitter and More Posts](https://freejobdekho.in/job/csl-vacancy-2026-8-intern-warehouse-assistant): Org: CSL | Region: Kerala | Vacancies: 8 Posts | Eligibility: 12th Pass | Last Date: 22-12-2026
 - [IIM Kozhikode Vacancy 2026 - 1 Admin. Associate Post](https://freejobdekho.in/job/iim-kozhikode-vacancy-2026-1-admin-associate): Org: IIM Kozhikode | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-12-2026
@@ -58,9 +61,6 @@
 - [IASST Vacancy 2026 - 3 Associate Professor-II Posts](https://freejobdekho.in/job/iasst-vacancy-2026-3-associate-professor-ii-p): Org: IASST | Region: Assam | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 18-12-2026
 - [AIIMS Gorakhpur Vacancy 2026 - 1 Senior Resident Post](https://freejobdekho.in/job/aiims-gorakhpur-vacancy-2026-1-senior-residen): Org: AIIMS Gorakhpur | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 23-12-2026
 - [IIT BHU Vacancy 2026 - 1 Project Technical Assistant-I Post](https://freejobdekho.in/job/iit-bhu-vacancy-2026-1-project-technical-assi): Org: IIT BHU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 20-12-2026
-- [ISDC Vacancy 2026 - 1 Principal and Professor Posts](https://freejobdekho.in/job/isdc-vacancy-2026-1-principal-and-professor-p): Org: ISDC | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 11-01-2027
-- [IHM Bhopal Vacancy 2026 - 1 Principal Post](https://freejobdekho.in/job/ihm-bhopal-vacancy-2026-1-principal-post): Org: IHM Bhopal | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 20-12-2026
-- [IMS DAVV Vacancy 2026 - 1 Visiting Faculty Post](https://freejobdekho.in/job/ims-davv-vacancy-2026-1-visiting-faculty-post): Org: IMS DAVV | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-12-2026
 
 ## Admit Cards & Exam City Intimation (254 Active)
 - [IBPS SO 16th Interview Letter 2026](https://freejobdekho.in/job/ibps-so-16th-june26): Org: IBPS | Region: All India | Vacancies: 1035 Posts | Eligibility: 12th Pass | Last Date: 26-07-2026
