@@ -30,7 +30,6 @@ PLAN_WRITER = STUDIO_DIR / "plan_writer.mjs"
 TTS25_MJS = STUDIO_DIR / "tts_gemini25.mjs"
 
 sys.path.insert(0, str(STUDIO_DIR))
-from render_engine import render_video_from_plan
 
 IST = timezone(timedelta(hours=5, minutes=30))
 GRAPH_BASE = "https://graph.facebook.com/v27.0"
@@ -789,6 +788,7 @@ def run_slot(
     (slot_dir / "plan.json").write_text(json.dumps(plan, indent=2), encoding="utf-8")
 
     manifest = synthesize_audio_resilient(plan, slot_dir, prefer_tts=prefer_tts)
+    from render_engine import render_video_from_plan
     render_video_from_plan(plan, manifest, mp4_path, music_key=slot_cfg["music"])
     subprocess.run(
         ["ffmpeg", "-y", "-ss", "1.6", "-i", str(mp4_path), "-frames:v", "1", "-q:v", "2", str(thumb_path)],
@@ -845,16 +845,60 @@ def run_slot(
     return result
 
 
+SLOT_SCHEDULE_IST = [
+    ("morning_jobs", (11, 0)),
+    ("afternoon_admit", (14, 0)),
+    ("evening_results", (19, 30)),
+]
+
+
+def get_published_guids() -> set[str]:
+    feed_path = REPO_ROOT / "reels-feed.xml"
+    guids: set[str] = set()
+    if not feed_path.exists():
+        return guids
+    try:
+        root = ET.fromstring(feed_path.read_text(encoding="utf-8"))
+        for el in root.findall("./channel/item/guid"):
+            if el.text:
+                guids.add(el.text.strip())
+    except Exception:
+        pass
+    return guids
+
+
+def get_due_missing_slots(target_date: str | None = None, now_ist: datetime | None = None) -> list[str]:
+    now = now_ist or datetime.now(IST)
+    tdate = target_date or now.strftime("%Y-%m-%d")
+    published = get_published_guids()
+    hhmm = (now.hour, now.minute)
+    due = []
+    for sname, sched_hhmm in SLOT_SCHEDULE_IST:
+        # Allow a 5-minute early margin if a cron fires slightly ahead
+        early_m = sched_hhmm[0] * 60 + sched_hhmm[1] - 5
+        now_m = hhmm[0] * 60 + hhmm[1]
+        if now_m >= early_m and f"{tdate}_{sname}" not in published:
+            due.append(sname)
+    return due
+
+
 def main():
     p = argparse.ArgumentParser(description="FreeJobDekho Daily Cloud Video Publisher")
-    p.add_argument("--slot", default="morning_jobs", choices=["morning_jobs", "afternoon_admit", "evening_results", "all"])
+    p.add_argument("--slot", default="morning_jobs", choices=["morning_jobs", "afternoon_admit", "evening_results", "all", "auto"])
     p.add_argument("--date", default="", help="Target YYYY-MM-DD (defaults to today IST)")
     p.add_argument("--tts", default="gemini", choices=["gemini", "edge"])
     p.add_argument("--out-dir", default="", help="Output directory (defaults to REPO_ROOT/reels/output)")
     p.add_argument("--dry-run", action="store_true", help="Render & verify auth only, do not upload")
     p.add_argument("--rss-only", action="store_true", help="Only publish MP4 to GitHub Release + reels-feed.xml (skip FB/IG/Direct YT)")
     p.add_argument("--check-auth", action="store_true", help="Only verify FB/IG/YouTube API credentials and exit")
+    p.add_argument("--check-due", action="store_true", help="Exit 0 if any due IST slot is unpublished today, else exit 2")
     args = p.parse_args()
+
+    if args.check_due:
+        target_date = args.date.strip() or ist_today_str()
+        due = get_due_missing_slots(target_date)
+        print(f"Due unpublished slots for {target_date}: {due}")
+        sys.exit(0 if due else 2)
 
     if args.check_auth:
         status = verify_all_auth()
@@ -864,11 +908,20 @@ def main():
         return
 
     target_date = args.date.strip() or ist_today_str()
+    if args.slot == "auto":
+        run_names = get_due_missing_slots(target_date)
+        if not run_names:
+            print(f"All due slots for {target_date} are already published. Nothing to do.")
+            return
+    elif args.slot == "all":
+        run_names = ["morning_jobs", "afternoon_admit", "evening_results"]
+    else:
+        run_names = [args.slot]
+
     out_base = Path(args.out_dir) if args.out_dir else (REPO_ROOT / "reels" / "output")
     items = fetch_jobs()
     slots = build_slots(items, target_date)
 
-    run_names = ["morning_jobs", "afternoon_admit", "evening_results"] if args.slot == "all" else [args.slot]
     summary = []
     for sname in run_names:
         summary.append(run_slot(sname, slots[sname], target_date, out_base, args.tts, args.dry_run, rss_only=args.rss_only))

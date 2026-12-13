@@ -2,19 +2,24 @@ name: FreeJobDekho Daily Social Reels (FB + IG + YouTube)
 
 on:
   schedule:
-    # 11:00 AM IST = 05:30 UTC
-    - cron: '30 5 * * *'
-    # 02:00 PM IST = 08:30 UTC
-    - cron: '30 8 * * *'
-    # 07:30 PM IST = 14:00 UTC
-    - cron: '0 14 * * *'
+    # Off-minute redundant crons (avoid :00/:30 GitHub queue congestion)
+    # 11:05 AM & 11:47 AM IST -> morning_jobs
+    - cron: '35 5 * * *'
+    - cron: '17 6 * * *'
+    # 02:05 PM & 02:47 PM IST -> afternoon_admit
+    - cron: '35 8 * * *'
+    - cron: '17 9 * * *'
+    # 07:35 PM & 08:17 PM IST -> evening_results
+    - cron: '5 14 * * *'
+    - cron: '47 14 * * *'
   workflow_dispatch:
     inputs:
       slot:
         description: 'Bulletin slot to generate & publish'
         type: choice
-        default: 'morning_jobs'
+        default: 'auto'
         options:
+          - auto
           - morning_jobs
           - afternoon_admit
           - evening_results
@@ -39,6 +44,10 @@ on:
         type: boolean
         default: false
 
+concurrency:
+  group: daily-social-reels
+  cancel-in-progress: false
+
 jobs:
   generate-and-publish:
     runs-on: ubuntu-latest
@@ -49,34 +58,7 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-
-      - name: Set up pnpm
-        uses: pnpm/action-setup@v4
-        with:
-          package_json_file: reels/package.json
-
-      - name: Install Node Dependencies
-        working-directory: reels
-        run: pnpm install --frozen-lockfile --config.strict-dep-builds=false
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Install System & Python Dependencies
-        run: |
-          if ! command -v ffmpeg >/dev/null 2>&1; then
-            sudo apt-get update && sudo apt-get install -y ffmpeg
-          fi
-          python -m pip install --upgrade pip
-          pip install numpy pillow requests edge-tts gTTS
-
-      - name: Determine Slot
+      - name: Determine Slot & Preflight
         id: slot
         shell: bash
         run: |
@@ -86,21 +68,62 @@ jobs:
             echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
             echo "dry_run=${{ inputs.dry_run }}" >> "$GITHUB_OUTPUT"
             echo "rss_only=${{ inputs.rss_only }}" >> "$GITHUB_OUTPUT"
+            if [ "${{ inputs.slot }}" = "auto" ]; then
+              if python3 scripts/video_studio/cloud_daily_post.py --check-due; then
+                echo "should_run=true" >> "$GITHUB_OUTPUT"
+              else
+                echo "should_run=false" >> "$GITHUB_OUTPUT"
+              fi
+            else
+              echo "should_run=true" >> "$GITHUB_OUTPUT"
+            fi
           else
-            case "${{ github.event.schedule }}" in
-              "30 5 * * *")  SLOT="morning_jobs" ;;
-              "30 8 * * *")  SLOT="afternoon_admit" ;;
-              "0 14 * * *")  SLOT="evening_results" ;;
-              *)             SLOT="morning_jobs" ;;
-            esac
-            echo "name=$SLOT" >> "$GITHUB_OUTPUT"
+            echo "name=auto" >> "$GITHUB_OUTPUT"
             echo "tts=gemini" >> "$GITHUB_OUTPUT"
             echo "date=" >> "$GITHUB_OUTPUT"
             echo "dry_run=false" >> "$GITHUB_OUTPUT"
             echo "rss_only=false" >> "$GITHUB_OUTPUT"
+            if python3 scripts/video_studio/cloud_daily_post.py --check-due; then
+              echo "should_run=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "should_run=false" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
+      - name: Set up Node.js
+        if: steps.slot.outputs.should_run == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Set up pnpm
+        if: steps.slot.outputs.should_run == 'true'
+        uses: pnpm/action-setup@v4
+        with:
+          package_json_file: reels/package.json
+
+      - name: Install Node Dependencies
+        if: steps.slot.outputs.should_run == 'true'
+        working-directory: reels
+        run: pnpm install --frozen-lockfile --config.strict-dep-builds=false
+
+      - name: Set up Python
+        if: steps.slot.outputs.should_run == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install System & Python Dependencies
+        if: steps.slot.outputs.should_run == 'true'
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          python -m pip install --upgrade pip
+          pip install numpy pillow requests edge-tts gTTS
+
       - name: Generate & Publish Daily Reel(s)
+        if: steps.slot.outputs.should_run == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -127,7 +150,7 @@ jobs:
           python scripts/video_studio/cloud_daily_post.py "${ARGS[@]}"
 
       - name: Publish Updated reels-feed.xml for Zapier RSS
-        if: steps.slot.outputs.dry_run != 'true'
+        if: steps.slot.outputs.should_run == 'true' && steps.slot.outputs.dry_run != 'true'
         run: |
           if [ -f reels-feed.xml ]; then
             git config user.name "FreeJobDekho Reels Bot"
@@ -143,7 +166,7 @@ jobs:
           fi
 
       - name: Upload Rendered Reels Artifact
-        if: always()
+        if: always() && steps.slot.outputs.should_run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: daily-reels-${{ steps.slot.outputs.name }}-${{ github.run_id }}

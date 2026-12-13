@@ -9,6 +9,9 @@ on:
 jobs:
   track-and-update:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -39,3 +42,16 @@ jobs:
           git config user.email "bot@freejobdekho.in"
           git add jobs-data.json jobs-index.json index.html sitemap.xml llms.txt feed.xml health-report.json job/ hub/
           git diff --cached --quiet || (git commit -m "🤖 [Autopilot] Auto-update latest jobs, notifications & sitemap" && git push)
+
+      - name: Catch-Up Trigger Missed Daily Reels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if python scripts/video_studio/cloud_daily_post.py --check-due; then
+            ACTIVE=$(gh run list --workflow="daily-social-reels.yml" --status in_progress --json databaseId -q 'length')
+            QUEUED=$(gh run list --workflow="daily-social-reels.yml" --status queued --json databaseId -q 'length')
+            if [ "${ACTIVE:-0}" = "0" ] && [ "${QUEUED:-0}" = "0" ]; then
+              echo "Triggering catch-up daily-social-reels run..."
+              gh workflow run daily-social-reels.yml -f slot=auto
+            fi
+          fi
