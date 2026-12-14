@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2062 active notifications (1432 Latest Jobs, 265 Admit Cards, 280 Results, 85 Answer Keys).
+- **Live Tracking Summary**: 2081 active notifications (1444 Latest Jobs, 265 Admit Cards, 284 Results, 88 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,19 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1432 Active)
+## Latest Government Jobs (1444 Active)
+- [PGIMER Chandigarh Group B and C Online Form 2026](https://freejobdekho.in/job/pgimer-group-b-and-c-dec26): Org: PGIMER | Region: Chandigarh | Vacancies: 47 Posts | Eligibility: 12th Pass | Last Date: 30-01-2027
+- [IIT Guwahati Vacancy 2026 - 1 Research Associate (I) Post](https://freejobdekho.in/job/iit-guwahati-vacancy-2026-1-research-associat): Org: IIT Guwahati | Region: Assam | Vacancies: 1 Post | Eligibility: Graduate | Last Date: Extended: 18-12-2026
+- [Co-District Commissioner's Office, Margherita Vacancy 2026 - 1 Gaon Pradhan Post](https://freejobdekho.in/job/co-district-commissioners-office-margherita-v): Org: Co-District Commissioner's Office, Margherita | Region: Assam | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 11-01-2027
+- [Sainik Bank Satara Vacancy 2026 - 43 Junior Officer Posts](https://freejobdekho.in/job/sainik-bank-satara-vacancy-2026-43-junior-off): Org: Sainik Bank Satara | Region: Maharashtra | Vacancies: 43 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [AEES Vacancy 2026 - 71 Post Graduate Teacher (PGT) and Trained Graduate Teacher (TGT) Posts](https://freejobdekho.in/job/aees-vacancy-2026-71-post-graduate-teacher-pg): Org: AEES | Region: Maharashtra | Vacancies: 71 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 17-12-2026
+- [SEEPZ SEZ Vacancy 2026 - 6 Superintendent, Preventive Officer Posts](https://freejobdekho.in/job/seepz-sez-vacancy-2026-6-superintendent-preve): Org: SEEPZ SEZ | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 09-01-2027
+- [JNCASR Vacancy 2026 - 1 Administrative Assistant Post](https://freejobdekho.in/job/jncasr-vacancy-2026-1-administrative-assistan): Org: JNCASR | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 22-12-2026
+- [ESIC Kalaburagi Vacancy 2026 - 28 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/esic-kalaburagi-vacancy-2026-28-professor-ass): Org: ESIC Kalaburagi | Region: Karnataka | Vacancies: 28 Posts | Eligibility: Post Graduate | Last Date: 23-12-2026
+- [ESIC Kalaburagi Vacancy 2026 - 21 Senior Resident Posts](https://freejobdekho.in/job/esic-kalaburagi-vacancy-2026-21-senior-reside): Org: ESIC Kalaburagi | Region: Karnataka | Vacancies: 21 Posts | Eligibility: Graduate | Last Date: 22-12-2026
+- [TNRD Chengalpattu Vacancy 2026 - 73 Village Panchayat Secretary Posts](https://freejobdekho.in/job/tnrd-chengalpattu-vacancy-2026-73-village-pan): Org: TNRD Chengalpattu | Region: Tamil Nadu | Vacancies: 73 Posts | Eligibility: 10th Pass | Last Date: 26-12-2026
+- [DHEW Vacancy 2026 - 1 Multi Tasking Staff Post](https://freejobdekho.in/job/dhew-vacancy-2026-1-multi-tasking-staff-post): Org: DHEW | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 15-12-2026
+- [Periyar University Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/periyar-university-vacancy-2026-1-project-ass): Org: Periyar University | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 14-12-2026
 - [ASRB ICAR Technical Assistant Online Form 2026](https://freejobdekho.in/job/asrb-icar-technical-assistant-nov26): Org: ASRB | Region: All India | Vacancies: 1393 Posts | Eligibility: 12th Pass | Last Date: 17-12-2026
 - [WAPCOS Engineer, Field Supervisor and Other Posts – 184 Posts](https://freejobdekho.in/job/wapcos-engineer-field-supervisor-and-other-po): Org: WAPCOS | Region: All India | Vacancies: 184 Posts | Eligibility: ITI / Diploma | Last Date: 03-01-2027
 - [IGNTU Vacancy 2026 - 5 Research Assistant, Field Investigator Posts](https://freejobdekho.in/job/igntu-vacancy-2026-5-research-assistant-field): Org: IGNTU | Region: Madhya Pradesh | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 06-01-2027
@@ -49,18 +61,6 @@
 - [DUK Vacancy 2026 - 2 Placement Officer, Admissions and Outreach Executive and More Posts](https://freejobdekho.in/job/duk-vacancy-2026-2-placement-officer-admissio): Org: DUK | Region: Kerala | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 18-12-2026
 - [Spices Board Vacancy 2026 - 2 Publicity Trainees Posts](https://freejobdekho.in/job/spices-board-vacancy-2026-2-publicity-trainee): Org: Spices Board | Region: Kerala | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 21-01-2027
 - [KSCSTE NATPAC Vacancy 2026 - 2 Project Fellow Posts](https://freejobdekho.in/job/kscste-natpac-vacancy-2026-2-project-fellow-p): Org: KSCSTE NATPAC | Region: Kerala | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 24-12-2026
-- [AIIMS Kalyani Vacancy 2026 - 115 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/aiims-kalyani-vacancy-2026-115-professor-asso): Org: AIIMS Kalyani | Region: West Bengal | Vacancies: 115 Posts | Eligibility: Graduate | Last Date: 31-01-2027
-- [Jadavpur University Vacancy 2026 - 2 Intern Posts](https://freejobdekho.in/job/jadavpur-university-vacancy-2026-2-intern-pos): Org: Jadavpur University | Region: West Bengal | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 23-12-2026
-- [Jadavpur University Vacancy 2026 - 1 Intern Post](https://freejobdekho.in/job/jadavpur-university-vacancy-2026-1-intern-pos): Org: Jadavpur University | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
-- [NIPER Ahmedabad Vacancy 2026 - 1 Project Research Scientist-I (Non-Medical) Post](https://freejobdekho.in/job/niper-ahmedabad-vacancy-2026-1-project-resear): Org: NIPER Ahmedabad | Region: Gujarat | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
-- [SVNIT Vacancy 2026 - 1 Security Officer Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-security-officer-post): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 11-01-2027
-- [ECHS Vacancy 2026 - 10 Clerks / DEO, Peon and More Posts](https://freejobdekho.in/job/echs-vacancy-2026-10-clerks-deo-peon-and-more): Org: ECHS | Region: Gujarat | Vacancies: 10 Posts | Eligibility: 12th Pass | Last Date: 22-12-2026
-- [RLBCAU Jhansi Teaching Post Online Form 2026 For 82 Post](https://freejobdekho.in/job/rlbcau-jhansi-teaching-2026): Org: RLBCAU | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 24-12-2026
-- [Indian Navy 10+2 B.Tech Cadet Entry – 60 Posts](https://freejobdekho.in/job/indian-navy-102-btech-cadet-entry-60-posts): Org: Indian Navy | Region: All India | Vacancies: 60 Posts | Eligibility: 12th Pass | Last Date: 11-01-2027
-- [CSIR CBRI PAT, Senior PAT and More – 83 Posts](https://freejobdekho.in/job/csir-cbri-pat-senior-pat-and-more-83-posts): Org: CSIR CBRI | Region: All India | Vacancies: 83 Posts | Eligibility: ITI / Diploma | Last Date: 23-12-2026
-- [CSIR-IIIM Project Associate, Project Assistant and More – 7 Posts](https://freejobdekho.in/job/csir-iiim-project-associate-project-assistant): Org: CSIR-IIIM | Region: All India | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 17-12-2026
-- [D. R. Mane Mahavidyalaya Vacancy 2026 - 14 Assistant Professor Posts](https://freejobdekho.in/job/d-r-mane-mahavidyalaya-vacancy-2026-14-assist): Org: D. R. Mane Mahavidyalaya | Region: Maharashtra | Vacancies: 14 Posts | Eligibility: Post Graduate | Last Date: 29-12-2026
-- [ARI Vacancy 2026 - 1 Research Associate - I Post](https://freejobdekho.in/job/ari-vacancy-2026-1-research-associate-i-post): Org: ARI | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 25-12-2026
 
 ## Admit Cards & Exam City Intimation (265 Active)
 - [CWC Assistant Manager and Junior Executive Admit Card 2026](https://freejobdekho.in/job/cwc-am-je-oct26): Org: CWC | Region: All India | Vacancies: 327 Posts | Eligibility: 12th Pass | Last Date: 15-11-2026
@@ -89,7 +89,11 @@
 - [SSC 10+2 CHSL Tier 1 Admit Card 2026](https://freejobdekho.in/job/ssc-chsl-2026-sep): Org: SSC | Region: All India | Vacancies: 2536 Posts | Eligibility: 12th Pass | Last Date: 07-10-2026
 - [Rajasthan RSSB LDC / Junior Assistant Typing Test Exam Schedule 2026](https://freejobdekho.in/job/rssb-ldc-jr-asst-04-2026): Org: Rajasthan | Region: Rajasthan | Vacancies: 10644 Posts | Eligibility: 12th Pass | Last Date: 13-02-2026
 
-## Exam Results & Merit Lists (280 Active)
+## Exam Results & Merit Lists (284 Active)
+- [UPTET 2026 Revised Result](https://freejobdekho.in/job/uptet-2026): Org: UPTET | Region: Uttar Pradesh | Eligibility: ITI / Diploma | Last Date: 03-05-2026
+- [Bengaluru City Civil Court Stenographer Result 2026](https://freejobdekho.in/job/bengaluru-city-civil-court-stenographer-resul): Org: Bengaluru | Region: Karnataka | Vacancies: Check Notification | Eligibility: Graduate
+- [Narayanpet DMHO Staff Nurse Provisional Merit List 2026](https://freejobdekho.in/job/narayanpet-dmho-staff-nurse-provisional-merit): Org: Narayanpet | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 17-12-2026
+- [RSSB Conductor & Supervisor Final Result 2026](https://freejobdekho.in/job/rssb-conductor-supervisor-final-result-2026): Org: RSSB | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate
 - [SSC Junior Hindi Translator JHT 2025 Final Result](https://freejobdekho.in/job/ssc-jht-2025): Org: SSC | Region: All India | Vacancies: 2026 Posts | Eligibility: ITI / Diploma | Last Date: 26-06-2025
 - [TPSC Senior Computer Assistant Result 2026](https://freejobdekho.in/job/tpsc-senior-computer-assistant-result-2026): Org: TPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 23-12-2026
 - [Kerala PSC Various Post Result 2026](https://freejobdekho.in/job/kerala-psc-various-post-result-2026): Org: Kerala | Region: Kerala | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 28-12-2026
@@ -106,12 +110,11 @@
 - [TG Special TET Result 2026](https://freejobdekho.in/job/tg-special-tet-result-2026): Org: TG | Region: All India | Vacancies: Check Notification | Eligibility: B.Ed / D.El.Ed | Last Date: 16-10-2026
 - [IBPS RRB PO Prelims Result 2026](https://freejobdekho.in/job/ibps-rrb-po-prelims-result-2026): Org: IBPS | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [HPRCA JOA IT Result 2026](https://freejobdekho.in/job/hprca-joa-it-result-2026): Org: HPRCA | Region: Himachal Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [UCIL Mining Mate-C Written Test Candidate List 2026](https://freejobdekho.in/job/ucil-mining-mate-c-written-test-candidate-lis): Org: UCIL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [RPSC Assistant Agriculture Engineer Result 2026](https://freejobdekho.in/job/rpsc-assistant-agriculture-engineer-result-20): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate
-- [RPSC AAE Assistant Agriculture Engineer Marks / Merit List 2026](https://freejobdekho.in/job/rajasthan-aae-03-2025): Org: RPSC | Region: Rajasthan | Vacancies: 281 Posts | Eligibility: ITI / Diploma | Last Date: 26-08-2025
-- [JSSC Teacher Revised Result 2026](https://freejobdekho.in/job/jssc-teacher-revised-result-2026): Org: JSSC | Region: Jharkhand | Vacancies: Check Notification | Eligibility: Graduate
 
-## Official Answer Keys & Cut-Offs (85 Active)
+## Official Answer Keys & Cut-Offs (88 Active)
+- [Railway RRB Paramedical CEN 05/2026 Answer Key](https://freejobdekho.in/job/railway-rrb-paramedical-cen-05-2026): Org: Railway | Region: All India | Vacancies: 590 Posts | Eligibility: ITI / Diploma | Last Date: 14-10-2026
+- [NCL HEMM Operator, Staff Nurse, Final Answer Key 2026](https://freejobdekho.in/job/ncl-hemm-staff-overseer-apr26): Org: NCL | Region: All India | Vacancies: 577 Posts | Eligibility: 10th Pass | Last Date: 01-05-2026
+- [Supreme Court of India Junior Court Assistant JCA Revised Answer Key 2026](https://freejobdekho.in/job/sci-junior-court-assistant-sep26): Org: Supreme Court of India | Region: All India | Vacancies: 250 Posts | Eligibility: ITI / Diploma | Last Date: 28-10-2026
 - [Bihar BSSC Stenographer Answer Key 2026](https://freejobdekho.in/job/bihar-bssc-steno-exam-city-nov26): Org: Bihar | Region: Bihar | Vacancies: 432 Posts | Eligibility: 12th Pass | Last Date: 03-11-2025
 - [GIMS Staff Nurse Answer Key 2026](https://freejobdekho.in/job/gims-staff-nurse-august26): Org: GIMS | Region: All India | Vacancies: 100 Posts | Eligibility: 12th Pass | Last Date: Extended: 07-10-2026
 - [ISRO ICRB Scientist Engineer SC Final Answer Key 2026](https://freejobdekho.in/job/isro-icrb-scientist-engineer-sc-2026): Org: ISRO | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 16-09-2026
@@ -124,6 +127,3 @@
 - [Supreme Court of India Court Master Answer Key 2026](https://freejobdekho.in/job/supreme-court-of-india-court-master-2026): Org: Supreme Court of India | Region: All India | Vacancies: Check Notification | Eligibility: Post Graduate | Last Date: 15-11-2026
 - [Supreme Court of India Senior Personal Assistant SPA Answer Key 2026](https://freejobdekho.in/job/sca-senior-personal-assistant-oct26): Org: Supreme Court of India | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-11-2026
 - [NFL Management Trainee Answer Key 2026](https://freejobdekho.in/job/nfl-management-trainee-2026): Org: NFL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 12-06-2026
-- [RRB Railway Paramedical Answer Key 2026 for 590 Post](https://freejobdekho.in/job/rrb-railway-paramedical-2026): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-10-2026
-- [Supreme Court of India Junior Court Assistant Revised Answer Key 2026 for 250 Post](https://freejobdekho.in/job/supreme-court-of-india-jca-oct26): Org: Supreme Court of India | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 28-10-2026
-- [BSF Tradesman Answer Key 2026 Out](https://freejobdekho.in/job/bsf-tradesman-answer-key-2026): Org: BSF | Region: All India | Vacancies: 3588 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
