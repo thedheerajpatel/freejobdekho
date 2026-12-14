@@ -453,68 +453,97 @@ def publish_facebook_reel(mp4_path: Path, title: str, caption: str) -> dict:
     return {"ok": True, "video_id": video_id, "response": fin_r.json()}
 
 
-def publish_instagram_reel(mp4_path: Path, caption: str) -> dict:
+def publish_instagram_reel(mp4_path: Path, caption: str, fallback_video_url: str = "") -> dict:
     ig_id = os.getenv("META_IG_USER_ID", "").strip()
     token = (os.getenv("META_USER_TOKEN") or os.getenv("META_PAGE_TOKEN") or "").strip()
     if not ig_id or not token:
         return {"ok": False, "skipped": True, "reason": "META_IG_USER_ID or META_USER_TOKEN missing"}
 
     video_bytes = mp4_path.read_bytes()
-    init_r = requests.post(
-        f"{GRAPH_BASE}/{ig_id}/media",
-        data={
-            "media_type": "REELS",
-            "upload_type": "resumable",
-            "caption": caption,
-            "share_to_feed": "true",
-            "access_token": token,
-        },
-        timeout=30,
-    )
-    init_r.raise_for_status()
-    init_data = init_r.json()
-    creation_id = init_data["id"]
-    upload_uri = init_data["uri"]
+    attempts = ["resumable", "resumable"]
+    if fallback_video_url:
+        attempts.append("video_url")
 
-    up_r = requests.post(
-        upload_uri,
-        data=video_bytes,
-        headers={
-            "Authorization": f"OAuth {token}",
-            "offset": "0",
-            "file_size": str(len(video_bytes)),
-            "Content-Type": "application/octet-stream",
-        },
-        timeout=180,
-    )
-    up_r.raise_for_status()
+    last_err = None
+    for idx, mode in enumerate(attempts, start=1):
+        try:
+            if mode == "resumable":
+                init_r = requests.post(
+                    f"{GRAPH_BASE}/{ig_id}/media",
+                    data={
+                        "media_type": "REELS",
+                        "upload_type": "resumable",
+                        "caption": caption,
+                        "share_to_feed": "true",
+                        "access_token": token,
+                    },
+                    timeout=30,
+                )
+                init_r.raise_for_status()
+                init_data = init_r.json()
+                creation_id = init_data["id"]
+                upload_uri = init_data["uri"]
 
-    status_code = "IN_PROGRESS"
-    for _ in range(30):
-        time.sleep(4)
-        st_r = requests.get(
-            f"{GRAPH_BASE}/{creation_id}",
-            params={"fields": "status_code,status", "access_token": token},
-            timeout=20,
-        )
-        st_r.raise_for_status()
-        st_data = st_r.json()
-        status_code = st_data.get("status_code", "")
-        if status_code == "FINISHED":
-            break
-        if status_code in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram media container failed: {st_data}")
+                up_r = requests.post(
+                    upload_uri,
+                    data=video_bytes,
+                    headers={
+                        "Authorization": f"OAuth {token}",
+                        "offset": "0",
+                        "file_size": str(len(video_bytes)),
+                        "Content-Type": "application/octet-stream",
+                    },
+                    timeout=180,
+                )
+                up_r.raise_for_status()
+            else:
+                init_r = requests.post(
+                    f"{GRAPH_BASE}/{ig_id}/media",
+                    data={
+                        "media_type": "REELS",
+                        "video_url": fallback_video_url,
+                        "caption": caption,
+                        "share_to_feed": "true",
+                        "access_token": token,
+                    },
+                    timeout=30,
+                )
+                init_r.raise_for_status()
+                creation_id = init_r.json()["id"]
 
-    if status_code != "FINISHED":
-        raise RuntimeError(f"Instagram media container timed out in state={status_code}")
+            status_code = "IN_PROGRESS"
+            for _ in range(40):
+                time.sleep(4)
+                st_r = requests.get(
+                    f"{GRAPH_BASE}/{creation_id}",
+                    params={"fields": "status_code,status", "access_token": token},
+                    timeout=20,
+                )
+                st_r.raise_for_status()
+                st_data = st_r.json()
+                status_code = st_data.get("status_code", "")
+                if status_code == "FINISHED":
+                    break
+                if status_code in ("ERROR", "EXPIRED"):
+                    raise RuntimeError(f"Instagram media container failed ({mode}): {st_data}")
 
-    pub_r = requests.post(
-        f"{GRAPH_BASE}/{ig_id}/media_publish",
-        data={"creation_id": creation_id, "access_token": token},
-        timeout=60,
-    )
-    pub_r.raise_for_status()
-    return {"ok": True, "creation_id": creation_id, "media_id": pub_r.json().get("id")}
+            if status_code != "FINISHED":
+                raise RuntimeError(f"Instagram media container timed out ({mode}) in state={status_code}")
+
+            pub_r = requests.post(
+                f"{GRAPH_BASE}/{ig_id}/media_publish",
+                data={"creation_id": creation_id, "access_token": token},
+                timeout=60,
+            )
+            pub_r.raise_for_status()
+            return {"ok": True, "mode": mode, "attempt": idx, "creation_id": creation_id, "media_id": pub_r.json().get("id")}
+        except Exception as e:
+            last_err = e
+            print(f"  [Instagram attempt {idx}/{len(attempts)} ({mode}) warn] {e}")
+            if idx < len(attempts):
+                time.sleep(10)
+
+    raise last_err
 
 
 def _refresh_youtube_access_token() -> str:
@@ -820,11 +849,11 @@ def run_slot(
         return result
 
     tasks = []
-    if not rss_only:
-        tasks.append(("facebook", lambda: publish_facebook_reel(mp4_path, slot_cfg["meta_title"], slot_cfg["meta_caption"])))
-        tasks.append(("instagram", lambda: publish_instagram_reel(mp4_path, slot_cfg["meta_caption"])))
     if rss_only or yt_mode in ("rss_only", "both"):
         tasks.append(("rss", lambda: publish_rss_feed_entry(mp4_path, slot_name, target_date, slot_cfg["yt_title"], yt_desc, slot_cfg["tags"])))
+    if not rss_only:
+        tasks.append(("facebook", lambda: publish_facebook_reel(mp4_path, slot_cfg["meta_title"], slot_cfg["meta_caption"])))
+        tasks.append(("instagram", lambda: publish_instagram_reel(mp4_path, slot_cfg["meta_caption"], fallback_video_url=(result.get("rss") or {}).get("mp4_url", ""))))
     if (not rss_only) and yt_mode in ("direct_api", "both"):
         tasks.append(("youtube", lambda: publish_youtube_short(mp4_path, thumb_path, slot_cfg["yt_title"], yt_desc, slot_cfg["tags"])))
 
