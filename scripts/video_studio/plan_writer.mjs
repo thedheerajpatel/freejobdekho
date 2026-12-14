@@ -200,26 +200,39 @@ const responseSchema = {
 };
 
 const ai = new GoogleGenAI({ apiKey, httpOptions: { apiVersion: "v1beta" } });
-const models = ["gemini-3.5-flash-lite", "gemini-3.7-flash", "gemini-3.8-flash", "gemini-2.5-flash"];
-let lastErr = null;
-for (const model of models) {
-  try {
-    const res = await ai.models.generateContent({
-      model,
-      contents: prompt,
-      config: {
-        temperature: 0.45,
-        responseMimeType: "application/json",
-        responseSchema,
-      },
-    });
-    if (res?.text) {
-      console.log(res.text);
-      process.exit(0);
+const models = [
+  "gemini-3.5-flash-lite",
+  "gemini-3.7-flash",
+  "gemini-flash-latest",
+  "gemini-flash-lite-latest",
+  "gemini-3.6-flash",
+  "gemini-3.8-flash",
+];
+const errs = [];
+for (let pass = 0; pass < 2; pass++) {
+  if (pass > 0) {
+    await new Promise((r) => setTimeout(r, 4000));
+  }
+  for (const model of models) {
+    try {
+      const res = await ai.models.generateContent({
+        model,
+        contents: prompt,
+        config: {
+          temperature: 0.45,
+          responseMimeType: "application/json",
+          responseSchema,
+        },
+      });
+      if (res?.text) {
+        console.log(res.text);
+        process.exit(0);
+      }
+      errs.push(`${model}[p${pass + 1}]: empty response`);
+    } catch (err) {
+      errs.push(`${model}[p${pass + 1}]: ${(err?.message || String(err)).slice(0, 180)}`);
     }
-  } catch (err) {
-    lastErr = err;
   }
 }
-console.error(lastErr?.message || "Plan generation failed");
+console.error(errs.join(" | ") || "Plan generation failed");
 process.exit(1);

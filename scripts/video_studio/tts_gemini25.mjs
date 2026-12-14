@@ -54,23 +54,39 @@ if (!apiKey) {
 }
 
 const ai = new GoogleGenAI({ apiKey, httpOptions: { apiVersion: "v1beta" } });
+const ttsModels = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"];
 
-const res = await ai.models.generateContent({
-  model: "gemini-2.5-flash-preview-tts",
-  contents: [{ parts: [{ text: textArg }] }],
-  config: {
-    responseModalities: ["AUDIO"],
-    speechConfig: {
-      voiceConfig: {
-        prebuiltVoiceConfig: { voiceName },
+let res = null;
+let usedModel = "";
+const errs = [];
+for (const model of ttsModels) {
+  try {
+    const out = await ai.models.generateContent({
+      model,
+      contents: [{ parts: [{ text: textArg }] }],
+      config: {
+        responseModalities: ["AUDIO"],
+        speechConfig: {
+          voiceConfig: {
+            prebuiltVoiceConfig: { voiceName },
+          },
+        },
       },
-    },
-  },
-});
+    });
+    if (out?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data) {
+      res = out;
+      usedModel = model;
+      break;
+    }
+    errs.push(`${model}: empty audio`);
+  } catch (err) {
+    errs.push(`${model}: ${(err?.message || String(err)).slice(0, 140)}`);
+  }
+}
 
 const inline = res?.candidates?.[0]?.content?.parts?.[0]?.inlineData;
 if (!inline?.data) {
-  console.error("No audio returned from gemini-2.5-flash-preview-tts");
+  console.error("No audio returned from Gemini TTS:", errs.join(" | "));
   process.exit(4);
 }
 
@@ -78,4 +94,4 @@ const rawBuf = Buffer.from(inline.data, "base64");
 const wavBuf = inline.mimeType?.includes("wav") ? rawBuf : pcmToWav(rawBuf, 24000, 1, 16);
 fs.mkdirSync(path.dirname(path.resolve(outWav)), { recursive: true });
 fs.writeFileSync(outWav, wavBuf);
-console.log(JSON.stringify({ ok: true, model: "gemini-2.5-flash-preview-tts", voice: voiceName, bytes: wavBuf.length, outWav }));
+console.log(JSON.stringify({ ok: true, model: usedModel, voice: voiceName, bytes: wavBuf.length, outWav }));
