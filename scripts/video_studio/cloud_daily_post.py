@@ -460,9 +460,7 @@ def publish_instagram_reel(mp4_path: Path, caption: str, fallback_video_url: str
         return {"ok": False, "skipped": True, "reason": "META_IG_USER_ID or META_USER_TOKEN missing"}
 
     video_bytes = mp4_path.read_bytes()
-    attempts = ["resumable", "resumable"]
-    if fallback_video_url:
-        attempts.append("video_url")
+    attempts = (["video_url", "resumable", "resumable"] if fallback_video_url else ["resumable", "resumable"])
 
     last_err = None
     for idx, mode in enumerate(attempts, start=1):
