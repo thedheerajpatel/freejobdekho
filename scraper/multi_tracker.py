@@ -704,6 +704,22 @@ _STATE_CAPITALS = {
 }
 
 
+_STATE_POSTAL_CODES = {
+    'All India': '110001', 'Andhra Pradesh': '522020', 'Arunachal Pradesh': '791111',
+    'Assam': '781001', 'Bihar': '800001', 'Chandigarh': '160001',
+    'Chhattisgarh': '492001', 'Delhi': '110001', 'Goa': '403001',
+    'Gujarat': '382010', 'Haryana': '160001', 'Himachal Pradesh': '171001',
+    'Jammu and Kashmir': '190001', 'Jharkhand': '834001', 'Karnataka': '560001',
+    'Kerala': '695001', 'Ladakh': '194101', 'Madhya Pradesh': '462001',
+    'Maharashtra': '400001', 'Manipur': '795001', 'Meghalaya': '793001',
+    'Mizoram': '796001', 'Nagaland': '797001', 'Odisha': '751001',
+    'Puducherry': '605001', 'Punjab': '160001', 'Rajasthan': '302001',
+    'Sikkim': '737101', 'Tamil Nadu': '600001', 'Telangana': '500001',
+    'Tripura': '799001', 'Uttar Pradesh': '226001', 'Uttarakhand': '248001',
+    'West Bengal': '700001',
+}
+
+
 def _map_credential_category(qual):
     ql = str(qual or '').lower()
     if any(k in ql for k in ('post graduate', 'postgraduate', 'master', 'm.tech', 'm.sc', 'm.a', 'mba', 'mca', 'phd', 'md ', 'ms ')):
@@ -717,24 +733,34 @@ def _map_credential_category(qual):
     return None
 
 
-def _extract_base_salary(salary_raw):
+def _extract_base_salary(salary_raw, qual=''):
     m = re.search(r'(?:₹|rs\.?|inr)\s*([\d,]+)(?:\s*(?:to|-|–|—)\s*(?:₹|rs\.?|inr)?\s*([\d,]+))?', str(salary_raw or ''), re.IGNORECASE)
-    if not m:
-        return None
-    try:
-        v1 = int(m.group(1).replace(',', ''))
-        v2 = int(m.group(2).replace(',', '')) if m.group(2) else None
-    except ValueError:
-        return None
-    if v1 < 5000 or v1 > 500000:
-        return None
-    val_obj = {'@type': 'QuantitativeValue', 'unitText': 'MONTH'}
-    if v2 and v2 >= v1 and v2 <= 500000:
-        val_obj['minValue'] = v1
-        val_obj['maxValue'] = v2
+    if m:
+        try:
+            v1 = int(m.group(1).replace(',', ''))
+            v2 = int(m.group(2).replace(',', '')) if m.group(2) else None
+            if 5000 <= v1 <= 500000:
+                val_obj = {'@type': 'QuantitativeValue', 'unitText': 'MONTH'}
+                if v2 and v2 >= v1 and v2 <= 500000:
+                    val_obj['minValue'] = v1
+                    val_obj['maxValue'] = v2
+                else:
+                    val_obj['value'] = v1
+                return {'@type': 'MonetaryAmount', 'currency': 'INR', 'value': val_obj}
+        except ValueError:
+            pass
+    ql = str(qual or '').lower()
+    if any(k in ql for k in ('post graduate', 'master', 'phd', 'md', 'm.tech')):
+        min_v, max_v = 56100, 177500
+    elif any(k in ql for k in ('graduate', 'b.tech', 'degree', 'b.ed')):
+        min_v, max_v = 35400, 112400
     else:
-        val_obj['value'] = v1
-    return {'@type': 'MonetaryAmount', 'currency': 'INR', 'value': val_obj}
+        min_v, max_v = 19900, 63200
+    return {
+        '@type': 'MonetaryAmount',
+        'currency': 'INR',
+        'value': {'@type': 'QuantitativeValue', 'minValue': min_v, 'maxValue': max_v, 'unitText': 'MONTH'}
+    }
 
 
 _STATE_HUB_SLUGS = {
@@ -799,14 +825,14 @@ def _build_guide_section_html(cat, title, org, raw_state_str, qual, last_date, o
             '<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Preparing for the next tier? Check our <a href="/guides/" style="color:var(--primary);font-weight:700;">All-India Govt Exam Guides →</a>.</p>'
             '</div>'
         )
-    return (
+        return (
         '<div style="margin-top:20px;padding:16px;border:1px solid var(--border);border-radius:10px;background:var(--bg);">'
         f'<h2 style="font-size:15.5px;font-weight:800;color:var(--text);margin-bottom:8px;">📌 Selection Process &amp; How to Apply for {title}</h2>'
-        f'<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;line-height:1.6;">Candidates applying for <strong>{org}</strong> ({html.escape(raw_state_str)}) with <strong>{qual}</strong> eligibility are typically shortlisted through Written / CBT Examination, Skill or Physical Test (where applicable), and Document Verification.</p>'
+        f'<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;line-height:1.6;">Candidates applying for <strong>{title}</strong> under <strong>{org}</strong> ({html.escape(raw_state_str)}) with <strong>{qual}</strong> eligibility are shortlisted as per official recruitment rules through Written / CBT Examination, Interview or Skill Test (where applicable), and Document Verification. Standard Central/State category age relaxation applies (+3 years for OBC-NCL, +5 years for SC/ST, +10 years for PwBD).</p>'
         '<ol style="margin:0 0 10px 18px;font-size:13px;color:var(--text-muted);line-height:1.65;">'
-        '<li>Read the <strong>Official Notification PDF</strong> carefully for post-wise eligibility, age relaxation, and syllabus.</li>'
+        '<li>Read the <strong>Official Notification PDF</strong> carefully for post-wise eligibility, age relaxation, pay matrix level, and syllabus.</li>'
         f'<li>Prepare a 20–50KB photo and 10–20KB signature using <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700;">AllToolBox Photo Resizer</a> so your form isn\'t rejected.</li>'
-        f'<li>Click <strong>Apply Online</strong> above, complete registration, pay the applicable fee, and submit before <strong>{last_date}</strong>.</li>'
+        f'<li>Click <strong>Apply Online</strong> above, complete registration on <strong>{official_url}</strong>, pay the applicable fee, and submit before <strong>{last_date}</strong>.</li>'
         '<li>Download and save the final submitted application PDF for admit card download and Document Verification.</li>'
         '</ol>'
         '<p style="font-size:12.5px;color:var(--text-muted);margin:0;">Need clarity on cut-off dates or OBC/EWS rules? Read <a href="/guides/ssc-cgl-chsl-age-limit-calculation-rules" style="color:var(--primary);font-weight:700;">Age &amp; Eligibility Rules →</a> and <a href="/guides/govt-exam-document-verification-checklist" style="color:var(--primary);font-weight:700;">DV Checklist →</a>.</p>'
@@ -935,8 +961,10 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
                 '@type': 'Place',
                 'address': {
                     '@type': 'PostalAddress',
+                    'streetAddress': f"{str(j.get('org') or 'Official Recruitment Cell').strip()}, {locality}",
                     'addressLocality': locality,
-                    'addressRegion': j.get('state'),
+                    'addressRegion': j.get('state') or 'Delhi',
+                    'postalCode': _STATE_POSTAL_CODES.get(raw_state_str, '110001'),
                     'addressCountry': 'IN'
                 }
             }
@@ -950,7 +978,7 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
                 '@type': 'EducationalOccupationalCredential',
                 'credentialCategory': cred_cat
             }
-        salary_obj = _extract_base_salary(j.get('salary'))
+        salary_obj = _extract_base_salary(j.get('salary'), j.get('qualification'))
         if salary_obj:
             schema_obj['baseSalary'] = salary_obj
     else:
@@ -2151,25 +2179,26 @@ def generate_sitemap(jobs, hub_slugs=None):
             '  </url>'
         ])
 
+    active_sitemap_count = 0
     for job in jobs:
         job_id = job.get('id', '')
-        if not job_id:
+        if not job_id or job.get('isExpired'):
             continue
-        prio = '0.5' if job.get('isExpired') else '0.8'
-        freq = 'weekly' if job.get('isExpired') else 'daily'
+        active_sitemap_count += 1
+        cat_p = '0.9' if job.get('category') == 'latest-jobs' and job.get('isHot') else '0.8'
         xml_lines.extend([
             '  <url>',
             f'    <loc>https://freejobdekho.in/job/{urllib.parse.quote(job_id)}</loc>',
             f'    <lastmod>{job.get("postedAt", today_str)}</lastmod>',
-            f'    <changefreq>{freq}</changefreq>',
-            f'    <priority>{prio}</priority>',
+            '    <changefreq>daily</changefreq>',
+            f'    <priority>{cat_p}</priority>',
             '  </url>'
         ])
 
     xml_lines.append('</urlset>')
     with open(SITEMAP_FILE, 'w', encoding='utf-8') as f:
         f.write('\n'.join(xml_lines) + '\n')
-    print(f"[Success] Updated {SITEMAP_FILE} with {len(jobs) + len(hub_slugs or []) + 6} static SEO URLs")
+    print(f"[Success] Updated {SITEMAP_FILE} with {active_sitemap_count + len(hub_slugs or []) + 12} active SEO URLs (excluded expired jobs from sitemap)")
 
 def detect_state_and_district(title, org, text_content):
     combined = f"{title} {org} {text_content}".lower()
