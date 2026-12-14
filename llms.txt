@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2106 active notifications (1468 Latest Jobs, 265 Admit Cards, 284 Results, 89 Answer Keys).
+- **Live Tracking Summary**: 2109 active notifications (1471 Latest Jobs, 265 Admit Cards, 284 Results, 89 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1468 Active)
+## Latest Government Jobs (1471 Active)
+- [MNNIT Allahabad Vacancy 2026 - 1 Research Associate-I Post](https://freejobdekho.in/job/mnnit-allahabad-vacancy-2026-1-research-assoc): Org: MNNIT Allahabad | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
+- [UPREAT Vacancy 2026 - 1 Law Clerk -cum Research Assistant Post](https://freejobdekho.in/job/upreat-vacancy-2026-1-law-clerk-cum-research): Org: UPREAT | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
+- [Allahabad Museum Vacancy 2026 - 1 Director Post](https://freejobdekho.in/job/allahabad-museum-vacancy-2026-1-director-post): Org: Allahabad Museum | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 11-01-2027
 - [Sainik School Korukonda Vacancy 2026 - 2 Craft & Workshop Instructor, LDC Posts](https://freejobdekho.in/job/sainik-school-korukonda-vacancy-2026-2-craft): Org: Sainik School Korukonda | Region: Andhra Pradesh | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 29-12-2026
 - [Calicut University Vacancy 2026 - 1 Programme Co-ordinator (NSS) Post](https://freejobdekho.in/job/calicut-university-vacancy-2026-1-programme-c): Org: Calicut University | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 20-12-2026
 - [RCC Vacancy 2026 - 1 Interventional Radiologist Post](https://freejobdekho.in/job/rcc-vacancy-2026-1-interventional-radiologist): Org: RCC | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 19-12-2026
@@ -58,9 +61,6 @@
 - [DHEW Vacancy 2026 - 1 Multi Tasking Staff Post](https://freejobdekho.in/job/dhew-vacancy-2026-1-multi-tasking-staff-post): Org: DHEW | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 15-12-2026
 - [Periyar University Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/periyar-university-vacancy-2026-1-project-ass): Org: Periyar University | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 14-12-2026
 - [ASRB ICAR Technical Assistant Online Form 2026](https://freejobdekho.in/job/asrb-icar-technical-assistant-nov26): Org: ASRB | Region: All India | Vacancies: 1393 Posts | Eligibility: 12th Pass | Last Date: 17-12-2026
-- [WAPCOS Engineer, Field Supervisor and Other Posts – 184 Posts](https://freejobdekho.in/job/wapcos-engineer-field-supervisor-and-other-po): Org: WAPCOS | Region: All India | Vacancies: 184 Posts | Eligibility: ITI / Diploma | Last Date: 03-01-2027
-- [IGNTU Vacancy 2026 - 5 Research Assistant, Field Investigator Posts](https://freejobdekho.in/job/igntu-vacancy-2026-5-research-assistant-field): Org: IGNTU | Region: Madhya Pradesh | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 06-01-2027
-- [AIIMS Bhopal Vacancy 2026 - 14 Medical Superintendent, Nursing Superintendent and More Posts](https://freejobdekho.in/job/aiims-bhopal-vacancy-2026-14-medical-superint): Org: AIIMS Bhopal | Region: Madhya Pradesh | Vacancies: 14 Posts | Eligibility: ITI / Diploma | Last Date: 28-01-2027
 
 ## Admit Cards & Exam City Intimation (265 Active)
 - [CWC Assistant Manager and Junior Executive Admit Card 2026](https://freejobdekho.in/job/cwc-am-je-oct26): Org: CWC | Region: All India | Vacancies: 327 Posts | Eligibility: 12th Pass | Last Date: 15-11-2026
