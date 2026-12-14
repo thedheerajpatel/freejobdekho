@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2095 active notifications (1457 Latest Jobs, 265 Admit Cards, 284 Results, 89 Answer Keys).
+- **Live Tracking Summary**: 2106 active notifications (1468 Latest Jobs, 265 Admit Cards, 284 Results, 89 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,18 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1457 Active)
+## Latest Government Jobs (1468 Active)
+- [Sainik School Korukonda Vacancy 2026 - 2 Craft & Workshop Instructor, LDC Posts](https://freejobdekho.in/job/sainik-school-korukonda-vacancy-2026-2-craft): Org: Sainik School Korukonda | Region: Andhra Pradesh | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 29-12-2026
+- [Calicut University Vacancy 2026 - 1 Programme Co-ordinator (NSS) Post](https://freejobdekho.in/job/calicut-university-vacancy-2026-1-programme-c): Org: Calicut University | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 20-12-2026
+- [RCC Vacancy 2026 - 1 Interventional Radiologist Post](https://freejobdekho.in/job/rcc-vacancy-2026-1-interventional-radiologist): Org: RCC | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 19-12-2026
+- [SRIBS Vacancy 2026 - 4 Junior Scientist, Principal Scientist Posts](https://freejobdekho.in/job/sribs-vacancy-2026-4-junior-scientist-princip): Org: SRIBS | Region: Kerala | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 07-01-2027
+- [Durgapur SDO Vacancy 2026 - 9 ASHA (Accredited Social Health Activists) Posts](https://freejobdekho.in/job/durgapur-sdo-vacancy-2026-9-asha-accredited-s): Org: Durgapur SDO | Region: West Bengal | Vacancies: 9 Posts | Eligibility: 10th Pass | Last Date: 29-12-2026
+- [SDO Asansol Vacancy 2026 - 3 ASHA Worker Posts](https://freejobdekho.in/job/sdo-asansol-vacancy-2026-3-asha-worker-posts): Org: SDO Asansol | Region: West Bengal | Vacancies: 3 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [M R Bangur Hospital Vacancy 2026 - 1 Senior Resident (Non-Bonded) Post](https://freejobdekho.in/job/m-r-bangur-hospital-vacancy-2026-1-senior-res): Org: M R Bangur Hospital | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
+- [Collector Office Bharuch Vacancy 2026 - 9 Additional Public Prosecutor Posts](https://freejobdekho.in/job/collector-office-bharuch-vacancy-2026-9-addit): Org: Collector Office Bharuch | Region: Gujarat | Vacancies: 9 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Collector Office Bharuch Vacancy 2026 - 1 Female Public Prosecutor Post](https://freejobdekho.in/job/collector-office-bharuch-vacancy-2026-1-femal): Org: Collector Office Bharuch | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
+- [ICAR-CRRI Vacancy 2026 - 1 Assistant Manager Post](https://freejobdekho.in/job/icar-crri-vacancy-2026-1-assistant-manager-po): Org: ICAR-CRRI | Region: Odisha | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
+- [AIIMS Bhubaneswar Vacancy 2026 - 7 DEO, MTS and More Posts](https://freejobdekho.in/job/aiims-bhubaneswar-vacancy-2026-7-deo-mts-and): Org: AIIMS Bhubaneswar | Region: Odisha | Vacancies: 7 Posts | Eligibility: 10th Pass | Last Date: 22-12-2026
 - [District Health and Family Welfare Office, Chikkaballapur Vacancy 2026 - 28 Junior Laboratory Technical Officer, Pharmacy Officer and More Posts](https://freejobdekho.in/job/district-health-and-family-welfare-office-chi): Org: District Health and Family Welfare Office, Chikkaballapur | Region: Karnataka | Vacancies: 28 Posts | Eligibility: ITI / Diploma | Last Date: 19-12-2026
 - [NCRL Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/ncrl-vacancy-2026-1-senior-research-fellow-po): Org: NCRL | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 25-12-2026
 - [IISc Vacancy 2026 - 1 Research Associate-I Post](https://freejobdekho.in/job/iisc-vacancy-2026-1-research-associate-i-post): Org: IISc | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 20-12-2026
@@ -50,17 +61,6 @@
 - [WAPCOS Engineer, Field Supervisor and Other Posts – 184 Posts](https://freejobdekho.in/job/wapcos-engineer-field-supervisor-and-other-po): Org: WAPCOS | Region: All India | Vacancies: 184 Posts | Eligibility: ITI / Diploma | Last Date: 03-01-2027
 - [IGNTU Vacancy 2026 - 5 Research Assistant, Field Investigator Posts](https://freejobdekho.in/job/igntu-vacancy-2026-5-research-assistant-field): Org: IGNTU | Region: Madhya Pradesh | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 06-01-2027
 - [AIIMS Bhopal Vacancy 2026 - 14 Medical Superintendent, Nursing Superintendent and More Posts](https://freejobdekho.in/job/aiims-bhopal-vacancy-2026-14-medical-superint): Org: AIIMS Bhopal | Region: Madhya Pradesh | Vacancies: 14 Posts | Eligibility: ITI / Diploma | Last Date: 28-01-2027
-- [WAPCOS Vacancy 2026 - 184 Engineer, Field Supervisor and Other Posts Posts](https://freejobdekho.in/job/wapcos-vacancy-2026-184-engineer-field-superv): Org: WAPCOS | Region: Haryana | Vacancies: 184 Posts | Eligibility: ITI / Diploma | Last Date: 03-01-2027
-- [NHPC Vacancy 2026 - 136 Graduate Apprentice, Diploma Apprentice and More Posts](https://freejobdekho.in/job/nhpc-vacancy-2026-136-graduate-apprentice-dip): Org: NHPC | Region: Haryana | Vacancies: 136 Posts | Eligibility: ITI / Diploma | Last Date: 05-01-2027
-- [IICA Vacancy 2026 - 1 Research Assistant Post](https://freejobdekho.in/job/iica-vacancy-2026-1-research-assistant-post): Org: IICA | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 02-01-2027
-- [ICAR-IIMR Vacancy 2026 - 2 Young Professional-I Posts](https://freejobdekho.in/job/icar-iimr-vacancy-2026-2-young-professional-i): Org: ICAR-IIMR | Region: Punjab | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 28-12-2026
-- [IIT Ropar Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/iit-ropar-vacancy-2026-1-junior-research-fell): Org: IIT Ropar | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 25-12-2026
-- [Doon University Consultant, Research Officer and More – 10 Posts](https://freejobdekho.in/job/doon-university-consultant-research-officer-a): Org: Doon University | Region: All India | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 19-12-2026
-- [ECHS Vacancy 2026 - 25 Clerk, DEO and More Posts](https://freejobdekho.in/job/echs-vacancy-2026-25-clerk-deo-and-more-posts): Org: ECHS | Region: Odisha | Vacancies: 25 Posts | Eligibility: 10th Pass | Last Date: 29-12-2026
-- [IIH Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/iih-vacancy-2026-1-project-assistant-post): Org: IIH | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 22-12-2026
-- [Chief Medical Officer Mainpuri Vacancy 2026 - 6 Medical Officer, Emergency Medical Officer and More Posts](https://freejobdekho.in/job/chief-medical-officer-mainpuri-vacancy-2026-6): Org: Chief Medical Officer Mainpuri | Region: Uttar Pradesh | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 28-12-2026
-- [Rampur Raza Library Vacancy 2026 - 1 Multi Tasking Staff Post](https://freejobdekho.in/job/rampur-raza-library-vacancy-2026-1-multi-task): Org: Rampur Raza Library | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 09-01-2027
-- [HBCH&RC Muzaffarpur Vacancy 2026 - 1 Scientific Officer (Microbiology) Post](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-1-scientific): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 24-12-2026
 
 ## Admit Cards & Exam City Intimation (265 Active)
 - [CWC Assistant Manager and Junior Executive Admit Card 2026](https://freejobdekho.in/job/cwc-am-je-oct26): Org: CWC | Region: All India | Vacancies: 327 Posts | Eligibility: 12th Pass | Last Date: 15-11-2026
