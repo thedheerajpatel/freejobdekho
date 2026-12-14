@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 1984 active notifications (1384 Latest Jobs, 254 Admit Cards, 268 Results, 78 Answer Keys).
+- **Live Tracking Summary**: 1976 active notifications (1376 Latest Jobs, 254 Admit Cards, 268 Results, 78 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1384 Active)
+## Latest Government Jobs (1376 Active)
+- [DCPU Villupuram Vacancy 2026 - 20 Support Persons Posts](https://freejobdekho.in/job/dcpu-villupuram-vacancy-2026-20-support-perso): Org: DCPU Villupuram | Region: Tamil Nadu | Vacancies: 20 Posts | Eligibility: Post Graduate | Last Date: 17-12-2026
+- [DCPU Nagapattinam Vacancy 2026 - 20 Support Persons Posts](https://freejobdekho.in/job/dcpu-nagapattinam-vacancy-2026-20-support-per): Org: DCPU Nagapattinam | Region: Tamil Nadu | Vacancies: 20 Posts | Eligibility: Post Graduate | Last Date: 17-12-2026
+- [DCPU Thiruvarur Vacancy 2026 - 20 Support Person Posts](https://freejobdekho.in/job/dcpu-thiruvarur-vacancy-2026-20-support-perso): Org: DCPU Thiruvarur | Region: Tamil Nadu | Vacancies: 20 Posts | Eligibility: Graduate | Last Date: 17-12-2026
+- [SCTIMST Vacancy 2026 - 1 Project Research Scientist II Post](https://freejobdekho.in/job/sctimst-vacancy-2026-1-project-research-scien): Org: SCTIMST | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 19-12-2026
+- [ICAR-CIFT Vacancy 2026 - 1 Young Professional-I Post](https://freejobdekho.in/job/icar-cift-vacancy-2026-1-young-professional-i): Org: ICAR-CIFT | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 16-12-2026
+- [ICAR-CIFT Vacancy 2026 - 1 Research Assistant Post](https://freejobdekho.in/job/icar-cift-vacancy-2026-1-research-assistant-p): Org: ICAR-CIFT | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 14-12-2026
+- [IPGME&R Vacancy 2026 - 2 Junior Staff Nurse (Project Nurse II), Lab Attendant Posts](https://freejobdekho.in/job/ipgmer-vacancy-2026-2-junior-staff-nurse-proj): Org: IPGME&R | Region: West Bengal | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 14-12-2026
+- [IIT Kharagpur Vacancy 2026 - 3 Project Associate-I - Research Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-3-project-associat): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 18-12-2026
+- [Jadavpur University Vacancy 2026 - 9 Project Fellow Posts](https://freejobdekho.in/job/jadavpur-university-vacancy-2026-9-project-fe): Org: Jadavpur University | Region: West Bengal | Vacancies: 9 Posts | Eligibility: Post Graduate | Last Date: 17-12-2026
 - [BBMKU Vacancy 2026 - 3 Head In-charge Posts](https://freejobdekho.in/job/bbmku-vacancy-2026-3-head-in-charge-posts): Org: BBMKU | Region: Jharkhand | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 16-12-2026
 - [Balmer Lawrie Vacancy 2026 - 1 Sr. Associate [Custom Operations] Post](https://freejobdekho.in/job/balmer-lawrie-vacancy-2026-1-sr-associate-cus): Org: Balmer Lawrie | Region: Maharashtra | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 30-12-2026
 - [TMH Vacancy 2026 - 1 Ad-hoc Scientific Officer 'D' (Molecular Laboratory) Post](https://freejobdekho.in/job/tmh-vacancy-2026-1-ad-hoc-scientific-officer): Org: TMH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 18-12-2026
@@ -52,15 +61,6 @@
 - [ISI Vacancy 2026 - 1 Research Associate -I Post](https://freejobdekho.in/job/isi-vacancy-2026-1-research-associate-i-post): Org: ISI | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 17-12-2026
 - [MRVC Vacancy 2026 - 1 Chief Law Assistant/Law Assistant Post](https://freejobdekho.in/job/mrvc-vacancy-2026-1-chief-law-assistantlaw-as): Org: MRVC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 07-01-2027
 - [KRCL Vacancy 2026 - 1 Chief Electrical Engineer Post](https://freejobdekho.in/job/krcl-vacancy-2026-1-chief-electrical-engineer): Org: KRCL | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-12-2026
-- [MSRTSC Vacancy 2026 - 1 Retired Group A (Grade Pay less than Rs. 7, 600/-) / Group B (Gazetted) Officer Posts](https://freejobdekho.in/job/msrtsc-vacancy-2026-1-retired-group-a-grade-p): Org: MSRTSC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 18-12-2026
-- [CMRU Vacancy 2026 - 1 Post-Doctoral Fellow Post](https://freejobdekho.in/job/cmru-vacancy-2026-1-post-doctoral-fellow-post): Org: CMRU | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
-- [CABS DRDO Vacancy 2026 - 18 Junior Research Fellow Posts](https://freejobdekho.in/job/cabs-drdo-vacancy-2026-18-junior-research-fel): Org: CABS DRDO | Region: Karnataka | Vacancies: 18 Posts | Eligibility: B.Tech / Degree | Last Date: 24-01-2027
-- [NMPA Vacancy 2026 - 1 Engineer Grade-II (Class-II) Post](https://freejobdekho.in/job/nmpa-vacancy-2026-1-engineer-grade-ii-class-i): Org: NMPA | Region: Karnataka | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 28-12-2026
-- [Chennai Central Prison Vacancy 2026 - 2 Sanitary Worker Posts](https://freejobdekho.in/job/chennai-central-prison-vacancy-2026-2-sanitar): Org: Chennai Central Prison | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 15-12-2026
-- [District Child Protection Unit Madurai Vacancy 2026 - 2 Case Worker Posts](https://freejobdekho.in/job/district-child-protection-unit-madurai-vacanc): Org: District Child Protection Unit Madurai | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: 12th Pass | Last Date: 16-12-2026
-- [ICAR-CIBA Vacancy 2026 - 2 Young Professional II (Molecular Biology), Young Professional II (Bioinformatics) Posts](https://freejobdekho.in/job/icar-ciba-vacancy-2026-2-young-professional-i): Org: ICAR-CIBA | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 13-12-2026
-- [CDFD Vacancy 2026 - 6 Scientist Posts](https://freejobdekho.in/job/cdfd-vacancy-2026-6-scientist-posts): Org: CDFD | Region: Telangana | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [GP Mumbai Vacancy 2026 - 4 Visiting Faculty Posts](https://freejobdekho.in/job/gp-mumbai-vacancy-2026-4-visiting-faculty-pos): Org: GP Mumbai | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 15-12-2026
 
 ## Admit Cards & Exam City Intimation (254 Active)
 - [IBPS SO 16th Interview Letter 2026](https://freejobdekho.in/job/ibps-so-16th-june26): Org: IBPS | Region: All India | Vacancies: 1035 Posts | Eligibility: 12th Pass | Last Date: 26-07-2026
