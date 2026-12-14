@@ -1,0 +1,12 @@
+name = "freejobdekho-cron"
+account_id = "c0e6beed360bb752922de6f27f699fd0"
+main = "worker.js"
+compatibility_date = "2026-11-26"
+
+[triggers]
+# Exact IST daily reel slots using just 2 Workers Free cron expressions:
+# 05:30 UTC = 11:00 IST | 08:30 UTC = 14:00 IST | 14:00 UTC = 19:30 IST
+crons = [
+  "30 5,8 * * *",
+  "0 14 * * *"
+]
