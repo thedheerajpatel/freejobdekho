@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2160 active notifications (1492 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
+- **Live Tracking Summary**: 2161 active notifications (1493 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1492 Active)
+## Latest Government Jobs (1493 Active)
+- [THSTI Vacancy 2026 - 2 Data Manager, Project Assistant (Stores & Purchase) Posts](https://freejobdekho.in/job/thsti-vacancy-2026-2-data-manager-project-ass): Org: THSTI | Region: Haryana | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 04-01-2027
 - [SVNIT Surat Vacancy 2026 - 1 Junior Urban Planner Post](https://freejobdekho.in/job/svnit-surat-vacancy-2026-1-junior-urban-plann): Org: SVNIT Surat | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-12-2026
 - [SVNIT Vacancy 2026 - 1 Transport Planner Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-transport-planner-post): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-12-2026
 - [TMC Vacancy 2026 - 48 Scientific Assistant, Technician and More Posts](https://freejobdekho.in/job/tmc-vacancy-2026-48-scientific-assistant-tech): Org: TMC | Region: Uttar Pradesh | Vacancies: 48 Posts | Eligibility: 10th Pass | Last Date: 08-01-2027
@@ -60,7 +61,6 @@
 - [AIIMS Bhopal Vacancy 2026 - 2 Project Nurse-II, Project Technical Support-II Posts](https://freejobdekho.in/job/aiims-bhopal-vacancy-2026-2-project-nurse-ii): Org: AIIMS Bhopal | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
 - [Samrat Vikramaditya Vishwavidyalaya Vacancy 2026 - 2 Visiting Vidwan (Visiting Scholar) Posts](https://freejobdekho.in/job/samrat-vikramaditya-vishwavidyalaya-vacancy-2): Org: Samrat Vikramaditya Vishwavidyalaya | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 26-12-2026
 - [IIIT Ranchi Vacancy 2026 - 3 Senior Project Associate, Scientific Administrative Assistant Posts](https://freejobdekho.in/job/iiit-ranchi-vacancy-2026-3-senior-project-ass): Org: IIIT Ranchi | Region: Jharkhand | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
-- [PSPCL Vacancy 2026 - 1450 Lineman (retired), Sub-Station Attendant (retired) Posts](https://freejobdekho.in/job/pspcl-vacancy-2026-1450-lineman-retired-sub-s): Org: PSPCL | Region: Punjab | Vacancies: 1450 Posts | Eligibility: Graduate | Last Date: 18-12-2026
 
 ## Admit Cards & Exam City Intimation (273 Active)
 - [RVUNL Junior Assistant Admit Card 2026 Out](https://freejobdekho.in/job/rvunl-junior-assistant-admit-card-2026-out): Org: RVUNL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
