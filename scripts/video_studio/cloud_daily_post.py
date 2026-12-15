@@ -289,22 +289,25 @@ def synthesize_audio_resilient(plan: dict, slot_dir: Path, prefer_tts: str = "ge
     use_gemini_1call = prefer_tts == "gemini"
     raw_full = audio_dir / "full_gemini25_raw.wav"
     if use_gemini_1call:
-        prompt = (
-            "Read EVERY SINGLE WORD of all 6 parts below completely from Part 1 to Part 6 (do NOT skip, shorten, or stop early). "
-            "Use a friendly, energetic 24-year-old Indian YouTube creator voice "
-            "(natural conversational Hinglish, crisp pronunciation of English words like FreeJobDekho dot in, Admit Card, "
-            "Official Link, Telegram). Leave a clear 1.2-second silent pause between each part, "
-            "and do NOT speak the labels [PART 1], [PART 2], etc.\n\n"
-            + "\n\n".join(f"[PART {i+1}]\n{s}" for i, s in enumerate(segs))
+        # Gemini 3.8 TTS recites input text verbatim; keep ONLY spoken Hinglish lines + pause tags
+        # and pass delivery style separately via speech_metadata in tts_gemini25.mjs.
+        prompt = "\n\n<long pause>\n\n".join(segs)
+        tts_style = (
+            "Friendly, energetic 24-year-old Indian male YouTube creator speaking crisp natural "
+            "conversational Hinglish and Devanagari Hindi with clear Indian pronunciation of "
+            "FreeJobDekho dot in, Admit Card, Official Link, and Telegram."
         )
         ok_len = False
         for attempt in range(2):
             if raw_full.exists():
                 raw_full.unlink()
-            res = subprocess.run(["node", str(TTS25_MJS), str(raw_full), prompt, "Puck"], capture_output=True, text=True)
+            res = subprocess.run(
+                ["node", str(TTS25_MJS), str(raw_full), prompt, "voice_o7lruzopncy1", tts_style],
+                capture_output=True, text=True,
+            )
             if res.returncode == 0 and raw_full.exists():
                 dur_chk = probe_duration(raw_full)
-                print(f"  [Gemini 2.5 TTS attempt {attempt+1}] raw_dur={dur_chk:.2f}s")
+                print(f"  [Gemini TTS attempt {attempt+1}] raw_dur={dur_chk:.2f}s info={res.stdout.strip()}")
                 if dur_chk >= 24.0:
                     ok_len = True
                     break

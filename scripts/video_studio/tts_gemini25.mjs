@@ -41,9 +41,9 @@ function pcmToWav(pcmBuf, sampleRate = 24000, channels = 1, bitsPerSample = 16) 
   return Buffer.concat([header, pcmBuf]);
 }
 
-const [, , outWav, textArg, voiceName = "Puck"] = process.argv;
+const [, , outWav, textArg, voiceArg = "voice_o7lruzopncy1", styleArg = "Friendly, energetic 24-year-old Indian male YouTube creator speaking crisp natural conversational Hinglish and Hindi with relatable pacing and clear pronunciation."] = process.argv;
 if (!outWav || !textArg) {
-  console.error("Usage: node tts_gemini25.mjs <out.wav> <text> [voiceName]");
+  console.error("Usage: node tts_gemini25.mjs <out.wav> <text> [voiceName] [style]");
   process.exit(2);
 }
 
@@ -54,44 +54,83 @@ if (!apiKey) {
 }
 
 const ai = new GoogleGenAI({ apiKey, httpOptions: { apiVersion: "v1beta" } });
-const ttsModels = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"];
+const tts38Models = ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"];
+const voiceCandidates = Array.from(new Set([voiceArg, "Puck"]));
 
-let res = null;
+let wavBuf = null;
 let usedModel = "";
+let usedVoice = "";
 const errs = [];
-for (const model of ttsModels) {
+
+for (const model of tts38Models) {
+  for (const voice of voiceCandidates) {
+    try {
+      const interaction = await ai.interactions.create({
+        model,
+        input: [{
+          type: "user_input",
+          content: [{
+            type: "text",
+            text: textArg,
+            annotations: [{
+              type: "speech_metadata",
+              style: styleArg,
+            }],
+          }],
+        }],
+        response_format: { type: "audio" },
+        generation_config: {
+          speech_config: [{ voice }],
+        },
+      });
+      const b64 = interaction?.output_audio?.data;
+      if (b64) {
+        const rawBuf = Buffer.from(b64, "base64");
+        const isWav = rawBuf.length >= 12 && rawBuf.subarray(0, 4).toString("ascii") === "RIFF";
+        wavBuf = isWav ? rawBuf : pcmToWav(rawBuf, 24000, 1, 16);
+        usedModel = model;
+        usedVoice = voice;
+        break;
+      }
+      errs.push(`${model}/${voice}: empty output_audio`);
+    } catch (err) {
+      errs.push(`${model}/${voice}: ${(err?.message || String(err)).slice(0, 140)}`);
+    }
+  }
+  if (wavBuf) break;
+}
+
+if (!wavBuf) {
   try {
     const out = await ai.models.generateContent({
-      model,
+      model: "gemini-2.5-flash-preview-tts",
       contents: [{ parts: [{ text: textArg }] }],
       config: {
         responseModalities: ["AUDIO"],
         speechConfig: {
           voiceConfig: {
-            prebuiltVoiceConfig: { voiceName },
+            prebuiltVoiceConfig: { voiceName: "Puck" },
           },
         },
       },
     });
-    if (out?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data) {
-      res = out;
-      usedModel = model;
-      break;
+    const inline = out?.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+    if (inline?.data) {
+      const rawBuf = Buffer.from(inline.data, "base64");
+      wavBuf = inline.mimeType?.includes("wav") ? rawBuf : pcmToWav(rawBuf, 24000, 1, 16);
+      usedModel = "gemini-2.5-flash-preview-tts";
+      usedVoice = "Puck";
     }
-    errs.push(`${model}: empty audio`);
   } catch (err) {
-    errs.push(`${model}: ${(err?.message || String(err)).slice(0, 140)}`);
+    errs.push(`gemini-2.5-flash-preview-tts: ${(err?.message || String(err)).slice(0, 140)}`);
   }
 }
 
-const inline = res?.candidates?.[0]?.content?.parts?.[0]?.inlineData;
-if (!inline?.data) {
+if (!wavBuf) {
   console.error("No audio returned from Gemini TTS:", errs.join(" | "));
   process.exit(4);
 }
 
-const rawBuf = Buffer.from(inline.data, "base64");
-const wavBuf = inline.mimeType?.includes("wav") ? rawBuf : pcmToWav(rawBuf, 24000, 1, 16);
 fs.mkdirSync(path.dirname(path.resolve(outWav)), { recursive: true });
 fs.writeFileSync(outWav, wavBuf);
-console.log(JSON.stringify({ ok: true, model: usedModel, voice: voiceName, bytes: wavBuf.length, outWav }));
+console.log(JSON.stringify({ ok: true, model: usedModel, voice: usedVoice, bytes: wavBuf.length, outWav }));
