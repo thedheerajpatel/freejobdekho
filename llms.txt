@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2042 active notifications (1399 Latest Jobs, 265 Admit Cards, 284 Results, 94 Answer Keys).
+- **Live Tracking Summary**: 2049 active notifications (1406 Latest Jobs, 265 Admit Cards, 284 Results, 94 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,14 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1399 Active)
+## Latest Government Jobs (1406 Active)
+- [Bank of Maharashtra Generalist Officer – 500 Posts](https://freejobdekho.in/job/bank-of-maharashtra-generalist-officer-500-po): Org: Bank of Maharashtra | Region: Maharashtra | Vacancies: 500 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Kerala State Lotteries Vacancy 2026 - 1 Panel Artist Post](https://freejobdekho.in/job/kerala-state-lotteries-vacancy-2026-1-panel-a): Org: Kerala State Lotteries | Region: Kerala | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 17-12-2026
+- [KMRL Vacancy 2026 - 2 Assistant/Chief Assistant Posts](https://freejobdekho.in/job/kmrl-vacancy-2026-2-assistantchief-assistant): Org: KMRL | Region: Kerala | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 18-12-2026
+- [ICAR CTCRI Vacancy 2026 - 21 Multi-Tasking Staff Posts](https://freejobdekho.in/job/icar-ctcri-vacancy-2026-21-multi-tasking-staf): Org: ICAR CTCRI | Region: Kerala | Vacancies: 21 Posts | Eligibility: 10th Pass | Last Date: 29-01-2027
+- [UCO Bank Vacancy 2026 - 2 AI/ML Advisor, Cyber Security Advisor Posts](https://freejobdekho.in/job/uco-bank-vacancy-2026-2-aiml-advisor-cyber-se): Org: UCO Bank | Region: West Bengal | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 04-01-2027
+- [IIEST Shibpur Vacancy 2026 - 1 Field Worker Post](https://freejobdekho.in/job/iiest-shibpur-vacancy-2026-1-field-worker-pos): Org: IIEST Shibpur | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 18-12-2026
+- [APS Sukna Vacancy 2026 - 4 LDC, Supervisor Adm and More Posts](https://freejobdekho.in/job/aps-sukna-vacancy-2026-4-ldc-supervisor-adm-a): Org: APS Sukna | Region: West Bengal | Vacancies: 4 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
 - [BHEL Vacancy 2026 - 6 Project Engineer (FTA Gr II), Project Supervisor (FTA Gr III) Posts](https://freejobdekho.in/job/bhel-vacancy-2026-6-project-engineer-fta-gr-i): Org: BHEL | Region: Karnataka | Vacancies: 6 Posts | Eligibility: ITI / Diploma | Last Date: 16-12-2026
 - [IWST Vacancy 2026 - 10 MTS, LDC and More Posts](https://freejobdekho.in/job/iwst-vacancy-2026-10-mts-ldc-and-more-posts): Org: IWST | Region: Karnataka | Vacancies: 10 Posts | Eligibility: 10th Pass | Last Date: 21-12-2026
 - [KSFES Vacancy 2026 - 16 Fire Station Officer Posts](https://freejobdekho.in/job/ksfes-vacancy-2026-16-fire-station-officer-po): Org: KSFES | Region: Karnataka | Vacancies: 16 Posts | Eligibility: Graduate | Last Date: 22-12-2026
@@ -54,13 +61,6 @@
 - [IISc Vacancy 2026 - 1 Research Associate-I Post](https://freejobdekho.in/job/iisc-vacancy-2026-1-research-associate-i-post): Org: IISc | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 20-12-2026
 - [DLSA Thanjavur Vacancy 2026 - 1 Member Post](https://freejobdekho.in/job/dlsa-thanjavur-vacancy-2026-1-member-post): Org: DLSA Thanjavur | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-12-2026
 - [District Climate Change Mission Vacancy 2026 - 1 Technical Assistant Post](https://freejobdekho.in/job/district-climate-change-mission-vacancy-2026): Org: District Climate Change Mission | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 16-12-2026
-- [Amrita Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/amrita-vacancy-2026-1-research-associate-post): Org: Amrita | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-12-2026
-- [CCI Vacancy 2026 - 2 Temporary Multi-Tasking Staff (MTS) Posts](https://freejobdekho.in/job/cci-vacancy-2026-2-temporary-multi-tasking-st): Org: CCI | Region: Telangana | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 23-12-2026
-- [IIIT Sri City Vacancy 2026 - 1 Junior/Office Assistant Post](https://freejobdekho.in/job/iiit-sri-city-vacancy-2026-1-junioroffice-ass): Org: IIIT Sri City | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 19-12-2026
-- [IIIT Sri City Vacancy 2026 - 1 IT Support Engineer / Senior IT Support Engineer Posts](https://freejobdekho.in/job/iiit-sri-city-vacancy-2026-1-it-support-engin): Org: IIIT Sri City | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 26-12-2026
-- [IIT Tirupati Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/iit-tirupati-vacancy-2026-1-junior-research-f): Org: IIT Tirupati | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 25-12-2026
-- [MGU Vacancy 2026 - 1 Instrument Technician Post](https://freejobdekho.in/job/mgu-vacancy-2026-1-instrument-technician-post): Org: MGU | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 25-12-2026
-- [Kerala University Vacancy 2026 - 1 Women Casual Labourer Post](https://freejobdekho.in/job/kerala-university-vacancy-2026-1-women-casual): Org: Kerala University | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
 
 ## Admit Cards & Exam City Intimation (265 Active)
 - [CWC Assistant Manager and Junior Executive Admit Card 2026](https://freejobdekho.in/job/cwc-am-je-oct26): Org: CWC | Region: All India | Vacancies: 327 Posts | Eligibility: 12th Pass | Last Date: 15-11-2026
