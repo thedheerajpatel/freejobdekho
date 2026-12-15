@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2124 active notifications (1456 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
+- **Live Tracking Summary**: 2133 active notifications (1465 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1456 Active)
+## Latest Government Jobs (1465 Active)
+- [BAVMC Vacancy 2026 - 45 Junior Resident, Senior Resident and More Posts](https://freejobdekho.in/job/bavmc-vacancy-2026-45-junior-resident-senior): Org: BAVMC | Region: Maharashtra | Vacancies: 45 Posts | Eligibility: Post Graduate | Last Date: 30-12-2026
+- [Tahsil Office Mangrulpir Vacancy 2026 - 4 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-mangrulpir-vacancy-2026-4-reven): Org: Tahsil Office Mangrulpir | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Tahsildar Office Korchi Vacancy 2026 - 8 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsildar-office-korchi-vacancy-2026-8-revenu): Org: Tahsildar Office Korchi | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Mysuru City Corporation Vacancy 2026 - 1 Community Mobilizer Post](https://freejobdekho.in/job/mysuru-city-corporation-vacancy-2026-1-commun): Org: Mysuru City Corporation | Region: Karnataka | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 16-12-2026
+- [BNU Vacancy 2026 - 2 Guest Lecturer, Contractual Faculty Posts](https://freejobdekho.in/job/bnu-vacancy-2026-2-guest-lecturer-contractual): Org: BNU | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 17-12-2026
+- [MCC Bank Vacancy 2026 - 29 Junior Assistant, Senior Manager and More Posts](https://freejobdekho.in/job/mcc-bank-vacancy-2026-29-junior-assistant-sen): Org: MCC Bank | Region: Karnataka | Vacancies: 29 Posts | Eligibility: Graduate | Last Date: 28-12-2026
+- [Anna University Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/anna-university-vacancy-2026-1-project-associ): Org: Anna University | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 18-12-2026
+- [DHS Mayiladuthurai Vacancy 2026 - 1 Block Account Assistant Post](https://freejobdekho.in/job/dhs-mayiladuthurai-vacancy-2026-1-block-accou): Org: DHS Mayiladuthurai | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 18-12-2026
+- [Dindigul District Vacancy 2026 - 1 Social Worker Post](https://freejobdekho.in/job/dindigul-district-vacancy-2026-1-social-worke): Org: Dindigul District | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 18-12-2026
 - [ICAR-CAZRI Vacancy 2026 - 24 Field Assistant, Young Professional and More Posts](https://freejobdekho.in/job/icar-cazri-vacancy-2026-24-field-assistant-yo): Org: ICAR-CAZRI | Region: Rajasthan | Vacancies: 24 Posts | Eligibility: 12th Pass | Last Date: 28-12-2026
 - [AIIMS Bhopal Vacancy 2026 - 2 Project Nurse-II, Project Technical Support-II Posts](https://freejobdekho.in/job/aiims-bhopal-vacancy-2026-2-project-nurse-ii): Org: AIIMS Bhopal | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
 - [Samrat Vikramaditya Vishwavidyalaya Vacancy 2026 - 2 Visiting Vidwan (Visiting Scholar) Posts](https://freejobdekho.in/job/samrat-vikramaditya-vishwavidyalaya-vacancy-2): Org: Samrat Vikramaditya Vishwavidyalaya | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 26-12-2026
@@ -52,15 +61,6 @@
 - [Bank of Maharashtra Vacancy 2026 - 500 Generalist Officer Posts](https://freejobdekho.in/job/bank-of-maharashtra-vacancy-2026-500-generali): Org: Bank of Maharashtra | Region: Maharashtra | Vacancies: 500 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Taluka Selection Committee Udgir Vacancy 2026 - 11 Kotwal Posts](https://freejobdekho.in/job/taluka-selection-committee-udgir-vacancy-2026): Org: Taluka Selection Committee Udgir | Region: Maharashtra | Vacancies: 11 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [GP Yavatmal Vacancy 2026 - 1 Guest Lecturer Post](https://freejobdekho.in/job/gp-yavatmal-vacancy-2026-1-guest-lecturer-pos): Org: GP Yavatmal | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 17-12-2026
-- [ESIC MCH Gulbarga Vacancy 2026 - 4 Project Research Scientist, Project Technical Support and More Posts](https://freejobdekho.in/job/esic-mch-gulbarga-vacancy-2026-4-project-rese): Org: ESIC MCH Gulbarga | Region: Karnataka | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 19-12-2026
-- [SGITO Vacancy 2026 - 2 Course Co-ordinator, Junior System Engineer Posts](https://freejobdekho.in/job/sgito-vacancy-2026-2-course-co-ordinator-juni): Org: SGITO | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 17-12-2026
-- [UAS Dharwad Vacancy 2026 - 2 Young Professional-II as Testing Engineer Posts](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-2-young-professional): Org: UAS Dharwad | Region: Karnataka | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 18-12-2026
-- [DHS Erode Vacancy 2026 - 8 Yoga, Naturopathy Doctor and More Posts](https://freejobdekho.in/job/dhs-erode-vacancy-2026-8-yoga-naturopathy-doc): Org: DHS Erode | Region: Tamil Nadu | Vacancies: 8 Posts | Eligibility: ITI / Diploma | Last Date: 18-12-2026
-- [DHS Theni Vacancy 2026 - 3 Consultant (Yoga & Naturopathy), Nursing Therapist Posts](https://freejobdekho.in/job/dhs-theni-vacancy-2026-3-consultant-yoga-natu): Org: DHS Theni | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 18-12-2026
-- [Gandhigram Rural Institute Vacancy 2026 - 2 Guest Faculty / Teaching Assistant Posts](https://freejobdekho.in/job/gandhigram-rural-institute-vacancy-2026-2-gue): Org: Gandhigram Rural Institute | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 18-12-2026
-- [SVP NPA Vacancy 2026 - 1 Assistant Director (Law) Post](https://freejobdekho.in/job/svp-npa-vacancy-2026-1-assistant-director-law): Org: SVP NPA | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 12-02-2027
-- [EFLU Vacancy 2026 - 3 Guest Faculty in Chinese Posts](https://freejobdekho.in/job/eflu-vacancy-2026-3-guest-faculty-in-chinese): Org: EFLU | Region: Telangana | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 26-12-2026
-- [PJTAU Vacancy 2026 - 1 Teaching Associate Post](https://freejobdekho.in/job/pjtau-vacancy-2026-1-teaching-associate-post): Org: PJTAU | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 22-12-2026
 
 ## Admit Cards & Exam City Intimation (273 Active)
 - [RVUNL Junior Assistant Admit Card 2026 Out](https://freejobdekho.in/job/rvunl-junior-assistant-admit-card-2026-out): Org: RVUNL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
