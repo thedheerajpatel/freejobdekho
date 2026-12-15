@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2146 active notifications (1478 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
+- **Live Tracking Summary**: 2155 active notifications (1487 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1478 Active)
+## Latest Government Jobs (1487 Active)
+- [CKCL Vacancy 2026 - 1 Sector Coordinator Post](https://freejobdekho.in/job/ckcl-vacancy-2026-1-sector-coordinator-post): Org: CKCL | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
+- [CoPA Vacancy 2026 - 1 Deputy Chief Mechanical Engineer (Mechanical) Post](https://freejobdekho.in/job/copa-vacancy-2026-1-deputy-chief-mechanical-e): Org: CoPA | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 15-02-2027
+- [RCC Vacancy 2026 - 1 Administrative Medical Officer Post](https://freejobdekho.in/job/rcc-vacancy-2026-1-administrative-medical-off): Org: RCC | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
+- [DVC Vacancy 2026 - 16 Medical Officer Posts](https://freejobdekho.in/job/dvc-vacancy-2026-16-medical-officer-posts): Org: DVC | Region: West Bengal | Vacancies: 16 Posts | Eligibility: Graduate | Last Date: 04-01-2027
+- [BCL Vacancy 2026 - 2 General Manager / Asst. General Manager Posts](https://freejobdekho.in/job/bcl-vacancy-2026-2-general-manager-asst-gener): Org: BCL | Region: West Bengal | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 29-01-2027
+- [Presidency University Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/presidency-university-vacancy-2026-1-project): Org: Presidency University | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 26-12-2026
+- [SVNIT Vacancy 2026 - 1 Environment Planner Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-environment-planner-post): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-12-2026
+- [SVNIT Surat Vacancy 2026 - 1 GIS Expert Post](https://freejobdekho.in/job/svnit-surat-vacancy-2026-1-gis-expert-post): Org: SVNIT Surat | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-12-2026
+- [SVNIT Vacancy 2026 - 1 Architect Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-architect-post): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 21-12-2026
 - [NMPA Vacancy 2026 - 1 Pilot Post](https://freejobdekho.in/job/nmpa-vacancy-2026-1-pilot-post): Org: NMPA | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 14-06-2027
 - [NMPA Vacancy 2026 - 1 Financial Advisor and Chief Accounts Officer (FA&CAO) Posts](https://freejobdekho.in/job/nmpa-vacancy-2026-1-financial-advisor-and-chi): Org: NMPA | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 14-01-2027
 - [APS Belagavi Vacancy 2026 - 1 School Bus Driver Post](https://freejobdekho.in/job/aps-belagavi-vacancy-2026-1-school-bus-driver): Org: APS Belagavi | Region: Karnataka | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 10-01-2027
@@ -52,15 +61,6 @@
 - [Navy 10+2 B.Tech Entry Form](https://freejobdekho.in/job/navy-102-btech-entry): Org: Navy | Region: All India | Vacancies: 60 Posts | Eligibility: 12th Pass | Last Date: 11-01-2027
 - [BJMC Ahmedabad Vacancy 2026 - 15 DEO, MTS and More Posts](https://freejobdekho.in/job/bjmc-ahmedabad-vacancy-2026-15-deo-mts-and-mo): Org: BJMC Ahmedabad | Region: Gujarat | Vacancies: 15 Posts | Eligibility: 10th Pass | Last Date: 30-12-2026
 - [AAU Vacancy 2026 - 2 Junior Research Fellow, Field Assistant Posts](https://freejobdekho.in/job/aau-vacancy-2026-2-junior-research-fellow-fie): Org: AAU | Region: Gujarat | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 23-12-2026
-- [AAU Vacancy 2026 - 15 Office Assistant, Driver and More Posts](https://freejobdekho.in/job/aau-vacancy-2026-15-office-assistant-driver-a): Org: AAU | Region: Gujarat | Vacancies: 15 Posts | Eligibility: 10th Pass | Last Date: 23-12-2026
-- [CSIR NBRI Vacancy 2026 - 38 Project Associate, Project Assistant and More Posts](https://freejobdekho.in/job/csir-nbri-vacancy-2026-38-project-associate-p): Org: CSIR NBRI | Region: Uttar Pradesh | Vacancies: 38 Posts | Eligibility: ITI / Diploma | Last Date: 04-01-2027
-- [IIH Vacancy 2026 - 1 Consultant Post](https://freejobdekho.in/job/iih-vacancy-2026-1-consultant-post): Org: IIH | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 24-12-2026
-- [HBTU Vacancy 2026 - 1 Junior Research Assistant Post](https://freejobdekho.in/job/hbtu-vacancy-2026-1-junior-research-assistant): Org: HBTU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 05-01-2027
-- [BSFCL Vacancy 2026 - 1 Company Secretary Post](https://freejobdekho.in/job/bsfcl-vacancy-2026-1-company-secretary-post): Org: BSFCL | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-12-2026
-- [IGIMS Vacancy 2026 - 3 Senior Resident Posts](https://freejobdekho.in/job/igims-vacancy-2026-3-senior-resident-posts): Org: IGIMS | Region: Bihar | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [University of Rajasthan Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/university-of-rajasthan-vacancy-2026-1-projec): Org: University of Rajasthan | Region: Rajasthan | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 31-12-2026
-- [KMSCL Vacancy 2026 - 108 DEO, Pharmacist and More Posts](https://freejobdekho.in/job/kmscl-vacancy-2026-108-deo-pharmacist-and-mor): Org: KMSCL | Region: Kerala | Vacancies: 108 Posts | Eligibility: 10th Pass | Last Date: 22-12-2026
-- [NHM Kerala Vacancy 2026 - 2 Team Leader (Public Health), Public Health Consultant Posts](https://freejobdekho.in/job/nhm-kerala-vacancy-2026-2-team-leader-public): Org: NHM Kerala | Region: Kerala | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 19-12-2026
 
 ## Admit Cards & Exam City Intimation (273 Active)
 - [RVUNL Junior Assistant Admit Card 2026 Out](https://freejobdekho.in/job/rvunl-junior-assistant-admit-card-2026-out): Org: RVUNL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
