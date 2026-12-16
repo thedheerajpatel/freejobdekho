@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2052 active notifications (1381 Latest Jobs, 273 Admit Cards, 304 Results, 94 Answer Keys).
+- **Live Tracking Summary**: 2060 active notifications (1388 Latest Jobs, 274 Admit Cards, 304 Results, 94 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,13 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1381 Active)
+## Latest Government Jobs (1388 Active)
+- [CSIR-AMPRI Vacancy 2026 - 3 Research Associate-I, Project Associate-I (PAT-I) Posts](https://freejobdekho.in/job/csir-ampri-vacancy-2026-3-research-associate): Org: CSIR-AMPRI | Region: Madhya Pradesh | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 03-01-2027
+- [NIPER Mohali Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/niper-mohali-vacancy-2026-1-research-associat): Org: NIPER Mohali | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
+- [IISER Mohali Vacancy 2026 - 1 Project Research Scientist I (Non-Medical) Post](https://freejobdekho.in/job/iiser-mohali-vacancy-2026-1-project-research): Org: IISER Mohali | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 05-01-2027
+- [CRSU Assistant Professor Online Form 2026](https://freejobdekho.in/job/crsu-assistant-professor-2026): Org: CRSU | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 16-12-2026
+- [KEA Textile Inspector Online Form 2026](https://freejobdekho.in/job/kea-textile-inspector-2026): Org: KEA | Region: Karnataka | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 16-12-2026
+- [BPSC AGEQD Online Form 2026](https://freejobdekho.in/job/bpsc-ageqd-2026): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-01-2027
 - [ICFRE-IFGTB Senior Project Associate, Research Associate and More – 5 Posts](https://freejobdekho.in/job/icfre-ifgtb-senior-project-associate-research): Org: ICFRE-IFGTB | Region: All India | Vacancies: 5 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
 - [GSVM Medical College Vacancy 2026 - 132 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/gsvm-medical-college-vacancy-2026-132-profess): Org: GSVM Medical College | Region: Uttar Pradesh | Vacancies: 132 Posts | Eligibility: Graduate | Last Date: 18-12-2026
 - [IIT Kanpur Vacancy 2026 - 1 Assistant Project Manager Post](https://freejobdekho.in/job/iit-kanpur-vacancy-2026-1-assistant-project-m): Org: IIT Kanpur | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 23-12-2026
@@ -55,14 +61,9 @@
 - [UoC Vacancy 2026 - 3 Assistant professor Posts](https://freejobdekho.in/job/uoc-vacancy-2026-3-assistant-professor-posts): Org: UoC | Region: Kerala | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 26-12-2026
 - [KUFOS Vacancy 2026 - 1 Curator (Museum & Public Aquarium) Post](https://freejobdekho.in/job/kufos-vacancy-2026-1-curator-museum-public-aq): Org: KUFOS | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 05-01-2027
 - [Taluka Selection Committee, Ahmadpur Vacancy 2026 - 11 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/taluka-selection-committee-ahmadpur-vacancy-2): Org: Taluka Selection Committee, Ahmadpur | Region: Maharashtra | Vacancies: 11 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [GMC Akola Vacancy 2026 - 23 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/gmc-akola-vacancy-2026-23-professor-associate): Org: GMC Akola | Region: Maharashtra | Vacancies: 23 Posts | Eligibility: Graduate | Last Date: 04-01-2027
-- [NAM Vacancy 2026 - 6 DEO, State Program Manager and More Posts](https://freejobdekho.in/job/nam-vacancy-2026-6-deo-state-program-manager): Org: NAM | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Post Graduate | Last Date: 22-12-2026
-- [THSTI Vacancy 2026 - 2 Data Manager, Project Assistant (Stores & Purchase) Posts](https://freejobdekho.in/job/thsti-vacancy-2026-2-data-manager-project-ass): Org: THSTI | Region: Haryana | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 04-01-2027
-- [SVNIT Surat Vacancy 2026 - 1 Junior Urban Planner Post](https://freejobdekho.in/job/svnit-surat-vacancy-2026-1-junior-urban-plann): Org: SVNIT Surat | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-12-2026
-- [SVNIT Vacancy 2026 - 1 Transport Planner Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-transport-planner-post): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-12-2026
-- [TMC Vacancy 2026 - 48 Scientific Assistant, Technician and More Posts](https://freejobdekho.in/job/tmc-vacancy-2026-48-scientific-assistant-tech): Org: TMC | Region: Uttar Pradesh | Vacancies: 48 Posts | Eligibility: 10th Pass | Last Date: 08-01-2027
 
-## Admit Cards & Exam City Intimation (273 Active)
+## Admit Cards & Exam City Intimation (274 Active)
+- [HSSC Haryana Police Constable PMT Admit Card for 5500 Post Out](https://freejobdekho.in/job/hssc-advt-01-2026): Org: HSSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 19-03-2026
 - [RVUNL Junior Assistant Admit Card 2026 Out](https://freejobdekho.in/job/rvunl-junior-assistant-admit-card-2026-out): Org: RVUNL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [MOIL Project Engineer Interview Call Letter 2026](https://freejobdekho.in/job/moil-project-engineer-interview-call-letter-2): Org: MOIL | Region: All India | Vacancies: Check Notification | Eligibility: 12th Pass
 - [IBPS RRB Scale II & III Admit Card 2026 Out](https://freejobdekho.in/job/ibps-rrb-scale-ii-iii-admit-card-2026-out): Org: IBPS | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 20-12-2026
@@ -87,7 +88,6 @@
 - [UPESSC PGT Admit Card 2026 Out](https://freejobdekho.in/job/upessc-pgt-admit-card-2026-out): Org: UPESSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
 - [UPESSC UP Principal Admit Card 2027 for 1475 Post](https://freejobdekho.in/job/upessc-up-principal-2026): Org: UPESSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-11-2026
 - [Telangana Police Constable Hall Ticket 2026 OUT](https://freejobdekho.in/job/telangana-police-constable-hall-ticket-2026-o): Org: Telangana | Region: Telangana | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 19-12-2026
-- [Indian Navy Agniveer MR SSR Stage III Call Letter 2026](https://freejobdekho.in/job/indian-navy-agniveer-mr-ssr-recruitment-2026): Org: Indian Navy | Region: All India | Eligibility: 10th Pass | Last Date: 06-04-2026
 
 ## Exam Results & Merit Lists (304 Active)
 - [UPSC EPFO Final Result 2026 Out](https://freejobdekho.in/job/upsc-epfo-final-result-2026-out): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 27-11-2026
