@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2136 active notifications (1461 Latest Jobs, 274 Admit Cards, 305 Results, 96 Answer Keys).
+- **Live Tracking Summary**: 2145 active notifications (1469 Latest Jobs, 275 Admit Cards, 305 Results, 96 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,14 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1461 Active)
+## Latest Government Jobs (1469 Active)
+- [OUAT Vacancy 2026 - 1 Medical Officer Post](https://freejobdekho.in/job/ouat-vacancy-2026-1-medical-officer-post): Org: OUAT | Region: Odisha | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
+- [Sambandho MBPCL Vacancy 2026 - 1 Bandha Master Post](https://freejobdekho.in/job/sambandho-mbpcl-vacancy-2026-1-bandha-master): Org: Sambandho MBPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 22-12-2026
+- [Sambandho MBPCL Vacancy 2026 - 1 Technical Coordinator Post](https://freejobdekho.in/job/sambandho-mbpcl-vacancy-2026-1-technical-coor): Org: Sambandho MBPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 22-12-2026
+- [MJPRU Vacancy 2026 - 1 Guest Faculty Post](https://freejobdekho.in/job/mjpru-vacancy-2026-1-guest-faculty-post): Org: MJPRU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
+- [TMC Vacancy 2026 - 2 Senior Resident/Medical Officer Posts](https://freejobdekho.in/job/tmc-vacancy-2026-2-senior-residentmedical-off): Org: TMC | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 26-12-2026
+- [IIM Indore Vacancy 2026 - 1 Safety Manager Post](https://freejobdekho.in/job/iim-indore-vacancy-2026-1-safety-manager-post): Org: IIM Indore | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 07-01-2027
+- [IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/iiitdm-jabalpur-vacancy-2026-1-junior-researc): Org: IIITDM Jabalpur | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
 - [IIT Kharagpur Vacancy 2026 - 2 Hall Supervisor Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-2-hall-supervisor): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 16-12-2026
 - [IIT Kharagpur Vacancy 2026 - 6 Project Executive Grade-I Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-6-project-executiv): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 16-12-2026
 - [IIT Kharagpur Vacancy 2026 - 4 Software Developer (IT & Web development) Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-4-software-develop): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 16-12-2026
@@ -54,15 +61,9 @@
 - [ICAR-CIFT Vacancy 2026 - 2 Young Professional -II Posts](https://freejobdekho.in/job/icar-cift-vacancy-2026-2-young-professional-i): Org: ICAR-CIFT | Region: Kerala | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 05-01-2027
 - [SH College Vacancy 2026 - 1 Student Development Officer Post](https://freejobdekho.in/job/sh-college-vacancy-2026-1-student-development): Org: SH College | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
 - [BRIC-NIBMG Vacancy 2026 - 3 Project Research Scientist, Project Scientist and More Posts](https://freejobdekho.in/job/bric-nibmg-vacancy-2026-3-project-research-sc): Org: BRIC-NIBMG | Region: West Bengal | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [UBKV Vacancy 2026 - 1 Research Scholar Post](https://freejobdekho.in/job/ubkv-vacancy-2026-1-research-scholar-post): Org: UBKV | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 16-12-2026
-- [National Library Vacancy 2026 - 1 Principal Library and Information Officer Posts](https://freejobdekho.in/job/national-library-vacancy-2026-1-principal-lib): Org: National Library | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 13-01-2027
-- [Tahsil Office Kamptee Vacancy 2026 - 5 Kotwal Posts](https://freejobdekho.in/job/tahsil-office-kamptee-vacancy-2026-5-kotwal-p): Org: Tahsil Office Kamptee | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Tahsil Office Mouda Vacancy 2026 - 8 Kotwal Posts](https://freejobdekho.in/job/tahsil-office-mouda-vacancy-2026-8-kotwal-pos): Org: Tahsil Office Mouda | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Tahsil Office Ramtek Vacancy 2026 - 4 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-ramtek-vacancy-2026-4-revenue-s): Org: Tahsil Office Ramtek | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [KRCU Vacancy 2026 - 2 Research Officer, Research Assistant Posts](https://freejobdekho.in/job/krcu-vacancy-2026-2-research-officer-research): Org: KRCU | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 21-12-2026
-- [KEA Vacancy 2026 - 5 Textile Inspector Posts](https://freejobdekho.in/job/kea-vacancy-2026-5-textile-inspector-posts): Org: KEA | Region: Karnataka | Vacancies: 5 Posts | Eligibility: ITI / Diploma | Last Date: 16-12-2026
 
-## Admit Cards & Exam City Intimation (274 Active)
+## Admit Cards & Exam City Intimation (275 Active)
+- [UPSSSC Mains Auditor and Assistant Accountant Admit Card 2026](https://freejobdekho.in/job/upsssc-mains-auditor-and-assistant-accountant): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
 - [HSSC Haryana Police Constable PMT Admit Card for 5500 Post Out](https://freejobdekho.in/job/hssc-advt-01-2026): Org: HSSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 19-03-2026
 - [RVUNL Junior Assistant Admit Card 2026 Out](https://freejobdekho.in/job/rvunl-junior-assistant-admit-card-2026-out): Org: RVUNL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [MOIL Project Engineer Interview Call Letter 2026](https://freejobdekho.in/job/moil-project-engineer-interview-call-letter-2): Org: MOIL | Region: All India | Vacancies: Check Notification | Eligibility: 12th Pass
@@ -87,7 +88,6 @@
 - [MPESB MP Police Constable Driver Admit Card 2027 for 1000 Post](https://freejobdekho.in/job/mpesb-mp-police-constable-driver-2026): Org: MPESB | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 29-10-2026
 - [UPESSC PGT Admit Card 2026 Out](https://freejobdekho.in/job/upessc-pgt-admit-card-2026-out): Org: UPESSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
 - [UPESSC UP Principal Admit Card 2027 for 1475 Post](https://freejobdekho.in/job/upessc-up-principal-2026): Org: UPESSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-11-2026
-- [Telangana Police Constable Hall Ticket 2026 OUT](https://freejobdekho.in/job/telangana-police-constable-hall-ticket-2026-o): Org: Telangana | Region: Telangana | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 19-12-2026
 
 ## Exam Results & Merit Lists (305 Active)
 - [TNUSRB Sub-Inspector Revised Provisional Selection List 2026](https://freejobdekho.in/job/tnusrb-sub-inspector-revised-provisional-sele): Org: TNUSRB | Region: Tamil Nadu | Vacancies: Check Notification | Eligibility: Graduate
