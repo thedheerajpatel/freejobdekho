@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2252 active notifications (1566 Latest Jobs, 280 Admit Cards, 306 Results, 100 Answer Keys).
+- **Live Tracking Summary**: 2260 active notifications (1570 Latest Jobs, 280 Admit Cards, 306 Results, 104 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,11 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1566 Active)
+## Latest Government Jobs (1570 Active)
+- [UPESSC UP Super TET (Assistant Teacher) Primary & Junior Level Syllabus 2026](https://freejobdekho.in/job/upessc-up-super-tet-2026): Org: UPESSC | Region: Uttar Pradesh | Eligibility: 12th Pass
+- [Taluka Selection Committee, Umarga Vacancy 2026 - 4 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/taluka-selection-committee-umarga-vacancy-202): Org: Taluka Selection Committee, Umarga | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Taluka Selection Committee, Lohara Vacancy 2026 - 4 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/taluka-selection-committee-lohara-vacancy-202): Org: Taluka Selection Committee, Lohara | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Tahsildar Office Lanja Vacancy 2026 - 4 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsildar-office-lanja-vacancy-2026-4-revenue): Org: Tahsildar Office Lanja | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [HBCH Punjab Vacancy 2026 - 1 Technician Electrical Post](https://freejobdekho.in/job/hbch-punjab-vacancy-2026-1-technician-electri): Org: HBCH Punjab | Region: Punjab | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 28-12-2026
 - [UPSSSC One Time Registration OTR Online Form 2026](https://freejobdekho.in/job/upsssc-otr-online-form-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass
 - [PGICH Vacancy 2026 - 7 Professor (Consultant) Posts](https://freejobdekho.in/job/pgich-vacancy-2026-7-professor-consultant-pos): Org: PGICH | Region: Uttar Pradesh | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 15-01-2027
@@ -57,10 +61,6 @@
 - [IIMA Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/iima-vacancy-2026-1-research-associate-post): Org: IIMA | Region: Gujarat | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [IIMA Vacancy 2026 - 2 Research Associate Posts](https://freejobdekho.in/job/iima-vacancy-2026-2-research-associate-posts): Org: IIMA | Region: Gujarat | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 05-01-2027
 - [Repco Home Finance Vacancy 2026 - 1 Manager / Senior Manager (Legal) Post](https://freejobdekho.in/job/repco-home-finance-vacancy-2026-1-manager-sen): Org: Repco Home Finance | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 31-12-2026
-- [GRI Vacancy 2026 - 1 Teaching Assistant Post](https://freejobdekho.in/job/gri-vacancy-2026-1-teaching-assistant-post): Org: GRI | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 21-12-2026
-- [Kallakurichi District Vacancy 2026 - 1 Fisheries Assistant Post](https://freejobdekho.in/job/kallakurichi-district-vacancy-2026-1-fisherie): Org: Kallakurichi District | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 30-12-2026
-- [IIT Hyderabad Vacancy 2026 - 2 Project Associate - I Posts](https://freejobdekho.in/job/iit-hyderabad-vacancy-2026-2-project-associat): Org: IIT Hyderabad | Region: Telangana | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 30-12-2026
-- [IIT Hyderabad Vacancy 2026 - 4 Project Associate (Environmental / GIS / Sustainability) Posts](https://freejobdekho.in/job/iit-hyderabad-vacancy-2026-4-project-associat): Org: IIT Hyderabad | Region: Telangana | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 20-12-2026
 
 ## Admit Cards & Exam City Intimation (280 Active)
 - [Rajasthan RPSC APO Mains Exam Date 2026](https://freejobdekho.in/job/rpsc-apo-june26): Org: Rajasthan | Region: Rajasthan | Eligibility: ITI / Diploma | Last Date: 07-07-2026
@@ -111,7 +111,11 @@
 - [SSC JHT Final Result 2025-26 Out](https://freejobdekho.in/job/ssc-jht-final-result-2025-26-out): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 26-06-2025
 - [OSSC CGL Final Result 2026 Out](https://freejobdekho.in/job/ossc-cgl-final-result-2026-out): Org: OSSC | Region: Odisha | Vacancies: Check Notification | Eligibility: Graduate | Last Date: Extended: 28-01-2026
 
-## Official Answer Keys & Cut-Offs (100 Active)
+## Official Answer Keys & Cut-Offs (104 Active)
+- [All India Bar Exam AIBE 22nd XXII Answer Key 2026](https://freejobdekho.in/job/aibe-22nd-august26): Org: All | Region: All India | Eligibility: 10th Pass | Last Date: 27-10-2026
+- [UPSSSC UP Ganna Parvekshak Cane Supervisor Answer Key 2026](https://freejobdekho.in/job/upsssc-cane-13-exam-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 1182 Posts | Eligibility: ITI / Diploma | Last Date: 28-07-2026
+- [CONCOR Management Trainee and Assistant Officer Answer Key 2026](https://freejobdekho.in/job/concor-mt-ao-august26): Org: CONCOR | Region: All India | Vacancies: 77 Posts | Eligibility: 12th Pass | Last Date: 30-09-2026
+- [MP High Court MPHC Assistant Grade III Answer Key 2026](https://freejobdekho.in/job/mphc-assistant-grade-3rd-august26): Org: High Court | Region: Madhya Pradesh | Vacancies: 1174 Posts | Eligibility: ITI / Diploma | Last Date: Extended: 30-09-2026
 - [UKPSC Civil Services Pre 2026 Pre Answer Key](https://freejobdekho.in/job/ukpsc-pre-2026): Org: UKPSC | Region: Uttarakhand | Vacancies: 67 Posts | Eligibility: 12th Pass | Last Date: 29-09-2026
 - [CISF Constable / Fire Recruitment 2024 Answer Key 2026](https://freejobdekho.in/job/cisf-constable-fire-aug24): Org: CISF | Region: All India | Vacancies: 1130 Posts | Eligibility: 12th Pass | Last Date: 30-09-2024
 - [CISF Constable Tradesman 2024 Answer Key 2026](https://freejobdekho.in/job/cisf-constable-tradesman-mar25): Org: CISF | Region: All India | Vacancies: 1048 Posts | Eligibility: 10th Pass | Last Date: 03-04-2025
@@ -123,7 +127,3 @@
 - [Rajasthan RSSB CET Senior Secondary Answer Key 2026](https://freejobdekho.in/job/rssb-cet-june26): Org: Rajasthan | Region: Rajasthan | Eligibility: 12th Pass | Last Date: 23-07-2026
 - [SSC Sub Inspector CAPF CPO SI 2025 Answer Key 2026](https://freejobdekho.in/job/ssc-cpo-si-2025): Org: SSC | Region: Delhi | Vacancies: 3073 Posts | Eligibility: ITI / Diploma | Last Date: 16-10-2025
 - [CISF Constable / Driver 2024 Answer Key 2026](https://freejobdekho.in/job/cisf-constable-driver-feb25): Org: CISF | Region: All India | Vacancies: 1124 Posts | Eligibility: 10th Pass | Last Date: 04-03-2025
-- [RMS CET Answer Key 2026 -Soon](https://freejobdekho.in/job/rms-cet-answer-key-2026): Org: RMS | Region: All India | Eligibility: Graduate | Last Date: 31-12-2026
-- [Railway RRB Paramedical CEN 05/2026 Answer Key](https://freejobdekho.in/job/railway-rrb-paramedical-cen-05-2026): Org: Railway | Region: All India | Vacancies: 590 Posts | Eligibility: ITI / Diploma | Last Date: 14-10-2026
-- [NCL HEMM Operator, Staff Nurse, Final Answer Key 2026](https://freejobdekho.in/job/ncl-hemm-staff-overseer-apr26): Org: NCL | Region: All India | Vacancies: 577 Posts | Eligibility: 10th Pass | Last Date: 01-05-2026
-- [Supreme Court of India Junior Court Assistant JCA Revised Answer Key 2026](https://freejobdekho.in/job/sci-junior-court-assistant-sep26): Org: Supreme Court of India | Region: All India | Vacancies: 250 Posts | Eligibility: ITI / Diploma | Last Date: 28-10-2026
