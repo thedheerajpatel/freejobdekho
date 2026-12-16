@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2043 active notifications (1375 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
+- **Live Tracking Summary**: 2044 active notifications (1376 Latest Jobs, 273 Admit Cards, 301 Results, 94 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1375 Active)
+## Latest Government Jobs (1376 Active)
+- [UPMRC Vacancy 2026 - 1 Senior Section Engineer/Civil (Alignment) Post](https://freejobdekho.in/job/upmrc-vacancy-2026-1-senior-section-engineerc): Org: UPMRC | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 13-01-2027
 - [KMRL Vacancy 2026 - 1 General Manager (Signalling & Telecom), Chief Engineer (Signalling & Telecom) Posts](https://freejobdekho.in/job/kmrl-vacancy-2026-1-general-manager-signallin): Org: KMRL | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 18-12-2026
 - [KIIFB Vacancy 2026 - 1 Compliance Officer Post](https://freejobdekho.in/job/kiifb-vacancy-2026-1-compliance-officer-post): Org: KIIFB | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 16-12-2026
 - [CMD Vacancy 2026 - 3 Management Trainee, Project Trainee Posts](https://freejobdekho.in/job/cmd-vacancy-2026-3-management-trainee-project): Org: CMD | Region: Kerala | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 16-12-2026
@@ -60,7 +61,6 @@
 - [CKCL Vacancy 2026 - 1 Sector Coordinator Post](https://freejobdekho.in/job/ckcl-vacancy-2026-1-sector-coordinator-post): Org: CKCL | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
 - [CoPA Vacancy 2026 - 1 Deputy Chief Mechanical Engineer (Mechanical) Post](https://freejobdekho.in/job/copa-vacancy-2026-1-deputy-chief-mechanical-e): Org: CoPA | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 15-02-2027
 - [RCC Vacancy 2026 - 1 Administrative Medical Officer Post](https://freejobdekho.in/job/rcc-vacancy-2026-1-administrative-medical-off): Org: RCC | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
-- [DVC Vacancy 2026 - 16 Medical Officer Posts](https://freejobdekho.in/job/dvc-vacancy-2026-16-medical-officer-posts): Org: DVC | Region: West Bengal | Vacancies: 16 Posts | Eligibility: Graduate | Last Date: 04-01-2027
 
 ## Admit Cards & Exam City Intimation (273 Active)
 - [RVUNL Junior Assistant Admit Card 2026 Out](https://freejobdekho.in/job/rvunl-junior-assistant-admit-card-2026-out): Org: RVUNL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
