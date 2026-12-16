@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2099 active notifications (1425 Latest Jobs, 274 Admit Cards, 304 Results, 96 Answer Keys).
+- **Live Tracking Summary**: 2110 active notifications (1436 Latest Jobs, 274 Admit Cards, 304 Results, 96 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,18 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1425 Active)
+## Latest Government Jobs (1436 Active)
+- [District Child Protection Unit Vacancy 2026 - 10 Case Worker, Supervisor and More Posts](https://freejobdekho.in/job/district-child-protection-unit-vacancy-2026-1): Org: District Child Protection Unit | Region: Tamil Nadu | Vacancies: 10 Posts | Eligibility: 12th Pass | Last Date: 28-12-2026
+- [MEPZ SEZ Vacancy 2026 - 7 UDC, Stenographer and More Posts](https://freejobdekho.in/job/mepz-sez-vacancy-2026-7-udc-stenographer-and): Org: MEPZ SEZ | Region: Tamil Nadu | Vacancies: 7 Posts | Eligibility: ITI / Diploma | Last Date: 28-12-2026
+- [Alagappa University Vacancy 2026 - 4 Registrar, Controller of Examinations and More Posts](https://freejobdekho.in/job/alagappa-university-vacancy-2026-4-registrar): Org: Alagappa University | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 20-01-2027
+- [Wanaparthy District Vacancy 2026 - 11 Typist, Lab Attendant and More Posts](https://freejobdekho.in/job/wanaparthy-district-vacancy-2026-11-typist-la): Org: Wanaparthy District | Region: Telangana | Vacancies: 11 Posts | Eligibility: Graduate | Last Date: 29-12-2026
+- [IIM Visakhapatnam Vacancy 2026 - 1 Director Post](https://freejobdekho.in/job/iim-visakhapatnam-vacancy-2026-1-director-pos): Org: IIM Visakhapatnam | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-01-2027
+- [Kudumbashree Vacancy 2026 - 40 Office Secretarial Staff Posts](https://freejobdekho.in/job/kudumbashree-vacancy-2026-40-office-secretari): Org: Kudumbashree | Region: Kerala | Vacancies: 40 Posts | Eligibility: Graduate | Last Date: 24-12-2026
+- [ICAR-CIFT Vacancy 2026 - 2 Young Professional -II Posts](https://freejobdekho.in/job/icar-cift-vacancy-2026-2-young-professional-i): Org: ICAR-CIFT | Region: Kerala | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 05-01-2027
+- [SH College Vacancy 2026 - 1 Student Development Officer Post](https://freejobdekho.in/job/sh-college-vacancy-2026-1-student-development): Org: SH College | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
+- [BRIC-NIBMG Vacancy 2026 - 3 Project Research Scientist, Project Scientist and More Posts](https://freejobdekho.in/job/bric-nibmg-vacancy-2026-3-project-research-sc): Org: BRIC-NIBMG | Region: West Bengal | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
+- [UBKV Vacancy 2026 - 1 Research Scholar Post](https://freejobdekho.in/job/ubkv-vacancy-2026-1-research-scholar-post): Org: UBKV | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 16-12-2026
+- [National Library Vacancy 2026 - 1 Principal Library and Information Officer Posts](https://freejobdekho.in/job/national-library-vacancy-2026-1-principal-lib): Org: National Library | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 13-01-2027
 - [Tahsil Office Kamptee Vacancy 2026 - 5 Kotwal Posts](https://freejobdekho.in/job/tahsil-office-kamptee-vacancy-2026-5-kotwal-p): Org: Tahsil Office Kamptee | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tahsil Office Mouda Vacancy 2026 - 8 Kotwal Posts](https://freejobdekho.in/job/tahsil-office-mouda-vacancy-2026-8-kotwal-pos): Org: Tahsil Office Mouda | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tahsil Office Ramtek Vacancy 2026 - 4 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-ramtek-vacancy-2026-4-revenue-s): Org: Tahsil Office Ramtek | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -50,17 +61,6 @@
 - [CSIR-CECRI Vacancy 2026 - 25 Fitter, Electrician and More Posts](https://freejobdekho.in/job/csir-cecri-vacancy-2026-25-fitter-electrician): Org: CSIR-CECRI | Region: Tamil Nadu | Vacancies: 25 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
 - [AVFCCL Vacancy 2026 - 1 Senior Officer & Assistant Manager (Safety) Post](https://freejobdekho.in/job/avfccl-vacancy-2026-1-senior-officer-assistan): Org: AVFCCL | Region: Assam | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 30-12-2026
 - [AMSCL Vacancy 2026 - 3 Executive (Procurement-BME) Posts](https://freejobdekho.in/job/amscl-vacancy-2026-3-executive-procurement-bm): Org: AMSCL | Region: Assam | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 31-12-2026
-- [Collector Office Palghar Vacancy 2026 - 122 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/collector-office-palghar-vacancy-2026-122-rev): Org: Collector Office Palghar | Region: Maharashtra | Vacancies: 122 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
-- [MAHA-Metro Vacancy 2026 - 41 Section Engineer, Assistant Manager and More Posts](https://freejobdekho.in/job/maha-metro-vacancy-2026-41-section-engineer-a): Org: MAHA-Metro | Region: Maharashtra | Vacancies: 41 Posts | Eligibility: B.Tech / Degree | Last Date: 15-01-2027
-- [Akola District Administration Vacancy 2026 - 80 Mahasul Sevak (Kotwal) Posts](https://freejobdekho.in/job/akola-district-administration-vacancy-2026-80): Org: Akola District Administration | Region: Maharashtra | Vacancies: 80 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [RSSB Junior Engineer Online Form 2026 for 1909 Post](https://freejobdekho.in/job/rssb-junior-engineer-2026): Org: RSSB | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 17-12-2026
-- [Bank of Maharashtra Generalist Officers Online Form 2026 for 500 Post](https://freejobdekho.in/job/bom-generalist-officers-2026): Org: Bank | Region: Maharashtra | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 31-12-2026
-- [CSIR-AMPRI Vacancy 2026 - 3 Research Associate-I, Project Associate-I (PAT-I) Posts](https://freejobdekho.in/job/csir-ampri-vacancy-2026-3-research-associate): Org: CSIR-AMPRI | Region: Madhya Pradesh | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 03-01-2027
-- [NIPER Mohali Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/niper-mohali-vacancy-2026-1-research-associat): Org: NIPER Mohali | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
-- [IISER Mohali Vacancy 2026 - 1 Project Research Scientist I (Non-Medical) Post](https://freejobdekho.in/job/iiser-mohali-vacancy-2026-1-project-research): Org: IISER Mohali | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 05-01-2027
-- [CRSU Assistant Professor Online Form 2026](https://freejobdekho.in/job/crsu-assistant-professor-2026): Org: CRSU | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 16-12-2026
-- [KEA Textile Inspector Online Form 2026](https://freejobdekho.in/job/kea-textile-inspector-2026): Org: KEA | Region: Karnataka | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 16-12-2026
-- [BPSC AGEQD Online Form 2026](https://freejobdekho.in/job/bpsc-ageqd-2026): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 14-01-2027
 
 ## Admit Cards & Exam City Intimation (274 Active)
 - [HSSC Haryana Police Constable PMT Admit Card for 5500 Post Out](https://freejobdekho.in/job/hssc-advt-01-2026): Org: HSSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 19-03-2026
