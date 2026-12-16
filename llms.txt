@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2210 active notifications (1531 Latest Jobs, 277 Admit Cards, 306 Results, 96 Answer Keys).
+- **Live Tracking Summary**: 2220 active notifications (1541 Latest Jobs, 277 Admit Cards, 306 Results, 96 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,17 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1531 Active)
+## Latest Government Jobs (1541 Active)
+- [Khammam District Vacancy 2026 - 19 Typist, Junior Assistant and More Posts](https://freejobdekho.in/job/khammam-district-vacancy-2026-19-typist-junio): Org: Khammam District | Region: Telangana | Vacancies: 19 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [KMRL Vacancy 2026 - 1 General Manager (Projects) – E8 Post](https://freejobdekho.in/job/kmrl-vacancy-2026-1-general-manager-projects): Org: KMRL | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 18-12-2026
+- [RGCB Vacancy 2026 - 1 Project Research Scientist-II (Non-Medical) Post](https://freejobdekho.in/job/rgcb-vacancy-2026-1-project-research-scientis): Org: RGCB | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 30-12-2026
+- [CUSAT Vacancy 2026 - 1 Assistant Professor Post](https://freejobdekho.in/job/cusat-vacancy-2026-1-assistant-professor-post): Org: CUSAT | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 30-12-2026
+- [IISER Kolkata Vacancy 2026 - 1 Research Associate-II Post](https://freejobdekho.in/job/iiser-kolkata-vacancy-2026-1-research-associa): Org: IISER Kolkata | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 17-12-2026
+- [ISI Kolkata Vacancy 2026 - 1 Project Linked Person Post](https://freejobdekho.in/job/isi-kolkata-vacancy-2026-1-project-linked-per): Org: ISI Kolkata | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 30-12-2026
+- [ISI Vacancy 2026 - 1 Project Linked Person (Project Assistant as per DST) Posts](https://freejobdekho.in/job/isi-vacancy-2026-1-project-linked-person-proj): Org: ISI | Region: West Bengal | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
+- [SDAU Vacancy 2026 - 4 Field Investigator Posts](https://freejobdekho.in/job/sdau-vacancy-2026-4-field-investigator-posts): Org: SDAU | Region: Gujarat | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 23-12-2026
+- [IIMA Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/iima-vacancy-2026-1-research-associate-post): Org: IIMA | Region: Gujarat | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
+- [IIMA Vacancy 2026 - 2 Research Associate Posts](https://freejobdekho.in/job/iima-vacancy-2026-2-research-associate-posts): Org: IIMA | Region: Gujarat | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 05-01-2027
 - [Repco Home Finance Vacancy 2026 - 1 Manager / Senior Manager (Legal) Post](https://freejobdekho.in/job/repco-home-finance-vacancy-2026-1-manager-sen): Org: Repco Home Finance | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 31-12-2026
 - [GRI Vacancy 2026 - 1 Teaching Assistant Post](https://freejobdekho.in/job/gri-vacancy-2026-1-teaching-assistant-post): Org: GRI | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 21-12-2026
 - [Kallakurichi District Vacancy 2026 - 1 Fisheries Assistant Post](https://freejobdekho.in/job/kallakurichi-district-vacancy-2026-1-fisherie): Org: Kallakurichi District | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 30-12-2026
@@ -51,16 +61,6 @@
 - [JNCASR Vacancy 2026 - 1 ERP Executive – Academic Systems Post](https://freejobdekho.in/job/jncasr-vacancy-2026-1-erp-executive-academic): Org: JNCASR | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 16-12-2026
 - [CRS Vacancy 2026 - 1 Sr.Inspector (Technical) Post](https://freejobdekho.in/job/crs-vacancy-2026-1-srinspector-technical-post): Org: CRS | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
 - [ICAR-CIBA Vacancy 2026 - 4 Young Professional-II, Young Professional-I Posts](https://freejobdekho.in/job/icar-ciba-vacancy-2026-4-young-professional-i): Org: ICAR-CIBA | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 21-12-2026
-- [CCM Anna University Vacancy 2026 - 4 Project Associate, Project Assistant and More Posts](https://freejobdekho.in/job/ccm-anna-university-vacancy-2026-4-project-as): Org: CCM Anna University | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 22-12-2026
-- [DCWSS Vacancy 2026 - 3 Member Posts](https://freejobdekho.in/job/dcwss-vacancy-2026-3-member-posts): Org: DCWSS | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 22-12-2026
-- [Jalandhar District Court Vacancy 2026 - 2 Lift Operator Posts](https://freejobdekho.in/job/jalandhar-district-court-vacancy-2026-2-lift): Org: Jalandhar District Court | Region: Punjab | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
-- [PAU Vacancy 2026 - 2 Junior Research Fellow Posts](https://freejobdekho.in/job/pau-vacancy-2026-2-junior-research-fellow-pos): Org: PAU | Region: Punjab | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
-- [Collector Office Gondia Vacancy 2026 - 42 Kotwal Posts](https://freejobdekho.in/job/collector-office-gondia-vacancy-2026-42-kotwa): Org: Collector Office Gondia | Region: Maharashtra | Vacancies: 42 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Mazagon Dock Vacancy 2026 - 200 Apprentice Trainee Posts](https://freejobdekho.in/job/mazagon-dock-vacancy-2026-200-apprentice-trai): Org: Mazagon Dock | Region: Maharashtra | Vacancies: 200 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
-- [MDL Vacancy 2026 - 200 Engineering Graduate Apprentice, Diploma Apprentice and More Posts](https://freejobdekho.in/job/mdl-vacancy-2026-200-engineering-graduate-app): Org: MDL | Region: Maharashtra | Vacancies: 200 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
-- [CSIR-CIMAP Vacancy 2026 - 1 Project Associate-II (PAT-II) Post](https://freejobdekho.in/job/csir-cimap-vacancy-2026-1-project-associate-i): Org: CSIR-CIMAP | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 25-12-2026
-- [NCCS Vacancy 2026 - 3 Research Associate Posts](https://freejobdekho.in/job/nccs-vacancy-2026-3-research-associate-posts): Org: NCCS | Region: Karnataka | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 22-01-2027
-- [UAS Dharwad Vacancy 2026 - 1 Assistant Professor of Agril. Extension Post](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-1-assistant-professo): Org: UAS Dharwad | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
 
 ## Admit Cards & Exam City Intimation (277 Active)
 - [RPSC Rajasthan APO Mains Exam Date 2026 for 371 Post](https://freejobdekho.in/job/rpsc-apo-2026): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-07-2026
