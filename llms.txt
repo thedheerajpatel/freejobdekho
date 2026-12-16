@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2251 active notifications (1565 Latest Jobs, 280 Admit Cards, 306 Results, 100 Answer Keys).
+- **Live Tracking Summary**: 2252 active notifications (1566 Latest Jobs, 280 Admit Cards, 306 Results, 100 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1565 Active)
+## Latest Government Jobs (1566 Active)
+- [HBCH Punjab Vacancy 2026 - 1 Technician Electrical Post](https://freejobdekho.in/job/hbch-punjab-vacancy-2026-1-technician-electri): Org: HBCH Punjab | Region: Punjab | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 28-12-2026
 - [UPSSSC One Time Registration OTR Online Form 2026](https://freejobdekho.in/job/upsssc-otr-online-form-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass
 - [PGICH Vacancy 2026 - 7 Professor (Consultant) Posts](https://freejobdekho.in/job/pgich-vacancy-2026-7-professor-consultant-pos): Org: PGICH | Region: Uttar Pradesh | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 15-01-2027
 - [SKAU Vacancy 2026 - 1 Assistant Professor (Biostatistics) Post](https://freejobdekho.in/job/skau-vacancy-2026-1-assistant-professor-biost): Org: SKAU | Region: Haryana | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 29-12-2026
@@ -60,7 +61,6 @@
 - [Kallakurichi District Vacancy 2026 - 1 Fisheries Assistant Post](https://freejobdekho.in/job/kallakurichi-district-vacancy-2026-1-fisherie): Org: Kallakurichi District | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 30-12-2026
 - [IIT Hyderabad Vacancy 2026 - 2 Project Associate - I Posts](https://freejobdekho.in/job/iit-hyderabad-vacancy-2026-2-project-associat): Org: IIT Hyderabad | Region: Telangana | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 30-12-2026
 - [IIT Hyderabad Vacancy 2026 - 4 Project Associate (Environmental / GIS / Sustainability) Posts](https://freejobdekho.in/job/iit-hyderabad-vacancy-2026-4-project-associat): Org: IIT Hyderabad | Region: Telangana | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 20-12-2026
-- [NALSAR Vacancy 2026 - 1 Consultant (Legal Fellow) Post](https://freejobdekho.in/job/nalsar-vacancy-2026-1-consultant-legal-fellow): Org: NALSAR | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-01-2027
 
 ## Admit Cards & Exam City Intimation (280 Active)
 - [Rajasthan RPSC APO Mains Exam Date 2026](https://freejobdekho.in/job/rpsc-apo-june26): Org: Rajasthan | Region: Rajasthan | Eligibility: ITI / Diploma | Last Date: 07-07-2026
