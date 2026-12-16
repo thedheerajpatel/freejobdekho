@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2178 active notifications (1499 Latest Jobs, 277 Admit Cards, 306 Results, 96 Answer Keys).
+- **Live Tracking Summary**: 2187 active notifications (1508 Latest Jobs, 277 Admit Cards, 306 Results, 96 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1499 Active)
+## Latest Government Jobs (1508 Active)
+- [Revenue Department Vacancy 2026 - 109 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/revenue-department-vacancy-2026-109-revenue-s): Org: Revenue Department | Region: Maharashtra | Vacancies: 109 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Collector Office Nashik Vacancy 2026 - 155 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/collector-office-nashik-vacancy-2026-155-reve): Org: Collector Office Nashik | Region: Maharashtra | Vacancies: 155 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Tahsil Office Wani Vacancy 2026 - 9 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-wani-vacancy-2026-9-revenue-ser): Org: Tahsil Office Wani | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [UAS Dharwad Vacancy 2026 - 3 Senior Research Fellow (SRF), Young Professional-I (YP-I) Posts](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-3-senior-research-fe): Org: UAS Dharwad | Region: Karnataka | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 24-12-2026
+- [JNCASR Vacancy 2026 - 1 ERP Executive – Academic Systems Post](https://freejobdekho.in/job/jncasr-vacancy-2026-1-erp-executive-academic): Org: JNCASR | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 16-12-2026
+- [CRS Vacancy 2026 - 1 Sr.Inspector (Technical) Post](https://freejobdekho.in/job/crs-vacancy-2026-1-srinspector-technical-post): Org: CRS | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
+- [ICAR-CIBA Vacancy 2026 - 4 Young Professional-II, Young Professional-I Posts](https://freejobdekho.in/job/icar-ciba-vacancy-2026-4-young-professional-i): Org: ICAR-CIBA | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 21-12-2026
+- [CCM Anna University Vacancy 2026 - 4 Project Associate, Project Assistant and More Posts](https://freejobdekho.in/job/ccm-anna-university-vacancy-2026-4-project-as): Org: CCM Anna University | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 22-12-2026
+- [DCWSS Vacancy 2026 - 3 Member Posts](https://freejobdekho.in/job/dcwss-vacancy-2026-3-member-posts): Org: DCWSS | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 22-12-2026
 - [Jalandhar District Court Vacancy 2026 - 2 Lift Operator Posts](https://freejobdekho.in/job/jalandhar-district-court-vacancy-2026-2-lift): Org: Jalandhar District Court | Region: Punjab | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [PAU Vacancy 2026 - 2 Junior Research Fellow Posts](https://freejobdekho.in/job/pau-vacancy-2026-2-junior-research-fellow-pos): Org: PAU | Region: Punjab | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
 - [Collector Office Gondia Vacancy 2026 - 42 Kotwal Posts](https://freejobdekho.in/job/collector-office-gondia-vacancy-2026-42-kotwa): Org: Collector Office Gondia | Region: Maharashtra | Vacancies: 42 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -52,15 +61,6 @@
 - [OUAT Vacancy 2026 - 1 Medical Officer Post](https://freejobdekho.in/job/ouat-vacancy-2026-1-medical-officer-post): Org: OUAT | Region: Odisha | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
 - [Sambandho MBPCL Vacancy 2026 - 1 Bandha Master Post](https://freejobdekho.in/job/sambandho-mbpcl-vacancy-2026-1-bandha-master): Org: Sambandho MBPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 22-12-2026
 - [Sambandho MBPCL Vacancy 2026 - 1 Technical Coordinator Post](https://freejobdekho.in/job/sambandho-mbpcl-vacancy-2026-1-technical-coor): Org: Sambandho MBPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 22-12-2026
-- [MJPRU Vacancy 2026 - 1 Guest Faculty Post](https://freejobdekho.in/job/mjpru-vacancy-2026-1-guest-faculty-post): Org: MJPRU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
-- [TMC Vacancy 2026 - 2 Senior Resident/Medical Officer Posts](https://freejobdekho.in/job/tmc-vacancy-2026-2-senior-residentmedical-off): Org: TMC | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 26-12-2026
-- [IIM Indore Vacancy 2026 - 1 Safety Manager Post](https://freejobdekho.in/job/iim-indore-vacancy-2026-1-safety-manager-post): Org: IIM Indore | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 07-01-2027
-- [IIITDM Jabalpur Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/iiitdm-jabalpur-vacancy-2026-1-junior-researc): Org: IIITDM Jabalpur | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [IIT Kharagpur Vacancy 2026 - 2 Hall Supervisor Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-2-hall-supervisor): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 16-12-2026
-- [IIT Kharagpur Vacancy 2026 - 6 Project Executive Grade-I Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-6-project-executiv): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 16-12-2026
-- [IIT Kharagpur Vacancy 2026 - 4 Software Developer (IT & Web development) Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-4-software-develop): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 16-12-2026
-- [DLSA Boudh Vacancy 2026 - 1 Para Legal Volunteer (PLV) / Nyaya Adhikar Mitra Posts](https://freejobdekho.in/job/dlsa-boudh-vacancy-2026-1-para-legal-voluntee): Org: DLSA Boudh | Region: Odisha | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 31-12-2026
-- [Malkangiri Municipality Vacancy 2026 - 11 Swachhasathi, Plant Manager Posts](https://freejobdekho.in/job/malkangiri-municipality-vacancy-2026-11-swach): Org: Malkangiri Municipality | Region: Odisha | Vacancies: 11 Posts | Eligibility: 10th Pass | Last Date: 22-12-2026
 
 ## Admit Cards & Exam City Intimation (277 Active)
 - [RPSC Rajasthan APO Mains Exam Date 2026 for 371 Post](https://freejobdekho.in/job/rpsc-apo-2026): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-07-2026
