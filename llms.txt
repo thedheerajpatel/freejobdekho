@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2167 active notifications (1488 Latest Jobs, 277 Admit Cards, 306 Results, 96 Answer Keys).
+- **Live Tracking Summary**: 2178 active notifications (1499 Latest Jobs, 277 Admit Cards, 306 Results, 96 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,16 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1488 Active)
+## Latest Government Jobs (1499 Active)
+- [Jalandhar District Court Vacancy 2026 - 2 Lift Operator Posts](https://freejobdekho.in/job/jalandhar-district-court-vacancy-2026-2-lift): Org: Jalandhar District Court | Region: Punjab | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [PAU Vacancy 2026 - 2 Junior Research Fellow Posts](https://freejobdekho.in/job/pau-vacancy-2026-2-junior-research-fellow-pos): Org: PAU | Region: Punjab | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
+- [Collector Office Gondia Vacancy 2026 - 42 Kotwal Posts](https://freejobdekho.in/job/collector-office-gondia-vacancy-2026-42-kotwa): Org: Collector Office Gondia | Region: Maharashtra | Vacancies: 42 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Mazagon Dock Vacancy 2026 - 200 Apprentice Trainee Posts](https://freejobdekho.in/job/mazagon-dock-vacancy-2026-200-apprentice-trai): Org: Mazagon Dock | Region: Maharashtra | Vacancies: 200 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
+- [MDL Vacancy 2026 - 200 Engineering Graduate Apprentice, Diploma Apprentice and More Posts](https://freejobdekho.in/job/mdl-vacancy-2026-200-engineering-graduate-app): Org: MDL | Region: Maharashtra | Vacancies: 200 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
+- [CSIR-CIMAP Vacancy 2026 - 1 Project Associate-II (PAT-II) Post](https://freejobdekho.in/job/csir-cimap-vacancy-2026-1-project-associate-i): Org: CSIR-CIMAP | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 25-12-2026
+- [NCCS Vacancy 2026 - 3 Research Associate Posts](https://freejobdekho.in/job/nccs-vacancy-2026-3-research-associate-posts): Org: NCCS | Region: Karnataka | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 22-01-2027
+- [UAS Dharwad Vacancy 2026 - 1 Assistant Professor of Agril. Extension Post](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-1-assistant-professo): Org: UAS Dharwad | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
+- [Haryana Special TET HTET Online Form 2027](https://freejobdekho.in/job/haryana-special-tet-htet-2027): Org: Haryana | Region: Haryana | Vacancies: Check Notification | Eligibility: B.Ed / D.El.Ed | Last Date: 21-12-2026
 - [IIIT Sonepat Vacancy 2026 - 1 Legal Advisor Post](https://freejobdekho.in/job/iiit-sonepat-vacancy-2026-1-legal-advisor-pos): Org: IIIT Sonepat | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 05-01-2027
 - [IIIT Sonepat Vacancy 2026 - 2 Senior Consultant, Officer on Special Duty (OSD) Posts](https://freejobdekho.in/job/iiit-sonepat-vacancy-2026-2-senior-consultant): Org: IIIT Sonepat | Region: Haryana | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 05-01-2027
 - [CUH Vacancy 2026 - 1 Computer Assistant Post](https://freejobdekho.in/job/cuh-vacancy-2026-1-computer-assistant-post): Org: CUH | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 30-12-2026
@@ -52,15 +61,6 @@
 - [IIT Kharagpur Vacancy 2026 - 4 Software Developer (IT & Web development) Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-4-software-develop): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 16-12-2026
 - [DLSA Boudh Vacancy 2026 - 1 Para Legal Volunteer (PLV) / Nyaya Adhikar Mitra Posts](https://freejobdekho.in/job/dlsa-boudh-vacancy-2026-1-para-legal-voluntee): Org: DLSA Boudh | Region: Odisha | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [Malkangiri Municipality Vacancy 2026 - 11 Swachhasathi, Plant Manager Posts](https://freejobdekho.in/job/malkangiri-municipality-vacancy-2026-11-swach): Org: Malkangiri Municipality | Region: Odisha | Vacancies: 11 Posts | Eligibility: 10th Pass | Last Date: 22-12-2026
-- [OUAT Vacancy 2026 - 5 Young Professional-I Posts](https://freejobdekho.in/job/ouat-vacancy-2026-5-young-professional-i-post): Org: OUAT | Region: Odisha | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 29-12-2026
-- [PGICH Noida Vacancy 2026 - 74 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/pgich-noida-vacancy-2026-74-professor-associa): Org: PGICH Noida | Region: Uttar Pradesh | Vacancies: 74 Posts | Eligibility: Graduate | Last Date: 15-01-2027
-- [JNMC AMU Vacancy 2026 - 1 Senior Resident Post](https://freejobdekho.in/job/jnmc-amu-vacancy-2026-1-senior-resident-post): Org: JNMC AMU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 22-12-2026
-- [IIT Kanpur Vacancy 2026 - 1 Project Scientist/Project Engineer Post](https://freejobdekho.in/job/iit-kanpur-vacancy-2026-1-project-scientistpr): Org: IIT Kanpur | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 24-12-2026
-- [BASU Vacancy 2026 - 1 Young Professional-I Post](https://freejobdekho.in/job/basu-vacancy-2026-1-young-professional-i-post): Org: BASU | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
-- [Mazagon Dock Apprentice Trainee – 200 Posts](https://freejobdekho.in/job/mazagon-dock-apprentice-trainee-200-posts): Org: Mazagon Dock | Region: All India | Vacancies: 200 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
-- [MGU Vacancy 2026 - 1 Co-Ordinator Post](https://freejobdekho.in/job/mgu-vacancy-2026-1-co-ordinator-post): Org: MGU | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 30-12-2026
-- [CMD Vacancy 2026 - 1 Accounts Assistant Post](https://freejobdekho.in/job/cmd-vacancy-2026-1-accounts-assistant-post): Org: CMD | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 30-12-2026
-- [IISER Thiruvananthapuram Vacancy 2026 - 3 Junior Research Fellow, Lab Manager and More Posts](https://freejobdekho.in/job/iiser-thiruvananthapuram-vacancy-2026-3-junio): Org: IISER Thiruvananthapuram | Region: Kerala | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 30-12-2026
 
 ## Admit Cards & Exam City Intimation (277 Active)
 - [RPSC Rajasthan APO Mains Exam Date 2026 for 371 Post](https://freejobdekho.in/job/rpsc-apo-2026): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-07-2026
