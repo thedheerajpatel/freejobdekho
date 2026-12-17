@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2305 active notifications (1590 Latest Jobs, 287 Admit Cards, 323 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2314 active notifications (1599 Latest Jobs, 287 Admit Cards, 323 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,14 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1590 Active)
+## Latest Government Jobs (1599 Active)
+- [UP Police SI Confidential, ASI Clerk & Accounts Vacancy 2026](https://freejobdekho.in/job/up-police-si-confidential-asi-clerk-accounts-vacancy-2026): Org: UP | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: 17-01-2027
+- [IIPS Mumbai Vacancy 2026 - 8 Field Investigator, Field Supervisor Posts](https://freejobdekho.in/job/iips-mumbai-vacancy-2026-8-field-investigator): Org: IIPS Mumbai | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 11-01-2027
+- [MWRRA Vacancy 2026 - 12 Stenographer Lower, Clerk-Typist and More Posts](https://freejobdekho.in/job/mwrra-vacancy-2026-12-stenographer-lower-cler): Org: MWRRA | Region: Maharashtra | Vacancies: 12 Posts | Eligibility: 10th Pass | Last Date: 24-12-2026
+- [District Hospital Beed Vacancy 2026 - 2 Medical Officer (ART) Posts](https://freejobdekho.in/job/district-hospital-beed-vacancy-2026-2-medical): Org: District Hospital Beed | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 30-12-2026
+- [CSIR-SERC Vacancy 2026 - 1 Security Assistant Post](https://freejobdekho.in/job/csir-serc-vacancy-2026-1-security-assistant-p): Org: CSIR-SERC | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
+- [Nilgiris District Vacancy 2026 - 20 Support Person Posts](https://freejobdekho.in/job/nilgiris-district-vacancy-2026-20-support-per): Org: Nilgiris District | Region: Tamil Nadu | Vacancies: 20 Posts | Eligibility: Post Graduate | Last Date: 24-12-2026
+- [NIOT Vacancy 2026 - 19 Project Engineer, Technical Associate and More Posts](https://freejobdekho.in/job/niot-vacancy-2026-19-project-engineer-technic): Org: NIOT | Region: Tamil Nadu | Vacancies: 19 Posts | Eligibility: B.Tech / Degree | Last Date: 06-01-2027
 - [Tahsil Office Kalamnuri Vacancy 2026 - 9 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-kalamnuri-vacancy-2026-9-revenu): Org: Tahsil Office Kalamnuri | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [TMH Vacancy 2026 - 1 ECG Technician Post](https://freejobdekho.in/job/tmh-vacancy-2026-1-ecg-technician-post): Org: TMH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
 - [MCGM Vacancy 2026 - 1 Medical Officer (Special Hospital) Post](https://freejobdekho.in/job/mcgm-vacancy-2026-1-medical-officer-special-h): Org: MCGM | Region: Maharashtra | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 24-12-2026
@@ -54,13 +61,6 @@
 - [KGMU Vacancy 2026 - 13 Senior Resident (Un-registered) / Non PG Junior Resident Posts](https://freejobdekho.in/job/kgmu-vacancy-2026-13-senior-resident-un-regis): Org: KGMU | Region: Uttar Pradesh | Vacancies: 13 Posts | Eligibility: Graduate | Last Date: 23-12-2026
 - [IGIMS Vacancy 2026 - 195 Senior Resident Posts](https://freejobdekho.in/job/igims-vacancy-2026-195-senior-resident-posts): Org: IGIMS | Region: Bihar | Vacancies: 195 Posts | Eligibility: Graduate | Last Date: 11-01-2027
 - [HBCH&RC Muzaffarpur Vacancy 2026 - 1 Quality Manager Post](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-1-quality-man): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
-- [HBCH&RC Muzaffarpur Vacancy 2026 - 1 Project Technical Support - II (Lab Technician) Posts](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-1-project-tec): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 28-12-2026
-- [ESIC Bhiwadi Vacancy 2026 - 32 Full-Time / Part-Time Specialist, Senior Resident Posts](https://freejobdekho.in/job/esic-bhiwadi-vacancy-2026-32-full-time-part-t): Org: ESIC Bhiwadi | Region: Rajasthan | Vacancies: 32 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
-- [RGCB Vacancy 2026 - 1 Project Associate –I Post](https://freejobdekho.in/job/rgcb-vacancy-2026-1-project-associate-i-post): Org: RGCB | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
-- [Coconut Development Board Vacancy 2026 - 11 Driver Posts](https://freejobdekho.in/job/coconut-development-board-vacancy-2026-11-dri): Org: Coconut Development Board | Region: Kerala | Vacancies: 11 Posts | Eligibility: Graduate | Last Date: 30-12-2026
-- [Amrita Vacancy 2026 - 1 Post Doctoral Fellow Post](https://freejobdekho.in/job/amrita-vacancy-2026-1-post-doctoral-fellow-po): Org: Amrita | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [IIT Kharagpur Vacancy 2026 - 7 Assistant Security Officer Gr.-II, Security Inspector Posts](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-7-assistant-securi): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 7 Posts | Eligibility: 12th Pass | Last Date: 16-01-2027
-- [NIH Vacancy 2026 - 6 MTS, Library Information Assistant and More Posts](https://freejobdekho.in/job/nih-vacancy-2026-6-mts-library-information-as): Org: NIH | Region: West Bengal | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 24-12-2026
 
 ## Admit Cards & Exam City Intimation (287 Active)
 - [PSPCL CRA 314/26 Admit Card 2026](https://freejobdekho.in/job/pspcl-cra-31426-admit-card-2026): Org: PSPCL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 01-07-2026
