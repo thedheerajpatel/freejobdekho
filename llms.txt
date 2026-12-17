@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2352 active notifications (1630 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2355 active notifications (1633 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1630 Active)
+## Latest Government Jobs (1633 Active)
+- [Tahsil Office Babhulgaon Vacancy 2026 - 4 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-babhulgaon-vacancy-2026-4-reven): Org: Tahsil Office Babhulgaon | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Tahsildar Office, Gadchiroli Vacancy 2026 - 4 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsildar-office-gadchiroli-vacancy-2026-4-re): Org: Tahsildar Office, Gadchiroli | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Shivaji University Vacancy 2026 - 6 Technical Assistant, Design Engineer and More Posts](https://freejobdekho.in/job/shivaji-university-vacancy-2026-6-technical-a): Org: Shivaji University | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 26-12-2026
 - [UP Police SI Confidential ASI Clerk, Accounts Online Form 2026](https://freejobdekho.in/job/up-police-si-asi-01-2026): Org: UP | Region: Uttar Pradesh | Vacancies: 151 Posts | Eligibility: 12th Pass | Last Date: 17-01-2027
 - [Indian Navy 10+2 B.Tech Entry July 2027 Online Form 2026](https://freejobdekho.in/job/navy-btech-entry-july2027): Org: Indian Navy | Region: All India | Vacancies: 60 Posts | Eligibility: 12th Pass | Last Date: 11-01-2027
 - [AMC Vacancy 2026 - 5 DEO, Laboratory Technician and More Posts](https://freejobdekho.in/job/amc-vacancy-2026-5-deo-laboratory-technician): Org: AMC | Region: Assam | Vacancies: 5 Posts | Eligibility: 12th Pass | Last Date: 29-12-2026
@@ -58,9 +61,6 @@
 - [NIOT Vacancy 2026 - 19 Project Engineer, Technical Associate and More Posts](https://freejobdekho.in/job/niot-vacancy-2026-19-project-engineer-technic): Org: NIOT | Region: Tamil Nadu | Vacancies: 19 Posts | Eligibility: B.Tech / Degree | Last Date: 06-01-2027
 - [Tahsil Office Kalamnuri Vacancy 2026 - 9 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-kalamnuri-vacancy-2026-9-revenu): Org: Tahsil Office Kalamnuri | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [TMH Vacancy 2026 - 1 ECG Technician Post](https://freejobdekho.in/job/tmh-vacancy-2026-1-ecg-technician-post): Org: TMH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
-- [MCGM Vacancy 2026 - 1 Medical Officer (Special Hospital) Post](https://freejobdekho.in/job/mcgm-vacancy-2026-1-medical-officer-special-h): Org: MCGM | Region: Maharashtra | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 24-12-2026
-- [UAS Dharwad Vacancy 2026 - 1 Young Professional Post](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-1-young-professional): Org: UAS Dharwad | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
-- [UAS Dharwad Vacancy 2026 - 2 Senior Research Fellow (SRF), Young Professional-I (YP-I) Posts](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-2-senior-research-fe): Org: UAS Dharwad | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (288 Active)
 - [ISRO URSC Technician and Driver Exam Date 2026](https://freejobdekho.in/job/isro-ursc-technician-driver-04-26): Org: ISRO | Region: Karnataka | Vacancies: 61 Posts | Eligibility: 10th Pass | Last Date: 20-11-2026
