@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2342 active notifications (1620 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2347 active notifications (1625 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1620 Active)
+## Latest Government Jobs (1625 Active)
+- [AIIMS Bhubaneswar Vacancy 2026 - 5 Project Research Scientist, Project Technical Support and More Posts](https://freejobdekho.in/job/aiims-bhubaneswar-vacancy-2026-5-project-rese): Org: AIIMS Bhubaneswar | Region: Odisha | Vacancies: 5 Posts | Eligibility: 12th Pass | Last Date: 28-12-2026
+- [KGMU Vacancy 2026 - 1 Project Research Scientist-I (Non-Medical) Post](https://freejobdekho.in/job/kgmu-vacancy-2026-1-project-research-scientis): Org: KGMU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 03-01-2027
+- [CoE-IKS IIT (BHU) Vacancy 2026 - 1 Dīkṣitar Heritage Chair Post](https://freejobdekho.in/job/coe-iks-iit-bhu-vacancy-2026-1-dkitar-heritag): Org: CoE-IKS IIT (BHU) | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 25-12-2026
 - [CSIR-CDRI Vacancy 2026 - 12 Research Intern Posts](https://freejobdekho.in/job/csir-cdri-vacancy-2026-12-research-intern-pos): Org: CSIR-CDRI | Region: Uttar Pradesh | Vacancies: 12 Posts | Eligibility: Post Graduate | Last Date: 24-12-2026
 - [PRSU Vacancy 2026 - 1 Vice-Chancellor Post](https://freejobdekho.in/job/prsu-vacancy-2026-1-vice-chancellor-post): Org: PRSU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
 - [ICSIL Vacancy 2026 - 2 Staff Nurse, Lab Technician Posts](https://freejobdekho.in/job/icsil-vacancy-2026-2-staff-nurse-lab-technici): Org: ICSIL | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 19-12-2026
@@ -58,9 +61,6 @@
 - [Sakhi One Stop Centre Tenkasi Vacancy 2026 - 1 IT Staff Post](https://freejobdekho.in/job/sakhi-one-stop-centre-tenkasi-vacancy-2026-1): Org: Sakhi One Stop Centre Tenkasi | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 23-12-2026
 - [Jangaon District Court Vacancy 2026 - 5 Typist, Senior Assistant and More Posts](https://freejobdekho.in/job/jangaon-district-court-vacancy-2026-5-typist): Org: Jangaon District Court | Region: Telangana | Vacancies: 5 Posts | Eligibility: 10th Pass | Last Date: 05-01-2027
 - [UPCSFFL UP Sugar Corp Chemist and Accountant Online Form 2026](https://freejobdekho.in/job/upcsffl-up-sugar-corp-2026): Org: UPCSFFL | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 24-12-2026
-- [GP Amravati Vacancy 2026 - 1 Visiting Lecturer Post](https://freejobdekho.in/job/gp-amravati-vacancy-2026-1-visiting-lecturer): Org: GP Amravati | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 19-12-2026
-- [Tehsildar Office Mandangad Vacancy 2026 - 5 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tehsildar-office-mandangad-vacancy-2026-5-rev): Org: Tehsildar Office Mandangad | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Tahsildar Office Ratnagiri Vacancy 2026 - 8 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsildar-office-ratnagiri-vacancy-2026-8-rev): Org: Tahsildar Office Ratnagiri | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (288 Active)
 - [ISRO URSC Technician and Driver Exam Date 2026](https://freejobdekho.in/job/isro-ursc-technician-driver-04-26): Org: ISRO | Region: Karnataka | Vacancies: 61 Posts | Eligibility: 10th Pass | Last Date: 20-11-2026
