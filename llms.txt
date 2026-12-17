@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2338 active notifications (1616 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2342 active notifications (1620 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1616 Active)
+## Latest Government Jobs (1620 Active)
+- [CSIR-CDRI Vacancy 2026 - 12 Research Intern Posts](https://freejobdekho.in/job/csir-cdri-vacancy-2026-12-research-intern-pos): Org: CSIR-CDRI | Region: Uttar Pradesh | Vacancies: 12 Posts | Eligibility: Post Graduate | Last Date: 24-12-2026
+- [PRSU Vacancy 2026 - 1 Vice-Chancellor Post](https://freejobdekho.in/job/prsu-vacancy-2026-1-vice-chancellor-post): Org: PRSU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
+- [ICSIL Vacancy 2026 - 2 Staff Nurse, Lab Technician Posts](https://freejobdekho.in/job/icsil-vacancy-2026-2-staff-nurse-lab-technici): Org: ICSIL | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 19-12-2026
 - [IMU Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/imu-vacancy-2026-1-junior-research-fellow-pos): Org: IMU | Region: West Bengal | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
 - [National Library Vacancy 2026 - 25 LIS Intern Posts](https://freejobdekho.in/job/national-library-vacancy-2026-25-lis-intern-p): Org: National Library | Region: West Bengal | Vacancies: 25 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [SGPGIMS Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/sgpgims-vacancy-2026-1-senior-research-fellow): Org: SGPGIMS | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 23-12-2026
@@ -58,9 +61,6 @@
 - [GP Amravati Vacancy 2026 - 1 Visiting Lecturer Post](https://freejobdekho.in/job/gp-amravati-vacancy-2026-1-visiting-lecturer): Org: GP Amravati | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 19-12-2026
 - [Tehsildar Office Mandangad Vacancy 2026 - 5 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tehsildar-office-mandangad-vacancy-2026-5-rev): Org: Tehsildar Office Mandangad | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tahsildar Office Ratnagiri Vacancy 2026 - 8 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsildar-office-ratnagiri-vacancy-2026-8-rev): Org: Tahsildar Office Ratnagiri | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Mandya District Court Vacancy 2026 - 102 Peon, Typist-Copyist and More Posts](https://freejobdekho.in/job/mandya-district-court-vacancy-2026-102-peon-t): Org: Mandya District Court | Region: Karnataka | Vacancies: 102 Posts | Eligibility: 10th Pass | Last Date: 20-01-2027
-- [DEBEL Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/debel-vacancy-2026-1-junior-research-fellow-p): Org: DEBEL | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
-- [UAS Dharwad Vacancy 2026 - 1 Programme Professionals (PP)-I (Scientist/IT Personal) Post](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-1-programme-professi): Org: UAS Dharwad | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 30-12-2026
 
 ## Admit Cards & Exam City Intimation (288 Active)
 - [ISRO URSC Technician and Driver Exam Date 2026](https://freejobdekho.in/job/isro-ursc-technician-driver-04-26): Org: ISRO | Region: Karnataka | Vacancies: 61 Posts | Eligibility: 10th Pass | Last Date: 20-11-2026
