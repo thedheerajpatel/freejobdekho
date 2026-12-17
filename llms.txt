@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2233 active notifications (1527 Latest Jobs, 285 Admit Cards, 317 Results, 104 Answer Keys).
+- **Live Tracking Summary**: 2246 active notifications (1540 Latest Jobs, 285 Admit Cards, 317 Results, 104 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,18 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1527 Active)
+## Latest Government Jobs (1540 Active)
+- [HBCH & RC Visakhapatnam Vacancy 2026 - 1 Project Technical Support III (Genetic Counsellor) Post](https://freejobdekho.in/job/hbch-rc-visakhapatnam-vacancy-2026-1-project): Org: HBCH & RC Visakhapatnam | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
+- [DME AP Vacancy 2026 - 1 Registrar Post](https://freejobdekho.in/job/dme-ap-vacancy-2026-1-registrar-post): Org: DME AP | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 29-12-2026
+- [GEC TCR PTA Vacancy 2026 - 3 Office Assistant, Male Contingent Worker and More Posts](https://freejobdekho.in/job/gec-tcr-pta-vacancy-2026-3-office-assistant-m): Org: GEC TCR PTA | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 21-12-2026
+- [MGU Vacancy 2026 - 5 Associate Professor Posts](https://freejobdekho.in/job/mgu-vacancy-2026-5-associate-professor-posts): Org: MGU | Region: Kerala | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 17-12-2026
+- [Cochin Port Authority Vacancy 2026 - 1 Executive Engineer Post](https://freejobdekho.in/job/cochin-port-authority-vacancy-2026-1-executiv): Org: Cochin Port Authority | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 30-12-2026
+- [RBU Vacancy 2026 - 4 Research Assistant Posts](https://freejobdekho.in/job/rbu-vacancy-2026-4-research-assistant-posts): Org: RBU | Region: West Bengal | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 05-01-2027
+- [WBPDCL Vacancy 2026 - 1 Executive Director (Mining) Post](https://freejobdekho.in/job/wbpdcl-vacancy-2026-1-executive-director-mini): Org: WBPDCL | Region: West Bengal | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 06-01-2027
+- [AIIMS Kalyani Vacancy 2026 - 1 Project Research Scientist Post](https://freejobdekho.in/job/aiims-kalyani-vacancy-2026-1-project-research): Org: AIIMS Kalyani | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
+- [IIT Gandhinagar Vacancy 2026 - 1 Project Assistant I Post](https://freejobdekho.in/job/iit-gandhinagar-vacancy-2026-1-project-assist): Org: IIT Gandhinagar | Region: Gujarat | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 24-12-2026
+- [GBU Vacancy 2026 - 2 Junior Research Fellow Posts](https://freejobdekho.in/job/gbu-vacancy-2026-2-junior-research-fellow-pos): Org: GBU | Region: Gujarat | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 07-01-2027
+- [IIT Gandhinagar Vacancy 2026 - 1 Post-Doctoral Fellow Post](https://freejobdekho.in/job/iit-gandhinagar-vacancy-2026-1-post-doctoral): Org: IIT Gandhinagar | Region: Gujarat | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [TNJFU Vacancy 2026 - 1 Assistant Professor Post](https://freejobdekho.in/job/tnjfu-vacancy-2026-1-assistant-professor-post): Org: TNJFU | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
 - [NIEPMD Vacancy 2026 - 11 Assistant, Clinical Assistant and More Posts](https://freejobdekho.in/job/niepmd-vacancy-2026-11-assistant-clinical-ass): Org: NIEPMD | Region: Tamil Nadu | Vacancies: 11 Posts | Eligibility: ITI / Diploma | Last Date: 31-12-2026
 - [Chennai Port Authority Vacancy 2026 - 6 Cardiologist, Specialist MD and More Posts](https://freejobdekho.in/job/chennai-port-authority-vacancy-2026-6-cardiol): Org: Chennai Port Authority | Region: Tamil Nadu | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 22-12-2026
@@ -50,17 +61,6 @@
 - [ANGRAU Vacancy 2026 - 4 Research Associate, Young Professional and More Posts](https://freejobdekho.in/job/angrau-vacancy-2026-4-research-associate-youn): Org: ANGRAU | Region: Andhra Pradesh | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 23-12-2026
 - [Visakhapatnam District Court Vacancy 2026 - 5 Special Judicial Magistrate of II Class Posts](https://freejobdekho.in/job/visakhapatnam-district-court-vacancy-2026-5-s): Org: Visakhapatnam District Court | Region: Andhra Pradesh | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Taluka Nivad Samiti Shirur Anantpal Vacancy 2026 - 4 Revenue Sevak Posts](https://freejobdekho.in/job/taluka-nivad-samiti-shirur-anantpal-vacancy-2): Org: Taluka Nivad Samiti Shirur Anantpal | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
-- [Tahsil Office Sengaon Vacancy 2026 - 6 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-sengaon-vacancy-2026-6-revenue): Org: Tahsil Office Sengaon | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Tahsil Office Zari Jamani Vacancy 2026 - 3 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-zari-jamani-vacancy-2026-3-mahs): Org: Tahsil Office Zari Jamani | Region: Maharashtra | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [NCCS Vacancy 2026 - 4 Junior Engineer , LDC & More Posts](https://freejobdekho.in/job/nccs-vacancy-2026-4-junior-engineer-ldc-more): Org: NCCS | Region: Karnataka | Vacancies: 4 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
-- [NIOT Vacancy 2026 - 2 Consultant (Physical Oceanography), Consultant (Chemical Oceanography) Posts](https://freejobdekho.in/job/niot-vacancy-2026-2-consultant-physical-ocean): Org: NIOT | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 06-01-2027
-- [NIT Tiruchirappalli Vacancy 2026 - 1 Junior Research Fellow / Project Associate-I Post](https://freejobdekho.in/job/nit-tiruchirappalli-vacancy-2026-1-junior-res): Org: NIT Tiruchirappalli | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 24-12-2026
-- [Chennai Port Authority Vacancy 2026 - 1 Chief Engineer (HoD) Post](https://freejobdekho.in/job/chennai-port-authority-vacancy-2026-1-chief-e): Org: Chennai Port Authority | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 14-01-2027
-- [GSSC Various Post Online Form 2026 for 708 Post](https://freejobdekho.in/job/gssc-various-post-2026): Org: GSSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 04-01-2027
-- [NTA CMAT 2027 Online Form](https://freejobdekho.in/job/nta-cmat-nov26): Org: NTA | Region: All India | Eligibility: ITI / Diploma | Last Date: 20-12-2026
-- [Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026](https://freejobdekho.in/job/atal-samiti-prayagraj-nov-2026): Org: Atal | Region: Uttar Pradesh | Eligibility: 12th Pass | Last Date: 05-01-2027
-- [RRC ER Fitter, Electrician and More – 3304 Posts](https://freejobdekho.in/job/rrc-er-fitter-electrician-and-more-3304-posts): Org: RRC ER | Region: All India | Vacancies: 3304 Posts | Eligibility: ITI / Diploma | Last Date: 21-01-2027
-- [Rabindranath Thakur Vishwavidyalaya Vacancy 2026 - 16 Professor, Assistant Professor and More Posts](https://freejobdekho.in/job/rabindranath-thakur-vishwavidyalaya-vacancy-2): Org: Rabindranath Thakur Vishwavidyalaya | Region: Assam | Vacancies: 16 Posts | Eligibility: Graduate | Last Date: Extended: 12-01-2027
 
 ## Admit Cards & Exam City Intimation (285 Active)
 - [CGSSB Teacher Admit Card 2026](https://freejobdekho.in/job/cgssb-teacher-admit-card-2026): Org: CGSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
