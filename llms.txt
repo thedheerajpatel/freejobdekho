@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2323 active notifications (1608 Latest Jobs, 287 Admit Cards, 323 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2328 active notifications (1611 Latest Jobs, 287 Admit Cards, 325 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1608 Active)
+## Latest Government Jobs (1611 Active)
+- [NITTTR Vacancy 2026 - 1 Consultant Post](https://freejobdekho.in/job/nitttr-vacancy-2026-1-consultant-post): Org: NITTTR | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 18-12-2026
+- [Visva-Bharati Vacancy 2026 - 4 Junior Engineer, Deputy Finance Officer and More Posts](https://freejobdekho.in/job/visva-bharati-vacancy-2026-4-junior-engineer): Org: Visva-Bharati | Region: West Bengal | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 20-12-2026
+- [RKMVERI Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/rkmveri-vacancy-2026-1-project-assistant-post): Org: RKMVERI | Region: West Bengal | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 23-12-2026
 - [DHS Tiruppur Vacancy 2026 - 12 DEO, Trauma Registry Assistant and More Posts](https://freejobdekho.in/job/dhs-tiruppur-vacancy-2026-12-deo-trauma-regis): Org: DHS Tiruppur | Region: Tamil Nadu | Vacancies: 12 Posts | Eligibility: Graduate | Last Date: 30-12-2026
 - [TNNLU Vacancy 2026 - 10 Pro Bono Advocacy Fellow Posts](https://freejobdekho.in/job/tnnlu-vacancy-2026-10-pro-bono-advocacy-fello): Org: TNNLU | Region: Tamil Nadu | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 25-12-2026
 - [HBL Vacancy 2026 - 10 Chief Financial Officer, Manager and More Posts](https://freejobdekho.in/job/hbl-vacancy-2026-10-chief-financial-officer-m): Org: HBL | Region: Tamil Nadu | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
@@ -58,9 +61,6 @@
 - [Punjabi University Vacancy 2026 - 1 Senior Fellow Post](https://freejobdekho.in/job/punjabi-university-vacancy-2026-1-senior-fell): Org: Punjabi University | Region: Punjab | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-12-2026
 - [Uttar Pradesh Cooperative Sugar Factories Federation Limited 2026](https://freejobdekho.in/job/up-cooperative-sugar-factories-2026): Org: Uttar | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 24-12-2026
 - [IISER Bhopal Vacancy 2026 - 1 Investment Program Manager Post](https://freejobdekho.in/job/iiser-bhopal-vacancy-2026-1-investment-progra): Org: IISER Bhopal | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-12-2026
-- [IISER Bhopal Vacancy 2026 - 2 Field Investigator Posts](https://freejobdekho.in/job/iiser-bhopal-vacancy-2026-2-field-investigato): Org: IISER Bhopal | Region: Madhya Pradesh | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 25-12-2026
-- [IISER Bhopal Vacancy 2026 - 1 Project Research Scientist-I (NonMedical) Post](https://freejobdekho.in/job/iiser-bhopal-vacancy-2026-1-project-research): Org: IISER Bhopal | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 23-12-2026
-- [NIT Kurukshetra Vacancy 2026 - 13 Adjunct Faculty Posts](https://freejobdekho.in/job/nit-kurukshetra-vacancy-2026-13-adjunct-facul): Org: NIT Kurukshetra | Region: Haryana | Vacancies: 13 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (287 Active)
 - [PSPCL CRA 314/26 Admit Card 2026](https://freejobdekho.in/job/pspcl-cra-31426-admit-card-2026): Org: PSPCL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 01-07-2026
@@ -89,7 +89,9 @@
 - [EMRS ESSE DV Call Letter and Schedule 2026](https://freejobdekho.in/job/nests-tribal-emrs-esse-2025-recruitment): Org: EMRS | Region: All India | Vacancies: 7267 Posts | Eligibility: 12th Pass | Last Date: 23-10-2025
 - [UKSSSC Junior Assistant Admit Card 2026](https://freejobdekho.in/job/uksssc-junior-assistant-admit-card-2026): Org: UKSSSC | Region: Uttarakhand | Vacancies: Check Notification | Eligibility: Graduate
 
-## Exam Results & Merit Lists (323 Active)
+## Exam Results & Merit Lists (325 Active)
+- [UPSSSC Senior Instructor Cadre Eligibility Result 2026](https://freejobdekho.in/job/upsssc-senior-instructor-cadre-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 05-10-2026
+- [UPSSSC Lekhpal Final Result 2026](https://freejobdekho.in/job/upsssc-lekhpal-advt-02-exam-2025): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 28-01-2026
 - [UPSSSC Junior Engineer Agriculture Eligibility Result 2026 for 134 Post](https://freejobdekho.in/job/upsssc-junior-engineer-agriculture-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-10-2026
 - [UPSC Engineering Services Final Result 2026](https://freejobdekho.in/job/upsc-engineering-services-mains-admit-card): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: B.Tech / Degree
 - [IBPS Clerk XVI Prelims Result 2026](https://freejobdekho.in/job/ibps-crp-csa-xvi-clerk-vacancy-2026): Org: IBPS | Region: Bihar | Eligibility: 12th Pass | Last Date: Extended: 28-08-2026
@@ -108,8 +110,6 @@
 - [RRC ER Cultural Quota Eligibility List 2026](https://freejobdekho.in/job/rrc-er-cultural-quota-eligibility-list-2026): Org: RRC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-12-2026
 - [RRB ALP Final Result 2026](https://freejobdekho.in/job/rrb-alp-final-result-2026): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [RRB Railway ALP Assistant Loco Pilot CBAT Result 2026](https://freejobdekho.in/job/rrb-railway-alp): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 19-05-2025
-- [TNUSRB Sub-Inspector Revised Provisional Selection List 2026](https://freejobdekho.in/job/tnusrb-sub-inspector-revised-provisional-sele): Org: TNUSRB | Region: Tamil Nadu | Vacancies: Check Notification | Eligibility: Graduate
-- [UPSC EPFO Final Result 2026 Out](https://freejobdekho.in/job/upsc-epfo-final-result-2026-out): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 27-11-2026
 
 ## Official Answer Keys & Cut-Offs (105 Active)
 - [Indian Coast Guard ICG Answer Key 2026Date](https://freejobdekho.in/job/indian-coast-guard-icg-answer-key-2026): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: Graduate | Last Date: 31-12-2026
