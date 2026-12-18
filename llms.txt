@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2441 active notifications (1689 Latest Jobs, 295 Admit Cards, 350 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2447 active notifications (1695 Latest Jobs, 295 Admit Cards, 350 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,13 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1689 Active)
+## Latest Government Jobs (1695 Active)
+- [Block Development Officer, Matiali Vacancy 2026 - 1 Superintendent Post](https://freejobdekho.in/job/block-development-officer-matiali-vacancy-202): Org: Block Development Officer, Matiali | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
+- [ROFPCL Vacancy 2026 - 1 Chief Executive Officer Post](https://freejobdekho.in/job/rofpcl-vacancy-2026-1-chief-executive-officer): Org: ROFPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 20-12-2026
+- [ROFPCL Vacancy 2026 - 1 Accountant Post](https://freejobdekho.in/job/rofpcl-vacancy-2026-1-accountant-post): Org: ROFPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 20-12-2026
+- [GIMS Vacancy 2026 - 1 Scientist 'C' Post](https://freejobdekho.in/job/gims-vacancy-2026-1-scientist-c-post): Org: GIMS | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
+- [DLSA Muzaffarnagar Vacancy 2026 - 1 Para Legal Volunteers Post](https://freejobdekho.in/job/dlsa-muzaffarnagar-vacancy-2026-1-para-legal): Org: DLSA Muzaffarnagar | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 05-01-2027
+- [UPSRTC Vacancy 2026 - 1 Contract Driver Post](https://freejobdekho.in/job/upsrtc-vacancy-2026-1-contract-driver-post): Org: UPSRTC | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
 - [CUK Vacancy 2026 - 10 Resident Caretaker, Resident Matron Posts](https://freejobdekho.in/job/cuk-vacancy-2026-10-resident-caretaker-reside): Org: CUK | Region: Kerala | Vacancies: 10 Posts | Eligibility: 12th Pass | Last Date: 25-12-2026
 - [IISER Kolkata Vacancy 2026 - 2 Software Engineer, Project Associate-I Posts](https://freejobdekho.in/job/iiser-kolkata-vacancy-2026-2-software-enginee): Org: IISER Kolkata | Region: West Bengal | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 22-12-2026
 - [Malda Medical College Vacancy 2026 - 6 Data Entry Officer, Laboratory Technician and More Posts](https://freejobdekho.in/job/malda-medical-college-vacancy-2026-6-data-ent): Org: Malda Medical College | Region: West Bengal | Vacancies: 6 Posts | Eligibility: 12th Pass | Last Date: 07-01-2027
@@ -55,12 +61,6 @@
 - [DHS Tiruvallur Vacancy 2026 - 9 Therapeutic Assistant, Siddha Medical Officer and More Posts](https://freejobdekho.in/job/dhs-tiruvallur-vacancy-2026-9-therapeutic-ass): Org: DHS Tiruvallur | Region: Tamil Nadu | Vacancies: 9 Posts | Eligibility: ITI / Diploma | Last Date: 24-12-2026
 - [CSIR CLRI Vacancy 2026 - 9 Project Associate, Junior Research Fellow and More Posts](https://freejobdekho.in/job/csir-clri-vacancy-2026-9-project-associate-ju): Org: CSIR CLRI | Region: Tamil Nadu | Vacancies: 9 Posts | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
 - [MHU Vacancy 2026 - 13 Store Keeper, Accountant and More Posts](https://freejobdekho.in/job/mhu-vacancy-2026-13-store-keeper-accountant-a): Org: MHU | Region: Haryana | Vacancies: 13 Posts | Eligibility: 10th Pass | Last Date: 11-01-2027
-- [CSIR-CIMFR Vacancy 2026 - 47 Project Associate, Project Assistant and More Posts](https://freejobdekho.in/job/csir-cimfr-vacancy-2026-47-project-associate): Org: CSIR-CIMFR | Region: Jharkhand | Vacancies: 47 Posts | Eligibility: ITI / Diploma | Last Date: 13-01-2027
-- [ESIC Vacancy 2026 - 84 Professor, Assistant Professor and More Posts](https://freejobdekho.in/job/esic-vacancy-2026-84-professor-assistant-prof): Org: ESIC | Region: Jharkhand | Vacancies: 84 Posts | Eligibility: Graduate | Last Date: 22-12-2026
-- [HBCH & RC Punjab Vacancy 2026 - 1 Scientific Officer (Healthcare Data Scientist) Post](https://freejobdekho.in/job/hbch-rc-punjab-vacancy-2026-1-scientific-offi): Org: HBCH & RC Punjab | Region: Punjab | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 29-12-2026
-- [IOCL Vacancy 2026 - 34 Trade Apprentice, Technician Apprentice Posts](https://freejobdekho.in/job/iocl-vacancy-2026-34-trade-apprentice-technic): Org: IOCL | Region: Assam | Vacancies: 34 Posts | Eligibility: 12th Pass | Last Date: 01-01-2027
-- [District Commissioner, Kokrajhar Vacancy 2026 - 25 Accountant, Nurse and More Posts](https://freejobdekho.in/job/district-commissioner-kokrajhar-vacancy-2026): Org: District Commissioner, Kokrajhar | Region: Assam | Vacancies: 25 Posts | Eligibility: 10th Pass | Last Date: 07-01-2027
-- [DLSA Dibrugarh Vacancy 2026 - 1 Office Assistant (LADCS) Post](https://freejobdekho.in/job/dlsa-dibrugarh-vacancy-2026-1-office-assistan): Org: DLSA Dibrugarh | Region: Assam | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (295 Active)
 - [Supreme Court of India SCI Court Assistant Technical Admit Card 2026](https://freejobdekho.in/job/supreme-court-of-india-cat-nov26): Org: Supreme Court of India | Region: All India | Vacancies: 15 Posts | Eligibility: 12th Pass | Last Date: 24-11-2026
