@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2348 active notifications (1611 Latest Jobs, 293 Admit Cards, 339 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2356 active notifications (1618 Latest Jobs, 293 Admit Cards, 340 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,14 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1611 Active)
+## Latest Government Jobs (1618 Active)
+- [West Bengal Fire & Emergency Services Vacancy 2026 - 1 Auxiliary Fire Engine Operator-cum-Driver Post](https://freejobdekho.in/job/west-bengal-fire-emergency-services-vacancy-2): Org: West Bengal Fire & Emergency Services | Region: West Bengal | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [SVNIT Vacancy 2026 - 1 Manager (Career Development Cell) Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-manager-career-developme): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 11-01-2027
+- [SVNIT Vacancy 2026 - 1 Assistant Manager (Career Development Cell) Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-assistant-manager-career): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
+- [SVNIT Vacancy 2026 - 1 Placement Executive Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-placement-executive-post): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
+- [TMC HBCH Varanasi Vacancy 2026 - 2 Emergency Medical Officer Posts](https://freejobdekho.in/job/tmc-hbch-varanasi-vacancy-2026-2-emergency-me): Org: TMC HBCH Varanasi | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 28-12-2026
+- [AIIMS Gorakhpur Vacancy 2026 - 4 Project Research Scientist, Project Technical Support and More Posts](https://freejobdekho.in/job/aiims-gorakhpur-vacancy-2026-4-project-resear): Org: AIIMS Gorakhpur | Region: Uttar Pradesh | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 30-12-2026
+- [MDSU Vacancy 2026 - 1 Guest/Visiting Coach (Badminton) Post](https://freejobdekho.in/job/mdsu-vacancy-2026-1-guestvisiting-coach-badmi): Org: MDSU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 27-12-2026
 - [Spices Board Vacancy 2026 - 1 Consultant Assistant Post](https://freejobdekho.in/job/spices-board-vacancy-2026-1-consultant-assist): Org: Spices Board | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 17-01-2027
 - [CVV Vacancy 2026 - 1 Assistant Director Sports & Physical Education (Female) Posts](https://freejobdekho.in/job/cvv-vacancy-2026-1-assistant-director-sports): Org: CVV | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 27-12-2026
 - [Gujarat High Court Vacancy 2026 - 237 Translator, English Stenographer and More Posts](https://freejobdekho.in/job/gujarat-high-court-vacancy-2026-237-translato): Org: Gujarat High Court | Region: Gujarat | Vacancies: 237 Posts | Eligibility: Graduate | Last Date: 21-12-2026
@@ -54,13 +61,6 @@
 - [IIM Mumbai Vacancy 2026 - 9 Junior Assistant, Manager and More Posts](https://freejobdekho.in/job/iim-mumbai-vacancy-2026-9-junior-assistant-ma): Org: IIM Mumbai | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: ITI / Diploma | Last Date: 07-01-2027
 - [Department of Space Vacancy 2026 - 60 Personal Assistant, Deputy Secretary and More Posts](https://freejobdekho.in/job/department-of-space-vacancy-2026-60-personal): Org: Department of Space | Region: Karnataka | Vacancies: 60 Posts | Eligibility: Graduate | Last Date: 31-01-2027
 - [Udupi Zilla Panchayat Vacancy 2026 - 194 Clerk cum Data Entry Operator, Cleaner and More Posts](https://freejobdekho.in/job/udupi-zilla-panchayat-vacancy-2026-194-clerk): Org: Udupi Zilla Panchayat | Region: Karnataka | Vacancies: 194 Posts | Eligibility: 10th Pass | Last Date: 08-01-2027
-- [KEA Vacancy 2026 - 1082 Agriculture Officer, Assistant Agriculture Officer Posts](https://freejobdekho.in/job/kea-vacancy-2026-1082-agriculture-officer-ass): Org: KEA | Region: Karnataka | Vacancies: 1082 Posts | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [BHEL Vacancy 2026 - 2 Rajbhasha Anuvadak (Hindi Translator) Posts](https://freejobdekho.in/job/bhel-vacancy-2026-2-rajbhasha-anuvadak-hindi): Org: BHEL | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 21-12-2026
-- [GMCH Virudhunagar Vacancy 2026 - 1 Trauma Registry Assistant Post](https://freejobdekho.in/job/gmch-virudhunagar-vacancy-2026-1-trauma-regis): Org: GMCH Virudhunagar | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 21-12-2026
-- [DCPU Erode Vacancy 2026 - 1 Support Person Post](https://freejobdekho.in/job/dcpu-erode-vacancy-2026-1-support-person-post): Org: DCPU Erode | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 21-12-2026
-- [WAPCOS Vacancy 2026 - 2 Sr. Hindi Translator, Jr. Hindi Translator Posts](https://freejobdekho.in/job/wapcos-vacancy-2026-2-sr-hindi-translator-jr): Org: WAPCOS | Region: Haryana | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 06-01-2027
-- [ICMR-NIRWoH Vacancy 2026 - 1 Junior Consultant / Consultant / Senior Consultant (Scientific/Technical - Non-Medical) - Information Technology (IT) Posts](https://freejobdekho.in/job/icmr-nirwoh-vacancy-2026-1-junior-consultant): Org: ICMR-NIRWoH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
-- [Taluka Selection Committee Shirur Anantpal Vacancy 2026 - 4 Revenue Sevak Posts](https://freejobdekho.in/job/taluka-selection-committee-shirur-anantpal-va): Org: Taluka Selection Committee Shirur Anantpal | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (293 Active)
 - [HTET Admit Card Notice 2026 | Teacher Eligibility Test](https://freejobdekho.in/job/htet-2026): Org: HTET | Region: All India | Vacancies: Check Notification | Eligibility: B.Ed / D.El.Ed | Last Date: 27-11-2026
@@ -89,7 +89,8 @@
 - [CISF Paramedical Staff Exam City Slip 2026](https://freejobdekho.in/job/cisf-paramedical-staff-exam-city-slip-2026): Org: CISF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [GPSC Agriculture Officer Interview Call Letter 2026](https://freejobdekho.in/job/gpsc-agriculture-officer-interview-call-lette): Org: GPSC | Region: Gujarat | Vacancies: Check Notification | Eligibility: 12th Pass | Last Date: 24-12-2026
 
-## Exam Results & Merit Lists (339 Active)
+## Exam Results & Merit Lists (340 Active)
+- [Rajasthan High Court Stenographer Final Result 2026 Out](https://freejobdekho.in/job/rajasthan-high-court-stenographer-final-resul): Org: High Court | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-08-2026
 - [NHM Surguja Various Post Result 2026](https://freejobdekho.in/job/nhm-surguja-various-post-result-2026): Org: NHM | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [RPSC Revised Result 2026](https://freejobdekho.in/job/rpsc-revised-result-2026): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 27-12-2026
 - [Rajasthan High Court Stenographer Final Result 2026 for 163 Post](https://freejobdekho.in/job/rajasthan-high-court-stenographer-2026): Org: High Court | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-08-2026
@@ -109,7 +110,6 @@
 - [UPSSSC Junior Engineer Agriculture Eligibility Result 2026 for 134 Post](https://freejobdekho.in/job/upsssc-junior-engineer-agriculture-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-10-2026
 - [UPSC Engineering Services Final Result 2026](https://freejobdekho.in/job/upsc-engineering-services-mains-admit-card): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: B.Tech / Degree
 - [IBPS Clerk XVI Prelims Result 2026](https://freejobdekho.in/job/ibps-crp-csa-xvi-clerk-vacancy-2026): Org: IBPS | Region: Bihar | Eligibility: 12th Pass | Last Date: Extended: 28-08-2026
-- [SSC JHT Result 2026](https://freejobdekho.in/job/ssc-jht-result-2026): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 
 ## Official Answer Keys & Cut-Offs (105 Active)
 - [Indian Coast Guard ICG Answer Key 2026Date](https://freejobdekho.in/job/indian-coast-guard-icg-answer-key-2026): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: Graduate | Last Date: 31-12-2026
