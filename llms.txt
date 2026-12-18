@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2447 active notifications (1695 Latest Jobs, 295 Admit Cards, 350 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2453 active notifications (1701 Latest Jobs, 295 Admit Cards, 350 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,12 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1695 Active)
+## Latest Government Jobs (1701 Active)
+- [DUVASU Vacancy 2026 - 1 Dean Post](https://freejobdekho.in/job/duvasu-vacancy-2026-1-dean-post): Org: DUVASU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
+- [DUVASU Mathura Vacancy 2026 - 25 Assistant Professor Posts](https://freejobdekho.in/job/duvasu-mathura-vacancy-2026-25-assistant-prof): Org: DUVASU Mathura | Region: Uttar Pradesh | Vacancies: 25 Posts | Eligibility: Graduate | Last Date: 29-12-2026
+- [DUVASU Mathura Vacancy 2026 - 22 Professor and Associate Professor Posts](https://freejobdekho.in/job/duvasu-mathura-vacancy-2026-22-professor-and): Org: DUVASU Mathura | Region: Uttar Pradesh | Vacancies: 22 Posts | Eligibility: Graduate | Last Date: 29-12-2026
+- [HBCH&RC Muzaffarpur Vacancy 2026 - 3 Junior Research Fellow (Wet Lab), Technician (Molecular Lab) Posts](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-3-junior-rese): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 3 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
+- [NIPER Hajipur Vacancy 2026 - 1 Project Research Scientist-I (Non-Medical) Post](https://freejobdekho.in/job/niper-hajipur-vacancy-2026-1-project-research): Org: NIPER Hajipur | Region: Bihar | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
 - [Block Development Officer, Matiali Vacancy 2026 - 1 Superintendent Post](https://freejobdekho.in/job/block-development-officer-matiali-vacancy-202): Org: Block Development Officer, Matiali | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
 - [ROFPCL Vacancy 2026 - 1 Chief Executive Officer Post](https://freejobdekho.in/job/rofpcl-vacancy-2026-1-chief-executive-officer): Org: ROFPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 20-12-2026
 - [ROFPCL Vacancy 2026 - 1 Accountant Post](https://freejobdekho.in/job/rofpcl-vacancy-2026-1-accountant-post): Org: ROFPCL | Region: Odisha | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 20-12-2026
@@ -56,11 +61,6 @@
 - [ZP Chandrapur Vacancy 2026 - 5 Data Entry Operator Posts](https://freejobdekho.in/job/zp-chandrapur-vacancy-2026-5-data-entry-opera): Org: ZP Chandrapur | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
 - [MSSC Vacancy 2026 - 1 Security Supervisory Officer Post](https://freejobdekho.in/job/mssc-vacancy-2026-1-security-supervisory-offi): Org: MSSC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 26-12-2026
 - [UAS Dharwad Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/uas-dharwad-vacancy-2026-1-senior-research-fe): Org: UAS Dharwad | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 02-01-2027
-- [NRLM Karnataka Vacancy 2026 - 1 District Manager - Farm Livelihood Post](https://freejobdekho.in/job/nrlm-karnataka-vacancy-2026-1-district-manage): Org: NRLM Karnataka | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 27-12-2026
-- [One Stop Centre Coimbatore Vacancy 2026 - 3 Case Worker, Security and More Posts](https://freejobdekho.in/job/one-stop-centre-coimbatore-vacancy-2026-3-cas): Org: One Stop Centre Coimbatore | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: 10th Pass | Last Date: 30-12-2026
-- [DHS Tiruvallur Vacancy 2026 - 9 Therapeutic Assistant, Siddha Medical Officer and More Posts](https://freejobdekho.in/job/dhs-tiruvallur-vacancy-2026-9-therapeutic-ass): Org: DHS Tiruvallur | Region: Tamil Nadu | Vacancies: 9 Posts | Eligibility: ITI / Diploma | Last Date: 24-12-2026
-- [CSIR CLRI Vacancy 2026 - 9 Project Associate, Junior Research Fellow and More Posts](https://freejobdekho.in/job/csir-clri-vacancy-2026-9-project-associate-ju): Org: CSIR CLRI | Region: Tamil Nadu | Vacancies: 9 Posts | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
-- [MHU Vacancy 2026 - 13 Store Keeper, Accountant and More Posts](https://freejobdekho.in/job/mhu-vacancy-2026-13-store-keeper-accountant-a): Org: MHU | Region: Haryana | Vacancies: 13 Posts | Eligibility: 10th Pass | Last Date: 11-01-2027
 
 ## Admit Cards & Exam City Intimation (295 Active)
 - [Supreme Court of India SCI Court Assistant Technical Admit Card 2026](https://freejobdekho.in/job/supreme-court-of-india-cat-nov26): Org: Supreme Court of India | Region: All India | Vacancies: 15 Posts | Eligibility: 12th Pass | Last Date: 24-11-2026
