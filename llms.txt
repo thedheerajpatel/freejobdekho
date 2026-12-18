@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2355 active notifications (1633 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2278 active notifications (1556 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,14 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1633 Active)
+## Latest Government Jobs (1556 Active)
+- [PPSM Vacancy 2026 - 2 Post-Doctoral Fellow Posts](https://freejobdekho.in/job/ppsm-vacancy-2026-2-post-doctoral-fellow-post): Org: PPSM | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 24-12-2026
+- [NRLM Karnataka Vacancy 2026 - 1 Block Manager – Non-Farm Livelihood Post](https://freejobdekho.in/job/nrlm-karnataka-vacancy-2026-1-block-manager-n): Org: NRLM Karnataka | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-12-2026
+- [NRLM Karnataka Vacancy 2026 - 1 Block Technical Coordinator – Enterprise Promotion OSF Posts](https://freejobdekho.in/job/nrlm-karnataka-vacancy-2026-1-block-technical): Org: NRLM Karnataka | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 27-12-2026
+- [ICFRE-IFGTB Vacancy 2026 - 5 Senior Project Associate, Research Associate and More Posts](https://freejobdekho.in/job/icfre-ifgtb-vacancy-2026-5-senior-project-ass): Org: ICFRE-IFGTB | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
+- [ICG Vacancy 2026 - 5 Engine Driver, MTS and More Posts](https://freejobdekho.in/job/icg-vacancy-2026-5-engine-driver-mts-and-more): Org: ICG | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: 10th Pass | Last Date: 21-12-2026
+- [IRS Anna University Vacancy 2026 - 2 Project Associate-I Posts](https://freejobdekho.in/job/irs-anna-university-vacancy-2026-2-project-as): Org: IRS Anna University | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 21-12-2026
+- [SI-MET Vacancy 2026 - 2 Lecturer, Tutor Posts](https://freejobdekho.in/job/si-met-vacancy-2026-2-lecturer-tutor-posts): Org: SI-MET | Region: Kerala | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 24-12-2026
 - [Tahsil Office Babhulgaon Vacancy 2026 - 4 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-babhulgaon-vacancy-2026-4-reven): Org: Tahsil Office Babhulgaon | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tahsildar Office, Gadchiroli Vacancy 2026 - 4 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsildar-office-gadchiroli-vacancy-2026-4-re): Org: Tahsildar Office, Gadchiroli | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Shivaji University Vacancy 2026 - 6 Technical Assistant, Design Engineer and More Posts](https://freejobdekho.in/job/shivaji-university-vacancy-2026-6-technical-a): Org: Shivaji University | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 26-12-2026
@@ -54,13 +61,6 @@
 - [Visva-Bharati Vacancy 2026 - 1 Radiologist Post](https://freejobdekho.in/job/visva-bharati-vacancy-2026-1-radiologist-post): Org: Visva-Bharati | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
 - [UP Police SI Confidential, ASI Clerk & Accounts Vacancy 2026](https://freejobdekho.in/job/up-police-si-confidential-asi-clerk-accounts-vacancy-2026): Org: UP | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: 17-01-2027
 - [IIPS Mumbai Vacancy 2026 - 8 Field Investigator, Field Supervisor Posts](https://freejobdekho.in/job/iips-mumbai-vacancy-2026-8-field-investigator): Org: IIPS Mumbai | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 11-01-2027
-- [MWRRA Vacancy 2026 - 12 Stenographer Lower, Clerk-Typist and More Posts](https://freejobdekho.in/job/mwrra-vacancy-2026-12-stenographer-lower-cler): Org: MWRRA | Region: Maharashtra | Vacancies: 12 Posts | Eligibility: 10th Pass | Last Date: 24-12-2026
-- [District Hospital Beed Vacancy 2026 - 2 Medical Officer (ART) Posts](https://freejobdekho.in/job/district-hospital-beed-vacancy-2026-2-medical): Org: District Hospital Beed | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 30-12-2026
-- [CSIR-SERC Vacancy 2026 - 1 Security Assistant Post](https://freejobdekho.in/job/csir-serc-vacancy-2026-1-security-assistant-p): Org: CSIR-SERC | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
-- [Nilgiris District Vacancy 2026 - 20 Support Person Posts](https://freejobdekho.in/job/nilgiris-district-vacancy-2026-20-support-per): Org: Nilgiris District | Region: Tamil Nadu | Vacancies: 20 Posts | Eligibility: Post Graduate | Last Date: 24-12-2026
-- [NIOT Vacancy 2026 - 19 Project Engineer, Technical Associate and More Posts](https://freejobdekho.in/job/niot-vacancy-2026-19-project-engineer-technic): Org: NIOT | Region: Tamil Nadu | Vacancies: 19 Posts | Eligibility: B.Tech / Degree | Last Date: 06-01-2027
-- [Tahsil Office Kalamnuri Vacancy 2026 - 9 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-kalamnuri-vacancy-2026-9-revenu): Org: Tahsil Office Kalamnuri | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
-- [TMH Vacancy 2026 - 1 ECG Technician Post](https://freejobdekho.in/job/tmh-vacancy-2026-1-ecg-technician-post): Org: TMH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
 
 ## Admit Cards & Exam City Intimation (288 Active)
 - [ISRO URSC Technician and Driver Exam Date 2026](https://freejobdekho.in/job/isro-ursc-technician-driver-04-26): Org: ISRO | Region: Karnataka | Vacancies: 61 Posts | Eligibility: 10th Pass | Last Date: 20-11-2026
