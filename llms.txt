@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2429 active notifications (1677 Latest Jobs, 295 Admit Cards, 350 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2435 active notifications (1683 Latest Jobs, 295 Admit Cards, 350 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,13 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1677 Active)
+## Latest Government Jobs (1683 Active)
+- [VMRF Vacancy 2026 - 4 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/vmrf-vacancy-2026-4-professor-associate-profe): Org: VMRF | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
+- [District Health Society Nilgiris Vacancy 2026 - 4 Yoga, Naturopathy Doctor and More Posts](https://freejobdekho.in/job/district-health-society-nilgiris-vacancy-2026): Org: District Health Society Nilgiris | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 27-12-2026
+- [NFSU Chennai Vacancy 2026 - 4 Laboratory Assistant, Junior Scientific Officer and More Posts](https://freejobdekho.in/job/nfsu-chennai-vacancy-2026-4-laboratory-assist): Org: NFSU Chennai | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 24-12-2026
+- [SCTIMST Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/sctimst-vacancy-2026-1-project-assistant-post): Org: SCTIMST | Region: Kerala | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 05-01-2027
+- [ICAR-CMFRI Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/icar-cmfri-vacancy-2026-1-junior-research-fel): Org: ICAR-CMFRI | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 03-01-2027
+- [KSEC Vacancy 2026 - 1 Technical Assistant Post](https://freejobdekho.in/job/ksec-vacancy-2026-1-technical-assistant-post): Org: KSEC | Region: Kerala | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 31-12-2026
 - [RailTel Vacancy 2026 - 1 Manager (Marketing) Post](https://freejobdekho.in/job/railtel-vacancy-2026-1-manager-marketing-post): Org: RailTel | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
 - [ICAR-CIFE Vacancy 2026 - 1 Young Professional-I Post](https://freejobdekho.in/job/icar-cife-vacancy-2026-1-young-professional-i): Org: ICAR-CIFE | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tahsil Office Aundha Nagnath Vacancy 2026 - 8 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-aundha-nagnath-vacancy-2026-8-r): Org: Tahsil Office Aundha Nagnath | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -55,12 +61,6 @@
 - [Delhi AIIMS Junior Resident Online Form 2026 for 220 Post](https://freejobdekho.in/job/delhi-aiims-junior-resident-2026): Org: Delhi | Region: Delhi | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 11-01-2027
 - [KAIM Vacancy 2026 - 12 Technical Assistant, Library Attendant and More Posts](https://freejobdekho.in/job/kaim-vacancy-2026-12-technical-assistant-libr): Org: KAIM | Region: Haryana | Vacancies: 12 Posts | Eligibility: Post Graduate | Last Date: 08-01-2027
 - [District AYUSH Committee, East Singhbhum Vacancy 2026 - 13 Yoga Instructor (Male/Female) Posts](https://freejobdekho.in/job/district-ayush-committee-east-singhbhum-vacan): Org: District AYUSH Committee, East Singhbhum | Region: Jharkhand | Vacancies: 13 Posts | Eligibility: ITI / Diploma | Last Date: 05-01-2027
-- [CIP Ranchi Vacancy 2026 - 1 Senior Resident / Consultant Post](https://freejobdekho.in/job/cip-ranchi-vacancy-2026-1-senior-resident-con): Org: CIP Ranchi | Region: Jharkhand | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 26-12-2026
-- [PAU Vacancy 2026 - 1 Teaching Assistant (Zoology) Post](https://freejobdekho.in/job/pau-vacancy-2026-1-teaching-assistant-zoology): Org: PAU | Region: Punjab | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 04-01-2027
-- [IISER Mohali Vacancy 2026 - 1 Project Associate II Post](https://freejobdekho.in/job/iiser-mohali-vacancy-2026-1-project-associate): Org: IISER Mohali | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 10-01-2027
-- [HBCH Sangrur Vacancy 2026 - 1 Scientific Assistant (Nuclear Medicine) Post](https://freejobdekho.in/job/hbch-sangrur-vacancy-2026-1-scientific-assist): Org: HBCH Sangrur | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 29-12-2026
-- [Bihar BSEIDC AE | JE Online Form 2026](https://freejobdekho.in/job/bihar-bseidc-ae-je-dec26): Org: Bihar | Region: Bihar | Vacancies: 264 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
-- [RLBCAU Jhansi Teaching Post Online Form 2026](https://freejobdekho.in/job/rlbcau-jhansi-teaching-post-dec26): Org: RLBCAU | Region: All India | Vacancies: 82 Posts | Eligibility: 12th Pass | Last Date: 24-12-2026
 
 ## Admit Cards & Exam City Intimation (295 Active)
 - [Supreme Court of India SCI Court Assistant Technical Admit Card 2026](https://freejobdekho.in/job/supreme-court-of-india-cat-nov26): Org: Supreme Court of India | Region: All India | Vacancies: 15 Posts | Eligibility: 12th Pass | Last Date: 24-11-2026
