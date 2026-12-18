@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2279 active notifications (1557 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2283 active notifications (1561 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,11 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1557 Active)
+## Latest Government Jobs (1561 Active)
+- [ICAR-CIFRI Vacancy 2026 - 3 Young Professional-I (YP-I), Young Professional-II (YP-II) Posts](https://freejobdekho.in/job/icar-cifri-vacancy-2026-3-young-professional): Org: ICAR-CIFRI | Region: West Bengal | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
+- [ICAR-CIFRI Vacancy 2026 - 1 Young Professional-II Post](https://freejobdekho.in/job/icar-cifri-vacancy-2026-1-young-professional): Org: ICAR-CIFRI | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
+- [NFSU Vacancy 2026 - 3 Laboratory Assistant, Junior Scientific Officer and More Posts](https://freejobdekho.in/job/nfsu-vacancy-2026-3-laboratory-assistant-juni): Org: NFSU | Region: Odisha | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
+- [CSJMU Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/csjmu-vacancy-2026-1-project-associate-i-post): Org: CSJMU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
 - [IIMA Vacancy 2026 - 2 Postdoctoral Fellow Posts](https://freejobdekho.in/job/iima-vacancy-2026-2-postdoctoral-fellow-posts): Org: IIMA | Region: Gujarat | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 18-01-2027
 - [PPSM Vacancy 2026 - 2 Post-Doctoral Fellow Posts](https://freejobdekho.in/job/ppsm-vacancy-2026-2-post-doctoral-fellow-post): Org: PPSM | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 24-12-2026
 - [NRLM Karnataka Vacancy 2026 - 1 Block Manager – Non-Farm Livelihood Post](https://freejobdekho.in/job/nrlm-karnataka-vacancy-2026-1-block-manager-n): Org: NRLM Karnataka | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-12-2026
@@ -57,10 +61,6 @@
 - [Amrita Vishwa Vidyapeetham Vacancy 2026 - 1 Research Assistant Post](https://freejobdekho.in/job/amrita-vishwa-vidyapeetham-vacancy-2026-1-res): Org: Amrita Vishwa Vidyapeetham | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [Amrita Vishwa Vidyapeetham Vacancy 2026 - 1 Lab Assistant Post](https://freejobdekho.in/job/amrita-vishwa-vidyapeetham-vacancy-2026-1-lab): Org: Amrita Vishwa Vidyapeetham | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
 - [RGCB Vacancy 2026 - Laboratory Technologist Intern Posts](https://freejobdekho.in/job/rgcb-vacancy-2026-laboratory-technologist-int): Org: RGCB | Region: Kerala | Eligibility: Graduate | Last Date: 31-12-2026
-- [BSI Vacancy 2026 - 6 Staff Car Driver (Ordinary Grade) Posts](https://freejobdekho.in/job/bsi-vacancy-2026-6-staff-car-driver-ordinary): Org: BSI | Region: West Bengal | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 20-01-2027
-- [BSI Vacancy 2026 - 2 Publication Assistant Posts](https://freejobdekho.in/job/bsi-vacancy-2026-2-publication-assistant-post): Org: BSI | Region: West Bengal | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 21-01-2027
-- [Visva-Bharati Vacancy 2026 - 1 Radiologist Post](https://freejobdekho.in/job/visva-bharati-vacancy-2026-1-radiologist-post): Org: Visva-Bharati | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
-- [UP Police SI Confidential, ASI Clerk & Accounts Vacancy 2026](https://freejobdekho.in/job/up-police-si-confidential-asi-clerk-accounts-vacancy-2026): Org: UP | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: 17-01-2027
 
 ## Admit Cards & Exam City Intimation (288 Active)
 - [ISRO URSC Technician and Driver Exam Date 2026](https://freejobdekho.in/job/isro-ursc-technician-driver-04-26): Org: ISRO | Region: Karnataka | Vacancies: 61 Posts | Eligibility: 10th Pass | Last Date: 20-11-2026
