@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2283 active notifications (1561 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2285 active notifications (1563 Latest Jobs, 288 Admit Cards, 329 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1561 Active)
+## Latest Government Jobs (1563 Active)
+- [HBCH&RC Muzaffarpur Vacancy 2026 - 1 Medical Officer Post](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-1-medical-off): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 21-12-2026
+- [HBCH&RC Muzaffarpur Vacancy 2026 - 2 Pantry Boy/Butler Posts](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-2-pantry-boyb): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 2 Posts | Eligibility: 12th Pass | Last Date: 23-12-2026
 - [ICAR-CIFRI Vacancy 2026 - 3 Young Professional-I (YP-I), Young Professional-II (YP-II) Posts](https://freejobdekho.in/job/icar-cifri-vacancy-2026-3-young-professional): Org: ICAR-CIFRI | Region: West Bengal | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
 - [ICAR-CIFRI Vacancy 2026 - 1 Young Professional-II Post](https://freejobdekho.in/job/icar-cifri-vacancy-2026-1-young-professional): Org: ICAR-CIFRI | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [NFSU Vacancy 2026 - 3 Laboratory Assistant, Junior Scientific Officer and More Posts](https://freejobdekho.in/job/nfsu-vacancy-2026-3-laboratory-assistant-juni): Org: NFSU | Region: Odisha | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
@@ -59,8 +61,6 @@
 - [TNNLU Vacancy 2026 - 10 Pro Bono Advocacy Fellow Posts](https://freejobdekho.in/job/tnnlu-vacancy-2026-10-pro-bono-advocacy-fello): Org: TNNLU | Region: Tamil Nadu | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 25-12-2026
 - [HBL Vacancy 2026 - 10 Chief Financial Officer, Manager and More Posts](https://freejobdekho.in/job/hbl-vacancy-2026-10-chief-financial-officer-m): Org: HBL | Region: Tamil Nadu | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 21-12-2026
 - [Amrita Vishwa Vidyapeetham Vacancy 2026 - 1 Research Assistant Post](https://freejobdekho.in/job/amrita-vishwa-vidyapeetham-vacancy-2026-1-res): Org: Amrita Vishwa Vidyapeetham | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
-- [Amrita Vishwa Vidyapeetham Vacancy 2026 - 1 Lab Assistant Post](https://freejobdekho.in/job/amrita-vishwa-vidyapeetham-vacancy-2026-1-lab): Org: Amrita Vishwa Vidyapeetham | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
-- [RGCB Vacancy 2026 - Laboratory Technologist Intern Posts](https://freejobdekho.in/job/rgcb-vacancy-2026-laboratory-technologist-int): Org: RGCB | Region: Kerala | Eligibility: Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (288 Active)
 - [ISRO URSC Technician and Driver Exam Date 2026](https://freejobdekho.in/job/isro-ursc-technician-driver-04-26): Org: ISRO | Region: Karnataka | Vacancies: 61 Posts | Eligibility: 10th Pass | Last Date: 20-11-2026
