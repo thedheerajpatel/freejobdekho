@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2374 active notifications (1610 Latest Jobs, 299 Admit Cards, 358 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2380 active notifications (1614 Latest Jobs, 300 Admit Cards, 359 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,11 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1610 Active)
+## Latest Government Jobs (1614 Active)
+- [SVNIT Vacancy 2026 - 1 Teaching Assistant Post](https://freejobdekho.in/job/svnit-vacancy-2026-1-teaching-assistant-post): Org: SVNIT | Region: Gujarat | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 24-12-2026
+- [AAU Vacancy 2026 - 10 Office Assistant, Driver and More Posts](https://freejobdekho.in/job/aau-vacancy-2026-10-office-assistant-driver-a): Org: AAU | Region: Gujarat | Vacancies: 10 Posts | Eligibility: 10th Pass | Last Date: 06-01-2027
+- [AAU Vacancy 2026 - 5 Junior Research Fellow, Field Assistant and More Posts](https://freejobdekho.in/job/aau-vacancy-2026-5-junior-research-fellow-fie): Org: AAU | Region: Gujarat | Vacancies: 5 Posts | Eligibility: 12th Pass | Last Date: 06-01-2027
+- [NHM Balangir Vacancy 2026 - 3 Peer Supporter Posts](https://freejobdekho.in/job/nhm-balangir-vacancy-2026-3-peer-supporter-po): Org: NHM Balangir | Region: Odisha | Vacancies: 3 Posts | Eligibility: 10th Pass | Last Date: 24-12-2026
 - [CSJMU Kanpur University Degree, Provisional & Migration Certificate Download](https://freejobdekho.in/job/csjmu-kanpur-degree-sep26): Org: CSJMU | Region: All India | Vacancies: 2026 Posts | Eligibility: ITI / Diploma
 - [CCSU Meerut University Provisional & Migration Certificate Download](https://freejobdekho.in/job/ccsu-meerut-provisional-certificate): Org: CCSU | Region: All India | Vacancies: 2026 Posts | Eligibility: ITI / Diploma
 - [Calicut University Vacancy 2026 - 1 DTP Operator cum Layout Designer Post](https://freejobdekho.in/job/calicut-university-vacancy-2026-1-dtp-operato): Org: Calicut University | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 02-01-2027
@@ -57,12 +61,9 @@
 - [Kallakurichi District Vacancy 2026 - 1 Social Welfare Member Post](https://freejobdekho.in/job/kallakurichi-district-vacancy-2026-1-social-w): Org: Kallakurichi District | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
 - [MSACS Vacancy 2026 - 1 Counselor Post](https://freejobdekho.in/job/msacs-vacancy-2026-1-counselor-post): Org: MSACS | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
 - [Tahsildar Office Lonar Vacancy 2026 - 4 Kotwal (Mahsul Sevak) Posts](https://freejobdekho.in/job/tahsildar-office-lonar-vacancy-2026-4-kotwal): Org: Tahsildar Office Lonar | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 30-12-2026
-- [ACTREC Vacancy 2026 - 1 Senior Resident (HPB) Post](https://freejobdekho.in/job/actrec-vacancy-2026-1-senior-resident-hpb-pos): Org: ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
-- [VBSPU Jaunpur University Provisional & Migration Certificate Download](https://freejobdekho.in/job/vbspu-university-provisional): Org: VBSPU | Region: All India | Vacancies: 2026 Posts | Eligibility: ITI / Diploma
-- [DLSA Vacancy 2026 - 50 Para Legal Volunteers Posts](https://freejobdekho.in/job/dlsa-vacancy-2026-50-para-legal-volunteers-po): Org: DLSA | Region: Haryana | Vacancies: 50 Posts | Eligibility: 10th Pass | Last Date: 20-01-2027
-- [District Child Protection Unit Panchkula Vacancy 2026 - 8 Support Person Posts](https://freejobdekho.in/job/district-child-protection-unit-panchkula-vaca): Org: District Child Protection Unit Panchkula | Region: Haryana | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 15-01-2027
 
-## Admit Cards & Exam City Intimation (299 Active)
+## Admit Cards & Exam City Intimation (300 Active)
+- [HTET Admit Card 2026 Out](https://freejobdekho.in/job/htet-admit-card-2026-out): Org: HTET | Region: All India | Vacancies: Check Notification | Eligibility: B.Ed / D.El.Ed
 - [UKPSC Lower PCS Admit Card 2026 Out](https://freejobdekho.in/job/ukpsc-lower-pcs-admit-card-2026-out): Org: UKPSC | Region: Uttarakhand | Vacancies: Check Notification | Eligibility: Graduate
 - [AUD Non-Teaching Admit Card 2026](https://freejobdekho.in/job/aud-non-teaching-admit-card-2026): Org: AUD | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [CG Vyapam Teacher Admit Card 2026](https://freejobdekho.in/job/cg-vyapam-teacher-admit-card-2026): Org: CG | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
@@ -87,9 +88,9 @@
 - [Railway RRB Ministerial and Isolated Post Exam Date 2026](https://freejobdekho.in/job/rrb-ministerial-isolated-cen-09-2026): Org: Railway | Region: All India | Vacancies: 191 Posts | Eligibility: ITI / Diploma | Last Date: 04-12-2026
 - [RPSC Rajasthan APO Mains Exam Date 2026 for 371 Post](https://freejobdekho.in/job/rpsc-apo-2026): Org: RPSC | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-07-2026
 - [RRB Railway Station Master Exam Date 2026 for 1265 Post](https://freejobdekho.in/job/rrb-railway-station-master-2026): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Post Graduate | Last Date: 25-11-2026
-- [UPSSSC Mains Auditor and Assistant Accountant Admit Card 2026](https://freejobdekho.in/job/upsssc-mains-auditor-and-assistant-accountant): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
 
-## Exam Results & Merit Lists (358 Active)
+## Exam Results & Merit Lists (359 Active)
+- [ICF Act Apprentice Result 2026 Out](https://freejobdekho.in/job/icf-act-apprentice-result-2026-out): Org: ICF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [Integral Coach Factory ICF Apprentices Result 2026](https://freejobdekho.in/job/icf-chennai-apprentices-202): Org: Integral | Region: Tamil Nadu | Vacancies: 1010 Posts | Eligibility: 10th Pass | Last Date: 07-09-2026
 - [Integral Coach Factory ICF Apprentices Result 2026 for 1010 Post](https://freejobdekho.in/job/icf-apprentices-2026): Org: Integral | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 07-09-2026
 - [IUST Assistant Professor Revised Screening Report 2026](https://freejobdekho.in/job/iust-assistant-professor-revised-screening-re): Org: IUST | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
@@ -109,7 +110,6 @@
 - [Rajasthan High Court Stenographer Final Result 2026](https://freejobdekho.in/job/rajasthan-high-court-july26): Org: High Court | Region: Rajasthan | Vacancies: 163 Posts | Eligibility: 12th Pass | Last Date: 10-08-2026
 - [RRB Section Controller Result 2026 Out](https://freejobdekho.in/job/rrb-section-controller-result-2026-out): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 03-01-2027
 - [Rajasthan High Court Stenographer Final Result 2026 Out](https://freejobdekho.in/job/rajasthan-high-court-stenographer-final-resul): Org: High Court | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-08-2026
-- [NHM Surguja Various Post Result 2026](https://freejobdekho.in/job/nhm-surguja-various-post-result-2026): Org: NHM | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 
 ## Official Answer Keys & Cut-Offs (107 Active)
 - [Indian Coast Guard Navik / Yantrik CGEPT Answer Key 2026](https://freejobdekho.in/job/coast-guard-navik-gd-db-cgpet-01-2027): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: ITI / Diploma | Last Date: 21-10-2026
