@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2446 active notifications (1673 Latest Jobs, 302 Admit Cards, 364 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2449 active notifications (1676 Latest Jobs, 302 Admit Cards, 364 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1673 Active)
+## Latest Government Jobs (1676 Active)
+- [ABVMU Vacancy 2026 - 9 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/abvmu-vacancy-2026-9-professor-associate-prof): Org: ABVMU | Region: Uttar Pradesh | Vacancies: 9 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [UPUMS Vacancy 2026 - 1 Junior Research Assistant Post](https://freejobdekho.in/job/upums-vacancy-2026-1-junior-research-assistan): Org: UPUMS | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 24-12-2026
+- [DLSA Vacancy 2026 - 1 Para Legal Volunteer Post](https://freejobdekho.in/job/dlsa-vacancy-2026-1-para-legal-volunteer-post): Org: DLSA | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 02-01-2027
 - [Gujarat University Vacancy 2026 - 7 Teaching cum Research Associate, Teaching Assistant Posts](https://freejobdekho.in/job/gujarat-university-vacancy-2026-7-teaching-cu): Org: Gujarat University | Region: Gujarat | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 21-12-2026
 - [Tamil Nadu Forest Department Vacancy 2026 - 1 Hardware Engineer Post](https://freejobdekho.in/job/tamil-nadu-forest-department-vacancy-2026-1-h): Org: Tamil Nadu Forest Department | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
 - [Tamil Nadu Forest Department Vacancy 2026 - 1 Software Engineer Post](https://freejobdekho.in/job/tamil-nadu-forest-department-vacancy-2026-1-s): Org: Tamil Nadu Forest Department | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
@@ -58,9 +61,6 @@
 - [SNDT Women's University Vacancy 2026 - 2 Assistant Professor Posts](https://freejobdekho.in/job/sndt-womens-university-vacancy-2026-2-assista): Org: SNDT Women's University | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 02-01-2027
 - [Padmabhushan Vasantraodada Patil Mahavidyalaya Vacancy 2026 - 19 Assistant Professor Posts](https://freejobdekho.in/job/padmabhushan-vasantraodada-patil-mahavidyalay): Org: Padmabhushan Vasantraodada Patil Mahavidyalaya | Region: Maharashtra | Vacancies: 19 Posts | Eligibility: Post Graduate | Last Date: 02-01-2027
 - [AIIMS Bathinda Vacancy 2026 - 5 Project Technical Staff, Project Technical Support and More Posts](https://freejobdekho.in/job/aiims-bathinda-vacancy-2026-5-project-technic): Org: AIIMS Bathinda | Region: Punjab | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 30-12-2026
-- [Kasturba Gandhi Balika Vidyalaya Sambhal Recruitment 2026](https://freejobdekho.in/job/kgbv-sambhal-2026): Org: Kasturba | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 02-01-2027
-- [IIIT Sonepat Vacancy 2026 - 1 Deputy Registrar Post](https://freejobdekho.in/job/iiit-sonepat-vacancy-2026-1-deputy-registrar): Org: IIIT Sonepat | Region: Haryana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 08-01-2027
-- [NIFTEM Kundli Vacancy 2026 - 1 Professional Executive Post](https://freejobdekho.in/job/niftem-kundli-vacancy-2026-1-professional-exe): Org: NIFTEM Kundli | Region: Haryana | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 22-12-2026
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
