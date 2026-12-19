@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2403 active notifications (1631 Latest Jobs, 301 Admit Cards, 364 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2406 active notifications (1634 Latest Jobs, 301 Admit Cards, 364 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1631 Active)
+## Latest Government Jobs (1634 Active)
+- [IIIT Sonepat Vacancy 2026 - 1 Deputy Registrar Post](https://freejobdekho.in/job/iiit-sonepat-vacancy-2026-1-deputy-registrar): Org: IIIT Sonepat | Region: Haryana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 08-01-2027
+- [NIFTEM Kundli Vacancy 2026 - 1 Professional Executive Post](https://freejobdekho.in/job/niftem-kundli-vacancy-2026-1-professional-exe): Org: NIFTEM Kundli | Region: Haryana | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 22-12-2026
+- [IPPB Assistant Manager Junior Associate Online Form 2026 for 285 Post](https://freejobdekho.in/job/ippb-assistant-manager-junior-associate-2026): Org: IPPB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-01-2027
 - [UP Nursing Council Registration Online Form 2026](https://freejobdekho.in/job/up-nursing-council-registration): Org: UP | Region: Uttar Pradesh | Eligibility: ITI / Diploma
 - [NIELIT CCC Exam Online Form 2026](https://freejobdekho.in/job/nielit-ccc-july26): Org: NIELIT | Region: All India | Eligibility: 12th Pass
 - [Delhi DSSSB E Dossier Form 2026](https://freejobdekho.in/job/dsssb-result-apr26): Org: Delhi | Region: Delhi | Vacancies: 2026 Posts | Eligibility: ITI / Diploma
@@ -58,9 +61,6 @@
 - [CET Vacancy 2026 - 1 Adhoc Assistant Professor Post](https://freejobdekho.in/job/cet-vacancy-2026-1-adhoc-assistant-professor): Org: CET | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 30-12-2026
 - [Jalgaon District Vacancy 2026 - 24 Police Patil Posts](https://freejobdekho.in/job/jalgaon-district-vacancy-2026-24-police-patil): Org: Jalgaon District | Region: Maharashtra | Vacancies: 24 Posts | Eligibility: 10th Pass | Last Date: 04-01-2027
 - [Tahsildar Office Purandar Vacancy 2026 - 10 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsildar-office-purandar-vacancy-2026-10-rev): Org: Tahsildar Office Purandar | Region: Maharashtra | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [BMC Vacancy 2026 - 2 Sonologist Posts](https://freejobdekho.in/job/bmc-vacancy-2026-2-sonologist-posts): Org: BMC | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 24-12-2026
-- [Chikkaballapur District Court Vacancy 2026 - 45 Peon, Typist and More Posts](https://freejobdekho.in/job/chikkaballapur-district-court-vacancy-2026-45): Org: Chikkaballapur District Court | Region: Karnataka | Vacancies: 45 Posts | Eligibility: 10th Pass | Last Date: 19-01-2027
-- [JNCASR Vacancy 2026 - 1 Summer Research Fellow Post](https://freejobdekho.in/job/jncasr-vacancy-2026-1-summer-research-fellow): Org: JNCASR | Region: Karnataka | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 15-01-2027
 
 ## Admit Cards & Exam City Intimation (301 Active)
 - [RRB NTPC Graduate Admit Card 2026 Out](https://freejobdekho.in/job/rrb-ntpc-graduate-admit-card-2026-out): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
