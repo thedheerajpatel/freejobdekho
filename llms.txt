@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2334 active notifications (1580 Latest Jobs, 295 Admit Cards, 352 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2335 active notifications (1580 Latest Jobs, 295 Admit Cards, 353 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -89,7 +89,8 @@
 - [MOIL Project Engineer Interview Call Letter 2026](https://freejobdekho.in/job/moil-project-engineer-interview-call-letter-2): Org: MOIL | Region: All India | Vacancies: Check Notification | Eligibility: 12th Pass
 - [IBPS RRB Scale II & III Admit Card 2026 Out](https://freejobdekho.in/job/ibps-rrb-scale-ii-iii-admit-card-2026-out): Org: IBPS | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 20-12-2026
 
-## Exam Results & Merit Lists (352 Active)
+## Exam Results & Merit Lists (353 Active)
+- [IAF Agniveervayu Result 2026 Out](https://freejobdekho.in/job/iaf-agniveervayu-result-2026-out): Org: IAF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [SSC MTS & Havaldar Result 2026](https://freejobdekho.in/job/ssc-mts-havaldar-result-2026): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [UP DELED 2023 Certificate Download](https://freejobdekho.in/job/up-btc-deled-result): Org: UP | Region: Uttar Pradesh | Eligibility: ITI / Diploma
 - [Railway RRB NTPC Graduate Level Final Result 2026](https://freejobdekho.in/job/rrb-ntpc-graduate-06-2025): Org: Railway | Region: All India | Vacancies: 2026 Posts | Eligibility: ITI / Diploma | Last Date: 27-11-2025
@@ -109,7 +110,6 @@
 - [UPSC ESE 2026 Final Result Out](https://freejobdekho.in/job/upsc-ese-2026-final-result-out): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [KSLSA Section Officer Eligible Candidates List 2026](https://freejobdekho.in/job/kslsa-section-officer-eligible-candidates-lis): Org: KSLSA | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [CMD Kerala Assistant Manager Result 2026](https://freejobdekho.in/job/cmd-kerala-assistant-manager-result-2026): Org: CMD | Region: Kerala | Vacancies: Check Notification | Eligibility: Graduate
-- [DDA Patwari Waitlist Result 2026](https://freejobdekho.in/job/dda-patwari-waitlist-result-2026): Org: DDA | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 
 ## Official Answer Keys & Cut-Offs (107 Active)
 - [Indian Coast Guard Navik / Yantrik CGEPT Answer Key 2026](https://freejobdekho.in/job/coast-guard-navik-gd-db-cgpet-01-2027): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: ITI / Diploma | Last Date: 21-10-2026
