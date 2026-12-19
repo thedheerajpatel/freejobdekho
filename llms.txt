@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2460 active notifications (1685 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2462 active notifications (1687 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1685 Active)
+## Latest Government Jobs (1687 Active)
+- [GMC Vacancy 2026 - 15 Office Assistant Posts](https://freejobdekho.in/job/gmc-vacancy-2026-15-office-assistant-posts): Org: GMC | Region: Assam | Vacancies: 15 Posts | Eligibility: ITI / Diploma | Last Date: 11-01-2027
+- [GMC Vacancy 2026 - 12 Multi Purpose Assistant Posts](https://freejobdekho.in/job/gmc-vacancy-2026-12-multi-purpose-assistant-p): Org: GMC | Region: Assam | Vacancies: 12 Posts | Eligibility: Graduate | Last Date: 11-01-2027
 - [Latest Sarkari Job](https://freejobdekho.in/job/latestjob): Org: Latest | Region: Bihar | Vacancies: 155 Posts | Eligibility: 12th Pass | Last Date: 06-01-2027
 - [XIM University (XIMB) UG, PG & Ph.D. Admissions Online Form 2026-27](https://freejobdekho.in/job/xim-university-admission-2027): Org: XIM | Region: All India | Vacancies: 27 Posts | Eligibility: ITI / Diploma | Last Date: 31-03-2027
 - [NTA CUET PG Admissions Online Form 2027](https://freejobdekho.in/job/nta-cuet-pg-2027): Org: NTA | Region: All India | Vacancies: 2027 Posts | Eligibility: ITI / Diploma
@@ -59,8 +61,6 @@
 - [KV Gachibowli Vacancy 2026 - 1 Special Educator Post](https://freejobdekho.in/job/kv-gachibowli-vacancy-2026-1-special-educator): Org: KV Gachibowli | Region: Telangana | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 23-12-2026
 - [DLSA Hyderabad Vacancy 2026 - 1 Receptionist-cum-Data Entry Operator Post](https://freejobdekho.in/job/dlsa-hyderabad-vacancy-2026-1-receptionist-cu): Org: DLSA Hyderabad | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
 - [DHQH Narayanpet Vacancy 2026 - 10 Doctor (General Medicine, General Surgery, Obstetrics & Gynecology, Anesthesiology, Paediatrics, Orthopedics, Radiology, MBBS) Posts](https://freejobdekho.in/job/dhqh-narayanpet-vacancy-2026-10-doctor-genera): Org: DHQH Narayanpet | Region: Telangana | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 29-12-2026
-- [GGH Kakinada Vacancy 2026 - 1 Cardiologist Post](https://freejobdekho.in/job/ggh-kakinada-vacancy-2026-1-cardiologist-post): Org: GGH Kakinada | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-12-2026
-- [Tahsil Office Hingoli Vacancy 2026 - 12 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-hingoli-vacancy-2026-12-revenue): Org: Tahsil Office Hingoli | Region: Maharashtra | Vacancies: 12 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
