@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2463 active notifications (1710 Latest Jobs, 295 Admit Cards, 351 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2330 active notifications (1577 Latest Jobs, 295 Admit Cards, 351 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1710 Active)
+## Latest Government Jobs (1577 Active)
+- [Theni Medical College Vacancy 2026 - 1 Lab Technician Post](https://freejobdekho.in/job/theni-medical-college-vacancy-2026-1-lab-tech): Org: Theni Medical College | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 22-12-2026
+- [GOVT ITI(W) Vacancy 2026 - 1 Temporary Contract Instructor Post](https://freejobdekho.in/job/govt-itiw-vacancy-2026-1-temporary-contract-i): Org: GOVT ITI(W) | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 22-12-2026
+- [Kallakurichi District Vacancy 2026 - 1 Social Welfare Member Post](https://freejobdekho.in/job/kallakurichi-district-vacancy-2026-1-social-w): Org: Kallakurichi District | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
 - [MSACS Vacancy 2026 - 1 Counselor Post](https://freejobdekho.in/job/msacs-vacancy-2026-1-counselor-post): Org: MSACS | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
 - [Tahsildar Office Lonar Vacancy 2026 - 4 Kotwal (Mahsul Sevak) Posts](https://freejobdekho.in/job/tahsildar-office-lonar-vacancy-2026-4-kotwal): Org: Tahsildar Office Lonar | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 30-12-2026
 - [ACTREC Vacancy 2026 - 1 Senior Resident (HPB) Post](https://freejobdekho.in/job/actrec-vacancy-2026-1-senior-resident-hpb-pos): Org: ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-12-2026
@@ -58,9 +61,6 @@
 - [Tahsil Office Aundha Nagnath Vacancy 2026 - 8 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-aundha-nagnath-vacancy-2026-8-r): Org: Tahsil Office Aundha Nagnath | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [AIIMS Madurai Vacancy 2026 - 7 Personal Assistant, Medical Superintendent and More Posts](https://freejobdekho.in/job/aiims-madurai-vacancy-2026-7-personal-assista): Org: AIIMS Madurai | Region: Tamil Nadu | Vacancies: 7 Posts | Eligibility: B.Tech / Degree | Last Date: 23-01-2027
 - [Coimbatore Medical College Vacancy 2026 - 6 DEO, Project Research Scientist and More Posts](https://freejobdekho.in/job/coimbatore-medical-college-vacancy-2026-6-deo): Org: Coimbatore Medical College | Region: Tamil Nadu | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 23-12-2026
-- [Anna University Vacancy 2026 - 5 Internship Posts](https://freejobdekho.in/job/anna-university-vacancy-2026-5-internship-pos): Org: Anna University | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: B.Tech / Degree | Last Date: 10-01-2027
-- [DGFT Vacancy 2026 - 4 Young Professionals Posts](https://freejobdekho.in/job/dgft-vacancy-2026-4-young-professionals-posts): Org: DGFT | Region: Telangana | Vacancies: 4 Posts | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
-- [UoH Vacancy 2026 - 2 Research Associate, Project Associate Posts](https://freejobdekho.in/job/uoh-vacancy-2026-2-research-associate-project): Org: UoH | Region: Telangana | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 25-12-2026
 
 ## Admit Cards & Exam City Intimation (295 Active)
 - [Supreme Court of India SCI Court Assistant Technical Admit Card 2026](https://freejobdekho.in/job/supreme-court-of-india-cat-nov26): Org: Supreme Court of India | Region: All India | Vacancies: 15 Posts | Eligibility: 12th Pass | Last Date: 24-11-2026
