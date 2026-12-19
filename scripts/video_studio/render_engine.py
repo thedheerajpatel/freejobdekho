@@ -37,6 +37,10 @@ EMERALD_DARK = (5, 150, 105)
 CORAL = (244, 63, 94)
 AMBER = (245, 158, 11)
 CYAN = (34, 211, 238)
+GOLD = (250, 204, 21)
+PURPLE = (139, 92, 246)
+PINK = (236, 72, 153)
+RED = (239, 68, 68)
 
 
 class Fonts:
@@ -459,6 +463,52 @@ def draw_caption(draw: ImageDraw.ImageDraw, cap: dict | None, t: float, dark_mod
             wc += 1
 
 
+def _mux_audio_and_sfx(
+    video_raw: Path,
+    out_mp4: Path,
+    beats: list,
+    sfx_events: list,
+    music_key: str,
+    total_dur: float,
+):
+    bgm_path = MUSIC_MAP.get(music_key, music_key)
+    inputs = ["-i", str(video_raw), "-stream_loop", "-1", "-i", bgm_path]
+    for b in beats:
+        inputs.extend(["-i", b["wav"]])
+    for _, spath, _ in sfx_events:
+        inputs.extend(["-i", spath])
+
+    fc = []
+    vo_labels = []
+    for i, b in enumerate(beats):
+        ms = int(round(b["voice_start"] * 1000))
+        fc.append(f"[{2+i}:a]adelay={ms}|{ms},aresample=48000[vo{i}]")
+        vo_labels.append(f"[vo{i}]")
+    fc.append(f"{''.join(vo_labels)}amix=inputs={len(beats)}:duration=longest:normalize=0,volume=1.18[vo_bus]")
+    sx_labels = []
+    for j, (t_s, _, db) in enumerate(sfx_events):
+        ms = max(0, int(round(t_s * 1000)))
+        fc.append(f"[{2+len(beats)+j}:a]volume={db}dB,adelay={ms}|{ms},aresample=48000[sx{j}]")
+        sx_labels.append(f"[sx{j}]")
+    fc.append(f"{''.join(sx_labels)}amix=inputs={len(sfx_events)}:duration=longest:normalize=0[sfx_bus]")
+    fc.append(f"[1:a]atrim=0:{total_dur:.3f},aresample=48000,lowpass=f=4500,volume=0.14,afade=t=in:st=0:d=0.6,afade=t=out:st={max(0.2, total_dur-1.0):.3f}:d=1.0[bgm_clean]")
+    fc.append("[vo_bus]asplit=2[vo_sc][vo_mix]")
+    fc.append("[bgm_clean][vo_sc]sidechaincompress=threshold=0.025:ratio=5:attack=20:release=320[bgm_ducked]")
+    fc.append("[vo_mix][bgm_ducked][sfx_bus]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=11[aout]")
+
+    subprocess.run(
+        [
+            "ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc),
+            "-map", "0:v", "-map", "[aout]",
+            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
+            "-movflags", "+faststart", "-t", f"{total_dur:.3f}", str(out_mp4),
+        ],
+        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE
+    )
+    if video_raw.exists():
+        video_raw.unlink()
+
+
 def render_video_from_plan(plan: dict, manifest: dict, out_mp4: Path, music_key: str = "tech"):
     out_dir = out_mp4.parent
     video_raw = out_dir / "video_silent.mp4"
@@ -510,11 +560,6 @@ def render_video_from_plan(plan: dict, manifest: dict, out_mp4: Path, music_key:
     if proc.wait() != 0:
         raise RuntimeError(proc.stderr.read().decode(errors="ignore"))
 
-    bgm_path = MUSIC_MAP.get(music_key, music_key)
-    inputs = ["-i", str(video_raw), "-stream_loop", "-1", "-i", bgm_path]
-    for b in beats:
-        inputs.extend(["-i", b["wav"]])
-
     b5_click = min(2.85, beats[4]["scene_dur"] * 0.52)
     sfx_events = [
         (beats[0]["scene_start"] + 0.05, str(SFX_DIR / "icon_pop_up_ui_sfx_05.mp3"), -13),
@@ -528,35 +573,259 @@ def render_video_from_plan(plan: dict, manifest: dict, out_mp4: Path, music_key:
         (beats[4]["scene_start"] + b5_click + 0.20, str(SFX_DIR / "quick_win.mp3"), -12),
         (beats[5]["scene_start"] + 0.00, str(SFX_DIR / "short_whoosh_1.mp3"), -15),
     ]
-    for _, spath, _ in sfx_events:
-        inputs.extend(["-i", spath])
+    _mux_audio_and_sfx(video_raw, out_mp4, beats, sfx_events, music_key, total_dur)
 
-    fc = []
-    vo_labels = []
-    for i, b in enumerate(beats):
-        ms = int(round(b["voice_start"] * 1000))
-        fc.append(f"[{2+i}:a]adelay={ms}|{ms},aresample=48000[vo{i}]")
-        vo_labels.append(f"[vo{i}]")
-    fc.append(f"{''.join(vo_labels)}amix=inputs={len(beats)}:duration=longest:normalize=0,volume=1.15[vo_bus]")
-    sx_labels = []
-    for j, (t_s, _, db) in enumerate(sfx_events):
-        ms = max(0, int(round(t_s * 1000)))
-        fc.append(f"[{2+len(beats)+j}:a]volume={db}dB,adelay={ms}|{ms},aresample=48000[sx{j}]")
-        sx_labels.append(f"[sx{j}]")
-    fc.append(f"{''.join(sx_labels)}amix=inputs={len(sfx_events)}:duration=longest:normalize=0[sfx_bus]")
-    fc.append(f"[1:a]atrim=0:{total_dur:.3f},aresample=48000,lowpass=f=4500,volume=0.14,afade=t=in:st=0:d=0.6,afade=t=out:st={total_dur-1.0:.3f}:d=1.0[bgm_clean]")
-    fc.append("[vo_bus]asplit=2[vo_sc][vo_mix]")
-    fc.append("[bgm_clean][vo_sc]sidechaincompress=threshold=0.025:ratio=5:attack=20:release=320[bgm_ducked]")
-    fc.append("[vo_mix][bgm_ducked][sfx_bus]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.0:LRA=11[aout]")
 
-    subprocess.run(
-        [
-            "ffmpeg", "-y", *inputs, "-filter_complex", ";".join(fc),
-            "-map", "0:v", "-map", "[aout]",
-            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-ac", "2",
-            "-movflags", "+faststart", "-t", f"{total_dur:.3f}", str(out_mp4),
-        ],
-        check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE
-    )
-    if video_raw.exists():
-        video_raw.unlink()
+def _draw_countdown_bar_at(d: ImageDraw.ImageDraw, active_idx: int, y0: int = 112):
+    x_start = 75
+    box_w, gap_w, box_h = 84, 10, 56
+    f_num = F.get(FONT_BOLD, 25)
+    for k in range(10):
+        rank_num = 10 - k
+        x0 = x_start + k * (box_w + gap_w)
+        if active_idx == k:
+            bg = GOLD if rank_num == 1 else EMERALD
+            fg = DARK_BG
+            bd = WHITE
+            bw = 3
+        elif active_idx > k:
+            bg = (22, 48, 42)
+            fg = (110, 231, 183)
+            bd = (16, 185, 129)
+            bw = 1
+        else:
+            bg = (25, 34, 54)
+            fg = GOLD if rank_num == 1 else (148, 163, 184)
+            bd = GOLD if rank_num == 1 else (51, 65, 85)
+            bw = 2 if rank_num == 1 else 1
+        d.rounded_rectangle((x0, y0, x0 + box_w, y0 + box_h), radius=14, fill=bg, outline=bd, width=bw)
+        lbl = f"#{rank_num}"
+        tb = d.textbbox((0, 0), lbl, font=f_num)
+        d.text((x0 + (box_w - (tb[2] - tb[0])) // 2, y0 + (box_h - (tb[3] - tb[1])) // 2 - tb[1]), lbl, font=f_num, fill=fg)
+
+
+def render_top10_hook(frame: Image.Image, lt: float, dur: float, data: dict):
+    d = ImageDraw.Draw(frame)
+    draw_pill(d, W // 2, 165, sanitize_ascii(data["badge"]), F.get(FONT_BOLD, 25), (60, 20, 32), CORAL, outline=CORAL)
+
+    p0 = spring_pop(prog(lt, 0.0, 0.45))
+    sc = 1.25 - 0.25 * p0
+    draw_centered(d, W // 2, 235, "TOP 10", F.get(FONT_BOLD, int(146 * sc)), GOLD)
+    ttl = sanitize_ascii(data["title"])
+    draw_centered(d, W // 2, 415, ttl, fit_font(d, ttl, FONT_BOLD, 62, W - 120), WHITE)
+
+    lit = min(9, int((lt / max(dur, 0.1)) * 10))
+    _draw_countdown_bar_at(d, lit, y0=540)
+
+    card = Image.new("RGBA", (880, 540), (0, 0, 0, 0))
+    cd = ImageDraw.Draw(card)
+    cd.rounded_rectangle((0, 0, 879, 539), radius=36, fill=(18, 28, 49, 246), outline=EMERALD, width=3)
+    sub = sanitize_ascii(data["sub"])
+    draw_centered(cd, 440, 65, sub, fit_font(cd, sub, FONT_BOLD, 38, 800), WHITE)
+    cd.rounded_rectangle((65, 160, 815, 360), radius=26, fill=(38, 30, 12, 255), outline=GOLD, width=3)
+    draw_centered(cd, 440, 188, "NO. 1 MEGA RECRUITMENT", F.get(FONT_BOLD, 24), AMBER)
+    tnum = sanitize_ascii(data["teaser_num"])
+    draw_centered(cd, 440, 240, tnum, fit_font(cd, tnum, FONT_BOLD, 66, 700), GOLD)
+    draw_centered(cd, 440, 430, "Full Details + Last Dates (#10 -> #1)", F.get(FONT_SEMI, 29), CYAN)
+
+    enter = ease_out_expo(prog(lt, 0.18, 0.55))
+    tilt = math.sin(lt * 1.6) * 0.45
+    warp_card_3d(frame, card, (W // 2, int(970 + (1 - enter) * 140)), tilt_x=0.25, tilt_y=tilt, scale=0.90 + 0.10 * enter)
+
+    if lt > 1.2:
+        draw_pill(d, W // 2, 1365, "Watch till #1 for Biggest Bharti!", F.get(FONT_BOLD, 28), (16, 65, 50), EMERALD, outline=EMERALD)
+
+
+def render_top10_job(frame: Image.Image, lt: float, dur: float, job: dict, idx: int, dark: bool):
+    d = ImageDraw.Draw(frame)
+    rank = int(job.get("rank", 10 - idx))
+    is_num1 = rank == 1
+
+    _draw_countdown_bar_at(d, idx, y0=112)
+
+    p_rank = spring_pop(prog(lt, 0.0, 0.35))
+    r_sc = 1.18 - 0.18 * p_rank
+    rank_bg = GOLD if is_num1 else (BLUE if not dark else EMERALD)
+    rank_fg = DARK_BG if (is_num1 or dark) else WHITE
+    rbox_w, rbox_h = int(240 * r_sc), int(104 * r_sc)
+    rx0 = 78
+    ry0 = 228 + (104 - rbox_h) // 2
+    d.rounded_rectangle((rx0, ry0, rx0 + rbox_w, ry0 + rbox_h), radius=26, fill=rank_bg)
+    rlbl = f"NO. {rank}"
+    rf = fit_font(d, rlbl, FONT_BOLD, int(52 * r_sc), rbox_w - 30)
+    rb = d.textbbox((0, 0), rlbl, font=rf)
+    d.text((rx0 + (rbox_w - (rb[2] - rb[0])) // 2, ry0 + (rbox_h - (rb[3] - rb[1])) // 2 - rb[1]), rlbl, font=rf, fill=rank_fg)
+
+    bucket = sanitize_ascii(job.get("bucket", "LATEST JOB")).upper()
+    if "CLOSING" in bucket or "LAST" in bucket:
+        b_bg, b_fg, b_out = ((65, 20, 32), CORAL, CORAL) if dark else ((254, 226, 226), CORAL, CORAL)
+    elif "FRESH" in bucket:
+        b_bg, b_fg, b_out = ((15, 58, 46), EMERALD, EMERALD) if dark else ((209, 250, 229), EMERALD_DARK, EMERALD)
+    else:
+        b_bg, b_fg, b_out = ((58, 42, 12), GOLD, GOLD) if dark else ((254, 243, 199), (180, 83, 9), AMBER)
+    draw_pill(d, 690, 280, bucket, F.get(FONT_BOLD, 28), b_bg, b_fg, outline=b_out, px=32, py=14)
+
+    # Main Job Detail Card
+    card_x0, card_y0, card_x1, card_y1 = 70, 385, W - 70, 1430
+    cw = card_x1 - card_x0
+    slide_y = int((1.0 - ease_out_expo(prog(lt, 0.0, 0.32))) * 70)
+    cy0, cy1 = card_y0 + slide_y, card_y1 + slide_y
+    card_fill = (18, 26, 46) if dark else WHITE
+    card_bd = GOLD if is_num1 else ((59, 130, 246) if dark else (203, 213, 225))
+    d.rounded_rectangle((card_x0, cy0, card_x1, cy1), radius=36, fill=card_fill, outline=card_bd, width=4 if is_num1 else 3)
+
+    org_txt = sanitize_ascii(job.get("org", "Govt Recruitment"))[:32]
+    org_bg = (30, 48, 86) if dark else (239, 246, 255)
+    org_fg = GOLD if is_num1 else (CYAN if dark else BLUE)
+    ob = d.textbbox((0, 0), org_txt, font=F.get(FONT_BOLD, 26))
+    opw = min(cw - 80, (ob[2] - ob[0]) + 48)
+    d.rounded_rectangle((card_x0 + 44, cy0 + 36, card_x0 + 44 + opw, cy0 + 92), radius=16, fill=org_bg)
+    d.text((card_x0 + 68, cy0 + 48), org_txt, font=fit_font(d, org_txt, FONT_BOLD, 26, opw - 40), fill=org_fg)
+
+    post_txt = sanitize_ascii(job.get("post", "Govt Vacancy 2026"))
+    post_lines = textwrap.wrap(post_txt, width=34)[:2]
+    for li, ln in enumerate(post_lines):
+        lf = fit_font(d, ln, FONT_BOLD, 41, cw - 90)
+        d.text((card_x0 + 46, cy0 + 124 + li * 54), ln, font=lf, fill=WHITE if dark else INK_DARK)
+
+    d.line([(card_x0 + 44, cy0 + 265), (card_x1 - 44, cy0 + 265)], fill=(45, 58, 88) if dark else (226, 232, 240), width=2)
+
+    # 2x2 Big Info Tiles
+    tiles = [
+        ("VACANCIES", sanitize_ascii(job.get("vacancies", "Check Notice")), GOLD if is_num1 else EMERALD, (16, 48, 40) if dark else (236, 253, 245)),
+        ("ELIGIBILITY", sanitize_ascii(job.get("qualification", "Check Notice")), CYAN if dark else BLUE, (22, 40, 72) if dark else (239, 246, 255)),
+        ("LAST DATE", sanitize_ascii(job.get("last_date", "Check Site")), CORAL, (56, 24, 38) if dark else (255, 241, 242)),
+        ("STATE / AGE", sanitize_ascii(job.get("state", "All India")), AMBER if dark else PURPLE, (38, 34, 64) if dark else (245, 243, 255)),
+    ]
+    tw = (cw - 88 - 28) // 2
+    th = 245
+    age_sub = sanitize_ascii(job.get("age_limit", ""))
+    for ti, (lbl, val, acc, tbg) in enumerate(tiles):
+        col_i = ti % 2
+        row_i = ti // 2
+        tx0 = card_x0 + 44 + col_i * (tw + 28)
+        ty0 = cy0 + 295 + row_i * (th + 24)
+        tp = ease_out_expo(prog(lt, 0.06 * ti, 0.35))
+        tdy = int((1 - tp) * 28)
+        d.rounded_rectangle((tx0, ty0 + tdy, tx0 + tw, ty0 + th + tdy), radius=24, fill=tbg, outline=acc, width=2)
+        d.text((tx0 + 28, ty0 + 26 + tdy), lbl, font=F.get(FONT_BOLD, 21), fill=(180, 195, 215) if dark else INK_MUTED)
+        v_lines = textwrap.wrap(val or "Check Notice", width=15)[:2]
+        base_sz = 42 if len(v_lines) == 1 else 34
+        for vl_i, vln in enumerate(v_lines):
+            vf = fit_font(d, vln, FONT_BOLD, base_sz, tw - 54)
+            d.text((tx0 + 28, ty0 + 82 + vl_i * 48 + tdy), vln, font=vf, fill=acc if ti in (0, 2) else (WHITE if dark else INK_DARK))
+        if ti == 3 and age_sub:
+            af = fit_font(d, f"Age: {age_sub}", FONT_SEMI, 23, tw - 54)
+            d.text((tx0 + 28, ty0 + 186 + tdy), f"Age: {age_sub}", font=af, fill=(180, 195, 215) if dark else INK_MUTED)
+
+    d.rounded_rectangle((card_x0 + 44, cy1 - 110, card_x1 - 44, cy1 - 32), radius=20, fill=(24, 38, 66) if dark else (241, 245, 249))
+    draw_centered(d, W // 2, cy1 - 86, "Apply Official Link -> FreeJobDekho.in", F.get(FONT_BOLD, 27), EMERALD if dark else EMERALD_DARK)
+
+
+def render_top10_cta(frame: Image.Image, lt: float, dur: float, data: dict):
+    d = ImageDraw.Draw(frame)
+    draw_pill(d, W // 2, 165, sanitize_ascii(data["badge"]), F.get(FONT_BOLD, 25), (16, 65, 50), EMERALD, outline=EMERALD)
+    hl = sanitize_ascii(data["headline"])
+    draw_centered(d, W // 2, 235, hl, fit_font(d, hl, FONT_BOLD, 70, W - 110), WHITE)
+    sub = sanitize_ascii(data["sub"])
+    draw_centered(d, W // 2, 335, sub, fit_font(d, sub, FONT_SEMI, 31, W - 110), CYAN)
+
+    socials = [
+        ("YOUTUBE", "@freejobdekhoin", "Subscribe + Bell Icon ON", RED),
+        ("FACEBOOK", "Freejobdekho.in", "Follow Page for Daily Reels", BLUE),
+        ("INSTAGRAM", "@freejobdekho.in", "Follow + Save Every Update", PINK),
+    ]
+    for si, (plat, handle, tag, col) in enumerate(socials):
+        sp = spring_pop(prog(lt, 0.10 + si * 0.15, 0.40))
+        dx = int((1 - sp) * 140)
+        y0 = 445 + si * 188
+        d.rounded_rectangle((90 + dx, y0, W - 90 + dx, y0 + 158), radius=28, fill=DARK_CARD, outline=col, width=3)
+        d.rounded_rectangle((118 + dx, y0 + 28, 345 + dx, y0 + 82), radius=14, fill=col)
+        draw_centered(d, 231 + dx, y0 + 40, plat, F.get(FONT_BOLD, 24), WHITE)
+        d.text((370 + dx, y0 + 34), handle, font=F.get(FONT_BOLD, 34), fill=WHITE)
+        d.text((120 + dx, y0 + 100), tag, font=F.get(FONT_SEMI, 26), fill=(190, 205, 230))
+
+    pulse = 1.0 + 0.03 * math.sin(lt * 5.5)
+    bw, bh = int(840 * pulse), int(124 * pulse)
+    bx0, by0 = W // 2 - bw // 2, 1125 - bh // 2
+    d.rounded_rectangle((bx0 - 8, by0 - 8, bx0 + bw + 8, by0 + bh + 8), radius=34, fill=(16, 70, 55))
+    d.rounded_rectangle((bx0, by0, bx0 + bw, by0 + bh), radius=28, fill=EMERALD)
+    btxt = sanitize_ascii(data["button_text"])
+    draw_centered(d, W // 2, by0 + (bh - 38) // 2, btxt, fit_font(d, btxt, FONT_BOLD, 37, bw - 60), DARK_BG)
+
+    draw_pill(d, W // 2, 1285, "Comment apna Exam ya Rank (1-10)!", F.get(FONT_BOLD, 27), DARK_CARD, GOLD, outline=GOLD)
+
+
+def render_top10_from_plan(plan: dict, manifest: dict, out_mp4: Path, music_key: str = "viral"):
+    out_dir = out_mp4.parent
+    video_raw = out_dir / "video_silent.mp4"
+    total_dur = manifest["total_dur"]
+    beats = manifest["beats"]
+    jobs_list = plan.get("jobs", [])
+    if len(beats) != 12 or len(jobs_list) != 10:
+        raise RuntimeError(f"Expected 12 beats and 10 jobs, got beats={len(beats)}, jobs={len(jobs_list)}")
+
+    total_frames = int(math.ceil(total_dur * FPS))
+    captions = []
+    for b in beats:
+        captions.extend(b["captions"])
+
+    def scene_for_idx(i: int):
+        if i == 0:
+            return True, lambda fr, lt, dur: render_top10_hook(fr, lt, dur, plan["hook"])
+        if i == 11:
+            return True, lambda fr, lt, dur: render_top10_cta(fr, lt, dur, plan["cta"])
+        j_idx = i - 1
+        job = jobs_list[j_idx]
+        rank = int(job.get("rank", 10 - j_idx))
+        is_dark = (rank == 1) or (j_idx % 2 == 0)
+        return is_dark, (lambda jj, ji, dk: lambda fr, lt, dur: render_top10_job(fr, lt, dur, jj, ji, dk))(job, j_idx, is_dark)
+
+    ff_cmd = [
+        "ffmpeg", "-y", "-f", "rawvideo", "-vcodec", "rawvideo", "-s", f"{W}x{H}",
+        "-pix_fmt", "rgb24", "-r", str(FPS), "-i", "-",
+        "-c:v", "libx264", "-profile:v", "high", "-level", "4.1",
+        "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(video_raw),
+    ]
+    proc = subprocess.Popen(ff_cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+    for fi in range(total_frames):
+        t = fi / FPS
+        idx = len(beats) - 1
+        for bi, b in enumerate(beats):
+            if b["scene_start"] <= t < b["scene_end"]:
+                idx = bi
+                break
+        cur_b = beats[idx]
+        lt = t - cur_b["scene_start"]
+        is_dark, fn = scene_for_idx(idx)
+        frame = (BG_DARK if is_dark else BG_LIGHT).copy()
+        fn(frame, lt, cur_b["scene_dur"])
+
+        if idx > 0 and lt < 0.18:
+            prev_b = beats[idx - 1]
+            prev_dark, prev_fn = scene_for_idx(idx - 1)
+            pframe = (BG_DARK if prev_dark else BG_LIGHT).copy()
+            prev_fn(pframe, t - prev_b["scene_start"], prev_b["scene_dur"])
+            alpha = ease_in_out(lt / 0.18)
+            arr = (np.asarray(pframe, dtype=np.float32) * (1 - alpha) + np.asarray(frame, dtype=np.float32) * alpha).astype(np.uint8)
+            frame = Image.fromarray(arr)
+
+        draw = ImageDraw.Draw(frame)
+        active_cap = next((c for c in captions if c["start"] <= t <= c["end"] + 0.12), None)
+        draw_caption(draw, active_cap, t, is_dark)
+        draw.rectangle((0, H - 18, int(W * clamp(t / total_dur)), H - 6), fill=GOLD if idx == 10 else EMERALD)
+        proc.stdin.write(frame.tobytes())
+
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError(proc.stderr.read().decode(errors="ignore"))
+
+    sfx_events = [(beats[0]["scene_start"] + 0.04, str(SFX_DIR / "icon_pop_up_ui_sfx_05.mp3"), -12)]
+    for ji in range(1, 11):
+        sfx_name = "short_whoosh_1.mp3" if ji % 2 == 1 else "short_whoosh_2.mp3"
+        sfx_events.append((beats[ji]["scene_start"], str(SFX_DIR / sfx_name), -16))
+    sfx_events.append((beats[10]["scene_start"] + 0.12, str(SFX_DIR / "quick_win.mp3"), -11))
+    sfx_events.append((beats[11]["scene_start"], str(SFX_DIR / "pop_up.mp3"), -13))
+
+    _mux_audio_and_sfx(video_raw, out_mp4, beats, sfx_events, music_key, total_dur)

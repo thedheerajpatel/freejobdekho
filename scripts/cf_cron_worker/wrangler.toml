@@ -4,9 +4,8 @@ main = "worker.js"
 compatibility_date = "2026-11-26"
 
 [triggers]
-# Exact IST daily reel slots using just 2 Workers Free cron expressions:
-# 05:30 UTC = 11:00 IST | 08:30 UTC = 14:00 IST | 14:00 UTC = 19:30 IST
+# Exact 7:30 PM IST daily peak Top 10 Jobs Reel (14:00 UTC) + 7:40 PM safety trigger:
 crons = [
-  "30 5,8 * * *",
-  "0 14 * * *"
+  "0 14 * * *",
+  "10 14 * * *"
 ]

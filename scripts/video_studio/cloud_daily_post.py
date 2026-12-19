@@ -27,6 +27,7 @@ REPO_ROOT = STUDIO_DIR.parent.parent
 LOCAL_INDEX = REPO_ROOT / "jobs-index.json"
 LIVE_URL = "https://freejobdekho.in/jobs-index.json"
 PLAN_WRITER = STUDIO_DIR / "plan_writer.mjs"
+PLAN_TOP10 = STUDIO_DIR / "plan_top10.mjs"
 TTS25_MJS = STUDIO_DIR / "tts_gemini25.mjs"
 
 sys.path.insert(0, str(STUDIO_DIR))
@@ -88,6 +89,127 @@ def score_item(x: dict, target_date: str) -> tuple:
     is_all_india = 1 if str(x.get("state") or "").lower() == "all india" else 0
     hot = 1 if x.get("isHot") else 0
     return (is_today, has_major, is_all_india, hot, vac_num(x.get("vacancies")), posted)
+
+
+_STOP_WORDS = {
+    "vacancy", "vacancies", "recruitment", "online", "form", "posts", "post",
+    "and", "more", "for", "the", "of", "in", "apply", "notification", "job",
+    "jobs", "exam", "2025", "2026", "2027", "bharti",
+}
+
+
+def _norm_tokens(s: str) -> set[str]:
+    toks = re.findall(r"[a-z0-9]+", str(s or "").lower())
+    return {t for t in toks if len(t) > 1 and t not in _STOP_WORDS}
+
+
+def _is_dup_job(cand: dict, chosen: list[dict]) -> bool:
+    c_vac = vac_num(cand.get("vacancies"))
+    c_org = re.sub(r"[^a-z0-9]+", "", str(cand.get("org") or "").lower())
+    c_toks = _norm_tokens(f"{cand.get('org', '')} {cand.get('title', '')}")
+    for ex in chosen:
+        if ex.get("id") == cand.get("id"):
+            return True
+        e_vac = vac_num(ex.get("vacancies"))
+        e_org = re.sub(r"[^a-z0-9]+", "", str(ex.get("org") or "").lower())
+        e_toks = _norm_tokens(f"{ex.get('org', '')} {ex.get('title', '')}")
+        if c_vac > 0 and c_vac == e_vac:
+            if c_org and e_org and (c_org in e_org or e_org in c_org):
+                return True
+            if c_toks and e_toks:
+                jacc = len(c_toks & e_toks) / max(1, len(c_toks | e_toks))
+                if jacc >= 0.38:
+                    return True
+        if c_toks and e_toks and (len(c_toks & e_toks) / max(1, len(c_toks | e_toks))) >= 0.72:
+            return True
+    return False
+
+
+def select_top10_jobs(items: list, target_date: str) -> list[dict]:
+    """Select 10 deduplicated active jobs: 4 Fresh + 3 Closing Soon + 3 Mega, ordered #10 -> #1."""
+    dt_obj = datetime.strptime(target_date, "%Y-%m-%d")
+    today_d = dt_obj.date()
+    prev_2d = (dt_obj - timedelta(days=2)).strftime("%Y-%m-%d")
+
+    active_jobs = []
+    for x in items:
+        if x.get("isExpired") or x.get("category") != "latest-jobs":
+            continue
+        ld = parse_last_date(x.get("lastDate", ""))
+        if ld and ld < today_d:
+            continue
+        tl = str(x.get("title") or "").lower()
+        if ("pgdm" in tl or "admission" in tl) and vac_num(x.get("vacancies")) in (2025, 2026, 2027):
+            continue
+        active_jobs.append(x)
+
+    selected: list[dict] = []
+
+    # 1) 4 Fresh jobs (posted in last 48h, prefer >=10 vacancies + major/All-India)
+    fresh_pool = sorted(
+        [x for x in active_jobs if str(x.get("postedAt") or "") >= prev_2d],
+        key=lambda x: (
+            vac_num(x.get("vacancies")) >= 20,
+            str(x.get("postedAt") or "") == target_date,
+            score_item(x, target_date),
+        ),
+        reverse=True,
+    )
+    for x in fresh_pool:
+        if sum(1 for s in selected if s["_bucket"] == "FRESH TODAY") >= 4:
+            break
+        if not _is_dup_job(x, selected):
+            selected.append({**x, "_bucket": "FRESH TODAY"})
+
+    # 2) 3 Closing-Soon jobs (lastDate within 0..6 days)
+    closing_pool = []
+    for x in active_jobs:
+        ld = parse_last_date(x.get("lastDate", ""))
+        if ld and 0 <= (ld - today_d).days <= 6:
+            closing_pool.append(((ld - today_d).days, -vac_num(x.get("vacancies")), x))
+    closing_pool.sort(key=lambda t: (t[0], t[1]))
+    for _, _, x in closing_pool:
+        if sum(1 for s in selected if s["_bucket"] == "CLOSING SOON") >= 3:
+            break
+        if not _is_dup_job(x, selected):
+            selected.append({**x, "_bucket": "CLOSING SOON"})
+
+    # 3) Fill remaining slots up to 10 with Mega Vacancies (highest vacancies + All India boost)
+    mega_pool = sorted(
+        active_jobs,
+        key=lambda x: (
+            vac_num(x.get("vacancies")),
+            1 if str(x.get("state") or "").lower() == "all india" else 0,
+            score_item(x, target_date),
+        ),
+        reverse=True,
+    )
+    for x in mega_pool:
+        if len(selected) >= 10:
+            break
+        if not _is_dup_job(x, selected):
+            selected.append({**x, "_bucket": "MEGA VACANCY"})
+
+    # Sort ascending so #10 comes first and #1 (biggest recruitment!) hits at the climax
+    ordered = sorted(
+        selected[:10],
+        key=lambda x: (vac_num(x.get("vacancies")), 1 if str(x.get("state") or "").lower() == "all india" else 0),
+    )
+    out = []
+    for idx, x in enumerate(ordered):
+        out.append({
+            "rank": 10 - idx,
+            "bucket": x["_bucket"],
+            "id": x.get("id", ""),
+            "title": x.get("title", ""),
+            "org": x.get("org", "") or "Govt Dept",
+            "vacancies": x.get("vacancies") or "Check Notice",
+            "qualification": x.get("qualification") or "Check Notice",
+            "state": x.get("state") or "All India",
+            "lastDate": x.get("lastDate") or "Check Site",
+            "ageLimit": x.get("ageLimit") or "Check Notice",
+        })
+    return out
 
 
 def build_slots(items: list, target_date: str) -> dict:
@@ -207,15 +329,62 @@ def build_slots(items: list, target_date: str) -> dict:
             "items": evening_items,
             "date_human": date_human,
         },
+        "top10_daily": _build_top10_slot(items, target_date, date_human, active),
     }
     return slots
 
 
-def build_yt_description(slot_cfg: dict) -> str:
-    bullets = "\n".join(
-        f"- {x.get('title')} ({x.get('state')}, {x.get('vacancies') or 'Check Notice'})"
-        for x in slot_cfg["items"][:3]
+def _build_top10_slot(items: list, target_date: str, date_human: str, active: list) -> dict:
+    top10 = select_top10_jobs(items, target_date)
+    num1 = top10[-1] if top10 else {}
+    num1_vac = num1.get("vacancies") or "Mega Posts"
+    bullets_10 = "\n".join(
+        f"#{j['rank']} {j['title']} ({j['vacancies']}, {j['qualification']}, {j['state']}, Last Date: {j['lastDate']})"
+        for j in reversed(top10)
     )
+    meta_top5 = "\n".join(
+        f"🔥 #{j['rank']} {j['org']}: {j['vacancies']} ({j['qualification']} | Last: {j['lastDate']})"
+        for j in reversed(top10)
+    )
+    yt_title = f"{date_human}: Top 10 Govt Jobs! #1 {num1_vac} #Shorts"
+    if len(yt_title) > 60:
+        yt_title = f"{date_human} Top 10 Govt Jobs! (#1: {num1_vac}) #Shorts"[:60]
+
+    return {
+        "slot": "top10_daily",
+        "label": "Daily Peak Slot (7:30 PM IST) — Top 10 Govt Jobs",
+        "music": "viral",
+        "is_top10": True,
+        "top10_jobs": top10,
+        "total_active": len(active),
+        "topic": f"{date_human} Top 10 Govt Jobs Countdown",
+        "yt_title": yt_title,
+        "yt_bullets": bullets_10,
+        "meta_title": f"{date_human} TOP 10 Govt Jobs (#10 to #1)",
+        "meta_caption": (
+            f"🚨 {date_human} TOP 10 Govt Jobs (#1 to #10 Full Details)!\n\n"
+            f"{meta_top5}\n\n"
+            f"👉 Sabhi 10 Jobs + aur nayi vacancies ke direct apply links: https://freejobdekho.in\n"
+            f"👇 Comment mein apna Exam naam ya Rank (1-10) likho & roz shaam 7:30 PM updates ke liye Follow karo!\n\n"
+            f"#Top10GovtJobs #SarkariNaukri2026 #FreeJobDekho #GovtJobsToday #JobAlert"
+        ),
+        "tags": [
+            "top 10 govt jobs", "govt jobs 2026", "sarkari naukri 2026",
+            "freejobdekho", "today govt job", "10th 12th pass job", "youtube shorts",
+        ],
+        "items": top10,
+        "date_human": date_human,
+    }
+
+
+def build_yt_description(slot_cfg: dict) -> str:
+    if slot_cfg.get("yt_bullets"):
+        bullets = slot_cfg["yt_bullets"]
+    else:
+        bullets = "\n".join(
+            f"- {x.get('title')} ({x.get('state')}, {x.get('vacancies') or 'Check Notice'})"
+            for x in slot_cfg["items"][:3]
+        )
     return (
         f"{slot_cfg['date_human']} ki sabse badi Sarkari Job, Admit Card & Result updates ab direct official links ke saath FreeJobDekho.in par live hain!\n\n"
         f"Aaj Ke Top Updates:\n{bullets}\n\n"
@@ -270,144 +439,240 @@ async def synth_edge_clip(text: str, out_mp3: Path):
     await comm.save(str(out_mp3))
 
 
-def trim_to_wav(src: Path, dst_wav: Path, ss: float = None, to: float = None):
+def trim_to_wav(src: Path, dst_wav: Path, ss: float = None, to: float = None, atempo: float = 1.0, strip_silence: bool = True):
     cmd = ["ffmpeg", "-y", "-i", str(src)]
     if ss is not None and to is not None:
         cmd.extend(["-ss", f"{ss:.3f}", "-to", f"{to:.3f}"])
-    cmd.extend([
-        "-af", "silenceremove=start_periods=1:start_duration=0.04:start_threshold=-42dB,areverse,silenceremove=start_periods=1:start_duration=0.04:start_threshold=-42dB,areverse,highpass=f=80",
-        "-ar", "48000", "-ac", "2", str(dst_wav),
-    ])
+    filters = []
+    if strip_silence:
+        filters.append(
+            "silenceremove=start_periods=1:start_duration=0.04:start_threshold=-34dB,"
+            "areverse,silenceremove=start_periods=1:start_duration=0.04:start_threshold=-34dB,areverse"
+        )
+    filters.append("highpass=f=80")
+    if atempo > 1.01:
+        filters.append(f"atempo={min(1.5, atempo):.4f}")
+    cmd.extend(["-af", ",".join(filters), "-ar", "48000", "-ac", "2", str(dst_wav)])
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def _align_silences_dp(raw_wav: Path, segs: list[str]) -> tuple[list[tuple[float, float]], bool]:
+    """Return (N (start_s, end_s) bounds, aligned_to_real_silences) aligned cleanly around word ratios."""
+    total_raw_dur = probe_duration(raw_wav)
+    n = len(segs)
+    if n <= 1:
+        return [(0.0, total_raw_dur)], True
+    n_splits = n - 1
+    wc = [max(1, len(s.split())) for s in segs]
+    tot_w = sum(wc)
+    exp_pts, acc = [], 0
+    for w in wc[:-1]:
+        acc += w
+        exp_pts.append(total_raw_dur * (acc / tot_w))
+
+    silences = [s for s in detect_silences(raw_wav, "-34dB", 0.35) if 0.9 < s[3] < total_raw_dur - 0.9]
+    if len(silences) < n_splits:
+        silences = [s for s in detect_silences(raw_wav, "-30dB", 0.22) if 0.7 < s[3] < total_raw_dur - 0.7]
+    if len(silences) < n_splits:
+        pts = [0.0] + exp_pts + [total_raw_dur]
+        return [(pts[i], pts[i + 1]) for i in range(n)], False
+
+    sil_pts = sorted(silences, key=lambda x: x[3])
+    m = len(sil_pts)
+    inf = 1e9
+    dp = [[inf] * m for _ in range(n_splits)]
+    parent = [[-1] * m for _ in range(n_splits)]
+
+    for j in range(m):
+        mid, dur = sil_pts[j][3], sil_pts[j][2]
+        if mid >= 1.6:
+            dp[0][j] = abs(mid - exp_pts[0]) - min(0.35, dur * 0.25)
+
+    for k in range(1, n_splits):
+        for j in range(k, m):
+            mid, dur = sil_pts[j][3], sil_pts[j][2]
+            best_val, best_p = inf, -1
+            for p in range(k - 1, j):
+                if mid - sil_pts[p][3] >= 1.6 and dp[k - 1][p] < best_val:
+                    best_val = dp[k - 1][p]
+                    best_p = p
+            if best_p != -1:
+                dp[k][j] = best_val + abs(mid - exp_pts[k]) - min(0.35, dur * 0.25)
+                parent[k][j] = best_p
+
+    last_j = min(
+        (j for j in range(n_splits - 1, m) if total_raw_dur - sil_pts[j][3] >= 1.6),
+        key=lambda j: dp[n_splits - 1][j],
+        default=-1,
+    )
+    if last_j == -1 or dp[n_splits - 1][last_j] >= inf / 2:
+        pts = [0.0] + exp_pts + [total_raw_dur]
+        return [(pts[i], pts[i + 1]) for i in range(n)], False
+
+    chosen_sil = []
+    cur = last_j
+    for k in range(n_splits - 1, -1, -1):
+        chosen_sil.append(sil_pts[cur])
+        cur = parent[k][cur]
+    chosen_sil.reverse()
+
+    bounds = []
+    for i in range(n):
+        s_t = 0.0 if i == 0 else max(0.0, chosen_sil[i - 1][1] - 0.08)
+        e_t = total_raw_dur if i == n - 1 else min(total_raw_dur, chosen_sil[i][0] + 0.12)
+        if e_t <= s_t + 0.5:
+            s_t = 0.0 if i == 0 else chosen_sil[i - 1][3]
+            e_t = total_raw_dur if i == n - 1 else chosen_sil[i][3]
+        bounds.append((s_t, e_t))
+    return bounds, True
+
+
+def _synth_fallback_clip(text: str, clean_wav: Path, tmp_mp3: Path):
+    try:
+        asyncio.run(synth_edge_clip(text, tmp_mp3))
+    except Exception:
+        from gtts import gTTS
+        gTTS(text=text, lang="hi", tld="co.in", slow=False).save(str(tmp_mp3))
+    trim_to_wav(tmp_mp3, clean_wav)
+
+
+def _synth_batch_wavs(segs: list[str], raw_wav: Path, audio_dir: Path, names: list[str], prefer_tts: str = "gemini") -> list[Path]:
+    tts_style = (
+        "Friendly, energetic 24-year-old Indian male YouTube creator speaking crisp natural "
+        "conversational Hinglish and Devanagari Hindi with clear Indian pronunciation of "
+        "FreeJobDekho dot in, SSC, RRB, Graduate, 12th Pass, Last Date, and Telegram. "
+        "CRITICAL: Read aloud STRICTLY VERBATIM ONLY the exact lines provided, pausing 1.5 seconds "
+        "in silence at each pause marker. STOP speaking immediately after the last provided line; "
+        "NEVER continue the countdown or invent any extra lines or numbers not written."
+    )
+    use_gemini = prefer_tts == "gemini"
+    bounds: list[tuple[float, float]] = []
+    if use_gemini:
+        prompt = "\n\n<long pause>\n\n".join(segs) if len(segs) > 1 else segs[0]
+        total_words = sum(max(1, len(s.split())) for s in segs)
+        min_expected = max(2.2, len(segs) * 2.4)
+        max_expected = (
+            max(11.0, total_words * 0.62 + 4.5)
+            if len(segs) == 1
+            else max(14.0, total_words * 0.65 + (len(segs) - 1) * 2.2 + 8.5)
+        )
+        ok_batch = False
+        for attempt in range(2):
+            if attempt > 0:
+                time.sleep(2.5)
+            if raw_wav.exists():
+                raw_wav.unlink()
+            res = subprocess.run(
+                ["node", str(TTS25_MJS), str(raw_wav), prompt, "voice_o7lruzopncy1", tts_style],
+                capture_output=True, text=True,
+            )
+            if res.returncode == 0 and raw_wav.exists():
+                dur_chk = probe_duration(raw_wav)
+                print(f"  [Gemini TTS {raw_wav.stem} a{attempt+1}] dur={dur_chk:.2f}s (expect {min_expected:.1f}..{max_expected:.1f}s)")
+                if min_expected <= dur_chk <= max_expected:
+                    b_cand, real_sil = _align_silences_dp(raw_wav, segs)
+                    if real_sil:
+                        bounds = b_cand
+                        ok_batch = True
+                        break
+                    print(f"  [TTS Split Warn] Only partial pauses detected for {len(segs)} segs in {raw_wav.stem}")
+                else:
+                    print(f"  [TTS Sanity Warn] {raw_wav.stem} duration {dur_chk:.2f}s outside {min_expected:.1f}..{max_expected:.1f}s (possible hallucination/truncation)")
+            else:
+                print(f"  [TTS Warn a{attempt+1}] {(res.stderr or res.stdout).strip()[:140]}")
+                if "429" in (res.stderr or "") or "quota" in (res.stderr or "").lower():
+                    time.sleep(6.0)
+        if not ok_batch:
+            if len(segs) > 1:
+                mid = len(segs) // 2
+                print(f"  [TTS Auto-Bisect] Splitting {raw_wav.stem} ({len(segs)} -> {mid} + {len(segs) - mid})")
+                left = _synth_batch_wavs(segs[:mid], audio_dir / f"{raw_wav.stem}_L.wav", audio_dir, names[:mid], prefer_tts=prefer_tts)
+                right = _synth_batch_wavs(segs[mid:], audio_dir / f"{raw_wav.stem}_R.wav", audio_dir, names[mid:], prefer_tts=prefer_tts)
+                return left + right
+            use_gemini = False
+
+    out_wavs = []
+    if use_gemini:
+        for i, name in enumerate(names):
+            clean_wav = audio_dir / f"{name}.wav"
+            trim_to_wav(raw_wav, clean_wav, bounds[i][0], bounds[i][1], strip_silence=True)
+            dur = probe_duration(clean_wav)
+            if dur < 1.35:
+                print(f"  [Beat Guard] {name} too short ({dur:.2f}s), re-synthesizing beat with fallback.")
+                _synth_fallback_clip(segs[i], clean_wav, audio_dir / f"{name}_fb.mp3")
+            out_wavs.append(clean_wav)
+    else:
+        for i, name in enumerate(names):
+            clean_wav = audio_dir / f"{name}.wav"
+            _synth_fallback_clip(segs[i], clean_wav, audio_dir / f"{name}_fallback.mp3")
+            out_wavs.append(clean_wav)
+    return out_wavs
+
+
+def _build_manifest_from_wavs(wavs: list[Path], names: list[str], cap_lists: list[list[str]], raw_texts: list[str], gap: float, hold_end: float) -> dict:
+    beats = []
+    cur_t = 0.0
+    for i, wpath in enumerate(wavs):
+        dur = probe_duration(wpath)
+        scene_dur = round(dur + gap, 3)
+        raw_caps = cap_lists[i] or [raw_texts[i]]
+        n_caps = len(raw_caps)
+        caps = [
+            {"start": round(cur_t + (ci / n_caps) * dur, 3), "end": round(cur_t + ((ci + 1) / n_caps) * dur, 3), "text": ct}
+            for ci, ct in enumerate(raw_caps)
+        ]
+        beats.append({
+            "id": names[i], "wav": str(wpath),
+            "voice_start": round(cur_t, 3), "voice_dur": round(dur, 3),
+            "scene_start": round(cur_t, 3), "scene_end": round(cur_t + scene_dur, 3),
+            "scene_dur": scene_dur, "captions": caps,
+        })
+        cur_t += scene_dur
+    beats[-1]["scene_end"] = round(beats[-1]["scene_end"] + hold_end, 3)
+    beats[-1]["scene_dur"] = round(beats[-1]["scene_dur"] + hold_end, 3)
+    return {"total_dur": beats[-1]["scene_end"], "beats": beats}
 
 
 def synthesize_audio_resilient(plan: dict, slot_dir: Path, prefer_tts: str = "gemini") -> dict:
     audio_dir = slot_dir / "audio"
     audio_dir.mkdir(parents=True, exist_ok=True)
-    segs = [plan[f"beat_0{i}"]["tts"].strip() for i in range(1, 7)]
+    names = [f"beat_0{i}" for i in range(1, 7)]
+    segs = [plan[k]["tts"].strip() for k in names]
+    caps = [plan[k].get("captions") or [plan[k]["tts"]] for k in names]
+    wavs = _synth_batch_wavs(segs, audio_dir / "full_gemini_raw.wav", audio_dir, names, prefer_tts=prefer_tts)
+    return _build_manifest_from_wavs(wavs, names, caps, segs, gap=0.20, hold_end=0.7)
 
-    use_gemini_1call = prefer_tts == "gemini"
-    raw_full = audio_dir / "full_gemini25_raw.wav"
-    if use_gemini_1call:
-        # Gemini 3.8 TTS recites input text verbatim; keep ONLY spoken Hinglish lines + pause tags
-        # and pass delivery style separately via speech_metadata in tts_gemini25.mjs.
-        prompt = "\n\n<long pause>\n\n".join(segs)
-        tts_style = (
-            "Friendly, energetic 24-year-old Indian male YouTube creator speaking crisp natural "
-            "conversational Hinglish and Devanagari Hindi with clear Indian pronunciation of "
-            "FreeJobDekho dot in, Admit Card, Official Link, and Telegram."
-        )
-        ok_len = False
-        for attempt in range(2):
-            if raw_full.exists():
-                raw_full.unlink()
-            res = subprocess.run(
-                ["node", str(TTS25_MJS), str(raw_full), prompt, "voice_o7lruzopncy1", tts_style],
-                capture_output=True, text=True,
-            )
-            if res.returncode == 0 and raw_full.exists():
-                dur_chk = probe_duration(raw_full)
-                print(f"  [Gemini TTS attempt {attempt+1}] raw_dur={dur_chk:.2f}s info={res.stdout.strip()}")
-                if dur_chk >= 24.0:
-                    ok_len = True
-                    break
-            else:
-                print(f"  [TTS Warn attempt {attempt+1}] {(res.stderr or res.stdout).strip()[:140]}")
-        if not ok_len:
-            print("  [TTS Fallback] Gemini 2.5 TTS short/unavailable; switching to edge-tts/gTTS fallback.")
-            use_gemini_1call = False
 
-    beats = []
-    cur_t = 0.0
-    gap = 0.20
+def synthesize_top10_audio(plan: dict, slot_dir: Path, prefer_tts: str = "gemini") -> dict:
+    """Synthesize 12-beat Top 10 countdown in 4 clean batches (CTA isolated) and cap <=85.5s."""
+    audio_dir = slot_dir / "audio"
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    nodes = [plan["hook"]] + plan["jobs"] + [plan["cta"]]
+    names = ["hook"] + [f"job_{int(j['rank']):02d}" for j in plan["jobs"]] + ["cta"]
+    segs = [str(n["tts"]).strip() for n in nodes]
+    caps = [n.get("captions") or [n["tts"]] for n in nodes]
 
-    if use_gemini_1call:
-        total_raw_dur = probe_duration(raw_full)
-        silences = [s for s in detect_silences(raw_full, "-36dB", 0.45) if 1.0 < s[3] < total_raw_dur - 1.0]
-        if len(silences) < 5:
-            silences = [s for s in detect_silences(raw_full, "-32dB", 0.28) if 0.8 < s[3] < total_raw_dur - 0.8]
-        if len(silences) >= 5:
-            # Greedily pick up to 5 longest silences spaced >=2.5s apart so no slice is pure silence
-            chosen = []
-            for s in sorted(silences, key=lambda x: x[2], reverse=True):
-                if all(abs(s[3] - c) >= 2.5 for c in chosen):
-                    chosen.append(s[3])
-                    if len(chosen) == 5:
-                        break
-            if len(chosen) == 5:
-                split_pts = sorted(chosen)
-            else:
-                wc = [max(1, len(s.split())) for s in segs]
-                tot_w = sum(wc)
-                split_pts, acc = [], 0
-                for w in wc[:-1]:
-                    acc += w
-                    split_pts.append(total_raw_dur * (acc / tot_w))
-        else:
-            wc = [max(1, len(s.split())) for s in segs]
-            tot_w = sum(wc)
-            split_pts, acc = [], 0
-            for w in wc[:-1]:
-                acc += w
-                split_pts.append(total_raw_dur * (acc / tot_w))
-        bounds = [0.0] + split_pts + [total_raw_dur]
-        for i in range(6):
-            key = f"beat_0{i+1}"
-            clean_wav = audio_dir / f"{key}.wav"
-            trim_to_wav(raw_full, clean_wav, bounds[i], bounds[i + 1])
-            dur = probe_duration(clean_wav)
-            if dur < 1.5:
-                print(f"  [Beat Guard] {key} too short ({dur:.2f}s), re-synthesizing beat with fallback.")
-                fb_mp3 = audio_dir / f"{key}_fb.mp3"
-                from gtts import gTTS
-                gTTS(text=segs[i], lang="hi", tld="co.in", slow=False).save(str(fb_mp3))
-                trim_to_wav(fb_mp3, clean_wav)
-                dur = probe_duration(clean_wav)
-            scene_dur = round(dur + gap, 3)
-            raw_caps = plan[key].get("captions") or [plan[key]["tts"]]
-            n_caps = len(raw_caps)
-            caps = [
-                {"start": round(cur_t + (ci / n_caps) * dur, 3), "end": round(cur_t + ((ci + 1) / n_caps) * dur, 3), "text": ct}
-                for ci, ct in enumerate(raw_caps)
-            ]
-            beats.append({
-                "id": key, "wav": str(clean_wav),
-                "voice_start": round(cur_t, 3), "voice_dur": round(dur, 3),
-                "scene_start": round(cur_t, 3), "scene_end": round(cur_t + scene_dur, 3),
-                "scene_dur": scene_dur, "captions": caps,
-            })
-            cur_t += scene_dur
-    else:
-        for i in range(6):
-            key = f"beat_0{i+1}"
-            raw_mp3 = audio_dir / f"{key}_fallback.mp3"
-            clean_wav = audio_dir / f"{key}.wav"
-            try:
-                asyncio.run(synth_edge_clip(segs[i], raw_mp3))
-            except Exception as edge_err:
-                print(f"  [edge-tts Fallback -> gTTS] {key}: {edge_err}")
-                from gtts import gTTS
-                gTTS(text=segs[i], lang="hi", tld="co.in", slow=False).save(str(raw_mp3))
-            trim_to_wav(raw_mp3, clean_wav)
-            dur = probe_duration(clean_wav)
-            scene_dur = round(dur + gap, 3)
-            raw_caps = plan[key].get("captions") or [plan[key]["tts"]]
-            n_caps = len(raw_caps)
-            caps = [
-                {"start": round(cur_t + (ci / n_caps) * dur, 3), "end": round(cur_t + ((ci + 1) / n_caps) * dur, 3), "text": ct}
-                for ci, ct in enumerate(raw_caps)
-            ]
-            beats.append({
-                "id": key, "wav": str(clean_wav),
-                "voice_start": round(cur_t, 3), "voice_dur": round(dur, 3),
-                "scene_start": round(cur_t, 3), "scene_end": round(cur_t + scene_dur, 3),
-                "scene_dur": scene_dur, "captions": caps,
-            })
-            cur_t += scene_dur
+    wavs_a = _synth_batch_wavs(segs[0:4], audio_dir / "batch_a_raw.wav", audio_dir, names[0:4], prefer_tts=prefer_tts)
+    wavs_b = _synth_batch_wavs(segs[4:8], audio_dir / "batch_b_raw.wav", audio_dir, names[4:8], prefer_tts=prefer_tts)
+    wavs_c = _synth_batch_wavs(segs[8:11], audio_dir / "batch_c_raw.wav", audio_dir, names[8:11], prefer_tts=prefer_tts)
+    wavs_d = _synth_batch_wavs(segs[11:12], audio_dir / "batch_cta_raw.wav", audio_dir, names[11:12], prefer_tts=prefer_tts)
+    wavs = wavs_a + wavs_b + wavs_c + wavs_d
 
-    beats[-1]["scene_end"] = round(beats[-1]["scene_end"] + 0.7, 3)
-    beats[-1]["scene_dur"] = round(beats[-1]["scene_dur"] + 0.7, 3)
-    return {"total_dur": beats[-1]["scene_end"], "beats": beats}
+    manifest = _build_manifest_from_wavs(wavs, names, caps, segs, gap=0.08, hold_end=0.50)
+    # Hard safety cap below Meta Facebook video_reels 90s API limit
+    if manifest["total_dur"] > 85.5:
+        speech_sum = sum(b["voice_dur"] for b in manifest["beats"])
+        fixed_overhead = manifest["total_dur"] - speech_sum
+        target_speech = max(45.0, 84.0 - fixed_overhead)
+        tempo = min(1.42, max(1.02, speech_sum / target_speech))
+        print(f"  [Duration Guard] total_dur={manifest['total_dur']:.2f}s > 85.5s; tightening audio tempo x{tempo:.3f}")
+        scaled_wavs = []
+        for i, wp in enumerate(wavs):
+            sp = audio_dir / f"{names[i]}_t.wav"
+            trim_to_wav(wp, sp, atempo=tempo, strip_silence=False)
+            scaled_wavs.append(sp)
+        manifest = _build_manifest_from_wavs(scaled_wavs, names, caps, segs, gap=0.08, hold_end=0.50)
+    return manifest
 
 
 def publish_facebook_reel(mp4_path: Path, title: str, caption: str) -> dict:
@@ -813,15 +1078,29 @@ def run_slot(
     thumb_path = slot_dir / f"{target_date}_{slot_name}_thumb.jpg"
 
     print(f"\n=== Generating [{slot_name}] for {target_date} ===")
-    res = subprocess.run(["node", str(PLAN_WRITER), slot_cfg["topic"], "freejobdekho", "hinglish"], capture_output=True, text=True)
-    if res.returncode != 0:
-        raise RuntimeError(f"plan_writer failed on {slot_name}: {res.stderr}")
-    plan = json.loads(res.stdout)
-    (slot_dir / "plan.json").write_text(json.dumps(plan, indent=2), encoding="utf-8")
-
-    manifest = synthesize_audio_resilient(plan, slot_dir, prefer_tts=prefer_tts)
-    from render_engine import render_video_from_plan
-    render_video_from_plan(plan, manifest, mp4_path, music_key=slot_cfg["music"])
+    if slot_cfg.get("is_top10"):
+        jobs_input_file = slot_dir / "top10_input.json"
+        jobs_input_file.write_text(json.dumps(slot_cfg["top10_jobs"], indent=2), encoding="utf-8")
+        res = subprocess.run(
+            ["node", str(PLAN_TOP10), str(jobs_input_file), slot_cfg["date_human"], str(slot_cfg.get("total_active", 2000))],
+            capture_output=True, text=True,
+        )
+        if res.returncode != 0:
+            raise RuntimeError(f"plan_top10 failed on {slot_name}: {res.stderr}")
+        plan = json.loads(res.stdout)
+        (slot_dir / "plan.json").write_text(json.dumps(plan, indent=2), encoding="utf-8")
+        manifest = synthesize_top10_audio(plan, slot_dir, prefer_tts=prefer_tts)
+        from render_engine import render_top10_from_plan
+        render_top10_from_plan(plan, manifest, mp4_path, music_key=slot_cfg["music"])
+    else:
+        res = subprocess.run(["node", str(PLAN_WRITER), slot_cfg["topic"], "freejobdekho", "hinglish"], capture_output=True, text=True)
+        if res.returncode != 0:
+            raise RuntimeError(f"plan_writer failed on {slot_name}: {res.stderr}")
+        plan = json.loads(res.stdout)
+        (slot_dir / "plan.json").write_text(json.dumps(plan, indent=2), encoding="utf-8")
+        manifest = synthesize_audio_resilient(plan, slot_dir, prefer_tts=prefer_tts)
+        from render_engine import render_video_from_plan
+        render_video_from_plan(plan, manifest, mp4_path, music_key=slot_cfg["music"])
     subprocess.run(
         ["ffmpeg", "-y", "-ss", "1.6", "-i", str(mp4_path), "-frames:v", "1", "-q:v", "2", str(thumb_path)],
         check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
@@ -878,9 +1157,7 @@ def run_slot(
 
 
 SLOT_SCHEDULE_IST = [
-    ("morning_jobs", (11, 0)),
-    ("afternoon_admit", (14, 0)),
-    ("evening_results", (19, 30)),
+    ("top10_daily", (19, 30)),
 ]
 
 
@@ -916,7 +1193,7 @@ def get_due_missing_slots(target_date: str | None = None, now_ist: datetime | No
 
 def main():
     p = argparse.ArgumentParser(description="FreeJobDekho Daily Cloud Video Publisher")
-    p.add_argument("--slot", default="morning_jobs", choices=["morning_jobs", "afternoon_admit", "evening_results", "all", "auto"])
+    p.add_argument("--slot", default="top10_daily", choices=["top10_daily", "morning_jobs", "afternoon_admit", "evening_results", "all", "auto"])
     p.add_argument("--date", default="", help="Target YYYY-MM-DD (defaults to today IST)")
     p.add_argument("--tts", default="gemini", choices=["gemini", "edge"])
     p.add_argument("--out-dir", default="", help="Output directory (defaults to REPO_ROOT/reels/output)")
@@ -946,7 +1223,7 @@ def main():
             print(f"All due slots for {target_date} are already published. Nothing to do.")
             return
     elif args.slot == "all":
-        run_names = ["morning_jobs", "afternoon_admit", "evening_results"]
+        run_names = ["top10_daily"]
     else:
         run_names = [args.slot]
 

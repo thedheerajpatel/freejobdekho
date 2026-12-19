@@ -2,14 +2,7 @@ name: FreeJobDekho Daily Social Reels (FB + IG + YouTube)
 
 on:
   schedule:
-    # Off-minute redundant crons (avoid :00/:30 GitHub queue congestion)
-    # 11:05 AM & 11:47 AM IST -> morning_jobs
-    - cron: '35 5 * * *'
-    - cron: '17 6 * * *'
-    # 02:05 PM & 02:47 PM IST -> afternoon_admit
-    - cron: '35 8 * * *'
-    - cron: '17 9 * * *'
-    # 07:35 PM & 08:17 PM IST -> evening_results
+    # Daily Peak 7:30 PM IST fallback crons (primary trigger is Cloudflare Worker at 14:00 UTC)
     - cron: '5 14 * * *'
     - cron: '47 14 * * *'
   workflow_dispatch:
@@ -20,6 +13,7 @@ on:
         default: 'auto'
         options:
           - auto
+          - top10_daily
           - morning_jobs
           - afternoon_admit
           - evening_results
