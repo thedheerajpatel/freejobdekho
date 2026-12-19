@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2449 active notifications (1676 Latest Jobs, 302 Admit Cards, 364 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2452 active notifications (1679 Latest Jobs, 302 Admit Cards, 364 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1676 Active)
+## Latest Government Jobs (1679 Active)
+- [KGMU Vacancy 2026 - 1 Senior Resident (Un-registered) Post](https://freejobdekho.in/job/kgmu-vacancy-2026-1-senior-resident-un-regist): Org: KGMU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 26-12-2026
+- [Bhagalpur Collectorate Vacancy 2026 - 10 Case Worker, Security Guard and More Posts](https://freejobdekho.in/job/bhagalpur-collectorate-vacancy-2026-10-case-w): Org: Bhagalpur Collectorate | Region: Bihar | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 08-01-2027
+- [Zila Parishad Munger Vacancy 2026 - 1 Head Clerk (Pradhan Lipik) Post](https://freejobdekho.in/job/zila-parishad-munger-vacancy-2026-1-head-cler): Org: Zila Parishad Munger | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
 - [ABVMU Vacancy 2026 - 9 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/abvmu-vacancy-2026-9-professor-associate-prof): Org: ABVMU | Region: Uttar Pradesh | Vacancies: 9 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [UPUMS Vacancy 2026 - 1 Junior Research Assistant Post](https://freejobdekho.in/job/upums-vacancy-2026-1-junior-research-assistan): Org: UPUMS | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 24-12-2026
 - [DLSA Vacancy 2026 - 1 Para Legal Volunteer Post](https://freejobdekho.in/job/dlsa-vacancy-2026-1-para-legal-volunteer-post): Org: DLSA | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 02-01-2027
@@ -58,9 +61,6 @@
 - [Chennai Port Authority Vacancy 2026 - 2 Pilot (Class-I) Posts](https://freejobdekho.in/job/chennai-port-authority-vacancy-2026-2-pilot-c): Org: Chennai Port Authority | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 04-01-2027
 - [Chennai Port Authority Vacancy 2026 - 2 Superintending Engineer (Civil) Posts](https://freejobdekho.in/job/chennai-port-authority-vacancy-2026-2-superin): Org: Chennai Port Authority | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
 - [KRCL Vacancy 2026 - 30 Senior Technical Assistant (Signal & Telecommunication, Civil Engineering, Electrical Engineering), Junior Technical Assistant (Signal & Telecommunication) Posts](https://freejobdekho.in/job/krcl-vacancy-2026-30-senior-technical-assista): Org: KRCL | Region: Maharashtra | Vacancies: 30 Posts | Eligibility: ITI / Diploma | Last Date: 18-01-2027
-- [SNDT Women's University Vacancy 2026 - 2 Assistant Professor Posts](https://freejobdekho.in/job/sndt-womens-university-vacancy-2026-2-assista): Org: SNDT Women's University | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 02-01-2027
-- [Padmabhushan Vasantraodada Patil Mahavidyalaya Vacancy 2026 - 19 Assistant Professor Posts](https://freejobdekho.in/job/padmabhushan-vasantraodada-patil-mahavidyalay): Org: Padmabhushan Vasantraodada Patil Mahavidyalaya | Region: Maharashtra | Vacancies: 19 Posts | Eligibility: Post Graduate | Last Date: 02-01-2027
-- [AIIMS Bathinda Vacancy 2026 - 5 Project Technical Staff, Project Technical Support and More Posts](https://freejobdekho.in/job/aiims-bathinda-vacancy-2026-5-project-technic): Org: AIIMS Bathinda | Region: Punjab | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 30-12-2026
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
