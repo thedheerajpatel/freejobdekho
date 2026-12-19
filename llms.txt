@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2457 active notifications (1684 Latest Jobs, 302 Admit Cards, 364 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2460 active notifications (1685 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1684 Active)
+## Latest Government Jobs (1685 Active)
+- [Latest Sarkari Job](https://freejobdekho.in/job/latestjob): Org: Latest | Region: Bihar | Vacancies: 155 Posts | Eligibility: 12th Pass | Last Date: 06-01-2027
 - [XIM University (XIMB) UG, PG & Ph.D. Admissions Online Form 2026-27](https://freejobdekho.in/job/xim-university-admission-2027): Org: XIM | Region: All India | Vacancies: 27 Posts | Eligibility: ITI / Diploma | Last Date: 31-03-2027
 - [NTA CUET PG Admissions Online Form 2027](https://freejobdekho.in/job/nta-cuet-pg-2027): Org: NTA | Region: All India | Vacancies: 2027 Posts | Eligibility: ITI / Diploma
 - [UPSRTC Driver Recruitment 2026 | Rojgar Mela District Wise 2026](https://freejobdekho.in/job/upsrtc-driver-dec-2026): Org: UPSRTC | Region: Uttar Pradesh | Eligibility: 12th Pass | Last Date: 21-12-2026
@@ -60,7 +61,6 @@
 - [DHQH Narayanpet Vacancy 2026 - 10 Doctor (General Medicine, General Surgery, Obstetrics & Gynecology, Anesthesiology, Paediatrics, Orthopedics, Radiology, MBBS) Posts](https://freejobdekho.in/job/dhqh-narayanpet-vacancy-2026-10-doctor-genera): Org: DHQH Narayanpet | Region: Telangana | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 29-12-2026
 - [GGH Kakinada Vacancy 2026 - 1 Cardiologist Post](https://freejobdekho.in/job/ggh-kakinada-vacancy-2026-1-cardiologist-post): Org: GGH Kakinada | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-12-2026
 - [Tahsil Office Hingoli Vacancy 2026 - 12 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-hingoli-vacancy-2026-12-revenue): Org: Tahsil Office Hingoli | Region: Maharashtra | Vacancies: 12 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [MbPA Vacancy 2026 - 1 Chief Engineer Post](https://freejobdekho.in/job/mbpa-vacancy-2026-1-chief-engineer-post): Org: MbPA | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 20-01-2027
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
@@ -89,7 +89,9 @@
 - [Railway RRB Station Master Exam Date | CEN 08/2026](https://freejobdekho.in/job/rrb-station-master-08-26): Org: Railway | Region: All India | Vacancies: 1265 Posts | Eligibility: 12th Pass | Last Date: 25-11-2026
 - [Railway RRB Ministerial and Isolated Post Exam Date 2026](https://freejobdekho.in/job/rrb-ministerial-isolated-cen-09-2026): Org: Railway | Region: All India | Vacancies: 191 Posts | Eligibility: ITI / Diploma | Last Date: 04-12-2026
 
-## Exam Results & Merit Lists (364 Active)
+## Exam Results & Merit Lists (366 Active)
+- [UP Police Result](https://freejobdekho.in/job/up-police-constable-jan26): Org: UP | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: ITI / Diploma | Last Date: 30-01-2026
+- [Bihar Police Result](https://freejobdekho.in/job/policeall): Org: Bihar | Region: Bihar | Vacancies: 32679 Posts | Eligibility: ITI / Diploma | Last Date: 17-01-2027
 - [AP High Court Various Post Provisional Selection List 2026](https://freejobdekho.in/job/ap-high-court-various-post-provisional-select): Org: High Court | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [SSC MPR Phase XIII Eligible & Ineligible List 2026](https://freejobdekho.in/job/ssc-mpr-phase-xiii-eligible-ineligible-list-2): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 28-12-2026
 - [RRB CEN 03/2026 Score Card Ouut](https://freejobdekho.in/job/rrb-cen-032026-score-card-ouut): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
@@ -108,8 +110,6 @@
 - [RRB Section Controller Result 2026](https://freejobdekho.in/job/rrb-section-controller-result-2026): Org: RRB | Region: All India | Vacancies: 119 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
 - [Indian Air Force Airmen Group Y Medical Assistant INET 02/2027 Result 2026](https://freejobdekho.in/job/indian-air-force-medical-assistant): Org: Indian Air Force | Region: All India | Eligibility: 12th Pass | Last Date: 26-07-2026
 - [SSC Multi Tasking Staff MTS 2025 FRTA Final Result](https://freejobdekho.in/job/ssc-mts-2025): Org: SSC | Region: All India | Vacancies: 8021 Posts | Eligibility: 10th Pass | Last Date: 24-07-2025
-- [Indian Airforce Agniveervayu Intake 02/2027 Result 2026](https://freejobdekho.in/job/indian-airforce-agniveervayu-02-2027): Org: Indian Airforce | Region: All India | Eligibility: 12th Pass | Last Date: 26-07-2026
-- [Railway RRB NTPC Graduate Level Final Result 2026 | CEN 06/2025](https://freejobdekho.in/job/railway-rrb-ntpc-graduate-cen-06-2025): Org: Railway | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 27-11-2025
 
 ## Official Answer Keys & Cut-Offs (107 Active)
 - [Indian Coast Guard Navik / Yantrik CGEPT Answer Key 2026](https://freejobdekho.in/job/coast-guard-navik-gd-db-cgpet-01-2027): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: ITI / Diploma | Last Date: 21-10-2026
