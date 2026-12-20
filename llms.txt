@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2410 active notifications (1635 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2413 active notifications (1638 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1635 Active)
+## Latest Government Jobs (1638 Active)
+- [Chennai Port Authority Vacancy 2026 - 1 Secretary (HoD) Post](https://freejobdekho.in/job/chennai-port-authority-vacancy-2026-1-secreta): Org: Chennai Port Authority | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
+- [City Union Bank Vacancy 2026 - 1 Chief Compliance Officer Post](https://freejobdekho.in/job/city-union-bank-vacancy-2026-1-chief-complian): Org: City Union Bank | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 11-01-2027
+- [STPI Vacancy 2026 - 1 Chief Operating Officer Post](https://freejobdekho.in/job/stpi-vacancy-2026-1-chief-operating-officer-p): Org: STPI | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 01-01-2027
 - [Tahsil Office Arni Vacancy 2026 - 6 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-arni-vacancy-2026-6-mahsul-seva): Org: Tahsil Office Arni | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [IIM Mumbai Vacancy 2026 - 1 Project Associate (Ecosystem & Community) Post](https://freejobdekho.in/job/iim-mumbai-vacancy-2026-1-project-associate-e): Org: IIM Mumbai | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 07-01-2027
 - [Tahsil Office Ralegaon Vacancy 2026 - 8 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-ralegaon-vacancy-2026-8-mahsul): Org: Tahsil Office Ralegaon | Region: Maharashtra | Vacancies: 8 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -58,9 +61,6 @@
 - [DLSA Vacancy 2026 - 1 Para Legal Volunteer Post](https://freejobdekho.in/job/dlsa-vacancy-2026-1-para-legal-volunteer-post): Org: DLSA | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 02-01-2027
 - [Gujarat University Vacancy 2026 - 7 Teaching cum Research Associate, Teaching Assistant Posts](https://freejobdekho.in/job/gujarat-university-vacancy-2026-7-teaching-cu): Org: Gujarat University | Region: Gujarat | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 21-12-2026
 - [Tamil Nadu Forest Department Vacancy 2026 - 1 Hardware Engineer Post](https://freejobdekho.in/job/tamil-nadu-forest-department-vacancy-2026-1-h): Org: Tamil Nadu Forest Department | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [Tamil Nadu Forest Department Vacancy 2026 - 1 Software Engineer Post](https://freejobdekho.in/job/tamil-nadu-forest-department-vacancy-2026-1-s): Org: Tamil Nadu Forest Department | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [Ariyalur District Child Protection Unit Vacancy 2026 - 1 Out Reach Worker Post](https://freejobdekho.in/job/ariyalur-district-child-protection-unit-vacan): Org: Ariyalur District Child Protection Unit | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 28-12-2026
-- [KV Konni Vacancy 2026 - 2 TGT (Work Experience), PRT Music Posts](https://freejobdekho.in/job/kv-konni-vacancy-2026-2-tgt-work-experience-p): Org: KV Konni | Region: Kerala | Vacancies: 2 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 21-12-2026
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
