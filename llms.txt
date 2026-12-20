@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2418 active notifications (1643 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2421 active notifications (1646 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1643 Active)
+## Latest Government Jobs (1646 Active)
+- [Sub-Divisional Magistrate Office, Pachora Vacancy 2026 - 35 Police Patil Posts](https://freejobdekho.in/job/sub-divisional-magistrate-office-pachora-vaca): Org: Sub-Divisional Magistrate Office, Pachora | Region: Maharashtra | Vacancies: 35 Posts | Eligibility: 10th Pass | Last Date: 04-01-2027
+- [Tehsildar Lakhani Vacancy 2026 - 4 Revenue Servant (Mahsul Sevak) Posts](https://freejobdekho.in/job/tehsildar-lakhani-vacancy-2026-4-revenue-serv): Org: Tehsildar Lakhani | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Tehsildar Office Sakoli Vacancy 2026 - 5 Revenue Sevak Posts](https://freejobdekho.in/job/tehsildar-office-sakoli-vacancy-2026-5-revenu): Org: Tehsildar Office Sakoli | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [SDO Ambajogai Vacancy 2026 - 9 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/sdo-ambajogai-vacancy-2026-9-revenue-servant): Org: SDO Ambajogai | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tahsil Office Kelapur Vacancy 2026 - 6 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-kelapur-vacancy-2026-6-revenue): Org: Tahsil Office Kelapur | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tehsildar Office Amravati Vacancy 2026 - 25 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tehsildar-office-amravati-vacancy-2026-25-rev): Org: Tehsildar Office Amravati | Region: Maharashtra | Vacancies: 25 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -58,9 +61,6 @@
 - [UPSRTC Driver Recruitment 2026 | Rojgar Mela District Wise 2026](https://freejobdekho.in/job/upsrtc-driver-dec-2026): Org: UPSRTC | Region: Uttar Pradesh | Eligibility: 12th Pass | Last Date: 21-12-2026
 - [Vikram Dev University Vacancy 2026 - 1 Ombudsperson Post](https://freejobdekho.in/job/vikram-dev-university-vacancy-2026-1-ombudspe): Org: Vikram Dev University | Region: Odisha | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [SKRAU Vacancy 2026 - 1 Young Professional-II Post](https://freejobdekho.in/job/skrau-vacancy-2026-1-young-professional-ii-po): Org: SKRAU | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 04-01-2027
-- [KGMU Vacancy 2026 - 1 Senior Resident (Un-registered) Post](https://freejobdekho.in/job/kgmu-vacancy-2026-1-senior-resident-un-regist): Org: KGMU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 26-12-2026
-- [Bhagalpur Collectorate Vacancy 2026 - 10 Case Worker, Security Guard and More Posts](https://freejobdekho.in/job/bhagalpur-collectorate-vacancy-2026-10-case-w): Org: Bhagalpur Collectorate | Region: Bihar | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 08-01-2027
-- [Zila Parishad Munger Vacancy 2026 - 1 Head Clerk (Pradhan Lipik) Post](https://freejobdekho.in/job/zila-parishad-munger-vacancy-2026-1-head-cler): Org: Zila Parishad Munger | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
