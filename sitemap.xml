@@ -31,6 +31,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://freejobdekho.in/terms</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://freejobdekho.in/finance/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -535,19 +541,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://freejobdekho.in/job/latestjob</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://freejobdekho.in/job/up-police-constable-jan26</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freejobdekho.in/job/policeall</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -12415,24 +12409,6 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://freejobdekho.in/job/admit-card</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freejobdekho.in/job/answer-key</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freejobdekho.in/job/syllabus</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
     <loc>https://freejobdekho.in/job/meity-scientist-b-20-posts</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
@@ -12467,12 +12443,6 @@
     <lastmod>2026-12-04</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freejobdekho.in/job/admission</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/svnirtar-deo-occupational-therapist-and-more</loc>
@@ -14357,12 +14327,6 @@
     <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freejobdekho.in/job/quess-corp-technical-fleet-maintenance-and-tr</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://freejobdekho.in/job/upsssc-auditor-and-assistant-accountant-2026</loc>

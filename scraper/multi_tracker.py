@@ -143,7 +143,10 @@ EXCLUDE_WORDS = [
     'contact us', 'android app', 'ios app', 'follow instagram', 'about us',
     'join telegram', 'join whatsapp', 'whatsapp channel', 'install app', 'copyright',
     'har ghar tiranga', 'upload selfie', 'ekalyan status', 'pm kisan check status',
-    'fasal sahayata yojana', 'pm internship scheme', 'play store', 'mobile app', 'download app'
+    'fasal sahayata yojana', 'pm internship scheme', 'play store', 'mobile app', 'download app',
+    'latest sarkari job', 'latest admit card', 'latest answer key', 'latest syllabus',
+    'latest govt jobs', 'admission forms', 'outsourcing jobs', 'quess corp',
+    'mp rojgar panjiyan', 'bihar police result'
 ]
 
 
@@ -160,7 +163,10 @@ def _is_valid_scraped_item(title, href, allowed_host=None, cat=None):
         return False
     if any(bad in tl for bad in EXCLUDE_WORDS):
         return False
-    if any(bad in hl for bad in ('play.google.com', 't.me/', 'whatsapp.com', 'youtube.com', 'facebook.com', 'instagram.com', 'twitter.com', 'x.com/')):
+    tail_slug = hl.rstrip('/').split('/')[-1].split('?')[0].removesuffix('.html').removesuffix('.php')
+    if tail_slug in ('latestjob', 'admit-card', 'answer-key', 'syllabus', 'recruitments', 'admission', 'outsourcing', 'policeall', 'mprojgar', 'latest-jobs', 'results'):
+        return False
+    if any(bad in hl for bad in ('play.google.com', 't.me/', 'whatsapp.com', 'youtube.com', 'facebook.com', 'instagram.com', 'twitter.com', 'x.com/', 'tinyurl.com', 'bit.ly')):
         return False
     if cat == 'latest-jobs' and re.search(r'\b202[0-4]\b', t) and not re.search(r'\b(202[5-7]|202[0-4]-\d{2})\b', t):
         return False
@@ -535,7 +541,9 @@ def _resolve_seo_brief(j):
 
 COMPETITOR_HTML_DOMAINS = (
     'sarkariresult.com', 'sarkariresult.cm', 'sarkariresult.app',
-    'sarkariresults.org.in', 'fastjobsearchers.com', 'freejobalert.com',
+    'sarkariresults.org.in', 'sarkariresulter.com', 'riktiresult.com',
+    'sarkariexam.com', 'indgovtjobs.in',
+    'fastjobsearchers.com', 'freejobalert.com',
     'rojgarresult.com', 'freejobdekho.in', 'sarkariresultportal.com',
     'sarkariresult.tools'
 )
@@ -590,6 +598,17 @@ def _is_govt_or_official_domain(u):
     return any(host.endswith(sfx) for sfx in ('.gov.in', '.nic.in', '.ac.in', '.edu.in', '.res.in', '.org.in', '.co.in', '.gov', '.bank.in'))
 
 
+URL_SHORTENER_HOSTS = (
+    'tinyurl.com', 'bit.ly', 'rb.gy', 'cutt.ly', 'rebrand.ly',
+    't.ly', 'shorturl.at', 'is.gd', 'goo.gl', 't.co'
+)
+
+
+def _is_shortener_host(u):
+    host = _get_host(u)
+    return bool(host and any(host == d or host.endswith('.' + d) for d in URL_SHORTENER_HOSTS))
+
+
 def _is_broken_or_placeholder_url(u):
     if not u:
         return True
@@ -597,9 +616,9 @@ def _is_broken_or_placeholder_url(u):
     low = s.lower()
     if s == '#' or not low.startswith('http'):
         return True
-    if 'freejobdekho.in' in low or 'google.com/search' in low:
+    if 'freejobdekho.in' in low or 'google.com/search' in low or 'play.google.com' in low:
         return True
-    if _is_competitor_host(s) and not _is_direct_doc_url(s):
+    if _is_competitor_host(s) or _is_shortener_host(s):
         return True
     return False
 
@@ -644,14 +663,14 @@ def resolve_job_action_urls(j):
     o_ok = '' if (_is_broken_or_placeholder_url(raw_o) or _is_competitor_host(raw_o)) else raw_o
 
     if not o_ok:
-        o_ok = _derive_portal_home(a_ok) or _derive_portal_home(n_ok) or (a_ok if (a_ok and not _is_competitor_host(a_ok) and not _is_direct_doc_url(a_ok)) else '')
+        o_ok = _derive_portal_home(a_ok) or _derive_portal_home(n_ok) or (a_ok if (a_ok and not _is_direct_doc_url(a_ok)) else '')
 
     if not a_ok:
-        a_ok = o_ok or n_ok or _build_targeted_search_fallback(title, org, 'apply')
+        a_ok = o_ok or n_ok or 'https://www.ncs.gov.in/'
     if not n_ok:
-        n_ok = a_ok if (a_ok and not 'google.com/search' in a_ok) else (o_ok or _build_targeted_search_fallback(title, org, 'pdf'))
+        n_ok = o_ok or a_ok
     if not o_ok:
-        o_ok = a_ok if (a_ok and not _is_competitor_host(a_ok)) else _build_targeted_search_fallback(title, org, 'official')
+        o_ok = _derive_portal_home(a_ok) or a_ok
 
     return a_ok, n_ok, o_ok
 
@@ -1559,8 +1578,8 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <!-- Exam Prep & Recommended Books Affiliate Box -->
       <div style="margin-top: 20px; padding: 16px; background: linear-gradient(135deg, rgba(37, 99, 235, 0.05) 0%, rgba(99, 102, 241, 0.05) 100%); border: 1.5px solid rgba(37, 99, 235, 0.2); border-radius: var(--radius-md);">
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; flex-wrap: wrap; gap: 6px;">
-          <strong style="font-size: 14px; color: var(--primary);">📚 {title} – Recommended Preparation &amp; Solved Papers</strong>
-          <span style="font-size: 10px; background: rgba(37, 99, 235, 0.12); color: var(--primary); padding: 2px 8px; border-radius: 9999px; font-weight: 800; text-transform: uppercase;">Top Rated</span>
+          <strong style="font-size: 14px; color: var(--primary);">📚 {title} – Exam Preparation Books (Partner Affiliate Links)</strong>
+          <span style="font-size: 10px; background: rgba(37, 99, 235, 0.12); color: var(--primary); padding: 2px 8px; border-radius: 9999px; font-weight: 800; text-transform: uppercase;">Amazon Associate</span>
         </div>
         <p style="font-size: 12.5px; color: var(--text-muted); margin-bottom: 12px;">Order recommended preparation books and previous year solved papers for this syllabus:</p>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
@@ -1639,6 +1658,7 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <a href="/about">About Us</a> •
       <a href="/disclaimer">Disclaimer</a> •
       <a href="/privacy-policy">Privacy Policy</a> •
+      <a href="/terms">Terms of Use</a> •
       <a href="/contact">Contact Us</a> •
       <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> •
       <a href="{LOOT_BAZAAR_URL}" target="_blank">Student Deals</a> •
@@ -1927,7 +1947,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     </div>
   </main>
   <footer>
-    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/guides/">Exam Guides</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/contact">Contact</a></p>
+    <p>© 2026 FreeJobDekho.in • <a href="/">Home</a> • <a href="/hub/latest-jobs">Latest Jobs</a> • <a href="/hub/admit-card">Admit Card</a> • <a href="/hub/results">Results</a> • <a href="/guides/">Exam Guides</a> • <a href="/finance/?profile=student">0-Balance Accounts &amp; Cards</a> • <a href="/about">About</a> • <a href="/privacy-policy">Privacy</a> • <a href="/terms">Terms</a> • <a href="/contact">Contact</a></p>
   </footer>
   <script defer src="/assets/eligibility.js?v=3"></script>
 </body>
@@ -2142,6 +2162,12 @@ def generate_sitemap(jobs, hub_slugs=None):
         '    <priority>0.6</priority>',
         '  </url>',
         '  <url>',
+        '    <loc>https://freejobdekho.in/terms</loc>',
+        f'    <lastmod>{today_str}</lastmod>',
+        '    <changefreq>monthly</changefreq>',
+        '    <priority>0.6</priority>',
+        '  </url>',
+        '  <url>',
         '    <loc>https://freejobdekho.in/finance/</loc>',
         f'    <lastmod>{today_str}</lastmod>',
         '    <changefreq>weekly</changefreq>',
@@ -2295,14 +2321,10 @@ def extract_official_links(soup, fallback_url="", title="", org="", category="la
     """
     Extracts real, direct government & official board apply/admit/result links,
     official notification PDFs, and board websites using candidate scoring.
-    Allows direct CDN notice PDFs as lower-priority fallback while blocking competitor HTML pages.
+    Strictly excludes competitor domains, URL shorteners, and Google Search fallback URLs.
     """
     if soup is None:
-        return (
-            _build_targeted_search_fallback(title, org, "apply"),
-            _build_targeted_search_fallback(title, org, "pdf"),
-            _build_targeted_search_fallback(title, org, "official"),
-        )
+        return '', '', ''
 
     candidates = []
     seen_pairs = set()
@@ -2314,11 +2336,11 @@ def extract_official_links(soup, fallback_url="", title="", org="", category="la
         low_href = href.lower()
         if any(b in low_href for b in LINK_NOISE_DOMAINS):
             return
+        if _is_competitor_host(href) or _is_shortener_host(href) or 'google.com/search' in low_href:
+            return
         a_low = (anchor_text or '').strip().lower()
         c_low = (ctx_text or '').strip().lower()
         if any(n in a_low for n in ('join telegram', 'join whatsapp', 'download app', 'android app', 'ios app', 'watch video', 'hindi video', 'latest government jobs', 'view latest job', 'view all', 'latest notifications', 'pdf to word', 'image to pdf', 'word to pdf', 'excel to pdf')):
-            return
-        if _is_competitor_host(href) and not _is_direct_doc_url(href):
             return
         key = (href, c_low[:100])
         if key not in seen_pairs:
@@ -2445,30 +2467,17 @@ def extract_official_links(soup, fallback_url="", title="", org="", category="la
         best_official = (
             _derive_portal_home(best_apply)
             or _derive_portal_home(best_notif)
-            or (best_apply if (best_apply and not _is_competitor_host(best_apply) and not _is_direct_doc_url(best_apply)) else None)
+            or (best_apply if (best_apply and not _is_direct_doc_url(best_apply)) else '')
         )
 
     if not best_apply:
-        if best_official:
-            best_apply = best_official
-        elif best_notif and not _is_competitor_host(best_notif):
-            best_apply = _derive_portal_home(best_notif) or best_notif
-        else:
-            best_apply = _build_targeted_search_fallback(title, org, "apply")
+        best_apply = best_official or _derive_portal_home(best_notif) or best_notif or ''
 
     if not best_notif:
-        if best_official and 'google.com/search' not in best_official:
-            best_notif = best_official
-        elif best_apply and 'google.com/search' not in best_apply:
-            best_notif = best_apply
-        else:
-            best_notif = _build_targeted_search_fallback(title, org, "pdf")
+        best_notif = best_official or best_apply or ''
 
-    if not best_official or _is_competitor_host(best_official):
-        if 'google.com/search' not in best_apply and not _is_competitor_host(best_apply):
-            best_official = _derive_portal_home(best_apply) or best_apply
-        else:
-            best_official = _build_targeted_search_fallback(title, org, "official")
+    if not best_official:
+        best_official = _derive_portal_home(best_apply) or best_apply or ''
 
     return best_apply, best_notif, best_official
 
@@ -3066,6 +3075,8 @@ def scrape_fastjobsearchers(existing_ids, existing_by_id=None, existing_titles=N
                         start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
                         org_name = _infer_org_name(title)
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
+                        if not apply_url or not official_url or _is_broken_or_placeholder_url(apply_url):
+                            continue
                         ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, cat)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
@@ -3149,6 +3160,8 @@ def scrape_sarkariresult(existing_ids, existing_by_id=None, existing_titles=None
                         start_date, last_date = extract_dates_from_page_text(page_text, d_soup)
                         org_name = _infer_org_name(title)
                         apply_url, notif_url, official_url = extract_official_links(d_soup, link, title=title, org=org_name, category=cat)
+                        if not apply_url or not official_url or _is_broken_or_placeholder_url(apply_url):
+                            continue
                         ext_fee, ext_age, ext_sal = extract_job_metadata(d_soup, cat)
 
                         st, dist = detect_state_and_district(title, "", page_text[:2000])
@@ -3334,11 +3347,12 @@ def scrape_freejobalert(existing_ids, existing_by_id=None, existing_titles=None)
                                         with urllib.request.urlopen(d_req, timeout=12) as d_resp:
                                             d_soup = BeautifulSoup(d_resp.read().decode('utf-8', errors='ignore'), 'html.parser')
                                             na, nn, no = extract_official_links(d_soup, detail_link, title=title, org=org, category=ex_job.get('category', 'latest-jobs'))
-                                            ex_job['applyUrl'] = na
-                                            ex_job['notificationUrl'] = nn
-                                            ex_job['officialUrl'] = no
-                                            healed_count += 1
-                                            print(f"[Source 3 Link Healed] {title} -> {na} | {nn}")
+                                            if na and no and not _is_broken_or_placeholder_url(na):
+                                                ex_job['applyUrl'] = na
+                                                ex_job['notificationUrl'] = nn or no
+                                                ex_job['officialUrl'] = no
+                                                healed_count += 1
+                                                print(f"[Source 3 Link Healed] {title} -> {na} | {nn}")
                                     except Exception:
                                         pass
                             continue
@@ -3346,11 +3360,7 @@ def scrape_freejobalert(existing_ids, existing_by_id=None, existing_titles=None)
                         if tkey in seen_titles:
                             continue
 
-                        apply_url, notif_url, official_url = (
-                            _build_targeted_search_fallback(title, org, "apply"),
-                            _build_targeted_search_fallback(title, org, "pdf"),
-                            _build_targeted_search_fallback(title, org, "official"),
-                        )
+                        apply_url, notif_url, official_url = '', '', ''
                         ext_fee, ext_age, ext_sal = None, None, None
                         if detail_link and 'freejobalert.com' in detail_link:
                             for attempt in range(2):
@@ -3371,6 +3381,9 @@ def scrape_freejobalert(existing_ids, existing_by_id=None, existing_titles=None)
                                         break
                                 except Exception:
                                     continue
+
+                        if not apply_url or not official_url or _is_broken_or_placeholder_url(apply_url):
+                            continue
 
                         st, dist = detect_state_and_district(title, org, qual_text)
                         if feed_state and st == "All India":
@@ -3459,6 +3472,8 @@ def scrape_freejobalert(existing_ids, existing_by_id=None, existing_titles=None)
                             )
                     except Exception:
                         pass
+                    if not apply_url or not official_url or _is_broken_or_placeholder_url(apply_url):
+                        continue
                     st, dist = detect_state_and_district(title, org_name, "")
                     qual = detect_qualification(title)
                     item = {
@@ -3553,6 +3568,8 @@ def scrape_rojgarresult(existing_ids, existing_by_id=None, existing_titles=None)
                     except Exception:
                         pass
 
+                    if not apply_url or not official_url or _is_broken_or_placeholder_url(apply_url):
+                        continue
                     st, dist = detect_state_and_district(title, "", "")
                     qual = detect_qualification(title)
 

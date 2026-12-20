@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04",
-  "ownerNote": "High-Approval Lineup Only (3 Zero-Balance Bank Accounts + 1 Guaranteed FD Card + 1 Free Demat — Zero Rejection Fatigue). Active partners: BankSathi + GroMo IndiaSales DMS87900.",
+  "updatedAt": "2026-12-20",
+  "ownerNote": "Curated student banking, FD-secured RuPay card, and demat KYC guides.",
   "offers": [
     {
       "id": "zero-balance-digital-account",
@@ -8,9 +8,9 @@
       "subtitle": "₹0 Minimum Balance • Instant Virtual Debit Card for Exam Fees & UPI",
       "category": "account",
       "partnerApp": "BankSathi",
-      "payoutTier": "Kotak 811 Digital Savings (90%+ Approval for 18+ PAN+Aadhaar)",
+      "payoutTier": "Kotak 811 Digital Savings",
       "needs": ["zero-balance", "all"],
-      "badge": "90%+ High Approval",
+      "badge": "0-Balance Digital Account",
       "highlightMetric": "₹0 Min Balance",
       "approvalSpeed": "5 Min Video KYC",
       "highlights": [
@@ -92,18 +92,18 @@
     {
       "id": "fd-backed-no-cibil-card",
       "title": "SBM Novio RuPay Credit Card (FD-Backed)",
-      "subtitle": "Lifetime Free RuPay UPI Card • Guaranteed Approval • Start FD from ₹2,000",
+      "subtitle": "Lifetime Free RuPay UPI Card • FD-Backed Secured Approval • FD from ₹2,000",
       "category": "card",
       "partnerApp": "GroMo / IndiaSales (DMS87900)",
-      "payoutTier": "Guaranteed Secured Credit Card (Zero Rejection Risk)",
+      "payoutTier": "FD-Backed Secured Credit Card",
       "needs": ["no-cibil", "all"],
-      "badge": "Guaranteed Approval",
+      "badge": "FD-Backed Secured Card",
       "highlightMetric": "FD from ₹2,000",
       "approvalSpeed": "10 Min Digital KYC",
       "highlights": [
         "Lifetime Free SBM Novio RuPay Credit Card — link to UPI & Scan-and-Pay everywhere",
-        "Guaranteed approval with just a ₹2,000+ FD (no income proof or CIBIL score needed)",
-        "Builds your official CIBIL score up to 750+ + BookMyShow Buy 1 Get 1 & Fuel perks"
+        "FD-backed secured approval against a ₹2,000+ Fixed Deposit (no prior credit history needed)",
+        "Helps build official CIBIL credit history over time with timely bill payments"
       ],
       "eligibility": [
         "Age 18+ with PAN Card & Aadhaar",
