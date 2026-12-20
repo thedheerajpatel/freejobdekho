@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2398 active notifications (1623 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2404 active notifications (1629 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,13 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1623 Active)
+## Latest Government Jobs (1629 Active)
+- [DAPCU Vacancy 2026 - 2 Medical Officer, ICTC Lab Tech Posts](https://freejobdekho.in/job/dapcu-vacancy-2026-2-medical-officer-ictc-lab): Org: DAPCU | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 04-01-2027
+- [Tahsil Office Pusad Vacancy 2026 - 12 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-pusad-vacancy-2026-12-revenue-s): Org: Tahsil Office Pusad | Region: Maharashtra | Vacancies: 12 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Tahsil Office Darwha Vacancy 2026 - 10 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-darwha-vacancy-2026-10-revenue): Org: Tahsil Office Darwha | Region: Maharashtra | Vacancies: 10 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [ChPA Vacancy 2026 - 1 Executive Engineer (Elec.) (Class I) Post](https://freejobdekho.in/job/chpa-vacancy-2026-1-executive-engineer-elec-c): Org: ChPA | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 22-01-2027
+- [DCPO Salem Vacancy 2026 - 1 Assistant cum Data Entry Operator Post](https://freejobdekho.in/job/dcpo-salem-vacancy-2026-1-assistant-cum-data): Org: DCPO Salem | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 26-12-2026
+- [IIITDM Kancheepuram Vacancy 2026 - 1 Project Associate I Post](https://freejobdekho.in/job/iiitdm-kancheepuram-vacancy-2026-1-project-as): Org: IIITDM Kancheepuram | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
 - [Tahsildar Office Mulchera Vacancy 2026 - 5 Kotwal Posts](https://freejobdekho.in/job/tahsildar-office-mulchera-vacancy-2026-5-kotw): Org: Tahsildar Office Mulchera | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [TMV Vacancy 2026 - 1 Programmer Post](https://freejobdekho.in/job/tmv-vacancy-2026-1-programmer-post): Org: TMV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 24-12-2026
 - [TMV Vacancy 2026 - 1 Office Superintendent Post](https://freejobdekho.in/job/tmv-vacancy-2026-1-office-superintendent-post): Org: TMV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 24-12-2026
@@ -55,12 +61,6 @@
 - [CIPET Vacancy 2026 - 1 Consultant (Administration) Post](https://freejobdekho.in/job/cipet-vacancy-2026-1-consultant-administratio): Org: CIPET | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 01-01-2027
 - [TN Forest Department Vacancy 2026 - 1 GIS Expert Post](https://freejobdekho.in/job/tn-forest-department-vacancy-2026-1-gis-exper): Org: TN Forest Department | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [Kudumbashree Vacancy 2026 - 44 Buds Teacher Posts](https://freejobdekho.in/job/kudumbashree-vacancy-2026-44-buds-teacher-pos): Org: Kudumbashree | Region: Kerala | Vacancies: 44 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
-- [KSSM Vacancy 2026 - 1 Accounting Assistant ( We care Project) Post](https://freejobdekho.in/job/kssm-vacancy-2026-1-accounting-assistant-we-c): Org: KSSM | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
-- [Thrissur District Court Vacancy 2026 - 4 Office Attendant, LD Typist and More Posts](https://freejobdekho.in/job/thrissur-district-court-vacancy-2026-4-office): Org: Thrissur District Court | Region: Kerala | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 29-12-2026
-- [MDL Mazagon Dock Apprentice Online Form 2026](https://freejobdekho.in/job/mdl-mazagon-apprentices-dec26): Org: MDL | Region: All India | Vacancies: 200 Posts | Eligibility: 12th Pass | Last Date: 06-01-2027
-- [NHPC Apprentice Online Form 2026](https://freejobdekho.in/job/nhpc-apprentice-dec-2026): Org: NHPC | Region: All India | Vacancies: 136 Posts | Eligibility: 12th Pass | Last Date: 05-01-2027
-- [IPPB Junior Associate and Assistant Manager Online Form 2026](https://freejobdekho.in/job/ippb-ja-am-dec-2026): Org: IPPB | Region: All India | Vacancies: 285 Posts | Eligibility: 12th Pass | Last Date: 10-01-2027
-- [FSM PGDM Admissions Online Form 2027](https://freejobdekho.in/job/fsm-pgdm-admission-2027): Org: FSM | Region: All India | Vacancies: 2027 Posts | Eligibility: ITI / Diploma | Last Date: 20-12-2026
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
