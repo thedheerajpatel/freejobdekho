@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2465 active notifications (1690 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2395 active notifications (1620 Latest Jobs, 302 Admit Cards, 366 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1690 Active)
+## Latest Government Jobs (1620 Active)
+- [Archaeological Survey of India Vacancy 2026 - 1 Legal Consultant Post](https://freejobdekho.in/job/archaeological-survey-of-india-vacancy-2026-1): Org: Archaeological Survey of India | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 23-12-2026
+- [IARI Vacancy 2026 - 1 Junior Research Fellow (JRF) / Project Associate-I (PA-I) Posts](https://freejobdekho.in/job/iari-vacancy-2026-1-junior-research-fellow-jr): Org: IARI | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 23-12-2026
+- [DCPU Vellore Vacancy 2026 - 1 Assistant cum Data Entry Operator Post](https://freejobdekho.in/job/dcpu-vellore-vacancy-2026-1-assistant-cum-dat): Org: DCPU Vellore | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 24-12-2026
 - [Civil Hospital Raigad-Alibag Vacancy 2026 - 2 ICTC Lab Tech., ICTC Counsellor Posts](https://freejobdekho.in/job/civil-hospital-raigad-alibag-vacancy-2026-2-i): Org: Civil Hospital Raigad-Alibag | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 01-01-2027
 - [TMC Vacancy 2026 - 1 Dentist Post](https://freejobdekho.in/job/tmc-vacancy-2026-1-dentist-post): Org: TMC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 06-01-2027
 - [NFDC Vacancy 2026 - 1 Electrician – Electrical, Plumbing & Basic Civil Maintenance Posts](https://freejobdekho.in/job/nfdc-vacancy-2026-1-electrician-electrical-pl): Org: NFDC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 27-12-2026
@@ -58,9 +61,6 @@
 - [Tahsil Office Mehkar Vacancy 2026 - 15 Revenue Servant Posts](https://freejobdekho.in/job/tahsil-office-mehkar-vacancy-2026-15-revenue): Org: Tahsil Office Mehkar | Region: Maharashtra | Vacancies: 15 Posts | Eligibility: Graduate | Last Date: 30-12-2026
 - [TMC CCE Vacancy 2026 - 2 Counselor Posts](https://freejobdekho.in/job/tmc-cce-vacancy-2026-2-counselor-posts): Org: TMC CCE | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 07-01-2027
 - [Tahsildar Lakhandur Vacancy 2026 - 2 Revenue Servant (Mahsul Sevak) Posts](https://freejobdekho.in/job/tahsildar-lakhandur-vacancy-2026-2-revenue-se): Org: Tahsildar Lakhandur | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [JJB Tamil Nadu Vacancy 2026 - 1 Social Worker Member Post](https://freejobdekho.in/job/jjb-tamil-nadu-vacancy-2026-1-social-worker-m): Org: JJB Tamil Nadu | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 19-01-2027
-- [DHEW Vacancy 2026 - 1 District Mission Coordinator Post](https://freejobdekho.in/job/dhew-vacancy-2026-1-district-mission-coordina): Org: DHEW | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
-- [DCPU Chengalpattu Vacancy 2026 - 1 Counsellor Post](https://freejobdekho.in/job/dcpu-chengalpattu-vacancy-2026-1-counsellor-p): Org: DCPU Chengalpattu | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (302 Active)
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
