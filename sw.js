@@ -1,5 +1,5 @@
 // FreeJobDekho PWA Service Worker - Fast & Offline Resilient
-const CACHE_NAME = 'fjd-cache-v6';
+const CACHE_NAME = 'fjd-cache-v7';
 const PRECACHE_ASSETS = [
   '/',
   '/manifest.json',
@@ -41,7 +41,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // Jobs data or dynamic pages: Network first, fallback to cache
-  if (url.pathname.endsWith('jobs-data.json') || url.pathname.endsWith('jobs-index.json') || url.pathname.endsWith('.html') || url.pathname === '/' || url.pathname.startsWith('/job/') || url.pathname.startsWith('/hub/') || url.pathname.startsWith('/finance/') || url.pathname.startsWith('/guides/') || !url.pathname.includes('.')) {
+  if (url.pathname.endsWith('jobs-data.json') || url.pathname.endsWith('jobs-index.json') || url.pathname.endsWith('jobs-archive.json') || url.pathname.endsWith('.html') || url.pathname === '/' || url.pathname.startsWith('/job/') || url.pathname.startsWith('/hub/') || url.pathname.startsWith('/finance/') || url.pathname.startsWith('/guides/') || !url.pathname.includes('.')) {
     event.respondWith(
       fetch(event.request)
         .then((response) => {
