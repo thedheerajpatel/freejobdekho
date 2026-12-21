@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2431 active notifications (1635 Latest Jobs, 307 Admit Cards, 383 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2442 active notifications (1646 Latest Jobs, 307 Admit Cards, 383 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,18 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1635 Active)
+## Latest Government Jobs (1646 Active)
+- [ASBB Vacancy 2026 - 1 Computer Programmer Post](https://freejobdekho.in/job/asbb-vacancy-2026-1-computer-programmer-post): Org: ASBB | Region: Assam | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
+- [District Commissioner Office, South Salmara Mankachar Vacancy 2026 - 19 Counsellor, Social Worker and More Posts](https://freejobdekho.in/job/district-commissioner-office-south-salmara-ma): Org: District Commissioner Office, South Salmara Mankachar | Region: Assam | Vacancies: 19 Posts | Eligibility: 12th Pass | Last Date: 11-01-2027
+- [MSETCL Vacancy 2026 - 307 Assistant Engineer (Transmission), Assistant Engineer (Telecom) Posts](https://freejobdekho.in/job/msetcl-vacancy-2026-307-assistant-engineer-tr): Org: MSETCL | Region: Maharashtra | Vacancies: 307 Posts | Eligibility: ITI / Diploma | Last Date: 29-01-2027
+- [Deccan College Vacancy 2026 - 2 Contributory Teacher Posts](https://freejobdekho.in/job/deccan-college-vacancy-2026-2-contributory-te): Org: Deccan College | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 21-12-2026
+- [SDO Majalgaon Vacancy 2026 - 10 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/sdo-majalgaon-vacancy-2026-10-mahsul-sevak-ko): Org: SDO Majalgaon | Region: Maharashtra | Vacancies: 10 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
+- [IOM Vacancy 2026 - 4 Programme Assistant, Programme Lead and More Posts](https://freejobdekho.in/job/iom-vacancy-2026-4-programme-assistant-progra): Org: IOM | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 30-12-2026
+- [RGNIYD Vacancy 2026 - 2 Training Associate Posts](https://freejobdekho.in/job/rgniyd-vacancy-2026-2-training-associate-post): Org: RGNIYD | Region: Tamil Nadu | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 11-01-2027
+- [NITT Vacancy 2026 - 1 Junior Research Fellow (JRF), Project Associate - I Posts](https://freejobdekho.in/job/nitt-vacancy-2026-1-junior-research-fellow-jr): Org: NITT | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 01-01-2027
+- [TGPSC Vacancy 2026 - 235 Technical Posts Posts](https://freejobdekho.in/job/tgpsc-vacancy-2026-235-technical-posts-posts): Org: TGPSC | Region: Telangana | Vacancies: 235 Posts | Eligibility: Graduate | Last Date: 20-01-2027
+- [Sangareddy District Vacancy 2026 - 48 Junior Assistant, Cook and More Posts](https://freejobdekho.in/job/sangareddy-district-vacancy-2026-48-junior-as): Org: Sangareddy District | Region: Telangana | Vacancies: 48 Posts | Eligibility: Graduate | Last Date: 01-01-2027
+- [RTA Medak Vacancy 2026 - 1 District Road Safety Coordinator Post](https://freejobdekho.in/job/rta-medak-vacancy-2026-1-district-road-safety): Org: RTA Medak | Region: Telangana | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 05-01-2027
 - [RU Vacancy 2026 - 123 Graduate Apprenticeship Training Posts](https://freejobdekho.in/job/ru-vacancy-2026-123-graduate-apprenticeship-t): Org: RU | Region: Jharkhand | Vacancies: 123 Posts | Eligibility: Graduate | Last Date: 05-01-2027
 - [IIT Ropar Vacancy 2026 - 1 Project Staff Post](https://freejobdekho.in/job/iit-ropar-vacancy-2026-1-project-staff-post): Org: IIT Ropar | Region: Punjab | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 02-01-2027
 - [GMC Baramati Vacancy 2026 - 48 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/gmc-baramati-vacancy-2026-48-professor-associ): Org: GMC Baramati | Region: Maharashtra | Vacancies: 48 Posts | Eligibility: Graduate | Last Date: 29-12-2026
@@ -50,17 +61,6 @@
 - [OUAT Vacancy 2026 - 4 Computer Assistant, Project Assistant and More Posts](https://freejobdekho.in/job/ouat-vacancy-2026-4-computer-assistant-projec): Org: OUAT | Region: Odisha | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 28-12-2026
 - [OUAT Vacancy 2026 - 7 Field Assistant, Office & Account Assistant and More Posts](https://freejobdekho.in/job/ouat-vacancy-2026-7-field-assistant-office-ac): Org: OUAT | Region: Odisha | Vacancies: 7 Posts | Eligibility: 12th Pass | Last Date: 28-12-2026
 - [BRIC-ILS Vacancy 2026 - 1 Senior Project Associate Post](https://freejobdekho.in/job/bric-ils-vacancy-2026-1-senior-project-associ): Org: BRIC-ILS | Region: Odisha | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 10-01-2027
-- [Anna University Vacancy 2026 - 1 Senior Project Associate I Post](https://freejobdekho.in/job/anna-university-vacancy-2026-1-senior-project): Org: Anna University | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
-- [IIM Kozhikode Vacancy 2026 - 1 Junior Accounting Assistant Post](https://freejobdekho.in/job/iim-kozhikode-vacancy-2026-1-junior-accountin): Org: IIM Kozhikode | Region: Kerala | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 10-01-2027
-- [Kerala High Court Vacancy 2026 - 1 Junior Technical Officer Post](https://freejobdekho.in/job/kerala-high-court-vacancy-2026-1-junior-techn): Org: Kerala High Court | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 08-01-2027
-- [IIM Kozhikode Vacancy 2026 - 3 Executive (C.A.R.E) Posts](https://freejobdekho.in/job/iim-kozhikode-vacancy-2026-3-executive-care-p): Org: IIM Kozhikode | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 07-01-2027
-- [Tahsil Office Sangrampur Vacancy 2026 - 5 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-sangrampur-vacancy-2026-5-mahsu): Org: Tahsil Office Sangrampur | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Tahsildar Tumsar Vacancy 2026 - 14 Mahasul Sevak Posts](https://freejobdekho.in/job/tahsildar-tumsar-vacancy-2026-14-mahasul-seva): Org: Tahsildar Tumsar | Region: Maharashtra | Vacancies: 14 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [SDO Office Parli Vaijnath Vacancy 2026 - 6 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/sdo-office-parli-vaijnath-vacancy-2026-6-reve): Org: SDO Office Parli Vaijnath | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
-- [Nagapattinam District Social Welfare Department Vacancy 2026 - 1 District Mission Coordinator Post](https://freejobdekho.in/job/nagapattinam-district-social-welfare-departme): Org: Nagapattinam District Social Welfare Department | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
-- [One Stop Centre Nagapattinam Vacancy 2026 - 1 Security-II Post](https://freejobdekho.in/job/one-stop-centre-nagapattinam-vacancy-2026-1-s): Org: One Stop Centre Nagapattinam | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 31-12-2026
-- [TANUVAS Vacancy 2026 - 3 Project Associate, Scientific Administrative Assistant and More Posts](https://freejobdekho.in/job/tanuvas-vacancy-2026-3-project-associate-scie): Org: TANUVAS | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
-- [TGVVP Vacancy 2026 - 10 Civil Assistant Surgeon Specialists (CASS), CAS (GDMO) Posts](https://freejobdekho.in/job/tgvvp-vacancy-2026-10-civil-assistant-surgeon): Org: TGVVP | Region: Telangana | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 29-12-2026
 
 ## Admit Cards & Exam City Intimation (307 Active)
 - [GPSSB Mukhya Sevika Admit Card 2026](https://freejobdekho.in/job/gpssb-mukhya-sevika-admit-card-2026): Org: GPSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
