@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2381 active notifications (1601 Latest Jobs, 305 Admit Cards, 369 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2387 active notifications (1605 Latest Jobs, 305 Admit Cards, 371 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,11 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1601 Active)
+## Latest Government Jobs (1605 Active)
+- [Anna University Vacancy 2026 - 1 Senior Project Associate I Post](https://freejobdekho.in/job/anna-university-vacancy-2026-1-senior-project): Org: Anna University | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
+- [IIM Kozhikode Vacancy 2026 - 1 Junior Accounting Assistant Post](https://freejobdekho.in/job/iim-kozhikode-vacancy-2026-1-junior-accountin): Org: IIM Kozhikode | Region: Kerala | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 10-01-2027
+- [Kerala High Court Vacancy 2026 - 1 Junior Technical Officer Post](https://freejobdekho.in/job/kerala-high-court-vacancy-2026-1-junior-techn): Org: Kerala High Court | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 08-01-2027
+- [IIM Kozhikode Vacancy 2026 - 3 Executive (C.A.R.E) Posts](https://freejobdekho.in/job/iim-kozhikode-vacancy-2026-3-executive-care-p): Org: IIM Kozhikode | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 07-01-2027
 - [Tahsil Office Sangrampur Vacancy 2026 - 5 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-sangrampur-vacancy-2026-5-mahsu): Org: Tahsil Office Sangrampur | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Tahsildar Tumsar Vacancy 2026 - 14 Mahasul Sevak Posts](https://freejobdekho.in/job/tahsildar-tumsar-vacancy-2026-14-mahasul-seva): Org: Tahsildar Tumsar | Region: Maharashtra | Vacancies: 14 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [SDO Office Parli Vaijnath Vacancy 2026 - 6 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/sdo-office-parli-vaijnath-vacancy-2026-6-reve): Org: SDO Office Parli Vaijnath | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -57,10 +61,6 @@
 - [Tehsildar Office Amravati Vacancy 2026 - 25 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tehsildar-office-amravati-vacancy-2026-25-rev): Org: Tehsildar Office Amravati | Region: Maharashtra | Vacancies: 25 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [Sainik School Nalanda Vacancy 2026 - 2 UDC, Band Master Posts](https://freejobdekho.in/job/sainik-school-nalanda-vacancy-2026-2-udc-band): Org: Sainik School Nalanda | Region: Bihar | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 09-01-2027
 - [APS Mathura Cantt Vacancy 2026 - 6 UDC, LDC and More Posts](https://freejobdekho.in/job/aps-mathura-cantt-vacancy-2026-6-udc-ldc-and): Org: APS Mathura Cantt | Region: Uttar Pradesh | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 05-01-2027
-- [Chennai Port Authority Vacancy 2026 - 1 Secretary (HoD) Post](https://freejobdekho.in/job/chennai-port-authority-vacancy-2026-1-secreta): Org: Chennai Port Authority | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 24-12-2026
-- [City Union Bank Vacancy 2026 - 1 Chief Compliance Officer Post](https://freejobdekho.in/job/city-union-bank-vacancy-2026-1-chief-complian): Org: City Union Bank | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 11-01-2027
-- [STPI Vacancy 2026 - 1 Chief Operating Officer Post](https://freejobdekho.in/job/stpi-vacancy-2026-1-chief-operating-officer-p): Org: STPI | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 01-01-2027
-- [Tahsil Office Arni Vacancy 2026 - 6 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-arni-vacancy-2026-6-mahsul-seva): Org: Tahsil Office Arni | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (305 Active)
 - [APPSC Assistant Professor and Lecturer Admit Card 2026](https://freejobdekho.in/job/appsc-assistant-professor-and-lecturer-admit): Org: APPSC | Region: Andhra Pradesh | Vacancies: Check Notification | Eligibility: Graduate
@@ -89,7 +89,9 @@
 - [ISRO URSC Technician B, Driver Exam Date 2026](https://freejobdekho.in/job/isro-ursc-technician-b-driver-2026): Org: ISRO | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 20-11-2026
 - [APPSC ADO Admit Card 2026 Date Announced](https://freejobdekho.in/job/appsc-ado-admit-card-2026-date-announced): Org: APPSC | Region: Andhra Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 24-12-2026
 
-## Exam Results & Merit Lists (369 Active)
+## Exam Results & Merit Lists (371 Active)
+- [RRC Chennai Provisional Part Panel 2026](https://freejobdekho.in/job/rrc-chennai-provisional-part-panel-2026): Org: RRC | Region: Tamil Nadu | Vacancies: Check Notification | Eligibility: Graduate
+- [SSC Delhi Police Constable Executive Final Result 2026](https://freejobdekho.in/job/ssc-delhi-police-constable-executive-final-re): Org: SSC | Region: Delhi | Vacancies: Check Notification | Eligibility: Graduate
 - [SSC Delhi Police Constable Executive PE & MT Final Result 2026](https://freejobdekho.in/job/ssc-dp-constable-executive-2025): Org: SSC | Region: Delhi | Vacancies: 7565 Posts | Eligibility: ITI / Diploma | Last Date: 31-10-2025
 - [SAI Assistant Coach Coaching Ability Test Shortlist 2026](https://freejobdekho.in/job/sai-assistant-coach-coaching-ability-test-sho): Org: SAI | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [SSC Delhi Police Constable Executive Final Result](https://freejobdekho.in/job/ssc-delhi-police-constable-executive-2025): Org: SSC | Region: Delhi | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 31-10-2025
@@ -108,8 +110,6 @@
 - [RRB NTPC Graduate Final Result 2026](https://freejobdekho.in/job/rrb-ntpc-graduate-final-result-2026): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [IAF Agniveervayu Result 2026 Out](https://freejobdekho.in/job/iaf-agniveervayu-result-2026-out): Org: IAF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [SSC MTS & Havaldar Result 2026](https://freejobdekho.in/job/ssc-mts-havaldar-result-2026): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [UP DELED 2023 Certificate Download](https://freejobdekho.in/job/up-btc-deled-result): Org: UP | Region: Uttar Pradesh | Eligibility: ITI / Diploma
-- [Railway RRB NTPC Graduate Level Final Result 2026](https://freejobdekho.in/job/rrb-ntpc-graduate-06-2025): Org: Railway | Region: All India | Vacancies: 2026 Posts | Eligibility: ITI / Diploma | Last Date: 27-11-2025
 
 ## Official Answer Keys & Cut-Offs (106 Active)
 - [Indian Coast Guard Navik / Yantrik CGEPT Answer Key 2026](https://freejobdekho.in/job/coast-guard-navik-gd-db-cgpet-01-2027): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: ITI / Diploma | Last Date: 21-10-2026
