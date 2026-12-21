@@ -15,7 +15,7 @@ import time
 import html
 import urllib.request
 import urllib.parse
-from datetime import datetime, date
+from datetime import datetime, date, timedelta
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOBS_DATA_FILE = os.path.join(BASE_DIR, 'jobs-data.json')
@@ -108,7 +108,7 @@ def ping_google_indexing(urls, notification_type='URL_UPDATED'):
     sent = 0
     failed = 0
     endpoint = 'https://indexing.googleapis.com/v3/urlNotifications:publish'
-    for target_url in clean_urls[:40]:
+    for target_url in clean_urls[:100]:
         body = json.dumps({'url': target_url, 'type': notification_type}).encode('utf-8')
         try:
             req = urllib.request.Request(
@@ -126,7 +126,7 @@ def ping_google_indexing(urls, notification_type='URL_UPDATED'):
             failed += 1
             if failed == 1:
                 print(f"[Google Indexing Warn] First error on {target_url}: {ex}")
-    print(f"[Google Indexing] Submitted {sent}/{len(clean_urls[:40])} JobPosting URLs (failed: {failed})")
+    print(f"[Google Indexing] Submitted {sent}/{len(clean_urls[:100])} JobPosting URLs (failed: {failed})")
     return sent
 
 ALL_STATES = [
@@ -989,8 +989,13 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
             }
         }
         valid_through_iso = _iso_date(j.get('lastDate'))
-        if valid_through_iso:
-            schema_obj['validThrough'] = valid_through_iso
+        if not valid_through_iso:
+            try:
+                base_dt = datetime.strptime(posted_iso, '%Y-%m-%d').date()
+                valid_through_iso = (base_dt + timedelta(days=30)).strftime('%Y-%m-%d')
+            except Exception:
+                valid_through_iso = (date.today() + timedelta(days=30)).strftime('%Y-%m-%d')
+        schema_obj['validThrough'] = valid_through_iso
         cred_cat = _map_credential_category(j.get('qualification'))
         if cred_cat:
             schema_obj['educationRequirements'] = {
@@ -1827,6 +1832,24 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
             f'</a>'
         )
 
+    more_links_html = ''
+    if len(matched_jobs) > 80:
+        extra_links = []
+        for ej in matched_jobs[80:240]:
+            ejid = ej.get('id', '')
+            if not ejid:
+                continue
+            extra_links.append(
+                f'<a href="/job/{urllib.parse.quote(ejid)}" style="font-size:12px;padding:5px 10px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--primary);text-decoration:none;font-weight:600;">{html.escape(ej.get("title", "Govt Job"))}</a>'
+            )
+        if extra_links:
+            more_links_html = (
+                '<section style="margin-top:24px;" aria-label="More Active Listings">'
+                '<h2 style="font-size:15px;font-weight:800;margin-bottom:10px;">Additional Active Openings &amp; Notifications in This Hub</h2>'
+                f'<div style="display:flex;flex-wrap:wrap;gap:6px;">{"".join(extra_links)}</div>'
+                '</section>'
+            )
+
     sibling_links = ''.join(
         f'<a class="hub-chip{" active" if h["slug"] == slug else ""}" href="/hub/{h["slug"]}">{html.escape(h["short"])} ({h["count"]})</a>'
         for h in all_hubs
@@ -1932,6 +1955,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     <nav class="chips" aria-label="Job Categories and Hubs">__SIBLINGS__</nav>
     <h2 style="font-size:16px;font-weight:800;margin-bottom:12px;">__H1__ – Direct Official Links List</h2>
     <div class="grid">__CARDS__</div>
+    __MORE_LINKS__
     <div class="cta-bar">
       <span><strong>💡 Online Form Tools &amp; Finance:</strong> Clean Signature BG, ID Merger, Resize Photo/PDF free on AllToolBox or check 8th CPC Salary.</span>
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
@@ -1966,6 +1990,7 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
         .replace('__TODAY__', today_iso)
         .replace('__SIBLINGS__', sibling_links)
         .replace('__CARDS__', ''.join(items_html))
+        .replace('__MORE_LINKS__', more_links_html)
     )
 
 
@@ -3694,6 +3719,20 @@ def run_autonomous_autopilot():
         final_db = check_and_mark_expired(existing)
         save_jobs(final_db)
         print("[Status] No new jobs detected. Dates/expired vacancies synchronized.")
+
+    # Gentle daily backlog Indexing API drip (up to 4 rotating active openings per 30m run <= 192/day)
+    if google_indexing_pinged < 4:
+        active_postings = [
+            j for j in final_db
+            if j.get('id') and j.get('category') == 'latest-jobs' and not j.get('isExpired')
+        ]
+        if active_postings:
+            slot_idx = (datetime.now().hour * 2 + (1 if datetime.now().minute >= 30 else 0))
+            step = 4
+            offset = (slot_idx * step) % len(active_postings)
+            drip_slice = (active_postings[offset:] + active_postings[:offset])[:step]
+            drip_urls = [f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}" for j in drip_slice]
+            google_indexing_pinged += ping_google_indexing(drip_urls)
 
     newly_expired_urls = [
         f"https://freejobdekho.in/job/{urllib.parse.quote(j['id'])}"

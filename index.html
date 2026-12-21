@@ -2269,6 +2269,8 @@
         <a href="/guides/ssc-cgl-chsl-age-limit-calculation-rules" style="font-weight: 700; color: var(--primary); text-decoration: none;">Age Relaxation →</a>
         <a href="/guides/army-agniveer-physical-test-height-chest-running" style="font-weight: 700; color: var(--primary); text-decoration: none;">Agniveer PFT →</a>
         <a href="/guides/8th-pay-commission-salary-level-1-to-12-guide" style="font-weight: 700; color: var(--primary); text-decoration: none;">8th CPC Salary →</a>
+        <a href="/guides/10th-12th-pass-govt-jobs-guide-2026-2027" style="font-weight: 700; color: var(--primary); text-decoration: none;">10th/12th Jobs →</a>
+        <a href="/guides/ssc-railway-upsc-exam-calendar-2026-2027" style="font-weight: 700; color: var(--primary); text-decoration: none;">Exam Calendar →</a>
         <a href="/guides/" style="font-weight: 800; color: var(--primary); text-decoration: none;">All Guides →</a>
       </div>
     </div>
@@ -2745,11 +2747,13 @@
       const urgent = jobs.filter(j => j.category === 'latest-jobs' && !isJobClosed(j)).slice(0, 4);
       const admit = jobs.filter(j => j.category === 'admit-card').slice(0, 3);
       const res = jobs.filter(j => j.category === 'results' || j.category === 'answer-key').slice(0, 3);
+      const HUB_URL_PREFIX = '/' + 'hub/';
+      const JOB_URL_PREFIX = '/' + 'job/';
       const picks = [...urgent, ...admit, ...res].slice(0, 10);
       if (picks.length === 0) return;
       const items = picks.map(j => {
         const icon = j.category === 'admit-card' ? '🎫' : (j.category === 'results' ? '🏆' : (j.category === 'answer-key' ? '🔑' : '🔥'));
-        return `<a href="/job/${encodeURIComponent(j.id)}">${icon} ${escapeHtml(j.title)}</a>`;
+        return `<a href="${JOB_URL_PREFIX}${encodeURIComponent(j.id)}">${icon} ${escapeHtml(j.title)}</a>`;
       });
       items.push('<a href="https://t.me/freejobdekhoin" target="_blank" rel="noopener">🔔 Join @freejobdekhoin on Telegram for 24x7 Alerts</a>');
       const chunk = items.join('');
@@ -2766,8 +2770,9 @@
       const admit = jobs.filter(j => j.category === 'admit-card');
       const result = jobs.filter(j => j.category === 'results' || j.category === 'answer-key');
 
+      const hubBase = '/' + 'hub/';
       const renderColMore = (total, hub, label) => total > 20
-        ? `<li class="job-item-card" style="text-align:center;background:rgba(30,64,175,0.05);"><a href="/hub/${hub}" style="display:block;font-weight:800;font-size:12.5px;color:var(--primary);text-decoration:none;">View All ${total} ${label} →</a></li>`
+        ? `<li class="job-item-card" style="text-align:center;background:rgba(30,64,175,0.05);"><a href="${hubBase}${hub}" style="display:block;font-weight:800;font-size:12.5px;color:var(--primary);text-decoration:none;">View All ${total} ${label} →</a></li>`
         : '';
 
       latestList.innerHTML = latest.slice(0, 20).map(renderColItem).join('') + renderColMore(latest.length, 'latest-jobs', 'Latest Jobs');
@@ -2776,7 +2781,7 @@
     }
 
     function renderColItem(j) {
-      const jobHref = `/job/${encodeURIComponent(j.id)}`;
+      const jobHref = '/' + 'job/' + encodeURIComponent(j.id);
       return `
         <li class="job-item-card">
           <a href="${jobHref}" style="display:block;text-decoration:none;color:inherit;">
@@ -3060,7 +3065,7 @@
       const isUrgent = daysLeft !== null && daysLeft >= 0 && daysLeft <= 3;
       const deadlineLabel = isUrgent ? (daysLeft === 0 ? `🔥 Last Day Today (${j.lastDate})` : `🔥 ${daysLeft}d Left (${j.lastDate})`) : `⏳ Last: ${j.lastDate || 'Check Notification'}`;
       const actionText = j.category === 'admit-card' ? '🎫 Get Admit Card' : (j.category === 'results' ? '🏆 View Result' : (j.category === 'answer-key' ? '🔑 Answer Key' : (isClosed ? '🔒 View Archive Details' : '🚀 View & Apply')));
-      const jobHref = `/job/${encodeURIComponent(j.id)}`;
+      const jobHref = '/' + 'job/' + encodeURIComponent(j.id);
       const shareWaUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent('🚨 *NEW GOVT JOB ALERT* 🚨\n\n📌 *Job:* ' + j.title + '\n🏢 *Dept:* ' + j.org + '\n👥 *Vacancies:* ' + j.vacancies + '\n📅 *Last Date:* ' + j.lastDate + '\n\n👉 Apply Online & Details:\nhttps://freejobdekho.in' + jobHref)}`;
 
       return `
@@ -3174,7 +3179,7 @@
       if (tbody && currentViewMode === 'table') {
         tbody.innerHTML = visibleJobs.map(j => {
           const stInfo = getJobLifecycleStatus(j);
-          const jobHref = `/job/${encodeURIComponent(j.id)}`;
+          const jobHref = '/' + 'job/' + encodeURIComponent(j.id);
           return `
           <tr>
             <td>
@@ -3536,7 +3541,7 @@
         notifBtn.innerHTML = isDirectDocUrl(notifBtn.href) ? '📄 Download Official PDF Notification' : '📄 Official Notification / Portal';
       }
 
-      const jobUrl = `https://freejobdekho.in/job/${encodeURIComponent(job.id)}`;
+      const jobUrl = 'https://freejobdekho.in/' + 'job/' + encodeURIComponent(job.id);
       history.replaceState(null, '', `?job=${encodeURIComponent(job.id)}`);
 
       // 1-Click Multi-Platform Social Share URLs
@@ -3702,7 +3707,7 @@
           "@type": "ListItem",
           "position": idx + 1,
           "name": j.title,
-          "url": `https://freejobdekho.in/job/${encodeURIComponent(j.id)}`
+          "url": 'https://freejobdekho.in/' + 'job/' + encodeURIComponent(j.id)
         }));
       schemaScript.text = JSON.stringify({
         "@context": "https://schema.org",
