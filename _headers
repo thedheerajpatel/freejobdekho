@@ -31,3 +31,18 @@
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=3600
   Access-Control-Allow-Origin: *
+
+/
+  Cache-Control: public, max-age=60, s-maxage=300
+
+/job/*
+  Cache-Control: public, max-age=120, s-maxage=600
+
+/hub/*
+  Cache-Control: public, max-age=120, s-maxage=600
+
+/guides/*
+  Cache-Control: public, max-age=300, s-maxage=3600
+
+/finance/*
+  Cache-Control: public, max-age=300, s-maxage=3600

@@ -20,6 +20,7 @@ from datetime import datetime, date, timedelta
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JOBS_DATA_FILE = os.path.join(BASE_DIR, 'jobs-data.json')
 JOBS_INDEX_FILE = os.path.join(BASE_DIR, 'jobs-index.json')
+JOBS_ARCHIVE_FILE = os.path.join(BASE_DIR, 'jobs-archive.json')
 HEALTH_FILE = os.path.join(BASE_DIR, 'health-report.json')
 SITEMAP_FILE = os.path.join(BASE_DIR, 'sitemap.xml')
 STATIC_JOB_DIR = os.path.join(BASE_DIR, 'job')
@@ -146,7 +147,8 @@ EXCLUDE_WORDS = [
     'fasal sahayata yojana', 'pm internship scheme', 'play store', 'mobile app', 'download app',
     'latest sarkari job', 'latest admit card', 'latest answer key', 'latest syllabus',
     'latest govt jobs', 'admission forms', 'outsourcing jobs', 'quess corp',
-    'mp rojgar panjiyan', 'bihar police result'
+    'mp rojgar panjiyan', 'bihar police result', 'exam prep karo', 'karo app',
+    'up private jobs'
 ]
 
 
@@ -1696,11 +1698,14 @@ def _compact_job_record(j):
 
 
 def generate_jobs_index(jobs):
-    """Write ultra-lightweight jobs-index.json for fast mobile homepage loading."""
-    compact = [_compact_job_record(j) for j in jobs]
+    """Write lightweight active-only jobs-index.json + lazy jobs-archive.json for fast mobile load."""
+    active_compact = [_compact_job_record(j) for j in jobs if not j.get('isExpired')]
+    archive_compact = [_compact_job_record(j) for j in jobs if j.get('isExpired')]
     with open(JOBS_INDEX_FILE, 'w', encoding='utf-8') as f:
-        json.dump(compact, f, ensure_ascii=False, separators=(',', ':'))
-    print(f"[Speed] Built compact {JOBS_INDEX_FILE} ({len(compact)} records, {os.path.getsize(JOBS_INDEX_FILE) // 1024} KB)")
+        json.dump(active_compact, f, ensure_ascii=False, separators=(',', ':'))
+    with open(JOBS_ARCHIVE_FILE, 'w', encoding='utf-8') as f:
+        json.dump(archive_compact, f, ensure_ascii=False, separators=(',', ':'))
+    print(f"[Speed] Built active {JOBS_INDEX_FILE} ({len(active_compact)} records, {os.path.getsize(JOBS_INDEX_FILE) // 1024} KB) + archive ({len(archive_compact)} records, {os.path.getsize(JOBS_ARCHIVE_FILE) // 1024} KB)")
 
 
 def _job_blob(j):
