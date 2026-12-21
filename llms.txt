@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2354 active notifications (1582 Latest Jobs, 301 Admit Cards, 365 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2358 active notifications (1584 Latest Jobs, 303 Admit Cards, 365 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1582 Active)
+## Latest Government Jobs (1584 Active)
+- [NLC Graduate Apprentice & Technician Apprentice – 544 Posts](https://freejobdekho.in/job/nlc-graduate-apprentice-technician-apprentice): Org: NLC | Region: All India | Vacancies: 544 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
 - [NABARD Assistant Manager Grade A – 158 Posts](https://freejobdekho.in/job/nabard-assistant-manager-grade-a-158-posts): Org: NABARD | Region: All India | Vacancies: 158 Posts | Eligibility: Post Graduate | Last Date: 11-01-2027
 - [JKSSB JE Junior Engineer Online Form 2026 for 127 Post](https://freejobdekho.in/job/jkssb-junior-engineer-2026): Org: JKSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-12-2026
 - [Coconut Development Board Various Post Online Form 2026](https://freejobdekho.in/job/coconut-various-post-2026): Org: Coconut | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 21-12-2026
@@ -60,9 +61,10 @@
 - [Archaeological Survey of India Vacancy 2026 - 1 Legal Consultant Post](https://freejobdekho.in/job/archaeological-survey-of-india-vacancy-2026-1): Org: Archaeological Survey of India | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 23-12-2026
 - [IARI Vacancy 2026 - 1 Junior Research Fellow (JRF) / Project Associate-I (PA-I) Posts](https://freejobdekho.in/job/iari-vacancy-2026-1-junior-research-fellow-jr): Org: IARI | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 23-12-2026
 - [DCPU Vellore Vacancy 2026 - 1 Assistant cum Data Entry Operator Post](https://freejobdekho.in/job/dcpu-vellore-vacancy-2026-1-assistant-cum-dat): Org: DCPU Vellore | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 24-12-2026
-- [Civil Hospital Raigad-Alibag Vacancy 2026 - 2 ICTC Lab Tech., ICTC Counsellor Posts](https://freejobdekho.in/job/civil-hospital-raigad-alibag-vacancy-2026-2-i): Org: Civil Hospital Raigad-Alibag | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 01-01-2027
 
-## Admit Cards & Exam City Intimation (301 Active)
+## Admit Cards & Exam City Intimation (303 Active)
+- [UPESSC UP TGT Admit Card 2026 Out](https://freejobdekho.in/job/upessc-up-tgt-admit-card-2026-out): Org: UPESSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
+- [IBPS Clerk Mains Admit Card 2026 Out](https://freejobdekho.in/job/ibps-clerk-mains-admit-card-2026-out): Org: IBPS | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
 - [RRB NTPC Graduate Admit Card 2026 Out](https://freejobdekho.in/job/rrb-ntpc-graduate-admit-card-2026-out): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [HTET Admit Card 2026 Out](https://freejobdekho.in/job/htet-admit-card-2026-out): Org: HTET | Region: All India | Vacancies: Check Notification | Eligibility: B.Ed / D.El.Ed
@@ -86,8 +88,6 @@
 - [APPSC ADO Admit Card 2026 Date Announced](https://freejobdekho.in/job/appsc-ado-admit-card-2026-date-announced): Org: APPSC | Region: Andhra Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 24-12-2026
 - [RSSB CET Graduation Level Admit Card 2026 Notice](https://freejobdekho.in/job/rssb-cet-graduation-level-admit-card-2026-not): Org: RSSB | Region: Rajasthan | Vacancies: Check Notification | Eligibility: Graduate
 - [Rajasthan RPSC APO Mains Exam Date 2026](https://freejobdekho.in/job/rpsc-apo-june26): Org: Rajasthan | Region: Rajasthan | Eligibility: ITI / Diploma | Last Date: 07-07-2026
-- [Railway RRB Station Master Exam Date | CEN 08/2026](https://freejobdekho.in/job/rrb-station-master-08-26): Org: Railway | Region: All India | Vacancies: 1265 Posts | Eligibility: 12th Pass | Last Date: 25-11-2026
-- [Railway RRB Ministerial and Isolated Post Exam Date 2026](https://freejobdekho.in/job/rrb-ministerial-isolated-cen-09-2026): Org: Railway | Region: All India | Vacancies: 191 Posts | Eligibility: ITI / Diploma | Last Date: 04-12-2026
 
 ## Exam Results & Merit Lists (365 Active)
 - [UP Police Result](https://freejobdekho.in/job/up-police-constable-jan26): Org: UP | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: ITI / Diploma | Last Date: 30-01-2026
