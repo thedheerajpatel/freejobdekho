@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2345 active notifications (1549 Latest Jobs, 307 Admit Cards, 383 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2347 active notifications (1551 Latest Jobs, 307 Admit Cards, 383 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1549 Active)
+## Latest Government Jobs (1551 Active)
+- [MNNIT Allahabad Vacancy 2026 - 1 Field Investigator Post](https://freejobdekho.in/job/mnnit-allahabad-vacancy-2026-1-field-investig): Org: MNNIT Allahabad | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
+- [MNNIT Allahabad Vacancy 2026 - 2 Junior Research Fellow (JRF), Research Associate-I (RA-I) Posts](https://freejobdekho.in/job/mnnit-allahabad-vacancy-2026-2-junior-researc): Org: MNNIT Allahabad | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 24-12-2026
 - [KEA Vacancy 2026 - 13 General Kannada Teacher, English Language Teacher and More Posts](https://freejobdekho.in/job/kea-vacancy-2026-13-general-kannada-teacher-e): Org: KEA | Region: Karnataka | Vacancies: 13 Posts | Eligibility: 10th Pass | Last Date: 20-01-2027
 - [NHM-TN Vacancy 2026 - 15 Ayush Medical Officer Posts](https://freejobdekho.in/job/nhm-tn-vacancy-2026-15-ayush-medical-officer): Org: NHM-TN | Region: Tamil Nadu | Vacancies: 15 Posts | Eligibility: Graduate | Last Date: 05-01-2027
 - [CUTN Vacancy 2026 - 7 Guest Faculty Posts](https://freejobdekho.in/job/cutn-vacancy-2026-7-guest-faculty-posts): Org: CUTN | Region: Tamil Nadu | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 08-01-2027
@@ -59,8 +61,6 @@
 - [NHM Krishna District Vacancy 2026 - 28 ASHA Posts](https://freejobdekho.in/job/nhm-krishna-district-vacancy-2026-28-asha-pos): Org: NHM Krishna District | Region: Andhra Pradesh | Vacancies: 28 Posts | Eligibility: 10th Pass | Last Date: 24-12-2026
 - [Principal District Court, Vizianagaram Vacancy 2026 - 1 Special Judicial Magistrate of II Class (Excise) Posts](https://freejobdekho.in/job/principal-district-court-vizianagaram-vacancy): Org: Principal District Court, Vizianagaram | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
 - [KFRI Vacancy 2026 - 1 Project Fellow Post](https://freejobdekho.in/job/kfri-vacancy-2026-1-project-fellow-post): Org: KFRI | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 29-12-2026
-- [KFRI Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/kfri-vacancy-2026-1-project-assistant-post): Org: KFRI | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
-- [DME Kerala Vacancy 2026 - 1 EEG Technician Post](https://freejobdekho.in/job/dme-kerala-vacancy-2026-1-eeg-technician-post): Org: DME Kerala | Region: Kerala | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 29-12-2026
 
 ## Admit Cards & Exam City Intimation (307 Active)
 - [GPSSB Mukhya Sevika Admit Card 2026](https://freejobdekho.in/job/gpssb-mukhya-sevika-admit-card-2026): Org: GPSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
