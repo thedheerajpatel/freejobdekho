@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2499 active notifications (1660 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2500 active notifications (1661 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1660 Active)
+## Latest Government Jobs (1661 Active)
+- [UPSC CDS I Online Form 2027 | Date Extended](https://freejobdekho.in/job/upsc-cds-i-2027): Org: UPSC | Region: All India | Vacancies: 451 Posts | Eligibility: 12th Pass | Last Date: Extended: 24-12-2026
 - [GSVM Medical College Vacancy 2026 - 1 Senior Project Assistant Post](https://freejobdekho.in/job/gsvm-medical-college-vacancy-2026-1-senior-pr): Org: GSVM Medical College | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
 - [GSVM Kanpur Vacancy 2026 - 1 Senior Medical Officer Post](https://freejobdekho.in/job/gsvm-kanpur-vacancy-2026-1-senior-medical-off): Org: GSVM Kanpur | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 11-01-2027
 - [MJPRU Vacancy 2026 - 1 Project Fellow Post](https://freejobdekho.in/job/mjpru-vacancy-2026-1-project-fellow-post): Org: MJPRU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 05-01-2027
@@ -60,7 +61,6 @@
 - [Cuddalore Forest Division Vacancy 2026 - 1 Interns / Naturalists Post](https://freejobdekho.in/job/cuddalore-forest-division-vacancy-2026-1-inte): Org: Cuddalore Forest Division | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
 - [PJTAU Vacancy 2026 - 1 Young Professional (I) Post](https://freejobdekho.in/job/pjtau-vacancy-2026-1-young-professional-i-pos): Org: PJTAU | Region: Telangana | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 30-12-2026
 - [Women, Children, Disabled and Senior Citizens Welfare Department, Yadadri Bhuvanagiri Vacancy 2026 - 7 Junior Assistant, Office Subordinate and More Posts](https://freejobdekho.in/job/women-children-disabled-and-senior-citizens-w): Org: Women, Children, Disabled and Senior Citizens Welfare Department, Yadadri Bhuvanagiri | Region: Telangana | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 05-01-2027
-- [SBI Vacancy 2026 - 4 Market Research Analyst, Process Analyst Posts](https://freejobdekho.in/job/sbi-vacancy-2026-4-market-research-analyst-pr): Org: SBI | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 11-01-2027
 
 ## Admit Cards & Exam City Intimation (321 Active)
 - [CISF Paramedical Staff Recruitment 2026 Exam City](https://freejobdekho.in/job/cisf-paramadical-june-2026): Org: CISF | Region: All India | Vacancies: 24 Posts | Eligibility: 12th Pass | Last Date: 07-07-2026
