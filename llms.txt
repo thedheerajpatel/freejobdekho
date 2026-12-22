@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2480 active notifications (1640 Latest Jobs, 322 Admit Cards, 412 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2492 active notifications (1652 Latest Jobs, 322 Admit Cards, 412 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,18 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1640 Active)
+## Latest Government Jobs (1652 Active)
+- [NHM Sindhudurg Vacancy 2026 - 21 Store Keeper / Clerk, Medical Officer and More Posts](https://freejobdekho.in/job/nhm-sindhudurg-vacancy-2026-21-store-keeper-c): Org: NHM Sindhudurg | Region: Maharashtra | Vacancies: 21 Posts | Eligibility: 12th Pass | Last Date: 05-01-2027
+- [ACTREC Vacancy 2026 - 1 Secretarial Assistant Post](https://freejobdekho.in/job/actrec-vacancy-2026-1-secretarial-assistant-p): Org: ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 06-01-2027
+- [Ambajogai Sub-division Vacancy 2026 - 12 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/ambajogai-sub-division-vacancy-2026-12-revenu): Org: Ambajogai Sub-division | Region: Maharashtra | Vacancies: 12 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [ICAR-NBAIR Vacancy 2026 - 1 Young Professional-I Post](https://freejobdekho.in/job/icar-nbair-vacancy-2026-1-young-professional): Org: ICAR-NBAIR | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 04-01-2027
+- [Zilla Panchayath Dakshina Kannada Vacancy 2026 - 7 Supervisor of Gram Panchayat Library and Information Centre Posts](https://freejobdekho.in/job/zilla-panchayath-dakshina-kannada-vacancy-202): Org: Zilla Panchayath Dakshina Kannada | Region: Karnataka | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 19-01-2027
+- [DKZP Vacancy 2026 - 7 Supervisor of Gram Panchayat Library and Information Center Posts](https://freejobdekho.in/job/dkzp-vacancy-2026-7-supervisor-of-gram-pancha): Org: DKZP | Region: Karnataka | Vacancies: 7 Posts | Eligibility: 12th Pass | Last Date: 19-01-2027
+- [TN Forest Department Vacancy 2026 - 3 Senior Research Fellow (SRF), Junior Research Fellow (JRF) Posts](https://freejobdekho.in/job/tn-forest-department-vacancy-2026-3-senior-re): Org: TN Forest Department | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 04-01-2027
+- [Madurai Forest Division Vacancy 2026 - 1 Nature Conservation Practitioner (Intern / Naturalist) Post](https://freejobdekho.in/job/madurai-forest-division-vacancy-2026-1-nature): Org: Madurai Forest Division | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 28-12-2026
+- [Cuddalore Forest Division Vacancy 2026 - 1 Interns / Naturalists Post](https://freejobdekho.in/job/cuddalore-forest-division-vacancy-2026-1-inte): Org: Cuddalore Forest Division | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
+- [PJTAU Vacancy 2026 - 1 Young Professional (I) Post](https://freejobdekho.in/job/pjtau-vacancy-2026-1-young-professional-i-pos): Org: PJTAU | Region: Telangana | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 30-12-2026
+- [Women, Children, Disabled and Senior Citizens Welfare Department, Yadadri Bhuvanagiri Vacancy 2026 - 7 Junior Assistant, Office Subordinate and More Posts](https://freejobdekho.in/job/women-children-disabled-and-senior-citizens-w): Org: Women, Children, Disabled and Senior Citizens Welfare Department, Yadadri Bhuvanagiri | Region: Telangana | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 05-01-2027
 - [SBI Market Research Analyst, Process Analyst – 4 Posts](https://freejobdekho.in/job/sbi-market-research-analyst-process-analyst-4): Org: SBI | Region: All India | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 11-01-2027
 - [SBI Vacancy 2026 - 4 Market Research Analyst, Process Analyst Posts](https://freejobdekho.in/job/sbi-vacancy-2026-4-market-research-analyst-pr): Org: SBI | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 11-01-2027
 - [AIIMS Nagpur Vacancy 2026 - 4 Project Research Scientist, Project Nurse and More Posts](https://freejobdekho.in/job/aiims-nagpur-vacancy-2026-4-project-research): Org: AIIMS Nagpur | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 02-01-2027
@@ -50,17 +61,6 @@
 - [IIT Indore Vacancy 2026 - 4 Electrician, Plumber and More Posts](https://freejobdekho.in/job/iit-indore-vacancy-2026-4-electrician-plumber): Org: IIT Indore | Region: Madhya Pradesh | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 30-12-2026
 - [Directorate of Enforcement Legal Consultant – 124 Posts](https://freejobdekho.in/job/directorate-of-enforcement-legal-consultant-1): Org: Directorate of Enforcement | Region: All India | Vacancies: 124 Posts | Eligibility: Graduate | Last Date: 20-01-2027
 - [SIT West Bengal Vacancy 2026 - 9 Team Lead, Sector Expert Posts](https://freejobdekho.in/job/sit-west-bengal-vacancy-2026-9-team-lead-sect): Org: SIT West Bengal | Region: West Bengal | Vacancies: 9 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
-- [IIT Kharagpur Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-1-research-associa): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 05-01-2027
-- [Sabarkantha District Vacancy 2026 - 9 Additional Public Prosecutor, Female Additional Public Prosecutor Posts](https://freejobdekho.in/job/sabarkantha-district-vacancy-2026-9-additiona): Org: Sabarkantha District | Region: Gujarat | Vacancies: 9 Posts | Eligibility: Graduate | Last Date: 29-12-2026
-- [Junagadh Collector Office Vacancy 2026 - 10 Additional Public Prosecutor Posts](https://freejobdekho.in/job/junagadh-collector-office-vacancy-2026-10-add): Org: Junagadh Collector Office | Region: Gujarat | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 07-01-2027
-- [District Court Barabanki Vacancy 2026 - 95 Junior Assistant, Senior Assistant and More Posts](https://freejobdekho.in/job/district-court-barabanki-vacancy-2026-95-juni): Org: District Court Barabanki | Region: Uttar Pradesh | Vacancies: 95 Posts | Eligibility: Graduate | Last Date: 10-01-2027
-- [VVGNLI Vacancy 2026 - 1 Young Professional Post](https://freejobdekho.in/job/vvgnli-vacancy-2026-1-young-professional-post): Org: VVGNLI | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-12-2026
-- [DDU Gorakhpur University Vacancy 2026 - 1 Project Staff Post](https://freejobdekho.in/job/ddu-gorakhpur-university-vacancy-2026-1-proje): Org: DDU Gorakhpur University | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 29-12-2026
-- [AIIMS Patna Vacancy 2026 - 42 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/aiims-patna-vacancy-2026-42-professor-associa): Org: AIIMS Patna | Region: Bihar | Vacancies: 42 Posts | Eligibility: Graduate | Last Date: 05-02-2027
-- [Bihar Vidhan Sabha Secretariat Vacancy 2026 - 5 Junior Secretariat Assistant Posts](https://freejobdekho.in/job/bihar-vidhan-sabha-secretariat-vacancy-2026-5): Org: Bihar Vidhan Sabha Secretariat | Region: Bihar | Vacancies: 5 Posts | Eligibility: 12th Pass | Last Date: 06-01-2027
-- [ED Legal Consultant – 124 Posts](https://freejobdekho.in/job/ed-legal-consultant-124-posts): Org: ED | Region: All India | Vacancies: 124 Posts | Eligibility: Graduate | Last Date: 20-01-2027
-- [NIT Calicut Vacancy 2026 - 1 Project Fellow Post](https://freejobdekho.in/job/nit-calicut-vacancy-2026-1-project-fellow-pos): Org: NIT Calicut | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 04-01-2027
-- [SCTIMST Vacancy 2026 - 1 Apprentice Trainee in Pathology Post](https://freejobdekho.in/job/sctimst-vacancy-2026-1-apprentice-trainee-in): Org: SCTIMST | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
 
 ## Admit Cards & Exam City Intimation (322 Active)
 - [SCI Junior Court Attendant Admit Card 2026 for 130 Post](https://freejobdekho.in/job/sci-junior-court-attendant-2026): Org: SCI | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 25-11-2026
