@@ -148,7 +148,8 @@ EXCLUDE_WORDS = [
     'latest sarkari job', 'latest admit card', 'latest answer key', 'latest syllabus',
     'latest govt jobs', 'admission forms', 'outsourcing jobs', 'quess corp',
     'mp rojgar panjiyan', 'bihar police result', 'exam prep karo', 'karo app',
-    'up private jobs'
+    'up private jobs', 'aadhar card', 'aadhaar card', 'voter id card',
+    'pan card download', 'ration card download', 'medhasoft scholarship', 'ongc scholarship'
 ]
 
 
@@ -497,28 +498,30 @@ def _dedupe_title_tokens(text):
 
 def _build_seo_title(raw_title, raw_vac, cat):
     base = _dedupe_title_tokens(raw_title or 'Govt Job')
+    base = re.sub(r'\s*\bposts?\s+posts?\b', ' Posts', base, flags=re.I).strip()
     low = base.lower()
+    suffix = ' | FreeJobDekho'
+    max_base = 64 - len(suffix)  # keep total SERP title <= ~64 chars
     if cat == 'results':
-        if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) <= 68:
-            base = f"{base} – Result PDF & Cut Off"
-        elif 'download' not in low and 'link' not in low and len(base) <= 72:
-            base = f"{base} Direct Link"
+        if not any(k in low for k in ('cut off', 'cutoff', 'merit', 'scorecard')) and len(base) + 12 <= max_base:
+            base = f"{base} – Result PDF"
     elif cat == 'admit-card':
-        if not any(k in low for k in ('exam date', 'download', 'city slip', 'hall ticket')) and len(base) <= 66:
-            base = f"{base} – Hall Ticket & Exam Date"
-        elif 'download' not in low and len(base) <= 72:
-            base = f"{base} Download"
+        if not any(k in low for k in ('exam date', 'download', 'city slip', 'hall ticket')) and len(base) + 12 <= max_base:
+            base = f"{base} – Admit Card"
     elif cat == 'answer-key':
-        if not any(k in low for k in ('pdf', 'objection', 'download')) and len(base) <= 68:
-            base = f"{base} – Answer Key PDF & Link"
+        if not any(k in low for k in ('pdf', 'objection', 'download')) and len(base) + 11 <= max_base:
+            base = f"{base} – Key PDF"
     else:
         if _has_meaningful_vac(raw_vac) and not _title_has_vac(base, raw_vac):
-            base = f"{base} ({str(raw_vac).strip()})"
-        if not any(k in low for k in ('online form', 'apply online', 'recruitment', 'vacancy', 'bharti')) and len(base) <= 66:
-            base = f"{base} – Apply Online & Eligibility"
-        elif 'eligibility' not in low and len(base) <= 62:
-            base = f"{base} – Eligibility & Last Date"
-    return f"{base} | FreeJobDekho.in"
+            vac_short = str(raw_vac).strip()
+            if len(base) + len(vac_short) + 3 <= max_base:
+                base = f"{base} ({vac_short})"
+        if not any(k in low for k in ('online form', 'apply online', 'recruitment', 'vacancy', 'bharti')) and len(base) + 14 <= max_base:
+            base = f"{base} – Apply Online"
+    if len(base) > max_base:
+        cut = base[:max_base - 1].rsplit(' ', 1)[0].rstrip('.,;:-–|')
+        base = (cut or base[:max_base - 1]) + '…'
+    return f"{base}{suffix}"
 
 
 def _resolve_seo_brief(j):
@@ -1806,7 +1809,15 @@ def _hub_definitions():
 def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
     canonical = f'https://freejobdekho.in/hub/{urllib.parse.quote(slug)}'
     today_iso = datetime.now().strftime('%Y-%m-%d')
-    seo_title = html.escape(f"{heading} – {len(matched_jobs)} Active Updates | FreeJobDekho.in")
+    short_head = re.sub(r'\s*\([^)]*\)', '', heading).strip()
+    hub_suffix = ' | FreeJobDekho'
+    cand_title = f"{short_head} ({len(matched_jobs)} Live){hub_suffix}"
+    if len(cand_title) > 62:
+        cand_title = f"{short_head}{hub_suffix}"
+    if len(cand_title) > 62:
+        max_h = 62 - len(hub_suffix)
+        cand_title = short_head[:max_h - 1].rsplit(' ', 1)[0].rstrip('.,;:-–|') + '…' + hub_suffix
+    seo_title = html.escape(cand_title)
     meta_desc = html.escape(_trim_desc(
         f"{heading}: Check {len(matched_jobs)} verified updates — {subheading}. Direct official apply links, PDF notifications, exam dates & results on FreeJobDekho.in.",
         155
@@ -3695,6 +3706,34 @@ def run_autonomous_autopilot():
     indexnow_pinged = 0
     google_indexing_pinged = 0
     google_indexing_deleted = 0
+    # Deduplicate newly scraped items against active records by (org, exact post count >1, category, lastDate)
+    if all_new_jobs:
+        def _dup_sig(rec):
+            org_n = re.sub(r'[^a-z0-9]+', ' ', str(rec.get('org') or '').lower()).strip()
+            vac_m = re.search(r'(\d+)\s*post', str(rec.get('vacancies') or '').lower())
+            vac_n = int(vac_m.group(1)) if vac_m else 0
+            dt_n = _iso_date(rec.get('lastDate'))
+            if not org_n or vac_n <= 1 or not dt_n:
+                return None
+            return (org_n, vac_n, str(rec.get('category') or 'latest-jobs'), dt_n)
+
+        seen_sigs = set()
+        for ex in existing:
+            if not ex.get('isExpired'):
+                sig = _dup_sig(ex)
+                if sig:
+                    seen_sigs.add(sig)
+        filtered_new = []
+        for nj in all_new_jobs:
+            sig = _dup_sig(nj)
+            if sig and sig in seen_sigs:
+                print(f"[Dedup Skip] {nj.get('id')} matches active {sig}")
+                continue
+            if sig:
+                seen_sigs.add(sig)
+            filtered_new.append(nj)
+        all_new_jobs = filtered_new
+
     if all_new_jobs:
         print(f"\n[Processing] Found {len(all_new_jobs)} brand new verified vacancies!")
         for job in all_new_jobs:
