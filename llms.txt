@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2478 active notifications (1682 Latest Jobs, 307 Admit Cards, 383 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2345 active notifications (1549 Latest Jobs, 307 Admit Cards, 383 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,11 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1682 Active)
+## Latest Government Jobs (1549 Active)
+- [KEA Vacancy 2026 - 13 General Kannada Teacher, English Language Teacher and More Posts](https://freejobdekho.in/job/kea-vacancy-2026-13-general-kannada-teacher-e): Org: KEA | Region: Karnataka | Vacancies: 13 Posts | Eligibility: 10th Pass | Last Date: 20-01-2027
+- [NHM-TN Vacancy 2026 - 15 Ayush Medical Officer Posts](https://freejobdekho.in/job/nhm-tn-vacancy-2026-15-ayush-medical-officer): Org: NHM-TN | Region: Tamil Nadu | Vacancies: 15 Posts | Eligibility: Graduate | Last Date: 05-01-2027
+- [CUTN Vacancy 2026 - 7 Guest Faculty Posts](https://freejobdekho.in/job/cutn-vacancy-2026-7-guest-faculty-posts): Org: CUTN | Region: Tamil Nadu | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 08-01-2027
+- [IIM Tiruchirappalli Vacancy 2026 - 7 Academic Associate Posts](https://freejobdekho.in/job/iim-tiruchirappalli-vacancy-2026-7-academic-a): Org: IIM Tiruchirappalli | Region: Tamil Nadu | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 10-01-2027
 - [BOB Vacancy 2026 - 1 MD & CEO Post](https://freejobdekho.in/job/bob-vacancy-2026-1-md-ceo-post): Org: BOB | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 11-01-2027
 - [IDBI Bank Vacancy 2026 - 1 Internal Ombudsman (IO), designated as Chief Customer Service Officer (CCSO) Posts](https://freejobdekho.in/job/idbi-bank-vacancy-2026-1-internal-ombudsman-i): Org: IDBI Bank | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 03-01-2027
 - [BMC Vacancy 2026 - 5 Medical Officer, Specialist Medical Consultant (SMC) - Paediatrician Posts](https://freejobdekho.in/job/bmc-vacancy-2026-5-medical-officer-specialist): Org: BMC | Region: Maharashtra | Vacancies: 5 Posts | Eligibility: ITI / Diploma | Last Date: 04-01-2027
@@ -57,10 +61,6 @@
 - [KFRI Vacancy 2026 - 1 Project Fellow Post](https://freejobdekho.in/job/kfri-vacancy-2026-1-project-fellow-post): Org: KFRI | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 29-12-2026
 - [KFRI Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/kfri-vacancy-2026-1-project-assistant-post): Org: KFRI | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
 - [DME Kerala Vacancy 2026 - 1 EEG Technician Post](https://freejobdekho.in/job/dme-kerala-vacancy-2026-1-eeg-technician-post): Org: DME Kerala | Region: Kerala | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 29-12-2026
-- [ASBB Vacancy 2026 - 1 Computer Programmer Post](https://freejobdekho.in/job/asbb-vacancy-2026-1-computer-programmer-post): Org: ASBB | Region: Assam | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
-- [District Commissioner Office, South Salmara Mankachar Vacancy 2026 - 19 Counsellor, Social Worker and More Posts](https://freejobdekho.in/job/district-commissioner-office-south-salmara-ma): Org: District Commissioner Office, South Salmara Mankachar | Region: Assam | Vacancies: 19 Posts | Eligibility: 12th Pass | Last Date: 11-01-2027
-- [MSETCL Vacancy 2026 - 307 Assistant Engineer (Transmission), Assistant Engineer (Telecom) Posts](https://freejobdekho.in/job/msetcl-vacancy-2026-307-assistant-engineer-tr): Org: MSETCL | Region: Maharashtra | Vacancies: 307 Posts | Eligibility: ITI / Diploma | Last Date: 29-01-2027
-- [Deccan College Vacancy 2026 - 2 Contributory Teacher Posts](https://freejobdekho.in/job/deccan-college-vacancy-2026-2-contributory-te): Org: Deccan College | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 21-12-2026
 
 ## Admit Cards & Exam City Intimation (307 Active)
 - [GPSSB Mukhya Sevika Admit Card 2026](https://freejobdekho.in/job/gpssb-mukhya-sevika-admit-card-2026): Org: GPSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
