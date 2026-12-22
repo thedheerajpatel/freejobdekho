@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2496 active notifications (1657 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2499 active notifications (1660 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1657 Active)
+## Latest Government Jobs (1660 Active)
+- [GSVM Medical College Vacancy 2026 - 1 Senior Project Assistant Post](https://freejobdekho.in/job/gsvm-medical-college-vacancy-2026-1-senior-pr): Org: GSVM Medical College | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
+- [GSVM Kanpur Vacancy 2026 - 1 Senior Medical Officer Post](https://freejobdekho.in/job/gsvm-kanpur-vacancy-2026-1-senior-medical-off): Org: GSVM Kanpur | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 11-01-2027
+- [MJPRU Vacancy 2026 - 1 Project Fellow Post](https://freejobdekho.in/job/mjpru-vacancy-2026-1-project-fellow-post): Org: MJPRU | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 05-01-2027
 - [University of Lucknow Vacancy 2026 - 4 Subject Experts of Computer Posts](https://freejobdekho.in/job/university-of-lucknow-vacancy-2026-4-subject): Org: University of Lucknow | Region: Uttar Pradesh | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 07-01-2027
 - [DLSA Baghpat Vacancy 2026 - 25 Para-Legal Volunteer Posts](https://freejobdekho.in/job/dlsa-baghpat-vacancy-2026-25-para-legal-volun): Org: DLSA Baghpat | Region: Uttar Pradesh | Vacancies: 25 Posts | Eligibility: 10th Pass | Last Date: 07-01-2027
 - [CBMR Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/cbmr-vacancy-2026-1-senior-research-fellow-po): Org: CBMR | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
@@ -58,9 +61,6 @@
 - [PJTAU Vacancy 2026 - 1 Young Professional (I) Post](https://freejobdekho.in/job/pjtau-vacancy-2026-1-young-professional-i-pos): Org: PJTAU | Region: Telangana | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 30-12-2026
 - [Women, Children, Disabled and Senior Citizens Welfare Department, Yadadri Bhuvanagiri Vacancy 2026 - 7 Junior Assistant, Office Subordinate and More Posts](https://freejobdekho.in/job/women-children-disabled-and-senior-citizens-w): Org: Women, Children, Disabled and Senior Citizens Welfare Department, Yadadri Bhuvanagiri | Region: Telangana | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 05-01-2027
 - [SBI Vacancy 2026 - 4 Market Research Analyst, Process Analyst Posts](https://freejobdekho.in/job/sbi-vacancy-2026-4-market-research-analyst-pr): Org: SBI | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 11-01-2027
-- [AIIMS Nagpur Vacancy 2026 - 4 Project Research Scientist, Project Nurse and More Posts](https://freejobdekho.in/job/aiims-nagpur-vacancy-2026-4-project-research): Org: AIIMS Nagpur | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 02-01-2027
-- [TMC ACTREC Vacancy 2026 - 1 Lab Technician Post](https://freejobdekho.in/job/tmc-actrec-vacancy-2026-1-lab-technician-post): Org: TMC ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 30-12-2026
-- [CRPF Vacancy 2026 - 502 Staff Nurse, ASI, Head Constable and other posts Posts](https://freejobdekho.in/job/crpf-vacancy-2026-502-staff-nurse-asi-head-co): Org: CRPF | Region: Karnataka | Vacancies: 502 Posts | Eligibility: 10th Pass | Last Date: 30-01-2027
 
 ## Admit Cards & Exam City Intimation (321 Active)
 - [CISF Paramedical Staff Recruitment 2026 Exam City](https://freejobdekho.in/job/cisf-paramadical-june-2026): Org: CISF | Region: All India | Vacancies: 24 Posts | Eligibility: 12th Pass | Last Date: 07-07-2026
