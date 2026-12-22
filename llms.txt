@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2488 active notifications (1649 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2491 active notifications (1652 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1649 Active)
+## Latest Government Jobs (1652 Active)
+- [IIT Kanpur Vacancy 2026 - 1 Deputy Project Manager Post](https://freejobdekho.in/job/iit-kanpur-vacancy-2026-1-deputy-project-mana): Org: IIT Kanpur | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-01-2027
+- [Lucknow University Vacancy 2026 - 1 Subject Expert of History Post](https://freejobdekho.in/job/lucknow-university-vacancy-2026-1-subject-exp): Org: Lucknow University | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 07-01-2027
+- [Lucknow University Vacancy 2026 - 4 Subject Expert (Business Administration (Management)) Posts](https://freejobdekho.in/job/lucknow-university-vacancy-2026-4-subject-exp): Org: Lucknow University | Region: Uttar Pradesh | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 07-01-2027
 - [BPSC AEDO Recruitment 2026 Apply](https://freejobdekho.in/job/bpsc-aedo-recruitment-2026): Org: BPSC | Region: Bihar | Vacancies: 935 Posts | Eligibility: 12th Pass | Last Date: 31-12-2026
 - [KSBB Vacancy 2026 - 1 District Coordinator Kollam Post](https://freejobdekho.in/job/ksbb-vacancy-2026-1-district-coordinator-koll): Org: KSBB | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 26-12-2026
 - [SI-MET Vacancy 2026 - 1 Assistant Post](https://freejobdekho.in/job/si-met-vacancy-2026-1-assistant-post): Org: SI-MET | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
@@ -58,9 +61,6 @@
 - [CRPF Para Medical Staff Online Form 2027 for 502 Post](https://freejobdekho.in/job/crpf-para-medical-staff-2027): Org: CRPF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 30-01-2027
 - [GNDU Vacancy 2026 - 66 Clerk cum Junior Data Entry Operator, Assistant Professor and More Posts](https://freejobdekho.in/job/gndu-vacancy-2026-66-clerk-cum-junior-data-en): Org: GNDU | Region: Punjab | Vacancies: 66 Posts | Eligibility: 10th Pass | Last Date: 08-01-2027
 - [Punjabi University Vacancy 2026 - 4 Research Fellow, Daily Wager Posts](https://freejobdekho.in/job/punjabi-university-vacancy-2026-4-research-fe): Org: Punjabi University | Region: Punjab | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 27-12-2026
-- [AIMS Mohali Vacancy 2026 - 1 Project Research Scientist-II (Medical) Post](https://freejobdekho.in/job/aims-mohali-vacancy-2026-1-project-research-s): Org: AIMS Mohali | Region: Punjab | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
-- [MPUDC Vacancy 2026 - 1 Engineer-in-Chief Post](https://freejobdekho.in/job/mpudc-vacancy-2026-1-engineer-in-chief-post): Org: MPUDC | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 25-01-2027
-- [Nagar Parishad Lateri Vacancy 2026 - 1 Urban Planning Expert Post](https://freejobdekho.in/job/nagar-parishad-lateri-vacancy-2026-1-urban-pl): Org: Nagar Parishad Lateri | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 16-01-2027
 
 ## Admit Cards & Exam City Intimation (321 Active)
 - [CISF Paramedical Staff Recruitment 2026 Exam City](https://freejobdekho.in/job/cisf-paramadical-june-2026): Org: CISF | Region: All India | Vacancies: 24 Posts | Eligibility: 12th Pass | Last Date: 07-07-2026
