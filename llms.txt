@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2522 active notifications (1647 Latest Jobs, 329 Admit Cards, 440 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2534 active notifications (1659 Latest Jobs, 329 Admit Cards, 440 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,19 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1647 Active)
+## Latest Government Jobs (1659 Active)
+- [Canara Bank Vacancy 2026 - 2 Internal Ombudsman and Chief Digital Officer Posts](https://freejobdekho.in/job/canara-bank-vacancy-2026-2-internal-ombudsman): Org: Canara Bank | Region: Karnataka | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 14-01-2027
+- [ZP Yadgiri Vacancy 2026 - 1 District Project Manager (DPMU) Post](https://freejobdekho.in/job/zp-yadgiri-vacancy-2026-1-district-project-ma): Org: ZP Yadgiri | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 29-12-2026
+- [IKST Vacancy 2026 - 1 Postdoctoral Research Fellow Post](https://freejobdekho.in/job/ikst-vacancy-2026-1-postdoctoral-research-fel): Org: IKST | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 10-01-2027
+- [CUTN Vacancy 2026 - 3 Sports Trainers/Gym Instructors Posts](https://freejobdekho.in/job/cutn-vacancy-2026-3-sports-trainersgym-instru): Org: CUTN | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
+- [Cuddalore Forest Division Vacancy 2026 - 1 Nature Conservation Practitioner Post](https://freejobdekho.in/job/cuddalore-forest-division-vacancy-2026-1-natu): Org: Cuddalore Forest Division | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
+- [NALSAR Vacancy 2026 - 1 Implementation Coordinator Post](https://freejobdekho.in/job/nalsar-vacancy-2026-1-implementation-coordina): Org: NALSAR | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 04-01-2027
+- [Hanumakonda District Vacancy 2026 - 19 Junior Assistant, Typist and More Posts](https://freejobdekho.in/job/hanumakonda-district-vacancy-2026-19-junior-a): Org: Hanumakonda District | Region: Telangana | Vacancies: 19 Posts | Eligibility: 12th Pass | Last Date: 06-01-2027
+- [PJTAU Vacancy 2026 - 1 Senior Research Fellow Post](https://freejobdekho.in/job/pjtau-vacancy-2026-1-senior-research-fellow-p): Org: PJTAU | Region: Telangana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 01-01-2027
+- [ANGRAU Vacancy 2026 - 1 Lady Physical Director Post](https://freejobdekho.in/job/angrau-vacancy-2026-1-lady-physical-director): Org: ANGRAU | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 30-12-2026
+- [Dhanlaxmi Bank Vacancy 2026 - 1 Managing Director & CEO Post](https://freejobdekho.in/job/dhanlaxmi-bank-vacancy-2026-1-managing-direct): Org: Dhanlaxmi Bank | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-01-2027
+- [FSI Vacancy 2026 - 3 Carpenter, Slipway Worker and More Posts](https://freejobdekho.in/job/fsi-vacancy-2026-3-carpenter-slipway-worker-a): Org: FSI | Region: Kerala | Vacancies: 3 Posts | Eligibility: 10th Pass | Last Date: 26-02-2027
+- [CEC Vacancy 2026 - 1 Assistant Professor (Computer) Post](https://freejobdekho.in/job/cec-vacancy-2026-1-assistant-professor-comput): Org: CEC | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 28-12-2026
 - [DLSA Ramanagara Vacancy 2026 - 250 Para Legal Volunteer, PLV Posts](https://freejobdekho.in/job/dlsa-ramanagara-vacancy-2026-250-para-legal-v): Org: DLSA Ramanagara | Region: Karnataka | Vacancies: 250 Posts | Eligibility: 10th Pass | Last Date: 04-01-2027
 - [ITI Limited Vacancy 2026 - 18 Apprentice Posts](https://freejobdekho.in/job/iti-limited-vacancy-2026-18-apprentice-posts): Org: ITI Limited | Region: Karnataka | Vacancies: 18 Posts | Eligibility: ITI / Diploma | Last Date: 29-12-2026
 - [Kuvempu University Vacancy 2026 - 1 Female Doctor Post](https://freejobdekho.in/job/kuvempu-university-vacancy-2026-1-female-doct): Org: Kuvempu University | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
@@ -49,18 +61,6 @@
 - [PAU Vacancy 2026 - 1 Multi Tasking Assistant Post](https://freejobdekho.in/job/pau-vacancy-2026-1-multi-tasking-assistant-po): Org: PAU | Region: Punjab | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 06-01-2027
 - [AVFU Vacancy 2026 - 4 Un-skilled Worker Posts](https://freejobdekho.in/job/avfu-vacancy-2026-4-un-skilled-worker-posts): Org: AVFU | Region: Assam | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 30-12-2026
 - [Oriental Insurance OICL Administrative Officer AO Online Form 2027](https://freejobdekho.in/job/oicl-administrative-officer-dec-2026): Org: Oriental | Region: All India | Vacancies: 596 Posts | Eligibility: 12th Pass | Last Date: 12-01-2027
-- [AIIMS Bhopal Vacancy 2026 - 8 DEO, Research Assistant and More Posts](https://freejobdekho.in/job/aiims-bhopal-vacancy-2026-8-deo-research-assi): Org: AIIMS Bhopal | Region: Madhya Pradesh | Vacancies: 8 Posts | Eligibility: Post Graduate | Last Date: 07-01-2027
-- [RCB Vacancy 2026 - 1 Project Research Scientist-I Post](https://freejobdekho.in/job/rcb-vacancy-2026-1-project-research-scientist): Org: RCB | Region: Haryana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 04-01-2027
-- [IICA Vacancy 2026 - 1 Technical Lead-IT & Platform Delivery Post](https://freejobdekho.in/job/iica-vacancy-2026-1-technical-lead-it-platfor): Org: IICA | Region: Haryana | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 12-01-2027
-- [BRIC-NBRC Vacancy 2026 - 1 Project Research Scientist - II (Non Medical) Posts](https://freejobdekho.in/job/bric-nbrc-vacancy-2026-1-project-research-sci): Org: BRIC-NBRC | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 10-01-2027
-- [PJMCH Vacancy 2026 - 11 Junior Resident (Non Academic) Posts](https://freejobdekho.in/job/pjmch-vacancy-2026-11-junior-resident-non-aca): Org: PJMCH | Region: Jharkhand | Vacancies: 11 Posts | Eligibility: Graduate | Last Date: 05-01-2027
-- [SEBI Officer Grade A (Assistant Manager) – 184 Posts](https://freejobdekho.in/job/sebi-officer-grade-a-assistant-manager-184-po): Org: SEBI | Region: All India | Vacancies: 184 Posts | Eligibility: ITI / Diploma | Last Date: 12-01-2027
-- [Rampur Raza Library Vacancy 2026 - 1 Director Post](https://freejobdekho.in/job/rampur-raza-library-vacancy-2026-1-director-p): Org: Rampur Raza Library | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 17-01-2027
-- [Sainik School Chittorgarh Vacancy 2026 - 1 PEM/PTI Cum Matron (Female) Post](https://freejobdekho.in/job/sainik-school-chittorgarh-vacancy-2026-1-pemp): Org: Sainik School Chittorgarh | Region: Rajasthan | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 07-01-2027
-- [KLSGACI Vacancy 2026 - 13 Staff Nurse, Pharmacist and More Posts](https://freejobdekho.in/job/klsgaci-vacancy-2026-13-staff-nurse-pharmacis): Org: KLSGACI | Region: Madhya Pradesh | Vacancies: 13 Posts | Eligibility: 10th Pass | Last Date: 20-01-2027
-- [NTA CUET PG 2027 OnlineForm](https://freejobdekho.in/job/nta-cuet-pg-2027-application-form): Org: NTA | Region: All India | Eligibility: 12th Pass | Last Date: 11-01-2027
-- [DFCCIL Vacancy 2026 - 1 General Manager (OP&BD) Post](https://freejobdekho.in/job/dfccil-vacancy-2026-1-general-manager-opbd-po): Org: DFCCIL | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-01-2027
-- [PGICH Vacancy 2026 - 3 Dermatologist, General Physician and More Posts](https://freejobdekho.in/job/pgich-vacancy-2026-3-dermatologist-general-ph): Org: PGICH | Region: Uttar Pradesh | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 15-01-2027
 
 ## Admit Cards & Exam City Intimation (329 Active)
 - [UPSC Principal and Vice Principal Exam Date Notice 2026](https://freejobdekho.in/job/upsc-ora-51-2026-august26): Org: UPSC | Region: All India | Vacancies: 828 Posts | Eligibility: ITI / Diploma | Last Date: 17-08-2026
