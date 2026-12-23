@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2395 active notifications (1556 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2398 active notifications (1559 Latest Jobs, 321 Admit Cards, 412 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1556 Active)
+## Latest Government Jobs (1559 Active)
+- [OIL Vacancy 2026 - 3 Contractual Engineer – Artificial Intelligence & Machine Learning (AI/ML), Contractual IT Engineer (Software Developer) Posts](https://freejobdekho.in/job/oil-vacancy-2026-3-contractual-engineer-artif): Org: OIL | Region: Uttar Pradesh | Vacancies: 3 Posts | Eligibility: B.Tech / Degree | Last Date: 19-01-2027
+- [UPMSCL Vacancy 2026 - 1 Account Officer (Finance & Accounts) Post](https://freejobdekho.in/job/upmscl-vacancy-2026-1-account-officer-finance): Org: UPMSCL | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 22-01-2027
+- [Allahabad High Court Vacancy 2026 - 1 Officer on Special Duty (Physiotherapist) (Ex-Cadre) Post](https://freejobdekho.in/job/allahabad-high-court-vacancy-2026-1-officer-o): Org: Allahabad High Court | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 07-01-2027
 - [VJTI Vacancy 2026 - 2 Project Associate, Project Data Associate Posts](https://freejobdekho.in/job/vjti-vacancy-2026-2-project-associate-project): Org: VJTI | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 30-12-2026
 - [UPSC CDS I Online Form 2027 | Date Extended](https://freejobdekho.in/job/upsc-cds-i-2027): Org: UPSC | Region: All India | Vacancies: 451 Posts | Eligibility: 12th Pass | Last Date: Extended: 24-12-2026
 - [GSVM Medical College Vacancy 2026 - 1 Senior Project Assistant Post](https://freejobdekho.in/job/gsvm-medical-college-vacancy-2026-1-senior-pr): Org: GSVM Medical College | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
@@ -58,9 +61,6 @@
 - [Zilla Panchayath Dakshina Kannada Vacancy 2026 - 7 Supervisor of Gram Panchayat Library and Information Centre Posts](https://freejobdekho.in/job/zilla-panchayath-dakshina-kannada-vacancy-202): Org: Zilla Panchayath Dakshina Kannada | Region: Karnataka | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 19-01-2027
 - [DKZP Vacancy 2026 - 7 Supervisor of Gram Panchayat Library and Information Center Posts](https://freejobdekho.in/job/dkzp-vacancy-2026-7-supervisor-of-gram-pancha): Org: DKZP | Region: Karnataka | Vacancies: 7 Posts | Eligibility: 12th Pass | Last Date: 19-01-2027
 - [TN Forest Department Vacancy 2026 - 3 Senior Research Fellow (SRF), Junior Research Fellow (JRF) Posts](https://freejobdekho.in/job/tn-forest-department-vacancy-2026-3-senior-re): Org: TN Forest Department | Region: Tamil Nadu | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 04-01-2027
-- [Madurai Forest Division Vacancy 2026 - 1 Nature Conservation Practitioner (Intern / Naturalist) Post](https://freejobdekho.in/job/madurai-forest-division-vacancy-2026-1-nature): Org: Madurai Forest Division | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 28-12-2026
-- [Cuddalore Forest Division Vacancy 2026 - 1 Interns / Naturalists Post](https://freejobdekho.in/job/cuddalore-forest-division-vacancy-2026-1-inte): Org: Cuddalore Forest Division | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
-- [PJTAU Vacancy 2026 - 1 Young Professional (I) Post](https://freejobdekho.in/job/pjtau-vacancy-2026-1-young-professional-i-pos): Org: PJTAU | Region: Telangana | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 30-12-2026
 
 ## Admit Cards & Exam City Intimation (321 Active)
 - [CISF Paramedical Staff Recruitment 2026 Exam City](https://freejobdekho.in/job/cisf-paramadical-june-2026): Org: CISF | Region: All India | Vacancies: 24 Posts | Eligibility: 12th Pass | Last Date: 07-07-2026
