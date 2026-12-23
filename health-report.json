@@ -1,8 +1,8 @@
 {
   "status": "HEALTHY",
-  "lastRun": "2026-12-23 10:40:49",
-  "durationSeconds": 65.02,
-  "totalJobs": 3837,
+  "lastRun": "2026-12-23 11:35:03",
+  "durationSeconds": 154.76,
+  "totalJobs": 3844,
   "newJobsFound": 7,
   "sources": [
     "FastJobSearchers",
@@ -12,7 +12,7 @@
   ],
   "telegramBroadcasts": 7,
   "indexNowPinged": 12,
-  "googleIndexingPinged": 6,
+  "googleIndexingPinged": 5,
   "googleIndexingDeleted": 0,
   "geminiAIEnabled": true
 }

@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2465 active notifications (1601 Latest Jobs, 328 Admit Cards, 430 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2472 active notifications (1606 Latest Jobs, 328 Admit Cards, 432 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,12 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1601 Active)
+## Latest Government Jobs (1606 Active)
+- [NTA CUET PG 2027 OnlineForm](https://freejobdekho.in/job/nta-cuet-pg-2027-application-form): Org: NTA | Region: All India | Eligibility: 12th Pass | Last Date: 11-01-2027
+- [DFCCIL Vacancy 2026 - 1 General Manager (OP&BD) Post](https://freejobdekho.in/job/dfccil-vacancy-2026-1-general-manager-opbd-po): Org: DFCCIL | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-01-2027
+- [PGICH Vacancy 2026 - 3 Dermatologist, General Physician and More Posts](https://freejobdekho.in/job/pgich-vacancy-2026-3-dermatologist-general-ph): Org: PGICH | Region: Uttar Pradesh | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 15-01-2027
+- [IGIMS Patna Vacancy 2026 - 1 Senior Resident Post](https://freejobdekho.in/job/igims-patna-vacancy-2026-1-senior-resident-po): Org: IGIMS Patna | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 09-01-2027
+- [AIIMS Patna Vacancy 2026 - 2 Research Assistant Posts](https://freejobdekho.in/job/aiims-patna-vacancy-2026-2-research-assistant): Org: AIIMS Patna | Region: Bihar | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 07-01-2027
 - [ANGRAU Vacancy 2026 - 1 Part time Medical Officer Post](https://freejobdekho.in/job/angrau-vacancy-2026-1-part-time-medical-offic): Org: ANGRAU | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
 - [KV Hinjilicut Vacancy 2026 - 1 Regional Language Teacher (Odia) Post](https://freejobdekho.in/job/kv-hinjilicut-vacancy-2026-1-regional-languag): Org: KV Hinjilicut | Region: Odisha | Vacancies: 1 Post | Eligibility: B.Ed / D.El.Ed | Last Date: 04-01-2027
 - [DCPU Coimbatore Vacancy 2026 - 1 Case Worker Post](https://freejobdekho.in/job/dcpu-coimbatore-vacancy-2026-1-case-worker-po): Org: DCPU Coimbatore | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 09-01-2027
@@ -56,11 +61,6 @@
 - [BRIC-NABI Vacancy 2026 - 2 Junior Research Fellow (JRF), Project Associate-I Posts](https://freejobdekho.in/job/bric-nabi-vacancy-2026-2-junior-research-fell): Org: BRIC-NABI | Region: Punjab | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [OICL Administrative Officer – 596 Posts](https://freejobdekho.in/job/oicl-administrative-officer-596-posts): Org: OICL | Region: All India | Vacancies: 596 Posts | Eligibility: Post Graduate | Last Date: 12-01-2027
 - [JNMC AMU Vacancy 2026 - 4 Assistant Professor, Senior Resident Posts](https://freejobdekho.in/job/jnmc-amu-vacancy-2026-4-assistant-professor-s): Org: JNMC AMU | Region: Uttar Pradesh | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 29-12-2026
-- [KRIBHCO Vacancy 2026 - 1 Security Naik Post](https://freejobdekho.in/job/kribhco-vacancy-2026-1-security-naik-post): Org: KRIBHCO | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 12-01-2027
-- [KRIBHCO Vacancy 2026 - 3 Operator, Chief Operator and More Posts](https://freejobdekho.in/job/kribhco-vacancy-2026-3-operator-chief-operato): Org: KRIBHCO | Region: Gujarat | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 12-01-2027
-- [IIITA Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/iiita-vacancy-2026-1-junior-research-fellow-p): Org: IIITA | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-01-2027
-- [KGBV Jalaun Vacancy 2026 - 9 Peon, Lab Assistant and More Posts](https://freejobdekho.in/job/kgbv-jalaun-vacancy-2026-9-peon-lab-assistant): Org: KGBV Jalaun | Region: Uttar Pradesh | Vacancies: 9 Posts | Eligibility: 12th Pass | Last Date: 03-01-2027
-- [MCF Vacancy 2026 - 4 Honorary Visiting Specialist Posts](https://freejobdekho.in/job/mcf-vacancy-2026-4-honorary-visiting-speciali): Org: MCF | Region: Uttar Pradesh | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 23-12-2026
 
 ## Admit Cards & Exam City Intimation (328 Active)
 - [IREL Tradesman Trainee Admit Card 2026](https://freejobdekho.in/job/irel-tradesman-trainee-admit-card-2026): Org: IREL | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
@@ -89,7 +89,9 @@
 - [GPSSB Mukhya Sevika Admit Card 2026](https://freejobdekho.in/job/gpssb-mukhya-sevika-admit-card-2026): Org: GPSSB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [JEE Main Exam City 2026Soon](https://freejobdekho.in/job/jee-main-admit-card-2027): Org: JEE | Region: All India | Eligibility: ITI / Diploma | Last Date: 31-12-2026
 
-## Exam Results & Merit Lists (430 Active)
+## Exam Results & Merit Lists (432 Active)
+- [Mizoram Police Constable PET PST Result 2026](https://freejobdekho.in/job/mizoram-police-constable-pet-pst-result-2026): Org: Mizoram | Region: Mizoram | Vacancies: Check Notification | Eligibility: Graduate
+- [SSC Stenographer Result 2026](https://freejobdekho.in/job/ssc-stenographer-2026): Org: SSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 15-05-2026
 - [Bhadrak GRS Applicants List 2026](https://freejobdekho.in/job/bhadrak-grs-applicants-list-2026): Org: Bhadrak | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 12-01-2027
 - [RRC Jaipur Level-1 Provisional Part Panel 1 2026](https://freejobdekho.in/job/rrc-jaipur-level-1-provisional-part-panel-1-2): Org: RRC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [NHSRC Finance Controller & Finance Data Analyst Result 2026](https://freejobdekho.in/job/nhsrc-finance-controller-finance-data-analyst): Org: NHSRC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
@@ -108,8 +110,6 @@
 - [Delhi Education TGT English (Male) Medical Exam Letter Collection List 2026](https://freejobdekho.in/job/delhi-education-tgt-english-male-medical-exam): Org: Delhi | Region: Delhi | Vacancies: Check Notification | Eligibility: Graduate
 - [NALCO Non-Executive Result 2026](https://freejobdekho.in/job/nalco-non-executive-result-2026): Org: NALCO | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [MPPSC Various Post Selection List 2026](https://freejobdekho.in/job/mppsc-various-post-selection-list-2026): Org: MPPSC | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate
-- [UPSSSC Pharmacist Mains Exam Result 2026 | Advt No 01-Exam/2026](https://freejobdekho.in/job/upsssc-pharmacist-01-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: 29-03-2026
-- [Delhi High Court Junior Judicial Assistant JJA Mains Result 2026](https://freejobdekho.in/job/delhi-hc-jja-restorer-feb26): Org: High Court | Region: Delhi | Vacancies: 152 Posts | Eligibility: ITI / Diploma | Last Date: 23-02-2026
 
 ## Official Answer Keys & Cut-Offs (106 Active)
 - [Indian Coast Guard Navik / Yantrik CGEPT Answer Key 2026](https://freejobdekho.in/job/coast-guard-navik-gd-db-cgpet-01-2027): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: ITI / Diploma | Last Date: 21-10-2026
