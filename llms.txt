@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2559 active notifications (1681 Latest Jobs, 329 Admit Cards, 443 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2561 active notifications (1683 Latest Jobs, 329 Admit Cards, 443 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1681 Active)
+## Latest Government Jobs (1683 Active)
+- [DLSA Gurugram Vacancy 2026 - 1 Para Legal Volunteer Post](https://freejobdekho.in/job/dlsa-gurugram-vacancy-2026-1-para-legal-volun): Org: DLSA Gurugram | Region: Haryana | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 04-01-2027
+- [IIM Amritsar Vacancy 2026 - 7 Electrician, Helper and More Posts](https://freejobdekho.in/job/iim-amritsar-vacancy-2026-7-electrician-helpe): Org: IIM Amritsar | Region: Punjab | Vacancies: 7 Posts | Eligibility: 10th Pass | Last Date: 06-01-2027
 - [RITES Vacancy 2026 - 1 Deputy General Manager (Civil-Tunnel Construction Specialist) Post](https://freejobdekho.in/job/rites-vacancy-2026-1-deputy-general-manager-c): Org: RITES | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-01-2027
 - [RITES Vacancy 2026 - 2 Deputy General Manager (Electrical), Manager (Electrical) Posts](https://freejobdekho.in/job/rites-vacancy-2026-2-deputy-general-manager-e): Org: RITES | Region: Haryana | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 27-01-2027
 - [SVSU Vacancy 2026 - 1 Deputy Librarian Post](https://freejobdekho.in/job/svsu-vacancy-2026-1-deputy-librarian-post): Org: SVSU | Region: Haryana | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 13-01-2027
@@ -59,8 +61,6 @@
 - [RRC Southern Railway Vacancy 2026 - 438 ALP, Technician and More Posts](https://freejobdekho.in/job/rrc-southern-railway-vacancy-2026-438-alp-tec): Org: RRC Southern Railway | Region: Tamil Nadu | Vacancies: 438 Posts | Eligibility: 12th Pass | Last Date: 22-01-2027
 - [District Health Society, Cuddalore Vacancy 2026 - 5 Medical Consultant (Y & N) Posts](https://freejobdekho.in/job/district-health-society-cuddalore-vacancy-202): Org: District Health Society, Cuddalore | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 26-12-2026
 - [IMU Vacancy 2026 - 6 Faculty, Assistant Engineer and More Posts](https://freejobdekho.in/job/imu-vacancy-2026-6-faculty-assistant-engineer): Org: IMU | Region: Tamil Nadu | Vacancies: 6 Posts | Eligibility: ITI / Diploma | Last Date: 07-01-2027
-- [Sessions Judge, Hyderabad Vacancy 2026 - 1 Prosecuting Officer Post](https://freejobdekho.in/job/sessions-judge-hyderabad-vacancy-2026-1-prose): Org: Sessions Judge, Hyderabad | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-12-2026
-- [Medchal Malkajgiri District Court Vacancy 2026 - 1 Senior Superintendent (Head Clerk) Post](https://freejobdekho.in/job/medchal-malkajgiri-district-court-vacancy-202): Org: Medchal Malkajgiri District Court | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 05-01-2027
 
 ## Admit Cards & Exam City Intimation (329 Active)
 - [UPSC Principal and Vice Principal Exam Date Notice 2026](https://freejobdekho.in/job/upsc-ora-51-2026-august26): Org: UPSC | Region: All India | Vacancies: 828 Posts | Eligibility: ITI / Diploma | Last Date: 17-08-2026
