@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2553 active notifications (1675 Latest Jobs, 329 Admit Cards, 443 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2554 active notifications (1676 Latest Jobs, 329 Admit Cards, 443 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1675 Active)
+## Latest Government Jobs (1676 Active)
+- [DLSA Kota Vacancy 2026 - 4 Para Legal Volunteer Posts](https://freejobdekho.in/job/dlsa-kota-vacancy-2026-4-para-legal-volunteer): Org: DLSA Kota | Region: Rajasthan | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 15-01-2027
 - [IACS Vacancy 2026 - 2 Internship Posts](https://freejobdekho.in/job/iacs-vacancy-2026-2-internship-posts): Org: IACS | Region: West Bengal | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 28-12-2026
 - [IIT Gandhinagar Vacancy 2026 - 1 Senior Project Associate Post](https://freejobdekho.in/job/iit-gandhinagar-vacancy-2026-1-senior-project): Org: IIT Gandhinagar | Region: Gujarat | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [UPUMS Vacancy 2026 - 5 Laboratory Assistant/DEO, Research Scientist and More Posts](https://freejobdekho.in/job/upums-vacancy-2026-5-laboratory-assistantdeo): Org: UPUMS | Region: Uttar Pradesh | Vacancies: 5 Posts | Eligibility: 10th Pass | Last Date: 30-12-2026
@@ -60,7 +61,6 @@
 - [IIIT Ranchi Vacancy 2026 - 1 Registrar Post](https://freejobdekho.in/job/iiit-ranchi-vacancy-2026-1-registrar-post): Org: IIIT Ranchi | Region: Jharkhand | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 22-01-2027
 - [CIP Ranchi Vacancy 2026 - 1 Senior Resident (Psychiatry) Post](https://freejobdekho.in/job/cip-ranchi-vacancy-2026-1-senior-resident-psy): Org: CIP Ranchi | Region: Jharkhand | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 06-01-2027
 - [District & Sessions Judge, Kamrup(M) Vacancy 2026 - 5 Peon, Chowkidar Posts](https://freejobdekho.in/job/district-sessions-judge-kamrupm-vacancy-2026): Org: District & Sessions Judge, Kamrup(M) | Region: Assam | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 31-01-2027
-- [District Commissioner Hailakandi Vacancy 2026 - 15 Accountant, Data Analyst and More Posts](https://freejobdekho.in/job/district-commissioner-hailakandi-vacancy-2026): Org: District Commissioner Hailakandi | Region: Assam | Vacancies: 15 Posts | Eligibility: 12th Pass | Last Date: 15-01-2027
 
 ## Admit Cards & Exam City Intimation (329 Active)
 - [UPSC Principal and Vice Principal Exam Date Notice 2026](https://freejobdekho.in/job/upsc-ora-51-2026-august26): Org: UPSC | Region: All India | Vacancies: 828 Posts | Eligibility: ITI / Diploma | Last Date: 17-08-2026
