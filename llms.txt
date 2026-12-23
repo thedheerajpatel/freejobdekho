@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2405 active notifications (1565 Latest Jobs, 322 Admit Cards, 412 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2412 active notifications (1567 Latest Jobs, 324 Admit Cards, 415 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1565 Active)
+## Latest Government Jobs (1567 Active)
+- [OICL Administrative Officer – 596 Posts](https://freejobdekho.in/job/oicl-administrative-officer-596-posts): Org: OICL | Region: All India | Vacancies: 596 Posts | Eligibility: Post Graduate | Last Date: 12-01-2027
+- [JNMC AMU Vacancy 2026 - 4 Assistant Professor, Senior Resident Posts](https://freejobdekho.in/job/jnmc-amu-vacancy-2026-4-assistant-professor-s): Org: JNMC AMU | Region: Uttar Pradesh | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 29-12-2026
 - [KRIBHCO Vacancy 2026 - 1 Security Naik Post](https://freejobdekho.in/job/kribhco-vacancy-2026-1-security-naik-post): Org: KRIBHCO | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 12-01-2027
 - [KRIBHCO Vacancy 2026 - 3 Operator, Chief Operator and More Posts](https://freejobdekho.in/job/kribhco-vacancy-2026-3-operator-chief-operato): Org: KRIBHCO | Region: Gujarat | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 12-01-2027
 - [IIITA Vacancy 2026 - 1 Junior Research Fellow Post](https://freejobdekho.in/job/iiita-vacancy-2026-1-junior-research-fellow-p): Org: IIITA | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 21-01-2027
@@ -59,10 +61,10 @@
 - [VPA Vacancy 2026 - 1 Deputy Chief Mechanical Engineer Post](https://freejobdekho.in/job/vpa-vacancy-2026-1-deputy-chief-mechanical-en): Org: VPA | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 22-01-2027
 - [ICAR-CMFRI Vacancy 2026 - 1 Young Professional-I (Modelling) Post](https://freejobdekho.in/job/icar-cmfri-vacancy-2026-1-young-professional): Org: ICAR-CMFRI | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 05-01-2027
 - [ACSM Vacancy 2026 - 1 Junior Manager Technical (Production) Post](https://freejobdekho.in/job/acsm-vacancy-2026-1-junior-manager-technical): Org: ACSM | Region: Kerala | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 29-12-2026
-- [IIMK Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/iimk-vacancy-2026-1-research-associate-post): Org: IIMK | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 11-01-2027
-- [NHM Sindhudurg Vacancy 2026 - 21 Store Keeper / Clerk, Medical Officer and More Posts](https://freejobdekho.in/job/nhm-sindhudurg-vacancy-2026-21-store-keeper-c): Org: NHM Sindhudurg | Region: Maharashtra | Vacancies: 21 Posts | Eligibility: 12th Pass | Last Date: 05-01-2027
 
-## Admit Cards & Exam City Intimation (322 Active)
+## Admit Cards & Exam City Intimation (324 Active)
+- [HPRCA Teacher & Radiographer Admit Card 2026](https://freejobdekho.in/job/hprca-teacher-radiographer-admit-card-2026): Org: HPRCA | Region: Himachal Pradesh | Vacancies: Check Notification | Eligibility: Graduate
+- [RRB NTPC Admit Card 2026](https://freejobdekho.in/job/rrb-ntpc-admit-card-2026): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [SCI Junior Court Attendant Admit Card 2026 Out](https://freejobdekho.in/job/sci-junior-court-attendant-admit-card-2026-ou): Org: SCI | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [CISF Paramedical Staff Recruitment 2026 Exam City](https://freejobdekho.in/job/cisf-paramadical-june-2026): Org: CISF | Region: All India | Vacancies: 24 Posts | Eligibility: 12th Pass | Last Date: 07-07-2026
 - [SCI Junior Court Attendant Admit Card 2026 for 130 Post](https://freejobdekho.in/job/sci-junior-court-attendant-2026): Org: SCI | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 25-11-2026
@@ -86,10 +88,11 @@
 - [MRPL Fire Officer Interview Admit Card 2026](https://freejobdekho.in/job/mrpl-fire-officer-interview-admit-card-2026): Org: MRPL | Region: All India | Vacancies: Check Notification | Eligibility: 12th Pass
 - [UPESSC UP TGT Admit Card 2026 Out](https://freejobdekho.in/job/upessc-up-tgt-admit-card-2026-out): Org: UPESSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate
 - [IBPS Clerk Mains Admit Card 2026 Out](https://freejobdekho.in/job/ibps-clerk-mains-admit-card-2026-out): Org: IBPS | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [SIDBI Assistant Manager Admit Card 2026](https://freejobdekho.in/job/sidbi-assistant-manager-nov-2026): Org: SIDBI | Region: All India | Vacancies: 68 Posts | Eligibility: 12th Pass | Last Date: 11-12-2026
-- [RRB NTPC Graduate Admit Card 2026 Out](https://freejobdekho.in/job/rrb-ntpc-graduate-admit-card-2026-out): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 
-## Exam Results & Merit Lists (412 Active)
+## Exam Results & Merit Lists (415 Active)
+- [Delhi Education TGT English (Male) Medical Exam Letter Collection List 2026](https://freejobdekho.in/job/delhi-education-tgt-english-male-medical-exam): Org: Delhi | Region: Delhi | Vacancies: Check Notification | Eligibility: Graduate
+- [NALCO Non-Executive Result 2026](https://freejobdekho.in/job/nalco-non-executive-result-2026): Org: NALCO | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
+- [MPPSC Various Post Selection List 2026](https://freejobdekho.in/job/mppsc-various-post-selection-list-2026): Org: MPPSC | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate
 - [UPSSSC Pharmacist Mains Exam Result 2026 | Advt No 01-Exam/2026](https://freejobdekho.in/job/upsssc-pharmacist-01-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: 2026 Posts | Eligibility: 12th Pass | Last Date: 29-03-2026
 - [Delhi High Court Junior Judicial Assistant JJA Mains Result 2026](https://freejobdekho.in/job/delhi-hc-jja-restorer-feb26): Org: High Court | Region: Delhi | Vacancies: 152 Posts | Eligibility: ITI / Diploma | Last Date: 23-02-2026
 - [MPPSC ADPO Result 2026](https://freejobdekho.in/job/mppsc-adpo-2026): Org: MPPSC | Region: Madhya Pradesh | Vacancies: 107 Posts | Eligibility: ITI / Diploma | Last Date: 24-07-2026
@@ -107,9 +110,6 @@
 - [ASACS Various Post Shortlist 2026](https://freejobdekho.in/job/asacs-various-post-shortlist-2026): Org: ASACS | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [Allahabad High Court Private Secretary Result 2026](https://freejobdekho.in/job/allahabad-high-court-private-secretary-result): Org: High Court | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [HPSC Various Posts Result 2026](https://freejobdekho.in/job/hpsc-various-posts-result-2026): Org: HPSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate
-- [Delhi High Court JJA/Restorer Mains Result 2026](https://freejobdekho.in/job/delhi-high-court-jjarestorer-mains-result-202): Org: High Court | Region: Delhi | Vacancies: Check Notification | Eligibility: Graduate
-- [AIIMS CRE 5th Group B, C Result 2026](https://freejobdekho.in/job/aiims-cre-5th-group-b-c-result-2026): Org: AIIMS | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [Canara Bank Apprentice Result 2026 for 3500 Post](https://freejobdekho.in/job/canara-bank-apprentice-2026): Org: Canara | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 17-10-2026
 
 ## Official Answer Keys & Cut-Offs (106 Active)
 - [Indian Coast Guard Navik / Yantrik CGEPT Answer Key 2026](https://freejobdekho.in/job/coast-guard-navik-gd-db-cgpet-01-2027): Org: Indian Coast Guard | Region: All India | Vacancies: 365 Posts | Eligibility: ITI / Diploma | Last Date: 21-10-2026
