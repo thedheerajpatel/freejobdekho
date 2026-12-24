@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2600 active notifications (1696 Latest Jobs, 339 Admit Cards, 458 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2606 active notifications (1702 Latest Jobs, 339 Admit Cards, 458 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,13 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1696 Active)
+## Latest Government Jobs (1702 Active)
+- [SMILE Council Vacancy 2026 - 2 Incubation Manager, Finance and Accounts Officer and More Posts](https://freejobdekho.in/job/smile-council-vacancy-2026-2-incubation-manag): Org: SMILE Council | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 10-01-2027
+- [Coimbatore Medical College Vacancy 2026 - 5 Scientist C, Scientist and More Posts](https://freejobdekho.in/job/coimbatore-medical-college-vacancy-2026-5-sci): Org: Coimbatore Medical College | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: ITI / Diploma | Last Date: 30-12-2026
+- [District Health Society Vellore Vacancy 2026 - 23 Dispenser, Health Inspector and More Posts](https://freejobdekho.in/job/district-health-society-vellore-vacancy-2026): Org: District Health Society Vellore | Region: Tamil Nadu | Vacancies: 23 Posts | Eligibility: 10th Pass | Last Date: 07-01-2027
+- [WCD&SC Mancherial Vacancy 2026 - 144 Anganwadi Teacher, Anganwadi Helper Posts](https://freejobdekho.in/job/wcdsc-mancherial-vacancy-2026-144-anganwadi-t): Org: WCD&SC Mancherial | Region: Telangana | Vacancies: 144 Posts | Eligibility: 12th Pass | Last Date: 10-01-2027
+- [AP Mahesh Bank Vacancy 2026 - 1 Senior Manager / Assistant General Manager / Deputy General Manager (Legal) Posts](https://freejobdekho.in/job/ap-mahesh-bank-vacancy-2026-1-senior-manager): Org: AP Mahesh Bank | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 02-01-2027
+- [District (R&B) Office, Vikarabad Vacancy 2026 - 1 District Road Safety Co-ordinator Post](https://freejobdekho.in/job/district-rb-office-vikarabad-vacancy-2026-1-d): Org: District (R&B) Office, Vikarabad | Region: Telangana | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 31-12-2026
 - [HBCHRC Vacancy 2026 - 3 Scientific Officer, Scientific Assistant Posts](https://freejobdekho.in/job/hbchrc-vacancy-2026-3-scientific-officer-scie): Org: HBCHRC | Region: Punjab | Vacancies: 3 Posts | Eligibility: ITI / Diploma | Last Date: 15-01-2027
 - [HBCH&RC Vacancy 2026 - 1 One Year Fellow (Onco-Pathology) Post](https://freejobdekho.in/job/hbchrc-vacancy-2026-1-one-year-fellow-onco-pa): Org: HBCH&RC | Region: Punjab | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 12-01-2027
 - [IIT Guwahati Vacancy 2026 - 3 Field Investigator Posts](https://freejobdekho.in/job/iit-guwahati-vacancy-2026-3-field-investigato): Org: IIT Guwahati | Region: Assam | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 27-12-2026
@@ -55,12 +61,6 @@
 - [Allahabad High Court Vacancy 2026 - 105 Uttar Pradesh Higher Judicial Service Posts](https://freejobdekho.in/job/allahabad-high-court-vacancy-2026-105-uttar-p): Org: Allahabad High Court | Region: Uttar Pradesh | Vacancies: 105 Posts | Eligibility: Graduate | Last Date: 15-03-2027
 - [University of Allahabad Vacancy 2026 - 1 Research Assistant Post](https://freejobdekho.in/job/university-of-allahabad-vacancy-2026-1-resear): Org: University of Allahabad | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: 12th Pass | Last Date: 20-01-2027
 - [IUL Vacancy 2026 - 1 Site Engineer/Site Manager Post](https://freejobdekho.in/job/iul-vacancy-2026-1-site-engineersite-manager): Org: IUL | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 10-01-2027
-- [HBCH&RC Muzaffarpur Vacancy 2026 - 1 Trial Coordinator Post](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-1-trial-coord): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 26-12-2026
-- [BSCB Vacancy 2026 - 4 Co-operative Intern Posts](https://freejobdekho.in/job/bscb-vacancy-2026-4-co-operative-intern-posts): Org: BSCB | Region: Bihar | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 15-01-2027
-- [NMDC Junior Engineer, Junior Associate – 208 Posts](https://freejobdekho.in/job/nmdc-junior-engineer-junior-associate-208-pos): Org: NMDC | Region: All India | Vacancies: 208 Posts | Eligibility: ITI / Diploma | Last Date: 25-01-2027
-- [NMDC Maintenance Assistant – 200 Posts](https://freejobdekho.in/job/nmdc-maintenance-assistant-200-posts): Org: NMDC | Region: All India | Vacancies: 200 Posts | Eligibility: ITI / Diploma | Last Date: 25-01-2027
-- [RCC Thiruvananthapuram Vacancy 2026 - 1 Study Nurse cum Study Coordinator Post](https://freejobdekho.in/job/rcc-thiruvananthapuram-vacancy-2026-1-study-n): Org: RCC Thiruvananthapuram | Region: Kerala | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 08-01-2027
-- [RARS (SZ), Vellayani Vacancy 2026 - 1 Project Assistant Post](https://freejobdekho.in/job/rars-sz-vellayani-vacancy-2026-1-project-assi): Org: RARS (SZ), Vellayani | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 05-01-2027
 
 ## Admit Cards & Exam City Intimation (339 Active)
 - [BSF Air Wing Admit Card 2026](https://freejobdekho.in/job/bsf-air-wing-admit-card-2026): Org: BSF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
