@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2561 active notifications (1683 Latest Jobs, 329 Admit Cards, 443 Results, 106 Answer Keys).
+- **Live Tracking Summary**: 2485 active notifications (1607 Latest Jobs, 329 Admit Cards, 443 Results, 106 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1683 Active)
+## Latest Government Jobs (1607 Active)
+- [SEBI Vacancy 2026 - 184 Officer Grade A (Assistant Manager) Posts](https://freejobdekho.in/job/sebi-vacancy-2026-184-officer-grade-a-assista): Org: SEBI | Region: Maharashtra | Vacancies: 184 Posts | Eligibility: ITI / Diploma | Last Date: 05-01-2027
+- [Karnataka RDPR Vacancy 2026 - 3 Member (Ombudsperson Appellate Authority) Posts](https://freejobdekho.in/job/karnataka-rdpr-vacancy-2026-3-member-ombudspe): Org: Karnataka RDPR | Region: Karnataka | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 06-01-2027
 - [DLSA Gurugram Vacancy 2026 - 1 Para Legal Volunteer Post](https://freejobdekho.in/job/dlsa-gurugram-vacancy-2026-1-para-legal-volun): Org: DLSA Gurugram | Region: Haryana | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 04-01-2027
 - [IIM Amritsar Vacancy 2026 - 7 Electrician, Helper and More Posts](https://freejobdekho.in/job/iim-amritsar-vacancy-2026-7-electrician-helpe): Org: IIM Amritsar | Region: Punjab | Vacancies: 7 Posts | Eligibility: 10th Pass | Last Date: 06-01-2027
 - [RITES Vacancy 2026 - 1 Deputy General Manager (Civil-Tunnel Construction Specialist) Post](https://freejobdekho.in/job/rites-vacancy-2026-1-deputy-general-manager-c): Org: RITES | Region: Haryana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 27-01-2027
@@ -59,8 +61,6 @@
 - [ITI Limited Vacancy 2026 - 18 Apprentice Posts](https://freejobdekho.in/job/iti-limited-vacancy-2026-18-apprentice-posts): Org: ITI Limited | Region: Karnataka | Vacancies: 18 Posts | Eligibility: ITI / Diploma | Last Date: 29-12-2026
 - [Kuvempu University Vacancy 2026 - 1 Female Doctor Post](https://freejobdekho.in/job/kuvempu-university-vacancy-2026-1-female-doct): Org: Kuvempu University | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
 - [RRC Southern Railway Vacancy 2026 - 438 ALP, Technician and More Posts](https://freejobdekho.in/job/rrc-southern-railway-vacancy-2026-438-alp-tec): Org: RRC Southern Railway | Region: Tamil Nadu | Vacancies: 438 Posts | Eligibility: 12th Pass | Last Date: 22-01-2027
-- [District Health Society, Cuddalore Vacancy 2026 - 5 Medical Consultant (Y & N) Posts](https://freejobdekho.in/job/district-health-society-cuddalore-vacancy-202): Org: District Health Society, Cuddalore | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 26-12-2026
-- [IMU Vacancy 2026 - 6 Faculty, Assistant Engineer and More Posts](https://freejobdekho.in/job/imu-vacancy-2026-6-faculty-assistant-engineer): Org: IMU | Region: Tamil Nadu | Vacancies: 6 Posts | Eligibility: ITI / Diploma | Last Date: 07-01-2027
 
 ## Admit Cards & Exam City Intimation (329 Active)
 - [UPSC Principal and Vice Principal Exam Date Notice 2026](https://freejobdekho.in/job/upsc-ora-51-2026-august26): Org: UPSC | Region: All India | Vacancies: 828 Posts | Eligibility: ITI / Diploma | Last Date: 17-08-2026

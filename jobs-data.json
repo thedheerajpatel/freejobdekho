@@ -1,5 +1,57 @@
 [
   {
+    "id": "sebi-vacancy-2026-184-officer-grade-a-assista",
+    "title": "SEBI Vacancy 2026 - 184 Officer Grade A (Assistant Manager) Posts",
+    "org": "SEBI",
+    "category": "latest-jobs",
+    "jobType": "state-govt",
+    "state": "Maharashtra",
+    "district": "All Districts",
+    "vacancies": "184 Posts",
+    "qualification": "ITI / Diploma",
+    "qualificationDetail": "Minimum ITI / Diploma (Graduate, Post Graduate, B.Tech/B.E, CA, CS, LLB,)",
+    "ageLimit": "Max 30 Years (Relaxation as per rules)",
+    "startDate": "23-12-2026",
+    "lastDate": "05-01-2027",
+    "fee": "Unreserved (UR): ₹1,000 + Applicable Taxes | OBC: ₹1,000 + Applicable Taxes",
+    "salary": "₹62,500 - 1,26,100",
+    "brief": "SEBI has announced 184 Officer Grade A (Assistant Manager) openings for candidates across India, with the application window closing on January 5, 2027.",
+    "applyUrl": "https://www.sebi.gov.in/",
+    "notificationUrl": "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=448",
+    "officialUrl": "https://www.sebi.gov.in/",
+    "isHot": true,
+    "postedAt": "2026-12-24",
+    "examTip": "Focus heavily on finance, economics, and the Indian securities market regulations to clear the rigorous multi-phase selection process.",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
+    "id": "karnataka-rdpr-vacancy-2026-3-member-ombudspe",
+    "title": "Karnataka RDPR Vacancy 2026 - 3 Member (Ombudsperson Appellate Authority) Posts",
+    "org": "Karnataka RDPR",
+    "category": "latest-jobs",
+    "jobType": "state-govt",
+    "state": "Karnataka",
+    "district": "All Districts",
+    "vacancies": "3 Posts",
+    "qualification": "Graduate",
+    "qualificationDetail": "Minimum Graduate (Graduate)",
+    "ageLimit": "45 to 65 years (Relaxation as per rules)",
+    "startDate": "23-12-2026",
+    "lastDate": "06-01-2027",
+    "fee": "As per official notification",
+    "salary": "₹3250",
+    "brief": "The Karnataka RDPR has announced 3 vacancies for Ombudsperson Appellate Authority posts, with the application deadline set for January 6, 2027.",
+    "applyUrl": "https://www.rdpr.karnataka.gov.in",
+    "notificationUrl": "https://rdpr.karnataka.gov.in/uploads/3_OAA_1798011327.pdf",
+    "officialUrl": "https://www.rdpr.karnataka.gov.in",
+    "isHot": true,
+    "postedAt": "2026-12-24",
+    "examTip": "Ensure you verify your eligibility criteria and submit your application well before the January 6, 2027 deadline to avoid last-minute technical glitches.",
+    "isExpired": false,
+    "status": "Active"
+  },
+  {
     "id": "dlsa-gurugram-vacancy-2026-1-para-legal-volun",
     "title": "DLSA Gurugram Vacancy 2026 - 1 Para Legal Volunteer Post",
     "org": "DLSA Gurugram",
@@ -3972,11 +4024,11 @@
     "applyUrl": "https://mcf.indianrailways.gov.in",
     "notificationUrl": "https://mcf.indianrailways.gov.in/admin/cms/downloadCmsDoc?path=sgeFAp_ABtlTnOa1j0pUorbKNb3DLSDf9-ddiahLXAfeKJBD30_vgTV7gghAB9oDhyBg3IQY_QjZ13fmLuhgu4BycXNecFbGoXaO2HnNcXesaAfJXmU",
     "officialUrl": "https://mcf.indianrailways.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-23",
     "examTip": "Ensure you submit your offline application well before the December 23 deadline and attach all required specialty certification documents.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "usoprl-vacancy-2026-1-junior-research-fellow",
@@ -12644,11 +12696,11 @@
     "applyUrl": "https://www.asichennai.gov.in",
     "notificationUrl": "https://asi.nic.in/admin/jobsvacancie/download/96",
     "officialUrl": "https://www.asichennai.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-20",
     "examTip": "Ensure you meet the specific legal qualification criteria and submit your application well before the December 23 deadline to avoid any postal delays.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iari-vacancy-2026-1-junior-research-fellow-jr",
@@ -12670,11 +12722,11 @@
     "applyUrl": "https://iari.res.in/files/jobs/Junior_Research_Fellow_and_Project_Associate-I_03122026.pdf",
     "notificationUrl": "https://iari.res.in/files/jobs/Junior_Research_Fellow_and_Project_Associate-I_03122026.pdf",
     "officialUrl": "https://www.iari.res.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-20",
     "examTip": "Ensure you meet the specific educational qualifications and review all submission guidelines before applying for this IARI research position.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dcpu-vellore-vacancy-2026-1-assistant-cum-dat",
@@ -13839,11 +13891,11 @@
     "applyUrl": "https://gachibawli.kvs.ac.in",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3kv01760c4ac1ecb85661def42bd370b7/uploads/2026/12/2026121932.pdf",
     "officialUrl": "https://gachibawli.kvs.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-19",
     "examTip": "Ensure all required educational qualifications and certificates are ready before applying for this specialized teaching role.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dlsa-hyderabad-vacancy-2026-1-receptionist-cu",
@@ -20241,11 +20293,11 @@
     "applyUrl": "https://actrec.gov.in/sites/default/files/2026-12/Final%20%20Advt%20-%20Specialist%20Senior%20Resident%20%20in%20BMT%20-%2024.12.26.pdf",
     "notificationUrl": "https://actrec.gov.in/sites/default/files/2026-12/Final%20%20Advt%20-%20Specialist%20Senior%20Resident%20%20in%20BMT%20-%2024.12.26.pdf",
     "officialUrl": "https://actrec.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-18",
     "examTip": "Ensure you verify your specialized medical qualifications and submit your application well before the December 23 deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nfdc-vacancy-2026-1-general-manager-post",
@@ -20631,11 +20683,11 @@
     "applyUrl": "https://www.iipsindia.ac.in/sites/default/files/job-listing/Advertisement_of_Baseline_Survey_Project.pdf",
     "notificationUrl": "https://www.iipsindia.ac.in/sites/default/files/job-listing/Advertisement_of_Baseline_Survey_Project.pdf",
     "officialUrl": "https://iipsindia.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-18",
     "examTip": "Ensure you verify your eligibility criteria and submit your application well before the 23-12-2026 deadline to avoid any last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "oavs-admit-card-2026-out",
@@ -20838,11 +20890,11 @@
     "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdi48bQPCaHeXR_g7NJVemXppZPt7Vgsjc1bwkn6c9dhVmyFw/viewform",
     "notificationUrl": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/efc244f1c6a1639a44b560d73f80bae2.pdf",
     "officialUrl": "https://www.iiserb.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-18",
     "examTip": "Ensure you verify your eligibility criteria and submit your application well before the December 23 deadline to avoid last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nit-jamshedpur-vacancy-2026-1-consultant-inte",
@@ -21020,11 +21072,11 @@
     "applyUrl": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2807",
     "notificationUrl": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2807",
     "officialUrl": "https://tmc.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-18",
     "examTip": "Ensure you verify your eligibility and submit your offline or online application well before the 23rd December 2026 deadline to avoid last-minute issues.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "icar-cifri-vacancy-2026-3-young-professional",
@@ -21980,11 +22032,11 @@
     "applyUrl": "https://sgpgims.org.in/",
     "notificationUrl": "https://sgpgims.org.in/Home/recruit/Project/2026/proj_micro_DrAtulGarg_171226.pdf",
     "officialUrl": "https://sgpgims.org.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure you meet all specific research qualifications and submit your application well before the December 23 deadline to avoid any last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "kgmu-vacancy-2026-2-accountant-office-clerk-p",
@@ -22110,11 +22162,11 @@
     "applyUrl": "https://rkmvu.ac.in",
     "notificationUrl": "https://rkmvu.ac.in/wp-content/uploads/2026/11/sskvk-recruitment-atma-project-nov-2026.pdf",
     "officialUrl": "https://rkmvu.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure you submit your application before the 23rd December 2026 deadline with all required academic credentials.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "upsssc-senior-instructor-cadre-2026",
@@ -22781,11 +22833,11 @@
     "applyUrl": "https://tenkasi.nic.in",
     "notificationUrl": "https://cdn.s3waas.gov.in/s37cbbc409ec990f19c78c75bd1e06f215/uploads/2026/12/17969781508116.pdf",
     "officialUrl": "https://tenkasi.nic.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure you verify your eligibility and submit your application well before the 23rd December 2026 deadline to avoid last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "jangaon-district-court-vacancy-2026-5-typist",
@@ -23241,11 +23293,11 @@
     "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdZ_45U2SEhKumHMDX1sdL1NP8N3XUweFUConMKjuP6eEdjaQ/viewform?usp=publish-editor",
     "notificationUrl": "https://www.iiserb.ac.in/assets_external/vacancy/r&d/91615391e2c1150944b139078d89446b.pdf",
     "officialUrl": "https://www.iiserb.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure your qualifications match the non-medical research requirements and submit your application well before the December 23 deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nit-kurukshetra-vacancy-2026-13-adjunct-facul",
@@ -23474,11 +23526,11 @@
     "applyUrl": "https://www.kgmcindia.edu",
     "notificationUrl": "https://www.kgmu.org/upload_file/user_download/f667a7e4bd58975bf78871e03b7b2a21.pdf",
     "officialUrl": "https://www.kgmcindia.edu",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure you verify your eligibility criteria and submit your application well before the 23rd December 2026 deadline to avoid last-minute server congestion.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "igims-vacancy-2026-195-senior-resident-posts",
@@ -24846,11 +24898,11 @@
     "applyUrl": "https://tiruvannamalai.nic.in/",
     "notificationUrl": "https://cdn.s3waas.gov.in/s318997733ec258a9fcaf239cc55d53363/uploads/2026/12/17968856309039.pdf",
     "officialUrl": "https://tiruvannamalai.nic.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure you verify all required educational qualifications and attach attested copies of certificates with your offline application form before the deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "siddipet-district-vacancy-2026-30-junior-assi",
@@ -24976,11 +25028,11 @@
     "applyUrl": "https://angrau.ac.in/",
     "notificationUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/ITCell_New_.pdf",
     "officialUrl": "https://angrau.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure you meet the specific qualification requirements for your desired post and submit your application well before the December 23 deadline to avoid last-minute technical issues.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "visakhapatnam-district-court-vacancy-2026-5-s",
@@ -25935,11 +25987,11 @@
     "applyUrl": "https://deledregistration.cbrt.co.in./",
     "notificationUrl": "https://deledregistration.cbrt.co.in./DElEd%202027%20Advt%20English.pdf",
     "officialUrl": "https://www.bsebdeled.com/login",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-17",
     "examTip": "Ensure you verify your educational certificates and complete fee payments well before the extended deadline to avoid portal congestion.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nta-aissee-2027",
@@ -27595,11 +27647,11 @@
     "applyUrl": "https://www.nitrkl.ac.in",
     "notificationUrl": "https://www.nitrkl.ac.in/docs/Career/Faculty/2026/16122026210233944.pdf",
     "officialUrl": "https://www.nitrkl.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-16",
     "examTip": "Ensure your academic credentials and experience certificates are fully updated before applying for these ad-hoc faculty positions.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nit-rourkela-vacancy-2026-2-ad-hoc-faculty-po",
@@ -27930,11 +27982,11 @@
     "applyUrl": "https://www.sdau.edu.in",
     "notificationUrl": "http://dcs.sdau.edu.in/Uploads/news/Scan%20documents20261216_112602.pdf",
     "officialUrl": "https://www.sdau.edu.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-16",
     "examTip": "Ensure you verify your eligibility criteria and submit your offline application well before the December 23 deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iima-vacancy-2026-1-research-associate-post",
@@ -28551,11 +28603,11 @@
     "applyUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/YPI_RARS_NAn.pdf",
     "notificationUrl": "https://angrau.ac.in/UPLOADS/CareersPDFs/YPI_RARS_NAn.pdf",
     "officialUrl": "https://angrau.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-16",
     "examTip": "Ensure you meet all the specific qualification criteria and submit your application well before the December 23 deadline to avoid last-minute issues.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "apsrtc-vacancy-2026-7-medical-officer-general",
@@ -29208,10 +29260,10 @@
     "applyUrl": "https://neist.res.in/prostaff/",
     "notificationUrl": "https://www.neist.res.in/public/storage/documents/1797420379_advt-11-2026-27REC-PS.pdf",
     "officialUrl": "https://neist.res.in/prostaff/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-16",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "district-commissioner-nagaon-vacancy-2026-2-c",
@@ -31929,11 +31981,11 @@
     "applyUrl": "https://iitk.ac.in/",
     "notificationUrl": "https://www.iitk.ac.in/dord/project/shivani-centre-apm-15-12-26.html",
     "officialUrl": "https://iitk.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-16",
     "examTip": "Ensure you submit your online application well before the December 23 deadline to avoid any last-minute technical glitches on the IIT Kanpur portal.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iit-kanpur-vacancy-2026-1-senior-project-mana",
@@ -31955,11 +32007,11 @@
     "applyUrl": "https://iitk.ac.in/",
     "notificationUrl": "https://www.iitk.ac.in/dord/project/shivani-centre-spm-15-12-26.html",
     "officialUrl": "https://iitk.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-16",
     "examTip": "Ensure you meet all specific experience criteria and submit your application well before the December 23 deadline to avoid technical issues.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iifm-vacancy-2026-1-prcorporate-communication",
@@ -34175,11 +34227,11 @@
     "applyUrl": "http://www.aau.in",
     "notificationUrl": "https://aau.in/sites/default/files/walkin_interview_jrf_fa_rega_career_dec_2026.pdf",
     "officialUrl": "https://www.aau.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-15",
     "examTip": "Ensure you meet the specific qualification requirements for your applied post and submit your application well before the December deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "aau-vacancy-2026-15-office-assistant-driver-a",
@@ -34201,11 +34253,11 @@
     "applyUrl": "http://www.aau.in",
     "notificationUrl": "https://aau.in/sites/default/files/walkin_interview_ra_srf_com_operator_rega_career_dec_2026.pdf",
     "officialUrl": "https://www.aau.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-15",
     "examTip": "Ensure you meet the specific educational and driving license criteria for your chosen post before submitting the offline application.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "csir-nbri-vacancy-2026-38-project-associate-p",
@@ -35910,11 +35962,11 @@
     "applyUrl": "https://careers.bhel.in",
     "notificationUrl": "https://careers.bhel.in/static/Advertisement%20SBD%2025112026.pdf",
     "officialUrl": "https://careers.bhel.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-15",
     "examTip": "Ensure all engineering qualification documents and experience certificates are ready before starting the online application.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iwst-vacancy-2026-10-mts-ldc-and-more-posts",
@@ -36946,11 +36998,11 @@
     "applyUrl": "https://www.cotcorp.org.in",
     "notificationUrl": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_6b1fe263d061f1797251683.pdf",
     "officialUrl": "https://www.cotcorp.org.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-14",
     "examTip": "Ensure you verify all eligibility criteria and prepare your documents well before the December 23 deadline to avoid last-minute technical issues.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iiit-sri-city-vacancy-2026-1-junioroffice-ass",
@@ -37413,11 +37465,11 @@
     "applyUrl": "https://esic.gov.in",
     "notificationUrl": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_FOR_THE_POST_OF_PROFESSOR_ASSOCIATE_PROFESSOR_amp_ASSISTANT_PROFESSOR_ON_CONTRACT_BASIS_BROAD_SPECIALTY_DEPARTMENT_1797231996.pdf",
     "officialUrl": "https://esic.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-14",
     "examTip": "Ensure you verify your educational qualifications and experience certificates thoroughly before submitting your offline or online application well before the deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "esic-kalaburagi-vacancy-2026-21-senior-reside",
@@ -38753,11 +38805,11 @@
     "applyUrl": "https://jadavpuruniversity.in/storage/2026/12/Internship_Notice.pdf",
     "notificationUrl": "https://jadavpuruniversity.in/storage/2026/12/Internship_Notice.pdf",
     "officialUrl": "https://jadavpuruniversity.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-14",
     "examTip": "Ensure you submit your application well before the December 23 deadline and keep all your academic credentials ready for verification.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "jadavpur-university-vacancy-2026-1-intern-pos",
@@ -39063,10 +39115,10 @@
     "applyUrl": "https://cbri.res.in/",
     "notificationUrl": "https://cbri.res.in/wp-content/uploads/2026/12/Advt-07-2026.pdf",
     "officialUrl": "https://cbri.res.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-14",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "csir-iiim-project-associate-project-assistant",
@@ -40284,11 +40336,11 @@
     "applyUrl": "https://www.apprenticeshipindia.gov.in/",
     "notificationUrl": "https://www.centralcoalfields.in/ccl/dp_val.php?file=MTQwMzE1MzUzMC5wZGY=&token=afa6847eeb6c97a7a28dc2119710edc0c01795e4f238cf4e6ec94835996f8336&yer=MjAyNi0yMDI3",
     "officialUrl": "https://www.centralcoalfields.in/ccl/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-13",
     "examTip": "Ensure you meet the eligibility criteria and complete your registration well before the 23rd December 2026 deadline to avoid technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "kau-vacancy-2026-8-research-associate-documen",
@@ -41139,11 +41191,11 @@
     "applyUrl": "http://aiishmysore.in/",
     "notificationUrl": "https://aiishmysore.in/storage/files/advt24.pdf",
     "officialUrl": "http://aiishmysore.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-13",
     "examTip": "Ensure you meet all specific departmental qualifications for these administrative roles and submit your offline or online applications well before the December deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "niepid-vacancy-2026-19-assistant-clerk-typist",
@@ -41503,11 +41555,11 @@
     "applyUrl": "https://www.iima.ac.in",
     "notificationUrl": "https://www.iima.ac.in/sites/default/files/2026-11/JD-Software%20Engineer.pdf",
     "officialUrl": "https://www.iima.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-13",
     "examTip": "Ensure you meet all technical qualifications and submit your application well before the 23rd December 2026 deadline to avoid technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "chhotaudepur-district-vacancy-2026-7-addition",
@@ -41815,11 +41867,11 @@
     "applyUrl": "https://docs.google.com/forms/d/10AwqMKdW_r1e7lETY9HDFo0rq7Lf2b-lHfop8uTJ5W4/preview",
     "notificationUrl": "https://iitgn.ac.in/assets/pdfs/careers/Advertisement-Media-Communication-Office-Nov_2026.pdf",
     "officialUrl": "https://www.iitgn.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-13",
     "examTip": "Ensure you meet the specific qualification criteria for your chosen post and submit your application well before the 23rd December 2026 deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "rari-vacancy-2026-1-senior-research-fellow-po",
@@ -42023,11 +42075,11 @@
     "applyUrl": "http://arijob.ourlib.in",
     "notificationUrl": "https://aripune.res.in/wp-content/uploads/2026/12/AdvTRecT_24-SP-396_PRS-2026-27-Final.pdf",
     "officialUrl": "http://arijob.ourlib.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-13",
     "examTip": "Ensure you meet the specific research qualifications and keep your scanned documents ready well before the December 23 deadline to avoid last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "deccan-education-society-sangli-vacancy-2026",
@@ -42127,11 +42179,11 @@
     "applyUrl": "http://aiishmysore.in",
     "notificationUrl": "https://aiishmysore.in/storage/files/advt-23.pdf",
     "officialUrl": "http://aiishmysore.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-13",
     "examTip": "Ensure you verify your eligibility and submit your offline or online application well before the 23rd December 2026 deadline to avoid last-minute server issues.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "ccrh-cmprh-vacancy-2026-3-junior-research-fel",
@@ -43530,11 +43582,11 @@
     "applyUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=B0Xxorf6hUGfjbuyZc4E5eckoQ86TsNGiR5hy-Z_UjRUOTFITVBLV1pSTklWSkY5ODdVNzU4U0JMVi4u",
     "notificationUrl": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
     "officialUrl": "https://www.iocl.com/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-12",
     "examTip": "Candidates must ensure they meet the specific technical qualifications and age criteria outlined in the official notification before applying online.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "uksssc-graduate-advt-87-2026",
@@ -43764,11 +43816,11 @@
     "applyUrl": "https://aiimsgorakhpur.edu.in",
     "notificationUrl": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/12/SR-Advertisement-K.pdf",
     "officialUrl": "https://aiimsgorakhpur.edu.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-12",
     "examTip": "Ensure you verify your departmental eligibility and keep all scanned certificates ready before submitting your application well before the deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iit-bhu-vacancy-2026-1-project-technical-assi",
@@ -44388,11 +44440,11 @@
     "applyUrl": "https://www.sail.co.in",
     "notificationUrl": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/DSP_Jobs_07122026_154352.pdf",
     "officialUrl": "https://www.sail.co.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-12",
     "examTip": "Ensure you meet the specific medical qualification and experience criteria for your chosen department before submitting your application.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "zsi-vacancy-2026-4-project-scientist-i-senior",
@@ -46933,11 +46985,11 @@
     "applyUrl": "https://www.iiitn.ac.in",
     "notificationUrl": "https://iiitn.ac.in/media/34cab8a6fe974ca5a26a4e5344a89ebb.pdf",
     "officialUrl": "https://www.iiitn.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-12",
     "examTip": "Ensure your academic credentials and experience documents are fully updated before submitting your application well ahead of the deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "aiims-nagpur-vacancy-2026-1-research-assistan",
@@ -48620,11 +48672,11 @@
     "applyUrl": "https://careers.iith.ac.in/jobs/64",
     "notificationUrl": "https://www.iith.ac.in/assets/files/careers/staff/Adv_CS_65_COO_Dt_03-12-2026.pdf",
     "officialUrl": "https://www.iith.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-12",
     "examTip": "Ensure you highlight your leadership experience in fundraising and corporate relations clearly in your application to stand out for this senior role.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iiit-hyderabad-vacancy-2026-1-postdoctoral-fe",
@@ -49086,11 +49138,11 @@
     "applyUrl": "https://facultyjobs.puchd.ac.in",
     "notificationUrl": "https://facultyjobs.puchd.ac.in/uploads/advt/A488-advertisement-Principal_Advt__(1).pdf",
     "officialUrl": "https://facultyjobs.puchd.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-11",
     "examTip": "Ensure you carefully verify all eligibility criteria and gather the necessary attested documents well before the 23-12-2026 deadline to avoid any last-minute issues with your postal application.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "wbpdcl-vacancy-2026-11-advisor-senior-executi",
@@ -49268,11 +49320,11 @@
     "applyUrl": "http://www.iiit-bh.ac.in/",
     "notificationUrl": "https://www.iiit-bh.ac.in/wp-content/uploads/2026/jobs/Recruitment_Advertisement_OCAC_Muzzle.pdf",
     "officialUrl": "http://www.iiit-bh.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-11",
     "examTip": "Ensure you verify the specific eligibility criteria and submit your application well before the December 23 deadline to avoid last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "icar-ctcri-vacancy-2026-1-skill-development-t",
@@ -50589,11 +50641,11 @@
     "applyUrl": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=B0Xxorf6hUGfjbuyZc4E5eckoQ86TsNGiR5hy-Z_UjRUOTFITVBLV1pSTklWSkY5ODdVNzU4U0JMVi4u",
     "notificationUrl": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
     "officialUrl": "https://www.iocl.com/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-11",
     "examTip": "Ensure your trade/diploma certificates and NATS/NAPS portal registration details are updated and match your application exactly to avoid rejection during document verification.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "aiims-jodhpur-vacancy-2026-1-junior-research",
@@ -51528,8 +51580,8 @@
     "isHot": false,
     "postedAt": "2026-12-11",
     "examTip": "Ensure you meet the specific departmental qualifications and submit your application well before the December 14 deadline to avoid any last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "angrau-vacancy-2026-1-senior-research-fellow",
@@ -51888,11 +51940,11 @@
     "applyUrl": "https://www.pdkv.ac.in",
     "notificationUrl": "https://www.pdkv.ac.in/Recruitment/vngcabt_advt_1044_091226.pdf",
     "officialUrl": "https://www.pdkv.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-11",
     "examTip": "Ensure you submit your offline application well before the December 18, 2026 deadline and check all eligibility criteria on the official website.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "btsl-vacancy-2026-10-fixed-tenure-deputy-engi",
@@ -53162,11 +53214,11 @@
     "applyUrl": "https://www.coalindia.in",
     "notificationUrl": "https://www.cmpdi.co.in/sites/default/files/2026-12/B-%20846.pdf",
     "officialUrl": "https://www.coalindia.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-11",
     "examTip": "Ensure you meet the eligibility criteria and submit your offline application well before the 23rd December 2026 deadline to avoid any postal delays.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "ku-vacancy-2026-6-assistant-professor-posts",
@@ -55888,11 +55940,11 @@
     "applyUrl": "https://dfccil.com/upload/Advt-no-31_2026_6BJ2.pdf",
     "notificationUrl": "https://dfccil.com/upload/Advt-no-31_2026_6BJ2.pdf",
     "officialUrl": "https://dfccil.com",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-10",
     "examTip": "Ensure you verify all physical and driving license requirements before submitting your application for these specialized railway roles.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "district-hospital-ballia-vacancy-2026-2-medic",
@@ -56979,11 +57031,11 @@
     "applyUrl": "https://www.andhrauniversity.edu.in",
     "notificationUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/10-12-2026/6b1a36f496cbc.pdf",
     "officialUrl": "https://www.andhrauniversity.edu.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-10",
     "examTip": "Ensure you meet all the specified eligibility and qualification criteria before submitting your application well ahead of the 23-12-2026 deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "apcrda-vacancy-2026-2-assistant-manager-posts",
@@ -57005,11 +57057,11 @@
     "applyUrl": "https://crda.ap.gov.in",
     "notificationUrl": "https://crda.ap.gov.in/apcrdacommuni/Media/APCRDADOCS/Careers/Notifications/4f787ab342674eae9b03df612bdfef11.pdf",
     "officialUrl": "https://crda.ap.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-10",
     "examTip": "Ensure you verify all educational qualifications and submit your application well before the December 23 deadline to avoid last-minute technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "apslsa-vacancy-2026-2-chairperson-posts",
@@ -57368,11 +57420,11 @@
     "applyUrl": "https://recruitment.purabi.coop/jobs",
     "notificationUrl": "https://recruitment.purabi.coop/files/REOI_EAMUL_%20December%202026.pdf",
     "officialUrl": "https://recruitment.purabi.coop/jobs",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-10",
     "examTip": "Ensure you meet the specific technical and procurement qualifications before applying and submit your application well before the deadline.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "apsc-vacancy-2026-1-lecturer-botany-post",
@@ -59394,11 +59446,11 @@
     "applyUrl": "https://svsu.ac.in/wp-content/uploads/2026/12/Advertisment%20for%20the%20post%20of%20Consultant%20Senior%20Sports.pdf",
     "notificationUrl": "https://svsu.ac.in/wp-content/uploads/2026/12/Advertisment%20for%20the%20post%20of%20Consultant%20Senior%20Sports.pdf",
     "officialUrl": "https://www.svsu.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
     "examTip": "Ensure you verify your sports credentials and submit the application well before the December 23 deadline to avoid last-minute issues.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "rcb-vacancy-2026-1-research-associate-i-post",
@@ -59472,11 +59524,11 @@
     "applyUrl": "https://www.isical.ac.in/jobs.php",
     "notificationUrl": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261210_002935_0d0161_Advt_RA_II_ML%20assisted...Final.pdf",
     "officialUrl": "https://www.isical.ac.in/jobs.php",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
     "examTip": "Keep your updated CV, research proposals, and relevant publication proofs well-documented and ready for submission ahead of the last date.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "murshidabad-university-vacancy-2026-4-guest-t",
@@ -59576,11 +59628,11 @@
     "applyUrl": "http://www.iar.ac.in/",
     "notificationUrl": "https://iar.ac.in/wp-content/uploads/2026/12/Advertisement-for-the-Post-of-Internship-Research-Staff.pdf",
     "officialUrl": "http://www.iar.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
     "examTip": "Highlight your relevant project work, technical skills, and research background clearly in your curriculum vitae, as interview shortlisting heavily relies on academic merit.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iim-ahmedabad-vacancy-2026-1-research-assista",
@@ -59862,11 +59914,11 @@
     "applyUrl": "https://www.andhrauniversity.edu.in",
     "notificationUrl": "https://www.andhrauniversity.edu.in/file-desk/updates/07-12-2026/6b1682fb95b8b.pdf",
     "officialUrl": "https://www.andhrauniversity.edu.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
     "examTip": "Ensure you submit your application well before the 23-12-2026 deadline and highlight relevant leadership or incubation experience for management roles.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "srikakulam-district-court-vacancy-2026-3-spec",
@@ -59888,11 +59940,11 @@
     "applyUrl": "https://srikakulam.dcourts.gov.in/",
     "notificationUrl": "https://cdnbbsr.s3waas.gov.in/s3ec030987b8b338d6c90bbedd8631bc49/uploads/2026/12/2026120787.pdf",
     "officialUrl": "https://srikakulam.dcourts.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
     "examTip": "Ensure you verify your eligibility and submit the filled application well before the 23rd December 2026 deadline to avoid any last-minute postal delays.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "apcrda-vacancy-2026-10-full-stack-engineer-da",
@@ -60044,11 +60096,11 @@
     "applyUrl": "https://www.iitkgp.ac.in",
     "notificationUrl": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/DQC/2026/104",
     "officialUrl": "https://www.iitkgp.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
     "examTip": "Ensure you meet all specific departmental requirements and submit your application well before the December 23 deadline to avoid any technical glitches.",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "iit-kharagpur-vacancy-2026-1-project-associat",
@@ -61867,10 +61919,10 @@
     "applyUrl": "https://www.rgb.bank.in/tender",
     "notificationUrl": "https://rgb.bank.in/Documents/20261202_120105am.pdf",
     "officialUrl": "https://www.rgb.bank.in/tender",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "mlsu-vacancy-2026-2-research-associate-i-and",
@@ -63092,10 +63144,10 @@
     "applyUrl": "https://igu.ac.in",
     "notificationUrl": "https://igu.ac.in//storage/1747/advertisement-for-the-position-of-Research-Associate-under-AICTE-sponsored-Lab-to-Market-Project.pdf",
     "officialUrl": "https://igu.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "cblu-vacancy-2026-1-librarian-post",
@@ -63292,10 +63344,10 @@
     "applyUrl": "https://www.oil-india.com",
     "notificationUrl": "https://www.oil-india.com/download-advertisement-document?detail=NlVTKw==",
     "officialUrl": "https://www.oil-india.com",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "j-k-police-constable-executive-admit-card-202",
@@ -64043,10 +64095,10 @@
     "applyUrl": "https://itra.ac.in/",
     "notificationUrl": "https://itra.ac.in/wp-content/uploads/2026/12/Walk-in-Interview-04-2026.pdf",
     "officialUrl": "https://itra.ac.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "tnrd-tirupattur-vacancy-2026-34-village-panch",
@@ -64493,10 +64545,10 @@
     "applyUrl": "https://rcb.res.in",
     "notificationUrl": "https://rcb.res.in/files/advertisement-files/advt._no.49_project_2026_hr.pdf",
     "officialUrl": "https://rcb.res.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-08",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "rcb-vacancy-2026-1-project-scientist-ii-posts",
@@ -66394,10 +66446,10 @@
     "applyUrl": "https://www.wbhealth.gov.in/",
     "notificationUrl": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17963009378009.pdf",
     "officialUrl": "https://www.wbhealth.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "wbfes-vacancy-2026-31-auxiliary-staff-car-dri",
@@ -66794,10 +66846,10 @@
     "applyUrl": "https://www.mponline.gov.in/portal/",
     "notificationUrl": "https://mprdc.gov.in/",
     "officialUrl": "https://mprdc.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-09",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "manit-bhopal-vacancy-2026-55-senior-junior-as",
@@ -67519,10 +67571,10 @@
     "applyUrl": "https://cimap.res.in/CimapAdmin/Data/Vacancy/PADEClko2026.pdf",
     "notificationUrl": "https://cimap.res.in/CimapAdmin/Data/Vacancy/PADEClko2026.pdf",
     "officialUrl": "https://www.cimap.res.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-08",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "bob-manager-company-secretariat-2026",
@@ -67794,10 +67846,10 @@
     "applyUrl": "https://www.bujhansi.ac.in",
     "notificationUrl": "https://bujhansi.ac.in/media/gx4bfuq2/bu-jhansi-dst-tec-project-advertisement-dated-08_12_26.pdf",
     "officialUrl": "https://www.bujhansi.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-08",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "msrls-project-executive-pe-nflp-admit-card-20",
@@ -71319,10 +71371,10 @@
     "applyUrl": "https://iari.res.in/",
     "notificationUrl": "https://iari.res.in/files/jobs/Walk_in_Interview_yp_I_07122026.pdf",
     "officialUrl": "https://iari.res.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-07",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nalanda-university-vacancy-2026-4-administrat",
@@ -74621,8 +74673,8 @@
     "officialUrl": "https://supaul.dcourts.gov.in/",
     "isHot": false,
     "postedAt": "2026-12-06",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "bobcaps-vacancy-2026-1-retail-broking-cluster",
@@ -77244,10 +77296,10 @@
     "applyUrl": "https://forms.gle/brW1XC6JbAozGcDh7",
     "notificationUrl": "https://iiita.ac.in/sites/default/files/Nov2026_advertisement_dll.pdf",
     "officialUrl": "https://www.iiita.ac.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "brlps-vacancy-2026-1-consultant-print-media-p",
@@ -78296,8 +78348,8 @@
     "officialUrl": "https://sheohar.dcourts.gov.in/",
     "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "rpsc-agriculture-dept-result-2026",
@@ -79469,10 +79521,10 @@
     "applyUrl": "https://www.saraswatilawcollege.com",
     "notificationUrl": "https://ddugu.ac.in/pdf/202612012150249008434-VACANCYFILE-Saraswati-Law-College-Teacher-selection.pdf",
     "officialUrl": "https://www.saraswatilawcollege.com",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "tmc-vacancy-2026-1-specialist-senior-resident",
@@ -79544,10 +79596,10 @@
     "applyUrl": "https://tmc.gov.in",
     "notificationUrl": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2703",
     "officialUrl": "https://tmc.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-05",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "hbchrc-vacancy-2026-1-consultant-d-preventive",
@@ -82496,8 +82548,8 @@
     "officialUrl": "https://lakhisarai.dcourts.gov.in/",
     "isHot": false,
     "postedAt": "2026-12-04",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "mpesb-group-2-sub-group-4-vacancy-2026",
@@ -87519,10 +87571,10 @@
     "applyUrl": "https://www.nplindia.in",
     "notificationUrl": "https://www.nplindia.in/wp-content/uploads/2026/11/advt_MTS_2026.pdf",
     "officialUrl": "https://www.nplindia.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-03",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "dic-head-1-posts",
@@ -88794,10 +88846,10 @@
     "applyUrl": "https://apply.upessc.org/register",
     "notificationUrl": "https://www.upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
     "officialUrl": "https://www.upessc.up.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-03",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "uksssc-uk-police-constable-vacancy-2026",
@@ -90019,10 +90071,10 @@
     "applyUrl": "https://www.upanganwadibharti.in",
     "notificationUrl": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796211903_5b8f6ea2.pdf",
     "officialUrl": "https://www.upanganwadibharti.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-12-03",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "gsvm-medical-college-vacancy-2026-2-researc",
@@ -95619,10 +95671,10 @@
     "applyUrl": "https://upessc.up.gov.in/",
     "notificationUrl": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
     "officialUrl": "https://upessc.up.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-30",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "cisf-constable-driver-2025",
@@ -98894,10 +98946,10 @@
     "applyUrl": "https://apply.upessc.org/",
     "notificationUrl": "https://upessc.up.gov.in/Notice/3b60-2875-44ae-ea9b-0d5f.pdf",
     "officialUrl": "https://upessc.up.gov.in/",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-29",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "nta-ugc-net-december2026",
@@ -100119,10 +100171,10 @@
     "applyUrl": "https://ojas.gujarat.gov.in",
     "notificationUrl": "https://ojas.gujarat.gov.in",
     "officialUrl": "https://ojas.gujarat.gov.in",
-    "isHot": true,
+    "isHot": false,
     "postedAt": "2026-11-28",
-    "isExpired": false,
-    "status": "Active"
+    "isExpired": true,
+    "status": "Closed"
   },
   {
     "id": "haryana-iti-instructor-2026",
