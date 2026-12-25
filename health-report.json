@@ -1,7 +1,7 @@
 {
   "status": "HEALTHY",
-  "lastRun": "2026-12-25 19:14:51",
-  "durationSeconds": 33.76,
+  "lastRun": "2026-12-25 20:00:42",
+  "durationSeconds": 36.73,
   "totalJobs": 4092,
   "newJobsFound": 0,
   "sources": [
