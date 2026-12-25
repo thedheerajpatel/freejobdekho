@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2560 active notifications (1653 Latest Jobs, 339 Admit Cards, 461 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2563 active notifications (1656 Latest Jobs, 339 Admit Cards, 461 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1653 Active)
+## Latest Government Jobs (1656 Active)
+- [IIITN Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/iiitn-vacancy-2026-1-project-associate-i-post): Org: IIITN | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 08-01-2027
+- [KBCNMU Vacancy 2026 - 10 Junior Engineer, Research Assistant and More Posts](https://freejobdekho.in/job/kbcnmu-vacancy-2026-10-junior-engineer-resear): Org: KBCNMU | Region: Maharashtra | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
+- [MPPSC Pre Online Form 2027 for 361 Post](https://freejobdekho.in/job/mppsc-pre-2027): Org: MPPSC | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 08-01-2027
 - [AIIMS Deoghar Vacancy 2026 - 4 Research Associate, Field Investigator Posts](https://freejobdekho.in/job/aiims-deoghar-vacancy-2026-4-research-associa): Org: AIIMS Deoghar | Region: Jharkhand | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 07-01-2027
 - [CMAML Vacancy 2026 - 7 Assistant, Deputy General Manager and More Posts](https://freejobdekho.in/job/cmaml-vacancy-2026-7-assistant-deputy-general): Org: CMAML | Region: Tamil Nadu | Vacancies: 7 Posts | Eligibility: B.Tech / Degree | Last Date: 20-01-2027
 - [BOB Vacancy 2026 - 2 Deputy Chief Financial Officer (Dy. CFO), Deputy Chief Risk Officer (Dy. CRO) Posts](https://freejobdekho.in/job/bob-vacancy-2026-2-deputy-chief-financial-off): Org: BOB | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 14-01-2027
@@ -58,9 +61,6 @@
 - [Homi Bhabha Cancer Hospital Visakhapatnam Vacancy 2026 - 5 Fire Supervisor, Fire Man (Multi - Tasking) Posts](https://freejobdekho.in/job/homi-bhabha-cancer-hospital-visakhapatnam-vac): Org: Homi Bhabha Cancer Hospital Visakhapatnam | Region: Andhra Pradesh | Vacancies: 5 Posts | Eligibility: 10th Pass | Last Date: 11-01-2027
 - [HOCL Vacancy 2026 - 37 Graduate Apprentice, Technician Apprentice Posts](https://freejobdekho.in/job/hocl-vacancy-2026-37-graduate-apprentice-tech): Org: HOCL | Region: Kerala | Vacancies: 37 Posts | Eligibility: ITI / Diploma | Last Date: 10-01-2027
 - [Dhanlaxmi Bank Vacancy 2026 - 3 Assistant Company Secretary, Assistant Manager and More Posts](https://freejobdekho.in/job/dhanlaxmi-bank-vacancy-2026-3-assistant-compa): Org: Dhanlaxmi Bank | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 10-01-2027
-- [SMILE Council Vacancy 2026 - 2 Incubation Manager, Finance and Accounts Officer and More Posts](https://freejobdekho.in/job/smile-council-vacancy-2026-2-incubation-manag): Org: SMILE Council | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 10-01-2027
-- [Coimbatore Medical College Vacancy 2026 - 5 Scientist C, Scientist and More Posts](https://freejobdekho.in/job/coimbatore-medical-college-vacancy-2026-5-sci): Org: Coimbatore Medical College | Region: Tamil Nadu | Vacancies: 5 Posts | Eligibility: ITI / Diploma | Last Date: 30-12-2026
-- [District Health Society Vellore Vacancy 2026 - 23 Dispenser, Health Inspector and More Posts](https://freejobdekho.in/job/district-health-society-vellore-vacancy-2026): Org: District Health Society Vellore | Region: Tamil Nadu | Vacancies: 23 Posts | Eligibility: 10th Pass | Last Date: 07-01-2027
 
 ## Admit Cards & Exam City Intimation (339 Active)
 - [BSF Air Wing Admit Card 2026](https://freejobdekho.in/job/bsf-air-wing-admit-card-2026): Org: BSF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
