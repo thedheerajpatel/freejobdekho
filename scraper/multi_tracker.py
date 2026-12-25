@@ -149,7 +149,8 @@ EXCLUDE_WORDS = [
     'latest govt jobs', 'admission forms', 'outsourcing jobs', 'quess corp',
     'mp rojgar panjiyan', 'bihar police result', 'exam prep karo', 'karo app',
     'up private jobs', 'aadhar card', 'aadhaar card', 'voter id card',
-    'pan card download', 'ration card download', 'medhasoft scholarship', 'ongc scholarship'
+    'pan card download', 'ration card download', 'medhasoft scholarship', 'ongc scholarship',
+    'abha card', 'abha health card', 'ayushman card', 'e-shram card', 'eshram card', 'passport apply'
 ]
 
 
@@ -416,76 +417,128 @@ def _title_has_vac(raw_title, raw_vac):
 
 _GSC_SEO_OVERRIDES = {
     'bsf-hcm-result-2026': {
-        'title': 'BSF HCM Result 2026 – Merit List PDF, Cut Off & Direct Link | FreeJobDekho.in',
+        'title': 'BSF HCM Result 2026 – Merit List & Cut Off | FreeJobDekho',
         'h1': 'BSF HCM Result 2026 – Merit List & Direct Link',
         'brief': 'BSF HCM Result 2026 (1526 Posts) has been released by BSF. Check official BSF Head Constable Ministerial merit list PDF, scorecard & cut off direct link.',
     },
     'tripura-high-court-group-d-admit-card-2026': {
         'org': 'Tripura High Court',
         'state': 'Tripura',
-        'title': 'Tripura High Court Group D Admit Card 2026 Download – Direct Hall Ticket PDF | FreeJobDekho.in',
+        'title': 'Tripura HC Group D Admit Card 2026 PDF | FreeJobDekho',
         'h1': 'Tripura High Court Group D Admit Card 2026 Download',
         'brief': 'Tripura High Court Group D Admit Card 2026 Download link is active on the official portal. Get Group-D hall ticket PDF, exam date, shift & exam city slip details.',
     },
     'join-indian-army-agniveer-2026': {
         'org': 'Indian Army',
         'state': 'All India',
-        'title': 'Join Indian Army Agniveer Result 2026 Download – Final Merit List PDF | FreeJobDekho.in',
+        'title': 'Indian Army Agniveer Result 2026 PDF | FreeJobDekho',
         'h1': 'Join Indian Army Agniveer Result 2026 (Final Merit List)',
         'brief': 'Join Indian Army Agniveer Result 2026 declared by Indian Army (All India). Download ARO-wise final merit list PDF, cut off marks & scorecard on joinindianarmy.nic.in.',
     },
     'indian-navy-ssr-medical-assistant-result-2026': {
         'org': 'Indian Navy',
         'state': 'All India',
-        'title': 'Indian Navy SSR Medical Assistant Result 2026 – Stage 1 Merit List & Status | FreeJobDekho.in',
+        'title': 'Navy SSR Medical Assistant Result 2026 | FreeJobDekho',
         'h1': 'Indian Navy SSR Medical Assistant Result 2026 (Stage 1)',
         'brief': 'Indian Navy SSR Medical Assistant Result 2026 update: Check Stage 1 merit list PDF, Navy Medical Assistant result status (kab aayega) & official cut off direct link.',
     },
     'ctet-admit-card-2026-download': {
         'org': 'CBSE CTET',
         'state': 'All India',
-        'title': 'CTET Admit Card 2026 Download & Exam City Slip (examsysctet) | FreeJobDekho.in',
+        'title': 'CTET Admit Card 2026 & City Slip PDF | FreeJobDekho',
         'h1': 'CTET Admit Card 2026 Download & Exam City Slip',
         'brief': 'Download CBSE CTET Admit Card 2026 and Advance Exam City Intimation Slip (examinationservices.nic.in/examsysctet). Check exam date, center & shift hall ticket PDF.',
     },
     'bhel-engineerexecutive-trainee--supervisor-tr': {
-        'title': 'BHEL Recruitment 2026 (415 Posts) – Engineer & Supervisor Trainee Apply Online | FreeJobDekho.in',
+        'title': 'BHEL Recruitment 2026 (415 Posts) – Apply | FreeJobDekho',
         'h1': 'BHEL Recruitment 2026 – Engineer & Supervisor Trainee (415 Posts)',
         'brief': 'BHEL Recruitment 2026 Free Job Alert for 415 Engineer Trainee, Executive Trainee & Supervisor Trainee posts. Apply online before 28-12-2026 and check eligibility.',
     },
     'gujarat-police-bharti-2026': {
-        'title': 'Gujarat Police Jail Sepoy & Constable Bharti 2026 (13,152 Posts) Apply Online | FreeJobDekho.in',
+        'title': 'Gujarat Police Bharti 2026 (13,152 Posts) | FreeJobDekho',
         'h1': 'Gujarat Police Bharti 2026 – Jail Sepoy, Constable & PSI (13,152 Posts)',
         'brief': 'Gujarat Police Bharti 2026 (LRD/PSI): 13,152 Jail Sepoy, Lokrakshak Constable & PSI vacancies. Check eligibility, salary, application form & last date 23-12-2026.',
     },
     'nda-na-1-2026': {
-        'title': 'UPSC NDA & NA (I) 2026 Online Form (400+ Posts) – Free Job Alert | FreeJobDekho.in',
+        'title': 'UPSC NDA 1 2026 Online Form (400+ Posts) | FreeJobDekho',
         'h1': 'UPSC NDA & NA (I) 2026 Online Application Form (400+ Posts)',
         'brief': 'UPSC NDA & NA (I) 2026 Free Job Alert for 400+ Army, Navy & Air Force wing posts. Check eligibility, age limit, exam pattern & apply online before 31-12-2026.',
     },
     'west-bengal-wbpsc-clerkship': {
-        'title': 'WBPSC Clerkship Admit Card 2026 Download – Part 1 Exam Date & Hall Ticket | FreeJobDekho.in',
+        'title': 'WBPSC Clerkship Admit Card 2026 PDF | FreeJobDekho',
         'h1': 'WBPSC Clerkship Part-I Exam Admit Card 2026',
     },
     'delhi-dsssb-various-2026': {
-        'title': 'DSSSB Vacancy 2026 Non-Teaching & Teaching Posts – Free Job Alert | FreeJobDekho.in',
+        'title': 'DSSSB Vacancy 2026 Online Form & Dates | FreeJobDekho',
         'h1': 'Delhi DSSSB Vacancy 2026 – Non-Teaching & Teaching Online Form',
     },
     'ap-dsc-teacher-2026': {
-        'title': 'AP DSC Teacher Recruitment 2026 (2,721 Posts) – Free Job Alert Apply Online | FreeJobDekho.in',
+        'title': 'AP DSC Teacher 2026 (2,721 Posts) – Apply | FreeJobDekho',
         'h1': 'AP DSC Teacher Recruitment 2026 – 2,721 SGT & School Assistant Form',
     },
     'up-varanasi-anganwadi-2026': {
-        'title': 'UP Varanasi Anganwadi Worker & Helper Recruitment 2026 – Online Form | FreeJobDekho.in',
+        'title': 'UP Varanasi Anganwadi 2026 Online Form | FreeJobDekho',
         'h1': 'UP Varanasi Anganwadi Worker & Helper Recruitment 2026',
     },
     'mp-esb-constable-2026': {
-        'title': 'MP ESB Police Constable 2026 Physical Test & PET Admit Card | FreeJobDekho.in',
+        'title': 'MP Police Constable PET Admit Card 2026 | FreeJobDekho',
         'h1': 'MP ESB Police Constable 2026 PET Schedule & Admit Card',
     },
     'rms-rashtriya-military-school-admit-card-2027': {
-        'title': 'RMS Admit Card 2027 & CET Exam City Slip Download – Class 6 & 9 | FreeJobDekho.in',
+        'title': 'RMS Admit Card 2027 & CET City Slip PDF | FreeJobDekho',
         'h1': 'RMS Admit Card 2027 & CET Exam City Intimation Slip',
+    },
+    'keltron-vacancy-2026-11-engineer-trainee-elec': {
+        'title': 'KELTRON Recruitment 2026 (11 Posts) – Apply | FreeJobDekho',
+        'h1': 'KELTRON Recruitment 2026 – 11 Engineer Trainee Posts',
+    },
+    'keltron-vacancy-2026-3-senior-engineer-electr': {
+        'title': 'KELTRON Senior Engineer 2026 (3 Posts) | FreeJobDekho',
+        'h1': 'KELTRON Recruitment 2026 – 3 Senior Engineer (Electronics) Posts',
+    },
+    'national-seeds-corporation-management-trainee': {
+        'title': 'NSC Recruitment 2026 (177 Posts) – Apply | FreeJobDekho',
+        'h1': 'National Seeds Corporation (NSC) Recruitment 2026 – 177 Posts',
+    },
+    'coconut-development-board-vacancy-2026-11-dri': {
+        'title': 'Coconut Board Recruitment 2026 (11 Posts) | FreeJobDekho',
+        'h1': 'Coconut Development Board Recruitment 2026 – 11 Driver Posts',
+    },
+    'nihe-scientist-c-scientist-b-and-more-8-posts': {
+        'title': 'NIHE Recruitment 2026 (8 Posts) – Apply | FreeJobDekho',
+        'h1': 'NIHE Recruitment 2026 – Scientist C, B & More (8 Posts)',
+    },
+    'karnataka-forest-department-vacancy-2026-355': {
+        'title': 'Beat Forest Officer 2026 (355 Posts) | FreeJobDekho',
+        'h1': 'Karnataka Forest Dept – 355 Beat Forester / Guard Posts (Extended)',
+    },
+    'karnataka-kea-fda-sda': {
+        'title': 'Karnataka FDA SDA 2026 (5,431 Posts) | FreeJobDekho',
+        'h1': 'Karnataka KEA FDA & SDA Recruitment 2026 (5,431 Posts)',
+    },
+    'haryana-iti-instructor-2026': {
+        'title': 'HSSC ITI Instructor 2026 (780 Posts) | FreeJobDekho',
+        'h1': 'Haryana HSSC ITI Instructor Recruitment 2026 (780 Posts)',
+    },
+    'nlc-vacancy-2026-544-graduate-apprentice-tech': {
+        'title': 'NLC Recruitment 2026 (544 Posts) – Apply | FreeJobDekho',
+        'h1': 'NLC India Apprentice Recruitment 2026 – 544 Posts',
+    },
+    'nhpc-vacancy-2026-136-graduate-apprentice-dip': {
+        'title': 'NHPC Apprentice 2026 (136 Posts) – Apply | FreeJobDekho',
+        'h1': 'NHPC Apprentice Recruitment 2026 – 136 Graduate/Diploma Posts',
+    },
+    'kudumbashree-vacancy-2026-44-buds-teacher-pos': {
+        'title': 'Kudumbashree Vacancy 2026 (44 Posts) | FreeJobDekho',
+        'h1': 'Kudumbashree Recruitment 2026 – 44 Buds Teacher Posts',
+    },
+    'uiic-assistant-400-posts': {
+        'title': 'UIIC Assistant 2026–27 (400 Posts) – Apply | FreeJobDekho',
+        'h1': 'UIIC Assistant Recruitment 2026–27 – 400 Posts Online Form',
+    },
+    'upsrtc-vacancy-2026-4087-conductor-posts': {
+        'title': 'UPSRTC Conductor 2026–27 (4,087 Posts) | FreeJobDekho',
+        'h1': 'UPSRTC Bus Conductor Recruitment 2026–27 – 4,087 Posts',
     },
 }
 
@@ -1549,13 +1602,13 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
         <a href="{notif_url}" target="_blank" rel="noopener" class="btn btn-notif">{sub_btn_text}</a>
       </div>
 
-      <!-- Instant Document Preparation Strip (High-CTR Cross-Funnel to AllToolBox) -->
+      <!-- Instant Document Preparation + Zero-Balance Exam Fee Account Strip (High-Intent Above-Fold Conversion) -->
       <div style="margin: 10px 0 14px 0; padding: 10px 14px; background: rgba(79, 70, 229, 0.06); border: 1px solid rgba(79, 70, 229, 0.22); border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 12.5px;">
-        <span style="font-weight: 800; color: var(--text);">🛠️ Prepare Form Docs (Zero Upload):</span>
+        <span style="font-weight: 800; color: var(--text);">🛠️ Form Tools &amp; Fee Account:</span>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="{FINANCE_FINDER_URL}?profile=student&amp;need=zero-balance" style="color: #15803d; font-weight: 800; text-decoration: none;">🏦 ₹0-Balance Account →</a>
           <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">Photo 20-50KB ↗</a>
           <a href="https://alltoolbox.in/tools/signature-resizer?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">Sign 10-20KB ↗</a>
-          <a href="https://alltoolbox.in/tools/passport-photo-maker?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">Passport Photo ↗</a>
           <a href="https://alltoolbox.in/tools/jpg-to-pdf?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">JPG to PDF ↗</a>
           <a href="https://alltoolbox.in/tools/compress-pdf?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">Compress PDF ↗</a>
         </div>
@@ -3664,6 +3717,19 @@ def run_autonomous_autopilot():
     }
     existing = check_and_mark_expired(existing)
     existing_ids = {j['id'] for j in existing if j.get('id')}
+    # Prevent resurrection of slugs already retired via 301 REDIRECT_MAP or 410 GONE_SLUGS
+    _edge_fn_path = os.path.join(BASE_DIR, 'functions', 'job', '[slug].js')
+    try:
+        if os.path.exists(_edge_fn_path):
+            _edge_src = open(_edge_fn_path, encoding='utf-8').read()
+            _rm = re.search(r'const REDIRECT_MAP = (\{.*?\});', _edge_src, re.S)
+            if _rm:
+                existing_ids.update(json.loads(_rm.group(1)).keys())
+            _gm = re.search(r'const GONE_SLUGS = new Set\((\[.*?\])\);', _edge_src, re.S)
+            if _gm:
+                existing_ids.update(json.loads(_gm.group(1)))
+    except Exception as _ex:
+        print(f"[Blocked Slugs Warning] {_ex}")
     existing_by_id = {j['id']: j for j in existing if j.get('id')}
     existing_titles = {_normalize_title_key(j.get('title')) for j in existing if j.get('title')}
     print(f"[Database] Loaded {len(existing)} existing records.")
