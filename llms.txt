@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2563 active notifications (1656 Latest Jobs, 339 Admit Cards, 461 Results, 107 Answer Keys).
+- **Live Tracking Summary**: 2568 active notifications (1661 Latest Jobs, 339 Admit Cards, 461 Results, 107 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,12 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1656 Active)
+## Latest Government Jobs (1661 Active)
+- [KIITEE 2027 Admissions Online Form](https://freejobdekho.in/job/kiitee-admission-entrance-dec26): Org: KIITEE | Region: All India | Vacancies: 2027 Posts | Eligibility: 12th Pass | Last Date: 08-04-2027
+- [KVS Class 1 Online Form 2027](https://freejobdekho.in/job/kvs-class-1-admissions-2027): Org: KVS | Region: All India | Eligibility: ITI / Diploma | Last Date: 23-01-2027
+- [DBATU Vacancy 2026 - 1 Officer on Special Duty Post](https://freejobdekho.in/job/dbatu-vacancy-2026-1-officer-on-special-duty): Org: DBATU | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
+- [Zilla Parishad Bhandara Vacancy 2026 - 1 Contractual Medical Officer Post](https://freejobdekho.in/job/zilla-parishad-bhandara-vacancy-2026-1-contra): Org: Zilla Parishad Bhandara | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 03-01-2027
+- [CMRL Vacancy 2026 - 4 Deputy General Manager, Deputy Manager and More Posts](https://freejobdekho.in/job/cmrl-vacancy-2026-4-deputy-general-manager-de): Org: CMRL | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 20-01-2027
 - [IIITN Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/iiitn-vacancy-2026-1-project-associate-i-post): Org: IIITN | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 08-01-2027
 - [KBCNMU Vacancy 2026 - 10 Junior Engineer, Research Assistant and More Posts](https://freejobdekho.in/job/kbcnmu-vacancy-2026-10-junior-engineer-resear): Org: KBCNMU | Region: Maharashtra | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
 - [MPPSC Pre Online Form 2027 for 361 Post](https://freejobdekho.in/job/mppsc-pre-2027): Org: MPPSC | Region: Madhya Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 08-01-2027
@@ -56,11 +61,6 @@
 - [NLSIU Vacancy 2026 - 1 Student Welfare Officer Post](https://freejobdekho.in/job/nlsiu-vacancy-2026-1-student-welfare-officer): Org: NLSIU | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 14-01-2027
 - [TNJFU Vacancy 2026 - 1 Farm Manager Post](https://freejobdekho.in/job/tnjfu-vacancy-2026-1-farm-manager-post): Org: TNJFU | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [Theni Forest Division Vacancy 2026 - 1 Intern Naturalist Post](https://freejobdekho.in/job/theni-forest-division-vacancy-2026-1-intern-n): Org: Theni Forest Division | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 30-12-2026
-- [HBCH Visakhapatnam Vacancy 2026 - 1 Assistant Cook Post](https://freejobdekho.in/job/hbch-visakhapatnam-vacancy-2026-1-assistant-c): Org: HBCH Visakhapatnam | Region: Andhra Pradesh | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 08-01-2027
-- [APPSC Vacancy 2026 - 9 Royalty Inspector Posts](https://freejobdekho.in/job/appsc-vacancy-2026-9-royalty-inspector-posts): Org: APPSC | Region: Andhra Pradesh | Vacancies: 9 Posts | Eligibility: Post Graduate | Last Date: 18-01-2027
-- [Homi Bhabha Cancer Hospital Visakhapatnam Vacancy 2026 - 5 Fire Supervisor, Fire Man (Multi - Tasking) Posts](https://freejobdekho.in/job/homi-bhabha-cancer-hospital-visakhapatnam-vac): Org: Homi Bhabha Cancer Hospital Visakhapatnam | Region: Andhra Pradesh | Vacancies: 5 Posts | Eligibility: 10th Pass | Last Date: 11-01-2027
-- [HOCL Vacancy 2026 - 37 Graduate Apprentice, Technician Apprentice Posts](https://freejobdekho.in/job/hocl-vacancy-2026-37-graduate-apprentice-tech): Org: HOCL | Region: Kerala | Vacancies: 37 Posts | Eligibility: ITI / Diploma | Last Date: 10-01-2027
-- [Dhanlaxmi Bank Vacancy 2026 - 3 Assistant Company Secretary, Assistant Manager and More Posts](https://freejobdekho.in/job/dhanlaxmi-bank-vacancy-2026-3-assistant-compa): Org: Dhanlaxmi Bank | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 10-01-2027
 
 ## Admit Cards & Exam City Intimation (339 Active)
 - [BSF Air Wing Admit Card 2026](https://freejobdekho.in/job/bsf-air-wing-admit-card-2026): Org: BSF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
