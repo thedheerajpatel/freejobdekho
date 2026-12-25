@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2569 active notifications (1663 Latest Jobs, 338 Admit Cards, 463 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2571 active notifications (1665 Latest Jobs, 338 Admit Cards, 463 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1663 Active)
+## Latest Government Jobs (1665 Active)
+- [CSU Jaipur Vacancy 2026 - 1 Consultant (Finance) Post](https://freejobdekho.in/job/csu-jaipur-vacancy-2026-1-consultant-finance): Org: CSU Jaipur | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
+- [NDVSU Vacancy 2026 - 1 Consultant/Expert (Retired Executive Engineer - Civil) Post](https://freejobdekho.in/job/ndvsu-vacancy-2026-1-consultantexpert-retired): Org: NDVSU | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 12-01-2027
 - [ACTREC Vacancy 2026 - 1 Project Technical Support III Post](https://freejobdekho.in/job/actrec-vacancy-2026-1-project-technical-suppo): Org: ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 07-01-2027
 - [PDKV Vacancy 2026 - 1 Assistant Professor of Agricultural Engineering Post](https://freejobdekho.in/job/pdkv-vacancy-2026-1-assistant-professor-of-ag): Org: PDKV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 05-01-2027
 - [ZP Amravati Vacancy 2026 - 4 Program Manager, Medical Officer and More Posts](https://freejobdekho.in/job/zp-amravati-vacancy-2026-4-program-manager-me): Org: ZP Amravati | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
@@ -59,8 +61,6 @@
 - [UOK Vacancy 2026 - 6 Assistant Engineer, Assistant Executive Engineer and More Posts](https://freejobdekho.in/job/uok-vacancy-2026-6-assistant-engineer-assista): Org: UOK | Region: Kerala | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 18-01-2027
 - [IIMA Vacancy 2026 - 1 Postdoctoral Fellow Post](https://freejobdekho.in/job/iima-vacancy-2026-1-postdoctoral-fellow-post): Org: IIMA | Region: Gujarat | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-01-2027
 - [VBSPU Vacancy 2026 - 2 Professor of Practice Posts](https://freejobdekho.in/job/vbspu-vacancy-2026-2-professor-of-practice-po): Org: VBSPU | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 09-01-2027
-- [PCIM&H Vacancy 2026 - 1 Pharmacopoeial Associate (Pharmacology) Post](https://freejobdekho.in/job/pcimh-vacancy-2026-1-pharmacopoeial-associate): Org: PCIM&H | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 27-12-2026
-- [District Court Badaun Vacancy 2026 - 1 Special Judicial Magistrate Post](https://freejobdekho.in/job/district-court-badaun-vacancy-2026-1-special): Org: District Court Badaun | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 25-02-2027
 
 ## Admit Cards & Exam City Intimation (338 Active)
 - [Assam Rifles Admit Card -Soon](https://freejobdekho.in/job/assam-rifles-admit-card-2027): Org: Assam Rifles | Region: Assam | Vacancies: 354 Posts | Eligibility: Graduate | Last Date: 31-12-2026
