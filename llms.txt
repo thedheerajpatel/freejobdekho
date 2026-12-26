@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2591 active notifications (1666 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2593 active notifications (1668 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1666 Active)
+## Latest Government Jobs (1668 Active)
+- [KPESRB Vacancy 2026 - 1 Assistant Manager (Finance) Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-assistant-manager-finan): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-01-2027
+- [KPESRB Vacancy 2026 - 1 Deputy General Manager (Marketing) Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-deputy-general-manager): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 22-01-2027
 - [KPESRB Vacancy 2026 - 1 Skilled Worker - Fitter Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-skilled-worker-fitter-p): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 22-01-2027
 - [KPESRB Vacancy 2026 - 1 Skilled Worker - Draughtsman (Mechanical) Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-skilled-worker-draughts): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 22-01-2027
 - [TISS Vacancy 2026 - 1 Counsellor Post](https://freejobdekho.in/job/tiss-vacancy-2026-1-counsellor-post): Org: TISS | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 08-01-2027
@@ -59,8 +61,6 @@
 - [Tahsil Office Satara Vacancy 2026 - 9 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-satara-vacancy-2026-9-revenue-s): Org: Tahsil Office Satara | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [SNDTWU Vacancy 2026 - 3 Assistant Professor Posts](https://freejobdekho.in/job/sndtwu-vacancy-2026-3-assistant-professor-pos): Org: SNDTWU | Region: Maharashtra | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [MRVC Vacancy 2026 - 1 Assistant Manager (Engineering Planning) Post](https://freejobdekho.in/job/mrvc-vacancy-2026-1-assistant-manager-enginee): Org: MRVC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 22-01-2027
-- [DLSA Shivamogga Vacancy 2026 - 150 Para Legal Volunteer Posts](https://freejobdekho.in/job/dlsa-shivamogga-vacancy-2026-150-para-legal-v): Org: DLSA Shivamogga | Region: Karnataka | Vacancies: 150 Posts | Eligibility: 10th Pass | Last Date: 15-01-2027
-- [Kalakshetra Foundation Vacancy 2026 - 1 Assistant Professor (Bharatanatyam) Post](https://freejobdekho.in/job/kalakshetra-foundation-vacancy-2026-1-assista): Org: Kalakshetra Foundation | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 22-01-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
