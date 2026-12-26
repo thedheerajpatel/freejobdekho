@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2599 active notifications (1674 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2602 active notifications (1677 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1674 Active)
+## Latest Government Jobs (1677 Active)
+- [MPKV Vacancy 2026 - 1 Assistant Professor (Computer) Post](https://freejobdekho.in/job/mpkv-vacancy-2026-1-assistant-professor-compu): Org: MPKV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
+- [SBI Vacancy 2026 - 21 Rajbhasha Adhikari Posts](https://freejobdekho.in/job/sbi-vacancy-2026-21-rajbhasha-adhikari-posts): Org: SBI | Region: Maharashtra | Vacancies: 21 Posts | Eligibility: Post Graduate | Last Date: 30-12-2026
+- [ICMR NIRWoH Vacancy 2026 - 1 Dietician Post](https://freejobdekho.in/job/icmr-nirwoh-vacancy-2026-1-dietician-post): Org: ICMR NIRWoH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 01-01-2027
 - [AIIMS Jodhpur Vacancy 2026 - 2 Project Nurse – II, Project Technical Support-II Posts](https://freejobdekho.in/job/aiims-jodhpur-vacancy-2026-2-project-nurse-ii): Org: AIIMS Jodhpur | Region: Rajasthan | Vacancies: 2 Posts | Eligibility: ITI / Diploma | Last Date: 12-01-2027
 - [BSNVPG College Vacancy 2026 - 3 Assistant Professor Posts](https://freejobdekho.in/job/bsnvpg-college-vacancy-2026-3-assistant-profe): Org: BSNVPG College | Region: Uttar Pradesh | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 15-01-2027
 - [FDC Vacancy 2026 - 10 Teacher (Zoology, Botany, Chemistry, Hindi, Sociology) Posts](https://freejobdekho.in/job/fdc-vacancy-2026-10-teacher-zoology-botany-ch): Org: FDC | Region: Uttar Pradesh | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 29-12-2026
@@ -58,9 +61,6 @@
 - [Andhra University Vacancy 2026 - 4 Medical Officer, Radiographer and More Posts](https://freejobdekho.in/job/andhra-university-vacancy-2026-4-medical-offi): Org: Andhra University | Region: Andhra Pradesh | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 06-01-2027
 - [IPGME&R-SSKM Vacancy 2026 - 14 House Staff Posts](https://freejobdekho.in/job/ipgmer-sskm-vacancy-2026-14-house-staff-posts): Org: IPGME&R-SSKM | Region: West Bengal | Vacancies: 14 Posts | Eligibility: Graduate | Last Date: 30-12-2026
 - [OSSC Vacancy 2026 - 294 Junior Engineer (Civil), Architectural Assistant Posts](https://freejobdekho.in/job/ossc-vacancy-2026-294-junior-engineer-civil-a): Org: OSSC | Region: Odisha | Vacancies: 294 Posts | Eligibility: ITI / Diploma | Last Date: 01-02-2027
-- [APS Gopalpur Vacancy 2026 - 7 TGT, PRT and More Posts](https://freejobdekho.in/job/aps-gopalpur-vacancy-2026-7-tgt-prt-and-more): Org: APS Gopalpur | Region: Odisha | Vacancies: 7 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 23-01-2027
-- [AIIMS Kalyani Vacancy 2026 - 1 Project Technical Support-III Post](https://freejobdekho.in/job/aiims-kalyani-vacancy-2026-1-project-technica): Org: AIIMS Kalyani | Region: West Bengal | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
-- [IIT Kharagpur Vacancy 2026 - 1 Post Doctoral Fellowship - Development Post](https://freejobdekho.in/job/iit-kharagpur-vacancy-2026-1-post-doctoral-fe): Org: IIT Kharagpur | Region: West Bengal | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 09-01-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
