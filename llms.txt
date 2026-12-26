@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2578 active notifications (1653 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2583 active notifications (1658 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,12 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1653 Active)
+## Latest Government Jobs (1658 Active)
+- [SRTMUN Vacancy 2026 - 6 Dean, Assistant Professor and More Posts](https://freejobdekho.in/job/srtmun-vacancy-2026-6-dean-assistant-professo): Org: SRTMUN | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Post Graduate | Last Date: 09-01-2027
+- [SRTMUN Vacancy 2026 - 2 Dean (Faculty of Science & Technology), Dean (Faculty of Humanities) Posts](https://freejobdekho.in/job/srtmun-vacancy-2026-2-dean-faculty-of-science): Org: SRTMUN | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 09-01-2027
+- [BMC Vacancy 2026 - 9 ICU Head, Registrar and More Posts](https://freejobdekho.in/job/bmc-vacancy-2026-9-icu-head-registrar-and-mor): Org: BMC | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: Graduate | Last Date: 07-01-2027
+- [IISc Vacancy 2026 - 2 Assistant Registrar Posts](https://freejobdekho.in/job/iisc-vacancy-2026-2-assistant-registrar-posts): Org: IISc | Region: Karnataka | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 16-01-2027
+- [IISc Vacancy 2026 - 1 Assistant Librarian Post](https://freejobdekho.in/job/iisc-vacancy-2026-1-assistant-librarian-post): Org: IISc | Region: Karnataka | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 16-01-2027
 - [LIC HFL Junior Assistant Online Form 2027](https://freejobdekho.in/job/lic-hfl-junior-assistant-2027): Org: LIC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 10-01-2027
 - [BPSC EEOAD Exploration and Excavation Officer Assistant Online Form 2027](https://freejobdekho.in/job/bpsc-eeoad-2026): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-01-2027
 - [DFO Latehar Vacancy 2026 - 5 Team Leader, RS-GIS Expert and More Posts](https://freejobdekho.in/job/dfo-latehar-vacancy-2026-5-team-leader-rs-gis): Org: DFO Latehar | Region: Jharkhand | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 04-01-2027
@@ -56,11 +61,6 @@
 - [Karur District Child Protection Unit Vacancy 2026 - 1 Legal cum Probation Officer Post](https://freejobdekho.in/job/karur-district-child-protection-unit-vacancy): Org: Karur District Child Protection Unit | Region: Tamil Nadu | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 13-01-2027
 - [DGE NCS Young Professional – 140 Posts](https://freejobdekho.in/job/dge-ncs-young-professional-140-posts): Org: DGE NCS | Region: All India | Vacancies: 140 Posts | Eligibility: Post Graduate | Last Date: 25-01-2027
 - [SAMEER Vacancy 2026 - 30 Scientist Posts](https://freejobdekho.in/job/sameer-vacancy-2026-30-scientist-posts): Org: SAMEER | Region: Maharashtra | Vacancies: 30 Posts | Eligibility: Post Graduate | Last Date: 03-01-2027
-- [MSACS Vacancy 2026 - 1 Lab Technician Post](https://freejobdekho.in/job/msacs-vacancy-2026-1-lab-technician-post): Org: MSACS | Region: Maharashtra | Vacancies: 1 Post | Eligibility: ITI / Diploma | Last Date: 07-01-2027
-- [District Women and Child Development Office, Dharashiv Vacancy 2026 - 6 Cook, Counselor and More Posts](https://freejobdekho.in/job/district-women-and-child-development-office-d): Org: District Women and Child Development Office, Dharashiv | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: 10th Pass | Last Date: 28-12-2026
-- [Kasturba Gandhi Balika Vidyalaya Deoria Recruitment 2027](https://freejobdekho.in/job/kgbv-deoria-2027): Org: Kasturba | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 08-01-2027
-- [IIIT Hyderabad Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/iiit-hyderabad-vacancy-2026-1-research-associ): Org: IIIT Hyderabad | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-01-2027
-- [VAMNICOM Vacancy 2026 - 1 Consultant Post](https://freejobdekho.in/job/vamnicom-vacancy-2026-1-consultant-post): Org: VAMNICOM | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
