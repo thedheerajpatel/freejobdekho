@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2516 active notifications (1610 Latest Jobs, 338 Admit Cards, 463 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2517 active notifications (1610 Latest Jobs, 338 Admit Cards, 464 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -89,7 +89,8 @@
 - [ERD Punjab Lecturer Admit Card 2026](https://freejobdekho.in/job/erd-punjab-lecturer-admit-card-2026): Org: ERD | Region: Punjab | Vacancies: Check Notification | Eligibility: Graduate
 - [BSF Para Medical Staff & Inspector Admit Card 2026](https://freejobdekho.in/job/bsf-para-medical-staff-inspector-admit-card-2): Org: BSF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 
-## Exam Results & Merit Lists (463 Active)
+## Exam Results & Merit Lists (464 Active)
+- [RRB JE Civil Provisional Selection List 2026](https://freejobdekho.in/job/rrb-je-civil-provisional-selection-list-2026): Org: RRB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
 - [United India UIIC AO Administrative Officers Mains Result 2026](https://freejobdekho.in/job/uiic-ao-sep-2026): Org: United | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 01-10-2026
 - [United India Insurance UIIC AO Mains Result 2026](https://freejobdekho.in/job/uiic-ao-sep26): Org: United | Region: All India | Vacancies: 225 Posts | Eligibility: ITI / Diploma | Last Date: 01-10-2026
 - [SSC GD Constable PET / PST Result 2026](https://freejobdekho.in/job/ssc-gd-2025-exam-2026): Org: SSC | Region: Assam | Vacancies: 25487 Posts | Eligibility: ITI / Diploma | Last Date: 31-12-2025
@@ -109,7 +110,6 @@
 - [UPSSSC Officer, Lifeguard & More Result 2026](https://freejobdekho.in/job/upsssc-officer-lifeguard-more-result-2026): Org: UPSSSC | Region: Uttar Pradesh | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 06-11-2026
 - [Mysuru City Corporation Pourakarmika Provisional Selection List 2026](https://freejobdekho.in/job/mysuru-city-corporation-pourakarmika-provisio): Org: Mysuru | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 04-01-2027
 - [ISRO IPRC Written Exam Candidate List 2026](https://freejobdekho.in/job/isro-iprc-written-exam-candidate-list-2026): Org: ISRO | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
-- [Tripura YAS Junior Physical Instructor Merit List 2026](https://freejobdekho.in/job/tripura-yas-junior-physical-instructor-merit): Org: Tripura | Region: Tripura | Vacancies: Check Notification | Eligibility: Graduate
 
 ## Official Answer Keys & Cut-Offs (105 Active)
 - [JTET Answer Key 2026 OMR Sheet | Jharkhand Teacher Eligibility Test](https://freejobdekho.in/job/jharkhand-teacher-eligibility-test-2026): Org: JTET | Region: Jharkhand | Vacancies: Check Notification | Eligibility: B.Ed / D.El.Ed | Last Date: 02-06-2026
