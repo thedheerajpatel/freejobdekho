@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2572 active notifications (1647 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2576 active notifications (1651 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1647 Active)
+## Latest Government Jobs (1651 Active)
+- [DFO Latehar Vacancy 2026 - 5 Team Leader, RS-GIS Expert and More Posts](https://freejobdekho.in/job/dfo-latehar-vacancy-2026-5-team-leader-rs-gis): Org: DFO Latehar | Region: Jharkhand | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 04-01-2027
+- [CUJ Vacancy 2026 - 5 Assistant Professor Posts](https://freejobdekho.in/job/cuj-vacancy-2026-5-assistant-professor-posts): Org: CUJ | Region: Jharkhand | Vacancies: 5 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 08-01-2027
+- [AIIMS Bathinda Vacancy 2026 - 38 Senior Resident (Non-Academic), Junior Resident (Non-Academic) Posts](https://freejobdekho.in/job/aiims-bathinda-vacancy-2026-38-senior-residen): Org: AIIMS Bathinda | Region: Punjab | Vacancies: 38 Posts | Eligibility: Graduate | Last Date: 30-12-2026
 - [NDVSU Vacancy 2026 - 5 Teaching Associate Posts](https://freejobdekho.in/job/ndvsu-vacancy-2026-5-teaching-associate-posts): Org: NDVSU | Region: Madhya Pradesh | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 12-01-2027
 - [AIJHM College Vacancy 2026 - 1 Assistant Professor Post](https://freejobdekho.in/job/aijhm-college-vacancy-2026-1-assistant-profes): Org: AIJHM College | Region: Haryana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 14-01-2027
 - [BPSC Vacancy 2026 - 1 Research Officer Post](https://freejobdekho.in/job/bpsc-vacancy-2026-1-research-officer-post): Org: BPSC | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-01-2027
@@ -58,9 +61,6 @@
 - [VAMNICOM Vacancy 2026 - 1 Consultant Post](https://freejobdekho.in/job/vamnicom-vacancy-2026-1-consultant-post): Org: VAMNICOM | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
 - [IISER Pune Vacancy 2026 - 2 Project Associate-II Posts](https://freejobdekho.in/job/iiser-pune-vacancy-2026-2-project-associate-i): Org: IISER Pune | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 05-01-2027
 - [RCFL Vacancy 2026 - 10 Officer (Finance) E1 Grade Posts](https://freejobdekho.in/job/rcfl-vacancy-2026-10-officer-finance-e1-grade): Org: RCFL | Region: Maharashtra | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 09-01-2027
-- [CSU Jaipur Vacancy 2026 - 1 Consultant (Finance) Post](https://freejobdekho.in/job/csu-jaipur-vacancy-2026-1-consultant-finance): Org: CSU Jaipur | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
-- [NDVSU Vacancy 2026 - 1 Consultant/Expert (Retired Executive Engineer - Civil) Post](https://freejobdekho.in/job/ndvsu-vacancy-2026-1-consultantexpert-retired): Org: NDVSU | Region: Madhya Pradesh | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 12-01-2027
-- [ACTREC Vacancy 2026 - 1 Project Technical Support III Post](https://freejobdekho.in/job/actrec-vacancy-2026-1-project-technical-suppo): Org: ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 07-01-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
