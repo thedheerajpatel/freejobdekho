@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2574 active notifications (1668 Latest Jobs, 338 Admit Cards, 463 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2516 active notifications (1610 Latest Jobs, 338 Admit Cards, 463 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1668 Active)
+## Latest Government Jobs (1610 Active)
+- [IIIT Hyderabad Vacancy 2026 - 1 Research Associate Post](https://freejobdekho.in/job/iiit-hyderabad-vacancy-2026-1-research-associ): Org: IIIT Hyderabad | Region: Telangana | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 15-01-2027
 - [VAMNICOM Vacancy 2026 - 1 Consultant Post](https://freejobdekho.in/job/vamnicom-vacancy-2026-1-consultant-post): Org: VAMNICOM | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 08-01-2027
 - [IISER Pune Vacancy 2026 - 2 Project Associate-II Posts](https://freejobdekho.in/job/iiser-pune-vacancy-2026-2-project-associate-i): Org: IISER Pune | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 05-01-2027
 - [RCFL Vacancy 2026 - 10 Officer (Finance) E1 Grade Posts](https://freejobdekho.in/job/rcfl-vacancy-2026-10-officer-finance-e1-grade): Org: RCFL | Region: Maharashtra | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 09-01-2027
@@ -60,7 +61,6 @@
 - [District Basic Education Officer Jalaun Vacancy 2026 - 10 Assistant Cook, Computer Teacher and More Posts](https://freejobdekho.in/job/district-basic-education-officer-jalaun-vacan): Org: District Basic Education Officer Jalaun | Region: Uttar Pradesh | Vacancies: 10 Posts | Eligibility: ITI / Diploma | Last Date: 08-01-2027
 - [IIM Lucknow Vacancy 2026 - 1 Senior Research Assistant Post](https://freejobdekho.in/job/iim-lucknow-vacancy-2026-1-senior-research-as): Org: IIM Lucknow | Region: Uttar Pradesh | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 10-01-2027
 - [IIT Kanpur Vacancy 2026 - 2 Project Associate-I(b) Posts](https://freejobdekho.in/job/iit-kanpur-vacancy-2026-2-project-associate-i): Org: IIT Kanpur | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 04-01-2027
-- [HBCH&RC Muzaffarpur Vacancy 2026 - 18 Multi-Tasking Staff Posts](https://freejobdekho.in/job/hbchrc-muzaffarpur-vacancy-2026-18-multi-task): Org: HBCH&RC Muzaffarpur | Region: Bihar | Vacancies: 18 Posts | Eligibility: 10th Pass | Last Date: 29-12-2026
 
 ## Admit Cards & Exam City Intimation (338 Active)
 - [Assam Rifles Admit Card -Soon](https://freejobdekho.in/job/assam-rifles-admit-card-2027): Org: Assam Rifles | Region: Assam | Vacancies: 354 Posts | Eligibility: Graduate | Last Date: 31-12-2026
