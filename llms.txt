@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2545 active notifications (1629 Latest Jobs, 340 Admit Cards, 471 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2546 active notifications (1630 Latest Jobs, 340 Admit Cards, 471 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1629 Active)
+## Latest Government Jobs (1630 Active)
+- [SI-MET Vacancy 2026 - 3 Confidential Assistant to Principal Posts](https://freejobdekho.in/job/si-met-vacancy-2026-3-confidential-assistant): Org: SI-MET | Region: Kerala | Vacancies: 3 Posts | Eligibility: Graduate | Last Date: 08-01-2027
 - [Tahsil Office Satara Vacancy 2026 - 9 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-satara-vacancy-2026-9-revenue-s): Org: Tahsil Office Satara | Region: Maharashtra | Vacancies: 9 Posts | Eligibility: 10th Pass | Last Date: 31-12-2026
 - [SNDTWU Vacancy 2026 - 3 Assistant Professor Posts](https://freejobdekho.in/job/sndtwu-vacancy-2026-3-assistant-professor-pos): Org: SNDTWU | Region: Maharashtra | Vacancies: 3 Posts | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [MRVC Vacancy 2026 - 1 Assistant Manager (Engineering Planning) Post](https://freejobdekho.in/job/mrvc-vacancy-2026-1-assistant-manager-enginee): Org: MRVC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 22-01-2027
@@ -60,7 +61,6 @@
 - [DBATU Vacancy 2026 - 1 Officer on Special Duty Post](https://freejobdekho.in/job/dbatu-vacancy-2026-1-officer-on-special-duty): Org: DBATU | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 31-12-2026
 - [Zilla Parishad Bhandara Vacancy 2026 - 1 Contractual Medical Officer Post](https://freejobdekho.in/job/zilla-parishad-bhandara-vacancy-2026-1-contra): Org: Zilla Parishad Bhandara | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 03-01-2027
 - [CMRL Vacancy 2026 - 4 Deputy General Manager, Deputy Manager and More Posts](https://freejobdekho.in/job/cmrl-vacancy-2026-4-deputy-general-manager-de): Org: CMRL | Region: Tamil Nadu | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 20-01-2027
-- [IIITN Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/iiitn-vacancy-2026-1-project-associate-i-post): Org: IIITN | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 08-01-2027
 
 ## Admit Cards & Exam City Intimation (340 Active)
 - [HPRCA Various Teacher Admit Card 2026 Out](https://freejobdekho.in/job/hprca-various-teacher-admit-card-2026-out): Org: HPRCA | Region: Himachal Pradesh | Vacancies: Check Notification | Eligibility: Graduate
