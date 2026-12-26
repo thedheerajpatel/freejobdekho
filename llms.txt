@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2568 active notifications (1643 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2570 active notifications (1645 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1643 Active)
+## Latest Government Jobs (1645 Active)
+- [BPSC Vacancy 2026 - 1 Research Officer Post](https://freejobdekho.in/job/bpsc-vacancy-2026-1-research-officer-post): Org: BPSC | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-01-2027
+- [CSU Jaipur Vacancy 2026 - 1 Part Time Teacher Post](https://freejobdekho.in/job/csu-jaipur-vacancy-2026-1-part-time-teacher-p): Org: CSU Jaipur | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
 - [District Basic Education Officer Deoria Vacancy 2026 - 23 Peon, PGT and More Posts](https://freejobdekho.in/job/district-basic-education-officer-deoria-vacan): Org: District Basic Education Officer Deoria | Region: Uttar Pradesh | Vacancies: 23 Posts | Eligibility: ITI / Diploma | Last Date: 08-01-2027
 - [Deputy Commissioner Self Employment, Maharajganj Vacancy 2026 - 6 Accountant, MIS Assistant Posts](https://freejobdekho.in/job/deputy-commissioner-self-employment-maharajga): Org: Deputy Commissioner Self Employment, Maharajganj | Region: Uttar Pradesh | Vacancies: 6 Posts | Eligibility: 12th Pass | Last Date: 02-01-2027
 - [KGMU Vacancy 2026 - 2 Project Research Scientist I (Medical), Project Technical Support III (Programmer) Posts](https://freejobdekho.in/job/kgmu-vacancy-2026-2-project-research-scientis): Org: KGMU | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 05-01-2027
@@ -59,8 +61,6 @@
 - [ACTREC Vacancy 2026 - 1 Project Technical Support III Post](https://freejobdekho.in/job/actrec-vacancy-2026-1-project-technical-suppo): Org: ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 07-01-2027
 - [PDKV Vacancy 2026 - 1 Assistant Professor of Agricultural Engineering Post](https://freejobdekho.in/job/pdkv-vacancy-2026-1-assistant-professor-of-ag): Org: PDKV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 05-01-2027
 - [ZP Amravati Vacancy 2026 - 4 Program Manager, Medical Officer and More Posts](https://freejobdekho.in/job/zp-amravati-vacancy-2026-4-program-manager-me): Org: ZP Amravati | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: ITI / Diploma | Last Date: 06-01-2027
-- [ACTREC Vacancy 2026 - 1 Project Research Scientist - I (Non-Medical) Post](https://freejobdekho.in/job/actrec-vacancy-2026-1-project-research-scient): Org: ACTREC | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 04-01-2027
-- [NUSRL Ranchi Vacancy 2026 - 7 Professor, Assistant Professor and More Posts](https://freejobdekho.in/job/nusrl-ranchi-vacancy-2026-7-professor-assista): Org: NUSRL Ranchi | Region: Jharkhand | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 10-01-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
