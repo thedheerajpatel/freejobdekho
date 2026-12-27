@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2602 active notifications (1677 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2548 active notifications (1623 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,9 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1677 Active)
+## Latest Government Jobs (1623 Active)
+- [MHC Vacancy 2026 - 143 Photocopier Operator, Junior Transcriptor and More Posts](https://freejobdekho.in/job/mhc-vacancy-2026-143-photocopier-operator-jun): Org: MHC | Region: Tamil Nadu | Vacancies: 143 Posts | Eligibility: 10th Pass | Last Date: 27-01-2027
+- [SVIMS Vacancy 2026 - 76 Assistant Professor, Associate Professor and More Posts](https://freejobdekho.in/job/svims-vacancy-2026-76-assistant-professor-ass): Org: SVIMS | Region: Andhra Pradesh | Vacancies: 76 Posts | Eligibility: Graduate | Last Date: 20-01-2027
 - [MPKV Vacancy 2026 - 1 Assistant Professor (Computer) Post](https://freejobdekho.in/job/mpkv-vacancy-2026-1-assistant-professor-compu): Org: MPKV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 06-01-2027
 - [SBI Vacancy 2026 - 21 Rajbhasha Adhikari Posts](https://freejobdekho.in/job/sbi-vacancy-2026-21-rajbhasha-adhikari-posts): Org: SBI | Region: Maharashtra | Vacancies: 21 Posts | Eligibility: Post Graduate | Last Date: 30-12-2026
 - [ICMR NIRWoH Vacancy 2026 - 1 Dietician Post](https://freejobdekho.in/job/icmr-nirwoh-vacancy-2026-1-dietician-post): Org: ICMR NIRWoH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 01-01-2027
@@ -59,8 +61,6 @@
 - [KGMU Vacancy 2026 - 2 Project Research Scientist I (Medical), Project Technical Support III (Programmer) Posts](https://freejobdekho.in/job/kgmu-vacancy-2026-2-project-research-scientis): Org: KGMU | Region: Uttar Pradesh | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 05-01-2027
 - [AIIMS Patna Vacancy 2026 - 11 DEO, MTS and More Posts](https://freejobdekho.in/job/aiims-patna-vacancy-2026-11-deo-mts-and-more): Org: AIIMS Patna | Region: Bihar | Vacancies: 11 Posts | Eligibility: 10th Pass | Last Date: 04-01-2027
 - [Andhra University Vacancy 2026 - 4 Medical Officer, Radiographer and More Posts](https://freejobdekho.in/job/andhra-university-vacancy-2026-4-medical-offi): Org: Andhra University | Region: Andhra Pradesh | Vacancies: 4 Posts | Eligibility: 10th Pass | Last Date: 06-01-2027
-- [IPGME&R-SSKM Vacancy 2026 - 14 House Staff Posts](https://freejobdekho.in/job/ipgmer-sskm-vacancy-2026-14-house-staff-posts): Org: IPGME&R-SSKM | Region: West Bengal | Vacancies: 14 Posts | Eligibility: Graduate | Last Date: 30-12-2026
-- [OSSC Vacancy 2026 - 294 Junior Engineer (Civil), Architectural Assistant Posts](https://freejobdekho.in/job/ossc-vacancy-2026-294-junior-engineer-civil-a): Org: OSSC | Region: Odisha | Vacancies: 294 Posts | Eligibility: ITI / Diploma | Last Date: 01-02-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
