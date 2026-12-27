@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2570 active notifications (1645 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2574 active notifications (1649 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,11 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1645 Active)
+## Latest Government Jobs (1649 Active)
+- [Sub-Divisional Officer Office Patoda Vacancy 2026 - 16 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/sub-divisional-officer-office-patoda-vacancy): Org: Sub-Divisional Officer Office Patoda | Region: Maharashtra | Vacancies: 16 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Collector Office Amravati Vacancy 2026 - 1 Kotwal Post](https://freejobdekho.in/job/collector-office-amravati-vacancy-2026-1-kotw): Org: Collector Office Amravati | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 31-12-2026
+- [Nandurbar District Vacancy 2026 - 17 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/nandurbar-district-vacancy-2026-17-revenue-se): Org: Nandurbar District | Region: Maharashtra | Vacancies: 17 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [QISCET Vacancy 2026 - 4 Professor, Associate Professor and More Posts](https://freejobdekho.in/job/qiscet-vacancy-2026-4-professor-associate-pro): Org: QISCET | Region: Andhra Pradesh | Vacancies: 4 Posts | Eligibility: Post Graduate | Last Date: 12-01-2027
 - [MPKV Vacancy 2026 - 1 Assistant Professor Post](https://freejobdekho.in/job/mpkv-vacancy-2026-1-assistant-professor-post): Org: MPKV | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 04-01-2027
 - [TMH Vacancy 2026 - 1 Scientific Assistant (Nuclear Medicine) Post](https://freejobdekho.in/job/tmh-vacancy-2026-1-scientific-assistant-nucle): Org: TMH | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 28-12-2026
 - [Tahsil Office Jalgaon Jamod Vacancy 2026 - 6 Revenue Servant (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-jalgaon-jamod-vacancy-2026-6-re): Org: Tahsil Office Jalgaon Jamod | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -57,10 +61,6 @@
 - [KPESRB Vacancy 2026 - 1 Assistant Manager (Finance) Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-assistant-manager-finan): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 22-01-2027
 - [KPESRB Vacancy 2026 - 1 Deputy General Manager (Marketing) Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-deputy-general-manager): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 22-01-2027
 - [KPESRB Vacancy 2026 - 1 Skilled Worker - Fitter Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-skilled-worker-fitter-p): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 22-01-2027
-- [KPESRB Vacancy 2026 - 1 Skilled Worker - Draughtsman (Mechanical) Post](https://freejobdekho.in/job/kpesrb-vacancy-2026-1-skilled-worker-draughts): Org: KPESRB | Region: Kerala | Vacancies: 1 Post | Eligibility: 10th Pass | Last Date: 22-01-2027
-- [TISS Vacancy 2026 - 1 Counsellor Post](https://freejobdekho.in/job/tiss-vacancy-2026-1-counsellor-post): Org: TISS | Region: Maharashtra | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 08-01-2027
-- [DOAM Vacancy 2026 - 2 Tourism Marketing Expert, PPP Expert and More Posts](https://freejobdekho.in/job/doam-vacancy-2026-2-tourism-marketing-expert): Org: DOAM | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Graduate | Last Date: 15-01-2027
-- [DIAT Vacancy 2026 - 2 Research Associate (RA), Senior Research Fellow (SRF) Posts](https://freejobdekho.in/job/diat-vacancy-2026-2-research-associate-ra-sen): Org: DIAT | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 06-01-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
