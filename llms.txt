@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2551 active notifications (1626 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2554 active notifications (1629 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,10 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1626 Active)
+## Latest Government Jobs (1629 Active)
+- [Tehsil Office Deulgaon Raja Vacancy 2026 - 4 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/tehsil-office-deulgaon-raja-vacancy-2026-4-re): Org: Tehsil Office Deulgaon Raja | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Tehsil Office, Sengaon Vacancy 2026 - 6 Mahsul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tehsil-office-sengaon-vacancy-2026-6-mahsul-s): Org: Tehsil Office, Sengaon | Region: Maharashtra | Vacancies: 6 Posts | Eligibility: Graduate | Last Date: 31-12-2026
+- [Raigad District Court Vacancy 2026 - 2 Full-time Sweeper Posts](https://freejobdekho.in/job/raigad-district-court-vacancy-2026-2-full-tim): Org: Raigad District Court | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 06-01-2027
 - [EPI Vacancy 2026 - 1 Graduate Apprentice Post](https://freejobdekho.in/job/epi-vacancy-2026-1-graduate-apprentice-post): Org: EPI | Region: Maharashtra | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 12-01-2027
 - [Council of Education, Kolhapur Vacancy 2026 - 2 CHB Teacher (English) Posts](https://freejobdekho.in/job/council-of-education-kolhapur-vacancy-2026-2): Org: Council of Education, Kolhapur | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 28-12-2026
 - [Tehsil Office Sindkhed Raja Vacancy 2026 - 7 Mahasul Sevak (Kotwal) Posts](https://freejobdekho.in/job/tehsil-office-sindkhed-raja-vacancy-2026-7-ma): Org: Tehsil Office Sindkhed Raja | Region: Maharashtra | Vacancies: 7 Posts | Eligibility: Graduate | Last Date: 31-12-2026
@@ -58,9 +61,6 @@
 - [NDVSU Vacancy 2026 - 5 Teaching Associate Posts](https://freejobdekho.in/job/ndvsu-vacancy-2026-5-teaching-associate-posts): Org: NDVSU | Region: Madhya Pradesh | Vacancies: 5 Posts | Eligibility: Post Graduate | Last Date: 12-01-2027
 - [AIJHM College Vacancy 2026 - 1 Assistant Professor Post](https://freejobdekho.in/job/aijhm-college-vacancy-2026-1-assistant-profes): Org: AIJHM College | Region: Haryana | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 14-01-2027
 - [BPSC Vacancy 2026 - 1 Research Officer Post](https://freejobdekho.in/job/bpsc-vacancy-2026-1-research-officer-post): Org: BPSC | Region: Bihar | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 28-01-2027
-- [CSU Jaipur Vacancy 2026 - 1 Part Time Teacher Post](https://freejobdekho.in/job/csu-jaipur-vacancy-2026-1-part-time-teacher-p): Org: CSU Jaipur | Region: Rajasthan | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 04-01-2027
-- [District Basic Education Officer Deoria Vacancy 2026 - 23 Peon, PGT and More Posts](https://freejobdekho.in/job/district-basic-education-officer-deoria-vacan): Org: District Basic Education Officer Deoria | Region: Uttar Pradesh | Vacancies: 23 Posts | Eligibility: ITI / Diploma | Last Date: 08-01-2027
-- [Deputy Commissioner Self Employment, Maharajganj Vacancy 2026 - 6 Accountant, MIS Assistant Posts](https://freejobdekho.in/job/deputy-commissioner-self-employment-maharajga): Org: Deputy Commissioner Self Employment, Maharajganj | Region: Uttar Pradesh | Vacancies: 6 Posts | Eligibility: 12th Pass | Last Date: 02-01-2027
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
