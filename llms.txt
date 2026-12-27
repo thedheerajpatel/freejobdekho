@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2557 active notifications (1632 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
+- **Live Tracking Summary**: 2558 active notifications (1633 Latest Jobs, 341 Admit Cards, 479 Results, 105 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,8 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1632 Active)
+## Latest Government Jobs (1633 Active)
+- [APCRDA Vacancy 2026 - 10 Principal Planner, Senior Planner and More Posts](https://freejobdekho.in/job/apcrda-vacancy-2026-10-principal-planner-seni): Org: APCRDA | Region: Andhra Pradesh | Vacancies: 10 Posts | Eligibility: Graduate | Last Date: 09-01-2027
 - [Tahsil Office Malkapur Vacancy 2026 - 4 Revenue Sevak (Kotwal) Posts](https://freejobdekho.in/job/tahsil-office-malkapur-vacancy-2026-4-revenue): Org: Tahsil Office Malkapur | Region: Maharashtra | Vacancies: 4 Posts | Eligibility: Graduate | Last Date: 31-12-2026
 - [MAHATRANSCO Vacancy 2026 - 2 Executive Engineer (Civil) Posts](https://freejobdekho.in/job/mahatransco-vacancy-2026-2-executive-engineer): Org: MAHATRANSCO | Region: Maharashtra | Vacancies: 2 Posts | Eligibility: B.Tech / Degree | Last Date: 29-01-2027
 - [MAHATRANSCO Vacancy 2026 - 16 Executive Engineer (Transmission) Posts](https://freejobdekho.in/job/mahatransco-vacancy-2026-16-executive-enginee): Org: MAHATRANSCO | Region: Maharashtra | Vacancies: 16 Posts | Eligibility: B.Tech / Degree | Last Date: 29-01-2027
@@ -60,7 +61,6 @@
 - [BPSC EEOAD Exploration and Excavation Officer Assistant Online Form 2027](https://freejobdekho.in/job/bpsc-eeoad-2026): Org: BPSC | Region: Bihar | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-01-2027
 - [DFO Latehar Vacancy 2026 - 5 Team Leader, RS-GIS Expert and More Posts](https://freejobdekho.in/job/dfo-latehar-vacancy-2026-5-team-leader-rs-gis): Org: DFO Latehar | Region: Jharkhand | Vacancies: 5 Posts | Eligibility: Graduate | Last Date: 04-01-2027
 - [CUJ Vacancy 2026 - 5 Assistant Professor Posts](https://freejobdekho.in/job/cuj-vacancy-2026-5-assistant-professor-posts): Org: CUJ | Region: Jharkhand | Vacancies: 5 Posts | Eligibility: B.Ed / D.El.Ed | Last Date: 08-01-2027
-- [AIIMS Bathinda Vacancy 2026 - 38 Senior Resident (Non-Academic), Junior Resident (Non-Academic) Posts](https://freejobdekho.in/job/aiims-bathinda-vacancy-2026-38-senior-residen): Org: AIIMS Bathinda | Region: Punjab | Vacancies: 38 Posts | Eligibility: Graduate | Last Date: 30-12-2026
 
 ## Admit Cards & Exam City Intimation (341 Active)
 - [IOB Security Guard LPT Admit Card 2026 Out](https://freejobdekho.in/job/iob-security-guard-lpt-admit-card-2026-out): Org: IOB | Region: All India | Vacancies: Check Notification | Eligibility: Graduate
