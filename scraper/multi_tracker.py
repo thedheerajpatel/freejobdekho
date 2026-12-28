@@ -1743,7 +1743,7 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <a href="https://t.me/freejobdekhoin" target="_blank">Telegram Channel</a> •
       <a href="{LOOT_BAZAAR_URL}" target="_blank">Student Deals</a> •
       <a href="{FINANCE_FINDER_URL}?profile=student">0-Balance Account &amp; Cards</a> •
-      <a href="https://alltoolbox.in/" target="_blank">Free Exam Tools</a>
+      <a href="https://alltoolbox.in/" target="_blank" rel="noopener nofollow">Free Exam Tools</a>
     </p>
   </footer>
   <script defer src="/assets/eligibility.js?v=3"></script>
