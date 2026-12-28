@@ -540,6 +540,34 @@ _GSC_SEO_OVERRIDES = {
         'title': 'UPSRTC Conductor 2026–27 (4,087 Posts) | FreeJobDekho',
         'h1': 'UPSRTC Bus Conductor Recruitment 2026–27 – 4,087 Posts',
     },
+    'iiser-kolkata-vacancy-2026-1-field-worker-pos': {
+        'title': 'IISER Kolkata Field Worker 2026 (1 Post) | FreeJobDekho',
+        'h1': 'IISER Kolkata Recruitment 2026 – Field Worker Post',
+    },
+    'ocac-vacancy-2026-9-software-engineer-assista': {
+        'title': 'OCAC Recruitment 2026 (9 Posts) – Apply | FreeJobDekho',
+        'h1': 'OCAC Recruitment 2026 – 9 Software Engineer & AM Posts',
+    },
+    'bhel-vacancy-2026-33-general-duty-medical-off': {
+        'title': 'BHEL Medical Officer 2026 (33 Posts) | FreeJobDekho',
+        'h1': 'BHEL Recruitment 2026 – 33 GDMO & Specialist MO Posts',
+    },
+    'rites-vacancy-2026-1-group-general-manager-ge': {
+        'title': 'RITES GGM / GM Recruitment 2026 (1 Post) | FreeJobDekho',
+        'h1': 'RITES Recruitment 2026 – Group General Manager / GM Post',
+    },
+    'bbmb-vacancy-2026-15-trade-apprentice-posts': {
+        'title': 'BBMB Trade Apprentice 2026 (15 Posts) | FreeJobDekho',
+        'h1': 'BBMB Recruitment 2026 – 15 Trade Apprentice Posts',
+    },
+    'kea-vacancy-2026-57-sericulture-demonstrator': {
+        'title': 'KEA Sericulture 2026 (57 Posts) – Apply | FreeJobDekho',
+        'h1': 'KEA Recruitment 2026 – 57 Sericulture Demonstrator Posts',
+    },
+    'tnpsc-vacancy-2026-1166-assistant-engineer-me': {
+        'title': 'TNPSC AE Recruitment 2026 (1,166 Posts) | FreeJobDekho',
+        'h1': 'TNPSC Recruitment 2026 – 1,166 Assistant Engineer Posts',
+    },
 }
 
 
@@ -908,7 +936,7 @@ def _build_guide_section_html(cat, title, org, raw_state_str, qual, last_date, o
         f'<p style="font-size:13px;color:var(--text-muted);margin-bottom:8px;line-height:1.6;">Candidates applying for <strong>{title}</strong> under <strong>{org}</strong> ({html.escape(raw_state_str)}) with <strong>{qual}</strong> eligibility are shortlisted as per official recruitment rules through Written / CBT Examination, Interview or Skill Test (where applicable), and Document Verification. Standard Central/State category age relaxation applies (+3 years for OBC-NCL, +5 years for SC/ST, +10 years for PwBD).</p>'
         '<ol style="margin:0 0 10px 18px;font-size:13px;color:var(--text-muted);line-height:1.65;">'
         '<li>Read the <strong>Official Notification PDF</strong> carefully for post-wise eligibility, age relaxation, pay matrix level, and syllabus.</li>'
-        f'<li>Prepare a 20–50KB photo and 10–20KB signature using <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener" style="color:var(--primary);font-weight:700;">AllToolBox Photo Resizer</a> so your form isn\'t rejected.</li>'
+        f'<li>Prepare a 20–50KB photo and 10–20KB signature using <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer" target="_blank" rel="noopener nofollow" style="color:var(--primary);font-weight:700;">AllToolBox Photo Resizer</a> so your form isn\'t rejected.</li>'
         f'<li>Click <strong>Apply Online</strong> above, complete registration on <strong>{official_url}</strong>, pay the applicable fee, and submit before <strong>{last_date}</strong>.</li>'
         '<li>Download and save the final submitted application PDF for admit card download and Document Verification.</li>'
         '</ol>'
@@ -1605,12 +1633,9 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
       <!-- Instant Document Preparation + Zero-Balance Exam Fee Account Strip (High-Intent Above-Fold Conversion) -->
       <div style="margin: 10px 0 14px 0; padding: 10px 14px; background: rgba(79, 70, 229, 0.06); border: 1px solid rgba(79, 70, 229, 0.22); border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 12.5px;">
         <span style="font-weight: 800; color: var(--text);">🛠️ Form Tools &amp; Fee Account:</span>
-        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
           <a href="{FINANCE_FINDER_URL}?profile=student&amp;need=zero-balance" style="color: #15803d; font-weight: 800; text-decoration: none;">🏦 ₹0-Balance Account →</a>
-          <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">Photo 20-50KB ↗</a>
-          <a href="https://alltoolbox.in/tools/signature-resizer?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">Sign 10-20KB ↗</a>
-          <a href="https://alltoolbox.in/tools/jpg-to-pdf?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">JPG to PDF ↗</a>
-          <a href="https://alltoolbox.in/tools/compress-pdf?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener" style="color: #4338ca; font-weight: 800; text-decoration: none;">Compress PDF ↗</a>
+          <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer?utm_source=freejobdekho&amp;utm_medium=apply_strip" target="_blank" rel="noopener nofollow" style="color: #4338ca; font-weight: 800; text-decoration: none;">AllToolBox Form Tools ↗</a>
         </div>
       </div>
 
@@ -1652,19 +1677,11 @@ def build_static_job_page(j, related_jobs=None, active_hub_slugs=None):
         </div>
       </div>
 
-      <!-- AllToolBox Deep-Linked Exam Helpers -->
+      <!-- AllToolBox Exam Helper (Single Clean Natural Brand Link — Avoids Cross-Site Anchor Spam) -->
       <div style="margin-top: 20px; padding: 14px 16px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 13px;">
-        <span style="color: #1e40af; font-weight: 700;">💡 Free Document &amp; PDF Prep Kit (100% Browser Private):</span>
-        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-          <a href="https://alltoolbox.in/tools/govt-exam-photo-resizer?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Photo 20-50KB ↗</a>
-          <a href="https://alltoolbox.in/tools/signature-resizer?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Signature 10-20KB ↗</a>
-          <a href="https://alltoolbox.in/tools/passport-photo-maker?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Passport Photo + Sheet ↗</a>
-          <a href="https://alltoolbox.in/tools/clean-signature-background?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Clean Signature BG ↗</a>
-          <a href="https://alltoolbox.in/tools/jpg-to-pdf?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">JPG to PDF ↗</a>
-          <a href="https://alltoolbox.in/tools/merge-pdf?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Merge PDF ↗</a>
-          <a href="https://alltoolbox.in/tools/compress-pdf?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Compress PDF ↗</a>
-          <a href="https://alltoolbox.in/tools/pdf-to-word?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">PDF to Word ↗</a>
-          <a href="https://alltoolbox.in/chrome-extension/?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener" style="color: #0369a1; font-weight: 800; text-decoration: none;">Chrome Extension ↗</a>
+        <span style="color: #1e40af; font-weight: 700;">💡 Need to resize photos, signatures, or PDFs privately?</span>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <a href="https://alltoolbox.in/?utm_source=freejobdekho&amp;utm_medium=doc_kit" target="_blank" rel="noopener nofollow" style="color: #1d4ed8; font-weight: 800; text-decoration: none;">Open AllToolBox.in ↗</a>
           <a href="/guides/" style="color: #0f766e; font-weight: 800; text-decoration: none;">DV &amp; Exam Guides →</a>
         </div>
       </div>
@@ -2029,13 +2046,8 @@ def _build_hub_html(slug, heading, subheading, matched_jobs, all_hubs):
       <span><strong>💡 Online Form Tools &amp; Finance:</strong> Clean Signature BG, ID Merger, Resize Photo/PDF free on AllToolBox or check 8th CPC Salary.</span>
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
         <a href="/finance/?profile=student" style="font-weight:800;color:#15803d;text-decoration:none;">🏦 0-Balance Account &amp; Cards →</a>
-        <a href="https://alltoolbox.in/tools/sarkari-form-kit?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener" style="font-weight:800;color:#4338ca;text-decoration:none;">★ 1-Click Form Kit ↗</a>
-        <a href="https://alltoolbox.in/tools/passport-photo-maker?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">Passport Photo ↗</a>
-        <a href="https://alltoolbox.in/tools/compress-pdf?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">Compress PDF ↗</a>
-        <a href="https://alltoolbox.in/tools/jpg-to-pdf?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">JPG to PDF ↗</a>
-        <a href="https://alltoolbox.in/tools/pdf-to-word?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">PDF to Word ↗</a>
-        <a href="https://alltoolbox.in/chrome-extension/?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener" style="font-weight:700;color:var(--primary);text-decoration:none;">Chrome Extension ↗</a>
-        <a href="https://alltoolbox.in/?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener" style="font-weight:800;color:var(--primary);text-decoration:none;">All 155+ Tools ↗</a>
+        <a href="/guides/" style="font-weight:800;color:#0f766e;text-decoration:none;">Exam Guides &amp; Rules →</a>
+        <a href="https://alltoolbox.in/?utm_source=freejobdekho&amp;utm_medium=hub_bar" target="_blank" rel="noopener nofollow" style="font-weight:800;color:var(--primary);text-decoration:none;">AllToolBox.in Tools ↗</a>
       </div>
     </div>
   </main>
