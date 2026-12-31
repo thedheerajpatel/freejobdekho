@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2458 active notifications (1472 Latest Jobs, 361 Admit Cards, 517 Results, 108 Answer Keys).
+- **Live Tracking Summary**: 2464 active notifications (1478 Latest Jobs, 361 Admit Cards, 517 Results, 108 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,13 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1472 Active)
+## Latest Government Jobs (1478 Active)
+- [DME MP Vacancy 2027 - 174 Professor Posts](https://freejobdekho.in/job/dme-mp-vacancy-2027-174-professor-posts): Org: DME MP | Region: Madhya Pradesh | Vacancies: 174 Posts | Eligibility: Post Graduate | Last Date: 19-01-2027
+- [DME MP Vacancy 2027 - 462 Assistant Professor Posts](https://freejobdekho.in/job/dme-mp-vacancy-2027-462-assistant-professor-p): Org: DME MP | Region: Madhya Pradesh | Vacancies: 462 Posts | Eligibility: Post Graduate | Last Date: 19-01-2027
+- [DME MP Vacancy 2027 - 375 Associate Professor Posts](https://freejobdekho.in/job/dme-mp-vacancy-2027-375-associate-professor-p): Org: DME MP | Region: Madhya Pradesh | Vacancies: 375 Posts | Eligibility: Post Graduate | Last Date: 19-01-2027
+- [HPPA Vacancy 2027 - 275 CRIM, ZCRIM and Field Coordinator Panel Posts](https://freejobdekho.in/job/hppa-vacancy-2027-275-crim-zcrim-and-field-co): Org: HPPA | Region: Haryana | Vacancies: 275 Posts | Eligibility: B.Tech / Degree | Last Date: 07-01-2027
+- [District and Sessions Judge, Gurugram Vacancy 2027 - 94 Process Server, Peon/Additional Peon Posts](https://freejobdekho.in/job/district-and-sessions-judge-gurugram-vacancy): Org: District and Sessions Judge, Gurugram | Region: Haryana | Vacancies: 94 Posts | Eligibility: 10th Pass | Last Date: 11-01-2027
+- [AIIMS Bathinda Vacancy 2027 - 38 Additional Professor, Associate Professor and More Posts](https://freejobdekho.in/job/aiims-bathinda-vacancy-2027-38-additional-pro): Org: AIIMS Bathinda | Region: Punjab | Vacancies: 38 Posts | Eligibility: Post Graduate | Last Date: 29-01-2027
 - [IICA Research Associate – 1 Post](https://freejobdekho.in/job/iica-research-associate-1-post): Org: IICA | Region: All India | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 07-01-2027
 - [VTU Vacancy 2026 - 1 Project Associate-I Post](https://freejobdekho.in/job/vtu-vacancy-2026-1-project-associate-i-post): Org: VTU | Region: Karnataka | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 09-01-2027
 - [NLSIU Vacancy 2026 - 1 Lawyer Post](https://freejobdekho.in/job/nlsiu-vacancy-2026-1-lawyer-post): Org: NLSIU | Region: Karnataka | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 12-01-2027
@@ -55,12 +61,6 @@
 - [APHC Vacancy 2026 - 213 Process Server Posts](https://freejobdekho.in/job/aphc-vacancy-2026-213-process-server-posts): Org: APHC | Region: Andhra Pradesh | Vacancies: 213 Posts | Eligibility: 10th Pass | Last Date: 08-02-2027
 - [APHC Vacancy 2026 - 113 Stenographer Grade - III Posts](https://freejobdekho.in/job/aphc-vacancy-2026-113-stenographer-grade-iii): Org: APHC | Region: Andhra Pradesh | Vacancies: 113 Posts | Eligibility: Graduate | Last Date: 08-02-2027
 - [KRFB Vacancy 2026 - 241 Project Engineer, Site Supervisor Posts](https://freejobdekho.in/job/krfb-vacancy-2026-241-project-engineer-site-s): Org: KRFB | Region: Kerala | Vacancies: 241 Posts | Eligibility: ITI / Diploma | Last Date: 15-01-2027
-- [IAV Vacancy 2026 - 1 Accountant Post](https://freejobdekho.in/job/iav-vacancy-2026-1-accountant-post): Org: IAV | Region: Kerala | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 14-01-2027
-- [WBPRB Vacancy 2026 - 985 Rifleman Posts](https://freejobdekho.in/job/wbprb-vacancy-2026-985-rifleman-posts): Org: WBPRB | Region: West Bengal | Vacancies: 985 Posts | Eligibility: 10th Pass | Last Date: 31-01-2027
-- [SER Vacancy 2026 - 3565 Act Apprentice Posts](https://freejobdekho.in/job/ser-vacancy-2026-3565-act-apprentice-posts): Org: SER | Region: West Bengal | Vacancies: 3565 Posts | Eligibility: ITI / Diploma | Last Date: 29-01-2027
-- [CMOH Murshidabad Vacancy 2026 - 131 Pharmacist, Medical Officer and More Posts](https://freejobdekho.in/job/cmoh-murshidabad-vacancy-2026-131-pharmacist): Org: CMOH Murshidabad | Region: West Bengal | Vacancies: 131 Posts | Eligibility: Graduate | Last Date: 22-01-2027
-- [NIPER Ahmedabad Vacancy 2026 - 1 Research Associate (RA) III Post](https://freejobdekho.in/job/niper-ahmedabad-vacancy-2026-1-research-assoc): Org: NIPER Ahmedabad | Region: Gujarat | Vacancies: 1 Post | Eligibility: Post Graduate | Last Date: 15-01-2027
-- [SVNIT Vacancy 2026 - 6 Junior Research Fellow, Research Associate and More Posts](https://freejobdekho.in/job/svnit-vacancy-2026-6-junior-research-fellow-r): Org: SVNIT | Region: Gujarat | Vacancies: 6 Posts | Eligibility: B.Tech / Degree | Last Date: 17-01-2027
 
 ## Admit Cards & Exam City Intimation (361 Active)
 - [GRSE Journeyman Admit Card 2026](https://freejobdekho.in/job/grse-journeyman-admit-card-2026): Org: GRSE | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 28-11-2026
