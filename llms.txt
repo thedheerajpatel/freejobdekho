@@ -6,7 +6,7 @@
 - **Homepage**: https://freejobdekho.in/
 - **Sitemap**: https://freejobdekho.in/sitemap.xml
 - **About / Contact / Disclaimer / Privacy**: https://freejobdekho.in/about | https://freejobdekho.in/contact | https://freejobdekho.in/disclaimer | https://freejobdekho.in/privacy-policy
-- **Live Tracking Summary**: 2166 active notifications (1178 Latest Jobs, 363 Admit Cards, 517 Results, 108 Answer Keys).
+- **Live Tracking Summary**: 2172 active notifications (1184 Latest Jobs, 363 Admit Cards, 517 Results, 108 Answer Keys).
 - **Update Frequency**: Automated verification against official recruitment boards every 30 minutes.
 
 ## Related Student Utility Portal (AllToolBox.in)
@@ -20,7 +20,13 @@
 - [Army Agniveer Physical Standards](https://freejobdekho.in/guides/army-agniveer-physical-test-height-chest-running): 1600m run marks, beam pull-ups, chest & height chart.
 - [8th Pay Commission Salary Guide](https://freejobdekho.in/guides/8th-pay-commission-salary-level-1-to-12-guide): Level 1 to Level 12 basic pay, fitment factor, HRA & NPS breakdown.
 
-## Latest Government Jobs (1178 Active)
+## Latest Government Jobs (1184 Active)
+- [WBPSC Vacancy 2027 - 296 Sub-Inspector of Schools Posts](https://freejobdekho.in/job/wbpsc-vacancy-2027-296-sub-inspector-of-schoo): Org: WBPSC | Region: West Bengal | Vacancies: 296 Posts | Eligibility: Post Graduate | Last Date: 28-01-2027
+- [District Programme Officer (ICDS), Mau Vacancy 2027 - 200 Anganwadi Sahayika Posts](https://freejobdekho.in/job/district-programme-officer-icds-mau-vacancy-2): Org: District Programme Officer (ICDS), Mau | Region: Uttar Pradesh | Vacancies: 200 Posts | Eligibility: 12th Pass | Last Date: 11-01-2027
+- [WBPSC School SI Online Form 2027 for 296 Post](https://freejobdekho.in/job/wbpsc-school-si-2027): Org: WBPSC | Region: West Bengal | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 28-01-2027
+- [HSSC TGT and Mewat Cadre Post Online Form 2027 for 1470 Post](https://freejobdekho.in/job/hssc-tgt-2027): Org: HSSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 23-01-2027
+- [IAF Airmen Group Y Medical Assistant Online Form 2027 | Intake 01/2028](https://freejobdekho.in/job/iaf-airmen-medical-assistant-2027): Org: IAF | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 01-02-2027
+- [HSSC Group C Various Post Online Form 2027 for 2331 Post](https://freejobdekho.in/job/hssc-group-c-various-post-2027): Org: HSSC | Region: Haryana | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 23-01-2027
 - [Indian Air Force Agniveervayu Intake 01 2028New](https://freejobdekho.in/job/indian-air-force-agniveervayu-intake-01-2028): Org: Indian Air Force | Region: All India | Eligibility: 10th Pass | Last Date: 01-02-2027
 - [CURAJ Vacancy 2027 - 2 Assistant Professor (Hindi), Assistant Professor (Economics) Posts](https://freejobdekho.in/job/curaj-vacancy-2027-2-assistant-professor-hind): Org: CURAJ | Region: Rajasthan | Vacancies: 2 Posts | Eligibility: Post Graduate | Last Date: 19-01-2027
 - [UKSSSC ITI Instructor Online Form 2027 for 297 Post](https://freejobdekho.in/job/uksssc-iti-instructor-2027): Org: UKSSSC | Region: Uttarakhand | Vacancies: Check Notification | Eligibility: ITI / Diploma | Last Date: 11-02-2027
@@ -55,12 +61,6 @@
 - [KGMU Project Research Scientist-I (Non-Medical) – 1 Post](https://freejobdekho.in/job/kgmu-project-research-scientist-i-non-medical): Org: KGMU | Region: All India | Vacancies: 1 Post | Eligibility: Graduate | Last Date: 03-01-2027
 - [TAFCOFED Vacancy 2026 - 7 Accountant, Regional Project Lead and More Posts](https://freejobdekho.in/job/tafcofed-vacancy-2026-7-accountant-regional-p): Org: TAFCOFED | Region: Tamil Nadu | Vacancies: 7 Posts | Eligibility: Post Graduate | Last Date: 05-02-2027
 - [GRI Vacancy 2026 - 6 Guest Faculty Posts](https://freejobdekho.in/job/gri-vacancy-2026-6-guest-faculty-posts): Org: GRI | Region: Tamil Nadu | Vacancies: 6 Posts | Eligibility: Post Graduate | Last Date: 11-01-2027
-- [MANUU Vacancy 2026 - 3 Nurse Posts](https://freejobdekho.in/job/manuu-vacancy-2026-3-nurse-posts): Org: MANUU | Region: Telangana | Vacancies: 3 Posts | Eligibility: 12th Pass | Last Date: 06-01-2027
-- [MANUU Vacancy 2026 - 2 Driver-cum-Multi Tasking Staff Posts](https://freejobdekho.in/job/manuu-vacancy-2026-2-driver-cum-multi-tasking): Org: MANUU | Region: Telangana | Vacancies: 2 Posts | Eligibility: 10th Pass | Last Date: 06-01-2027
-- [CR Rao AIMSCS Vacancy 2026 - 1 Machine Learning Engineer Post](https://freejobdekho.in/job/cr-rao-aimscs-vacancy-2026-1-machine-learning): Org: CR Rao AIMSCS | Region: Telangana | Vacancies: 1 Post | Eligibility: B.Tech / Degree | Last Date: 18-01-2027
-- [AP High Court Vacancy 2026 - 85 Field Assistant Posts](https://freejobdekho.in/job/ap-high-court-vacancy-2026-85-field-assistant): Org: AP High Court | Region: Andhra Pradesh | Vacancies: 85 Posts | Eligibility: Graduate | Last Date: 08-02-2027
-- [APHC Vacancy 2026 - 292 Junior Assistant Posts](https://freejobdekho.in/job/aphc-vacancy-2026-292-junior-assistant-posts): Org: APHC | Region: Andhra Pradesh | Vacancies: 292 Posts | Eligibility: Graduate | Last Date: 08-02-2027
-- [AP High Court Vacancy 2026 - 136 Typist Posts](https://freejobdekho.in/job/ap-high-court-vacancy-2026-136-typist-posts): Org: AP High Court | Region: Andhra Pradesh | Vacancies: 136 Posts | Eligibility: Graduate | Last Date: 08-02-2027
 
 ## Admit Cards & Exam City Intimation (363 Active)
 - [UPSC CGSE Geo Scientist Admit Card 2027](https://freejobdekho.in/job/upsc-cgse-2027): Org: UPSC | Region: All India | Vacancies: Check Notification | Eligibility: Graduate | Last Date: 22-09-2026
